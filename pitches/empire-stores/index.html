@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Empire Stores | Quality products for every need.</title>
+<title>Empire Stores | Convenient daily shopping in the heart of Sector 17.</title>
 <!-- Tailwind CSS -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <!-- Tailwind Configuration -->
@@ -170,8 +170,22 @@
         .nav-link.active::after {
             width: 100%;
         }
+
+        /* Mobile Polish & Touch Targets */
+        @media (max-width: 768px) {
+            button, a.inline-flex {
+                min-height: 48px;
+            }
+            a:active, button:active {
+                transform: scale(0.97);
+            }
+            .px-margin-mobile {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        }
     </style>
-<meta name="description" content="Empire Stores is your local department store and supermarket in Sector 17, Chandigarh. We offer a wide range of products for your daily requirements. Find us co"></head>
+<meta name="description" content="Empire Stores serves as a combined department store and supermarket in Chandigarh. We offer a wide selection of groceries and daily essentials. Our location in "></head>
 <body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-apricot-glaze selection:text-paper-white flex flex-col min-h-screen">
 <!-- TopNavBar Shared Component -->
 <header id="main-header" class="bg-surface/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/10 transition-all duration-300 py-2">
@@ -237,19 +251,22 @@
 <!-- Typography Content -->
 <div class="md:col-span-5 flex flex-col items-start z-10 space-y-8">
 
-<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Your Daily Shopping Destination</h1>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Empire Stores is your local department store and supermarket in Sector 17, Chandigarh. We offer a wide range of products for your daily requirements. Find us conveniently located in the shopping plaza.</p>
-<div class="reveal delay-300 pt-4">
-<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#">Services</a>
+<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Shop Everything Under One Roof</h1>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Empire Stores serves as a combined department store and supermarket in Chandigarh. We offer a wide selection of groceries and daily essentials. Our location in Sector 17 makes it easy for locals to stop by. Shop for your needs with ease and convenience.</p>
+<div class="reveal delay-300 pt-4 flex flex-wrap gap-4">
+<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#seasonal">
+    Explore Services
+    <span class="material-symbols-outlined ml-2 group-hover:translate-x-1.5 transition-transform duration-300" data-icon="arrow_forward">arrow_forward</span>
+</a>
 </div>
 </div>
 <!-- Imagery Container -->
 <div class="reveal delay-400 md:col-span-7 mt-12 md:mt-0 relative aspect-[4/3] md:aspect-square w-full rounded-2xl overflow-hidden shadow-sm group">
-<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A breathtaking, high-end food photography shot of a rustic Mediterranean feast laid out on a light oak wooden table. The composition is bright, airy, and strictly adheres to a modern organic aesthetic with warm minimalism. Sunlight streams across the scene, highlighting fresh artisanal bread, vibrant roasted vegetables, and a bowl of golden olive oil. The background is softly blurred to emphasize the tactile sophistication of the ingredients, perfectly suited for a light-mode culinary website." src="assets/img-1789209968559-0.jpg">
+<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Modern professional workspace" src="assets/curated/01_modern_workspace.jpg">
 </div>
 </div>
 
-<!-- Floating Scroll Down Indicator (Haberbueni-inspired) -->
+<!-- Floating Scroll Down Indicator -->
 <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer z-10 transition-opacity duration-300 hover:opacity-80" onclick="document.getElementById('seasonal').scrollIntoView({ behavior: 'smooth' })">
     <span class="font-label-sm text-[10px] text-on-surface-variant/50 uppercase tracking-[0.2em] font-semibold">Scroll</span>
     <div class="w-[20px] h-[34px] rounded-full border border-on-surface-variant/30 flex justify-center p-1">
@@ -258,7 +275,7 @@
 </div>
 </section>
 
-<!-- Seasonal Favorites: Bento Grid Section -->
+<!-- Featured Services: Bento Grid Section -->
 <section id="seasonal" class="py-24 px-margin-mobile md:px-margin-desktop bg-background">
 <div class="max-w-container-max mx-auto">
 <!-- Section Header -->
@@ -267,33 +284,33 @@
 <h2 class="font-headline-lg text-headline-lg text-deep-espresso mb-4">Featured Services</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">Explore our professional services and custom solutions.</p>
 </div>
-<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary hover:text-apricot-glaze transition-colors group" href="#">
-                        View all seasonal
-                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary hover:text-apricot-glaze transition-colors group" href="#location">
+    Book Consultation
+    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
 </a>
 </div>
 <!-- Bento Grid Layout -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:auto-rows-[300px]">
 <!-- Feature Card (Spans 2 columns on desktop) -->
-<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A stunning, overhead lifestyle shot of a rustic cast-iron skillet filled with a bubbling, golden-brown summer vegetable tart. The tart is surrounded by fresh sprigs of thyme and scattered flour on a deeply textured, light-colored slate countertop. The lighting is dramatic yet warm, casting gentle shadows that define the modern organic aesthetic. The image exudes a sense of high-end, slow-living culinary craftsmanship." src="assets/img-1789210070196-1.jpg" alt="Department Store">
+<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer min-h-[300px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Professional Consultation" src="assets/curated/02_consultation_meeting.jpg" alt="Supermarket Essentials">
 <div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/90 via-deep-espresso/30 to-transparent"></div>
 <div class="absolute bottom-0 left-0 p-8 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
 <div class="flex gap-2 mb-4">
-<span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Department</span>
+<span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Supermarket</span>
 <span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Featured</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-paper-white mb-2">Department Store</h3>
-<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">Discover a diverse selection of general merchandise for your home and lifestyle. We stock items for various needs.</p>
+<h3 class="font-headline-md text-headline-md text-paper-white mb-2">Supermarket Essentials</h3>
+<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">Stocked aisles for your daily grocery shopping needs.</p>
 </div>
 </article>
 <!-- Smaller Grid Items -->
-<article class="reveal delay-100 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A bright, minimalist, high-end food photograph of a refreshing citrus salad. The salad features vibrant slices of blood orange, grapefruit, and fennel, beautifully arranged on a handmade ceramic off-white plate. The background is a clean, sunlit wooden table, emphasizing warm minimalism and natural textures. The color palette highlights bright oranges against neutral tones." src="assets/img-1789210205345-2.jpg" alt="Supermarket">
+<article class="reveal delay-100 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer min-h-[220px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Precision Technician Tools" src="assets/curated/03_technician_tools.jpg" alt="Department Store Items">
 <div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/80 via-deep-espresso/10 to-transparent"></div>
 <div class="absolute bottom-0 left-0 p-6 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
-<span class="inline-block bg-apricot-glaze/90 text-paper-white font-label-sm text-label-sm px-3 py-1 rounded-full mb-3">Supermarket</span>
-<h3 class="font-headline-md text-body-lg text-paper-white">Supermarket</h3>
+<span class="inline-block bg-apricot-glaze/90 text-paper-white font-label-sm text-label-sm px-3 py-1 rounded-full mb-3">Department</span>
+<h3 class="font-headline-md text-body-lg text-paper-white">Department Store Items</h3>
 </div>
 </article>
 
@@ -303,9 +320,11 @@
 <!-- Minimalist Divider/Philosophy Section -->
 <section class="py-24 bg-surface px-margin-mobile md:px-margin-desktop border-t border-outline-variant/10">
 <div class="max-w-3xl mx-auto text-center">
-<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="eco">eco</span>
-<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Our Philosophy</h2>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Empire Stores is your local department store and supermarket in Sector 17, Chandigarh. We offer a wide range of products for your daily requirements. Find us conveniently located in the shopping plaza.</p>
+<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="handshake">handshake</span>
+<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Commitment to Excellence</h2>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+    We believe in honest craftsmanship, transparent pricing, and dependable service. Every project and repair is carried out with meticulous attention to detail and unwavering respect for your time and property.
+</p>
 </div>
 </section>
 
@@ -326,11 +345,11 @@
 <span class="material-symbols-outlined" data-icon="star">star</span>
 <span class="material-symbols-outlined" data-icon="star">star</span>
 </div>
-<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"This is a great place for all my grocery shopping. I always find fresh and quality items here."</p>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"The store is always well-stocked and easy to navigate. Great for a quick weekly shop."</p>
 <div class="flex items-center gap-4">
-<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">P</div>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">R</div>
 <div>
-    <h4 class="font-label-lg text-label-lg text-deep-espresso">Priya S.</h4>
+    <h4 class="font-label-lg text-label-lg text-deep-espresso">Raj S.</h4>
     <span class="font-label-sm text-label-sm text-on-surface-variant">Verified Client</span>
 </div>
 </div>
@@ -345,7 +364,7 @@
 <!-- Brand & Copyright Column -->
 <div class="reveal flex flex-col gap-4 md:col-span-2">
 <span class="font-display-lg text-headline-md text-deep-espresso dark:text-inverse-primary">Empire Stores</span>
-<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Empire Stores is your local department store and supermarket in Sector 17, Chandigarh. We offer a wide range of products for your daily requirements. ...</p>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Empire Stores serves as a combined department store and supermarket in Chandigarh. We offer a wide selection of groceries and daily essentials. Our lo...</p>
 <p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant mt-6 opacity-80">
                     © 2026 Empire Stores. Sourced with passion.
                 </p>
@@ -356,7 +375,7 @@
               <ul class="space-y-4 font-body-md text-body-md text-on-surface-variant" style="list-style: none; padding: 0;">
                 <li>📍 SCO 10, Shopping Plaza, 17E, Sector 17, Chandigarh, 160017, India</li>
                 <li>📞 +91 76960 51483</li>
-                <li>🕒 saturday: 10:30 AM–8:30 PM...</li>
+                <li>🕒 friday: 10:30 AM–8:30 PM...</li>
               </ul>
             </div>
 <!-- Company Column -->
@@ -689,8 +708,8 @@
           const sendBtn = document.getElementById('host-send-btn');
           const suggestions = document.getElementById('host-suggestions');
 
-          const faqs = [{"q":"What are Empire Stores' operating hours?","a":"We are open Monday to Saturday from 10:30 AM to 8:30 PM. On Sundays, our hours are 3:30 PM to 8:30 PM."},{"q":"Where is Empire Stores located?","a":"You can find us at SCO 10, Shopping Plaza, 17E, Sector 17, Chandigarh, 160017, India."},{"q":"What is the price range at Empire Stores?","a":"We offer competitive pricing on a wide array of products. Please visit us to explore our current selections and prices."},{"q":"How can I contact Empire Stores?","a":"Please visit our store directly for any assistance or inquiries. Our staff will be happy to help you."},{"q":"What kind of products does Empire Stores offer?","a":"We offer a comprehensive range of products as both a department store and a supermarket. You will find daily essentials and more."},{"q":"Do you have fresh produce in your supermarket?","a":"Yes, as a supermarket, we aim to provide a selection of fresh groceries and produce for your daily needs."},{"q":"Can I find household items at Empire Stores?","a":"Absolutely, our department store section features various household goods and general merchandise for your home."},{"q":"What payment methods do you accept?","a":"We accept common payment methods at our store. Please inquire at the checkout counter for specific options."},{"q":"Is parking available at your location?","a":"We are located within a shopping plaza in Sector 17. Parking facilities should be available nearby for your convenience."},{"q":"Do you have any ongoing sales or offers?","a":"Please visit our store to learn about any current promotions or special discounts that are currently available."}];
-          const facts = {"name":"Empire Stores","category":["Department store","Supermarket"],"description":"","address":"SCO 10, Shopping Plaza, 17E, Sector 17, Chandigarh, 160017, India","phone":"+91 76960 51483","hours":"saturday: 10:30 AM–8:30 PM, sunday: 3:30–8:30 PM, monday: 10:30 AM–8:30 PM, tuesday: 10:30 AM–8:30 PM, wednesday: 10:30 AM–8:30 PM, thursday: 10:30 AM–8:30 PM, friday: 10:30 AM–8:30 PM","services":[{"name":"Department Store","description":"Discover a diverse selection of general merchandise for your home and lifestyle. We stock items for various needs."},{"name":"Supermarket","description":"Shop for all your daily groceries and household essentials. Find fresh items and pantry staples here."}]};
+          const faqs = [{"q":"What are your operating hours?","a":"We are open Monday to Saturday from 10:30 AM to 8:30 PM. On Sundays, we operate from 3:30 PM to 8:30 PM."},{"q":"Where is Empire Stores located?","a":"Find us at SCO 10, Shopping Plaza, 17E, Sector 17, Chandigarh, 160017, India."},{"q":"What price range can I expect?","a":"We offer standard market pricing for groceries and department store items. Please visit us to see current deals."},{"q":"Do I need to book an appointment to shop?","a":"No, walk-ins are welcome during our operating hours. No booking is required."},{"q":"What types of products do you carry?","a":"As a department store and supermarket, we carry groceries and general retail goods."},{"q":"Is there parking available nearby?","a":"The store is located in a shopping plaza in Sector 17. Nearby parking is typically available."},{"q":"Are credit cards accepted?","a":"Most major payment methods are usually accepted. Please check with our staff at checkout."},{"q":"Do you offer a loyalty program?","a":"Please inquire at the store counter about any current loyalty or discount programs."},{"q":"How can I contact customer service?","a":"Please visit the store during operating hours to speak with our team directly."},{"q":"Is the store family-friendly?","a":"Yes, we welcome shoppers of all ages for a comfortable shopping experience."}];
+          const facts = {"name":"Empire Stores","category":["Department store","Supermarket"],"description":"","address":"SCO 10, Shopping Plaza, 17E, Sector 17, Chandigarh, 160017, India","phone":"+91 76960 51483","hours":"friday: 10:30 AM–8:30 PM, saturday: 10:30 AM–8:30 PM, sunday: 3:30–8:30 PM, monday: 10:30 AM–8:30 PM, tuesday: 10:30 AM–8:30 PM, wednesday: 10:30 AM–8:30 PM, thursday: 10:30 AM–8:30 PM","services":[{"name":"Supermarket Essentials","description":"Stocked aisles for your daily grocery shopping needs."},{"name":"Department Store Items","description":"A curated selection of retail goods and household products."}]};
           const conversation = [];
           let customQueryCount = 0;
 
