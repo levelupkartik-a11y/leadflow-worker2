@@ -18,7 +18,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Install Dependencies
         run: npm install
@@ -34,7 +34,7 @@ jobs:
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
           REPLICATE_API_TOKEN: ${{ secrets.REPLICATE_API_TOKEN }}
           MAX_RUN_TIME_MINUTES: 300
-          MAX_BUILDS_PER_DAY: 100
+          MAX_BUILDS_PER_DAY: 500
           DISABLE_WHATSAPP: 'true'
         run: |
           node run-sheets.js
