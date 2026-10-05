@@ -1198,7 +1198,7 @@ h1, h2, h3, h4, h5, h6, .font-display {
   }
 }
 
-/* Mobile Screen Typography Override for Small Phones */
+/* Mobile Screen Typography Override & Touch Target Polish */
 @media (max-width: 480px) {
   h1, .text-h1 {
     font-size: 2rem !important; /* ~32px */
@@ -1209,5 +1209,19 @@ h1, h2, h3, h4, h5, h6, .font-display {
   h3, .text-h3 {
     font-size: 1.35rem !important; /* ~21px */
   }
+  .btn {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+  }
+  .btn:active {
+    transform: scale(0.97);
+  }
+  .nav-action {
+    min-height: 44px;
+  }
 }
+
 
