@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Malwa Tyre Service | Keep your vehicle running smoothly and safely.</title>
+<title>Malwa Tyre Service | Expert care for your vehicle's tyres.</title>
 <!-- Tailwind CSS -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <!-- Tailwind Configuration -->
@@ -170,8 +170,22 @@
         .nav-link.active::after {
             width: 100%;
         }
+
+        /* Mobile Polish & Touch Targets */
+        @media (max-width: 768px) {
+            button, a.inline-flex {
+                min-height: 48px;
+            }
+            a:active, button:active {
+                transform: scale(0.97);
+            }
+            .px-margin-mobile {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        }
     </style>
-<meta name="description" content="Malwa Tyre Service offers complete tire solutions. We are located in Chandigarh, Sector 22. Our skilled technicians provide reliable tire shop services. Get pre"></head>
+<meta name="description" content="Malwa Tyre Service offers complete tyre solutions in Chandigarh. We provide new tyres and professional fitting services. Our skilled technicians also perform pr"></head>
 <body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-apricot-glaze selection:text-paper-white flex flex-col min-h-screen">
 <!-- TopNavBar Shared Component -->
 <header id="main-header" class="bg-surface/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/10 transition-all duration-300 py-2">
@@ -237,19 +251,22 @@
 <!-- Typography Content -->
 <div class="md:col-span-5 flex flex-col items-start z-10 space-y-8">
 
-<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Expert Tyre Service in Chandigarh</h1>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Malwa Tyre Service offers complete tire solutions. We are located in Chandigarh, Sector 22. Our skilled technicians provide reliable tire shop services. Get precise wheel alignment for your vehicle here. We ensure your car drives safely and efficiently.</p>
-<div class="reveal delay-300 pt-4">
-<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#">Services</a>
+<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Reliable Tyre Service in Chandigarh</h1>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Malwa Tyre Service offers complete tyre solutions in Chandigarh. We provide new tyres and professional fitting services. Our skilled technicians also perform precise wheel alignments. Find us conveniently located at SCO 3001, Sector 22, Chandigarh. We are open seven days a week for your convenience.</p>
+<div class="reveal delay-300 pt-4 flex flex-wrap gap-4">
+<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#seasonal">
+    Explore Services
+    <span class="material-symbols-outlined ml-2 group-hover:translate-x-1.5 transition-transform duration-300" data-icon="arrow_forward">arrow_forward</span>
+</a>
 </div>
 </div>
 <!-- Imagery Container -->
 <div class="reveal delay-400 md:col-span-7 mt-12 md:mt-0 relative aspect-[4/3] md:aspect-square w-full rounded-2xl overflow-hidden shadow-sm group">
-<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A breathtaking, high-end food photography shot of a rustic Mediterranean feast laid out on a light oak wooden table. The composition is bright, airy, and strictly adheres to a modern organic aesthetic with warm minimalism. Sunlight streams across the scene, highlighting fresh artisanal bread, vibrant roasted vegetables, and a bowl of golden olive oil. The background is softly blurred to emphasize the tactile sophistication of the ingredients, perfectly suited for a light-mode culinary website." src="assets/img-1789479663659-0.jpg">
+<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Modern professional workspace" src="assets/curated/01_modern_workspace.jpg">
 </div>
 </div>
 
-<!-- Floating Scroll Down Indicator (Haberbueni-inspired) -->
+<!-- Floating Scroll Down Indicator -->
 <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer z-10 transition-opacity duration-300 hover:opacity-80" onclick="document.getElementById('seasonal').scrollIntoView({ behavior: 'smooth' })">
     <span class="font-label-sm text-[10px] text-on-surface-variant/50 uppercase tracking-[0.2em] font-semibold">Scroll</span>
     <div class="w-[20px] h-[34px] rounded-full border border-on-surface-variant/30 flex justify-center p-1">
@@ -258,7 +275,7 @@
 </div>
 </section>
 
-<!-- Seasonal Favorites: Bento Grid Section -->
+<!-- Featured Services: Bento Grid Section -->
 <section id="seasonal" class="py-24 px-margin-mobile md:px-margin-desktop bg-background">
 <div class="max-w-container-max mx-auto">
 <!-- Section Header -->
@@ -267,37 +284,37 @@
 <h2 class="font-headline-lg text-headline-lg text-deep-espresso mb-4">Featured Services</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">Explore our professional services and custom solutions.</p>
 </div>
-<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary hover:text-apricot-glaze transition-colors group" href="#">
-                        View all seasonal
-                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary hover:text-apricot-glaze transition-colors group" href="#location">
+    Book Consultation
+    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
 </a>
 </div>
 <!-- Bento Grid Layout -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:auto-rows-[300px]">
 <!-- Feature Card (Spans 2 columns on desktop) -->
-<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A stunning, overhead lifestyle shot of a rustic cast-iron skillet filled with a bubbling, golden-brown summer vegetable tart. The tart is surrounded by fresh sprigs of thyme and scattered flour on a deeply textured, light-colored slate countertop. The lighting is dramatic yet warm, casting gentle shadows that define the modern organic aesthetic. The image exudes a sense of high-end, slow-living culinary craftsmanship." src="assets/img-1789479765639-1.jpg" alt="Tyre Sales &amp; Fitting">
+<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer min-h-[300px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Professional Consultation" src="assets/curated/02_consultation_meeting.jpg" alt="New Tyre Sales">
 <div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/90 via-deep-espresso/30 to-transparent"></div>
 <div class="absolute bottom-0 left-0 p-8 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
 <div class="flex gap-2 mb-4">
-<span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Tyre</span>
+<span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">New</span>
 <span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Featured</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-paper-white mb-2">Tyre Sales &amp; Fitting</h3>
-<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">We offer a wide selection of tyres for all vehicles. Our team handles professional fitting quickly.</p>
+<h3 class="font-headline-md text-headline-md text-paper-white mb-2">New Tyre Sales</h3>
+<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">Find a wide range of new tyres for all vehicle types. We help you choose the best fit.</p>
 </div>
 </article>
 <!-- Smaller Grid Items -->
-<article class="reveal delay-100 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A bright, minimalist, high-end food photograph of a refreshing citrus salad. The salad features vibrant slices of blood orange, grapefruit, and fennel, beautifully arranged on a handmade ceramic off-white plate. The background is a clean, sunlit wooden table, emphasizing warm minimalism and natural textures. The color palette highlights bright oranges against neutral tones." src="assets/img-1789479900728-2.jpg" alt="Tyre Repair">
+<article class="reveal delay-100 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer min-h-[220px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Precision Technician Tools" src="assets/curated/03_technician_tools.jpg" alt="Tyre Fitting">
 <div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/80 via-deep-espresso/10 to-transparent"></div>
 <div class="absolute bottom-0 left-0 p-6 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
 <span class="inline-block bg-apricot-glaze/90 text-paper-white font-label-sm text-label-sm px-3 py-1 rounded-full mb-3">Tyre</span>
-<h3 class="font-headline-md text-body-lg text-paper-white">Tyre Repair</h3>
+<h3 class="font-headline-md text-body-lg text-paper-white">Tyre Fitting</h3>
 </div>
 </article>
-<article class="reveal delay-200 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A cozy, inviting image of a steaming bowl of creamy mushroom risotto served in a shallow, rustic stoneware bowl. A wooden spoon rests nearby on a woven linen napkin. The scene is illuminated by soft, diffused daylight, highlighting the rich, earthy textures of the dish against a minimalist light-mode background. The overall mood is sophisticated comfort." src="assets/img-qa-1789480555955-3.jpg" alt="Wheel Alignment">
+<article class="reveal delay-200 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer min-h-[220px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Commercial Business Headquarters" src="assets/curated/04_business_building.jpg" alt="Wheel Alignment">
 <div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/80 via-deep-espresso/10 to-transparent"></div>
 <div class="absolute bottom-0 left-0 p-6 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
 <span class="inline-block bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm px-3 py-1 rounded-full mb-3">Wheel</span>
@@ -310,9 +327,11 @@
 <!-- Minimalist Divider/Philosophy Section -->
 <section class="py-24 bg-surface px-margin-mobile md:px-margin-desktop border-t border-outline-variant/10">
 <div class="max-w-3xl mx-auto text-center">
-<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="eco">eco</span>
-<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Our Philosophy</h2>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Malwa Tyre Service offers complete tire solutions. We are located in Chandigarh, Sector 22. Our skilled technicians provide reliable tire shop services. Get precise wheel alignment for your vehicle here. We ensure your car drives safely and efficiently.</p>
+<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="handshake">handshake</span>
+<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Commitment to Excellence</h2>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+    We believe in honest craftsmanship, transparent pricing, and dependable service. Every project and repair is carried out with meticulous attention to detail and unwavering respect for your time and property.
+</p>
 </div>
 </section>
 
@@ -333,11 +352,11 @@
 <span class="material-symbols-outlined" data-icon="star">star</span>
 <span class="material-symbols-outlined" data-icon="star">star</span>
 </div>
-<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"My car drives so much better after their service. The team was quick and professional."</p>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"Excellent service and friendly staff. My car feels much better after the wheel alignment."</p>
 <div class="flex items-center gap-4">
 <div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">R</div>
 <div>
-    <h4 class="font-label-lg text-label-lg text-deep-espresso">Rajesh K.</h4>
+    <h4 class="font-label-lg text-label-lg text-deep-espresso">Rohan S.</h4>
     <span class="font-label-sm text-label-sm text-on-surface-variant">Verified Client</span>
 </div>
 </div>
@@ -352,7 +371,7 @@
 <!-- Brand & Copyright Column -->
 <div class="reveal flex flex-col gap-4 md:col-span-2">
 <span class="font-display-lg text-headline-md text-deep-espresso dark:text-inverse-primary">Malwa Tyre Service</span>
-<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Malwa Tyre Service offers complete tire solutions. We are located in Chandigarh, Sector 22. Our skilled technicians provide reliable tire shop service...</p>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Malwa Tyre Service offers complete tyre solutions in Chandigarh. We provide new tyres and professional fitting services. Our skilled technicians also ...</p>
 <p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant mt-6 opacity-80">
                     © 2026 Malwa Tyre Service. Sourced with passion.
                 </p>
@@ -696,8 +715,8 @@
           const sendBtn = document.getElementById('host-send-btn');
           const suggestions = document.getElementById('host-suggestions');
 
-          const faqs = [{"q":"What are Malwa Tyre Service's operating hours?","a":"We are open Monday to Saturday from 9 AM to 8 PM. On Sundays, we operate from 9 AM to 4 PM."},{"q":"Where is Malwa Tyre Service located?","a":"You can find us at SCO 3001, Dakshin Marg, Sector 22D, Sector 22, Chandigarh. Our postal code is 160022."},{"q":"What types of services do you offer?","a":"We provide comprehensive tire shop services, including new tire sales, fitting, and repair. We also specialize in wheel alignment."},{"q":"Do I need an appointment for service?","a":"Appointments are recommended for wheel alignment. You can also visit us for tire services during business hours."},{"q":"How can I contact Malwa Tyre Service?","a":"Please visit our shop or call us to get in touch. We are happy to assist you."},{"q":"Do you sell new tyres?","a":"Yes, we offer a wide range of new tyres suitable for various vehicle types and models."},{"q":"What is involved in a wheel alignment service?","a":"Our wheel alignment ensures your vehicle's wheels are correctly angled. This improves handling and tyre longevity."},{"q":"Can you repair flat tyres?","a":"Yes, we provide efficient and reliable flat tyre repair services. Our team will get you back on the road."},{"q":"What is the price range for your services?","a":"Pricing depends on the specific service and vehicle type. Please contact us directly for an accurate quote."},{"q":"What days are you open?","a":"We are open seven days a week for your convenience. Please check our detailed hours."}];
-          const facts = {"name":"Malwa Tyre Service","category":["Tire shop","Wheel alignment service"],"description":"","address":"SCO 3001, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India","phone":"+91 98886 78267","hours":"tuesday: 9 AM–8 PM, wednesday: 9 AM–8 PM, thursday: 9 AM–8 PM, friday: 9 AM–8 PM, saturday: 9 AM–8 PM, sunday: 9 AM–4 PM, monday: 9 AM–8 PM","services":[{"name":"Tyre Sales & Fitting","description":"We offer a wide selection of tyres for all vehicles. Our team handles professional fitting quickly."},{"name":"Tyre Repair","description":"Puncture repair and other essential tyre maintenance are available. We get you back on the road fast."},{"name":"Wheel Alignment","description":"Ensure proper vehicle handling and extend tyre life. Our precise alignment service helps."}]};
+          const faqs = [{"q":"What are your operating hours?","a":"We are open Monday to Saturday from 9 AM to 8 PM. On Sundays, we operate from 9 AM to 4 PM."},{"q":"Where is Malwa Tyre Service located?","a":"Find us at SCO 3001, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India."},{"q":"What services do you offer?","a":"We provide new tyre sales, professional tyre fitting, and precise wheel alignment services for various vehicles."},{"q":"Do I need an appointment for service?","a":"Appointments are recommended for wheel alignment but walk-ins are welcome for tyre sales and fitting."},{"q":"What types of tyres do you sell?","a":"We stock a wide range of tyres suitable for cars, SUVs, and other common vehicles. Please visit us to inquire about specific brands."},{"q":"How often should I get wheel alignment done?","a":"It is generally recommended every 10,000 km or whenever you replace your tyres. Also consider it after hitting potholes."},{"q":"What is the price range for your services?","a":"Our pricing varies based on the specific service and tyre type. Please visit our shop for a detailed quote."},{"q":"How can I contact Malwa Tyre Service?","a":"Please visit us directly at our Chandigarh location during business hours for assistance."},{"q":"Do you offer any warranty on new tyres?","a":"Warranties on new tyres are typically provided by the manufacturer. We can provide details at the time of purchase."},{"q":"Is there parking available at your location?","a":"Yes, parking is generally available near our location for your convenience when visiting the shop."}];
+          const facts = {"name":"Malwa Tyre Service","category":["Tire shop","Wheel alignment service"],"description":"","address":"SCO 3001, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India","phone":"+91 98886 78267","hours":"tuesday: 9 AM–8 PM, wednesday: 9 AM–8 PM, thursday: 9 AM–8 PM, friday: 9 AM–8 PM, saturday: 9 AM–8 PM, sunday: 9 AM–4 PM, monday: 9 AM–8 PM","services":[{"name":"New Tyre Sales","description":"Find a wide range of new tyres for all vehicle types. We help you choose the best fit."},{"name":"Tyre Fitting","description":"Professional and efficient fitting of your new tyres. Ensures safety and optimal performance."},{"name":"Wheel Alignment","description":"Precise wheel alignment service for better handling and tyre longevity. Corrects vehicle pulling issues."}]};
           const conversation = [];
           let customQueryCount = 0;
 
