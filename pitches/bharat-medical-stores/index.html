@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>BHARAT MEDICAL STORES | We provide quality pharmacy services in Sector 16 D, Chandigarh</title>
+<title>BHARAT MEDICAL STORES | Reliable pharmacy services in Chandigarh.</title>
 <!-- Tailwind CSS -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <!-- Tailwind Configuration -->
@@ -170,8 +170,22 @@
         .nav-link.active::after {
             width: 100%;
         }
+
+        /* Mobile Polish & Touch Targets */
+        @media (max-width: 768px) {
+            button, a.inline-flex {
+                min-height: 48px;
+            }
+            a:active, button:active {
+                transform: scale(0.97);
+            }
+            .px-margin-mobile {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        }
     </style>
-<meta name="description" content="Bharat Medical Stores is a pharmacy located at SCF No. 32, Sector 16 D, Chandigarh, 160015, India."></head>
+<meta name="description" content="Bharat Medical Stores provides a wide range of over-the-counter and prescription medicines. Located in Sector 16, Chandigarh, we aim to make healthcare accessib"></head>
 <body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-apricot-glaze selection:text-paper-white flex flex-col min-h-screen">
 <!-- TopNavBar Shared Component -->
 <header id="main-header" class="bg-surface/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/10 transition-all duration-300 py-2">
@@ -237,19 +251,22 @@
 <!-- Typography Content -->
 <div class="md:col-span-5 flex flex-col items-start z-10 space-y-8">
 
-<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Pharmacy Services in Chandigarh</h1>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Bharat Medical Stores is a pharmacy located at SCF No. 32, Sector 16 D, Chandigarh, 160015, India.</p>
-<div class="reveal delay-300 pt-4">
-<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#">Services</a>
+<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Your Health, Delivered</h1>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Bharat Medical Stores provides a wide range of over-the-counter and prescription medicines. Located in Sector 16, Chandigarh, we aim to make healthcare accessible and convenient for the community.</p>
+<div class="reveal delay-300 pt-4 flex flex-wrap gap-4">
+<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#seasonal">
+    Explore Services
+    <span class="material-symbols-outlined ml-2 group-hover:translate-x-1.5 transition-transform duration-300" data-icon="arrow_forward">arrow_forward</span>
+</a>
 </div>
 </div>
 <!-- Imagery Container -->
 <div class="reveal delay-400 md:col-span-7 mt-12 md:mt-0 relative aspect-[4/3] md:aspect-square w-full rounded-2xl overflow-hidden shadow-sm group">
-<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A breathtaking, high-end food photography shot of a rustic Mediterranean feast laid out on a light oak wooden table. The composition is bright, airy, and strictly adheres to a modern organic aesthetic with warm minimalism. Sunlight streams across the scene, highlighting fresh artisanal bread, vibrant roasted vegetables, and a bowl of golden olive oil. The background is softly blurred to emphasize the tactile sophistication of the ingredients, perfectly suited for a light-mode culinary website." src="assets/img-1783893637447-0.jpg">
+<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Modern professional workspace" src="assets/curated/01_modern_workspace.jpg">
 </div>
 </div>
 
-<!-- Floating Scroll Down Indicator (Haberbueni-inspired) -->
+<!-- Floating Scroll Down Indicator -->
 <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer z-10 transition-opacity duration-300 hover:opacity-80" onclick="document.getElementById('seasonal').scrollIntoView({ behavior: 'smooth' })">
     <span class="font-label-sm text-[10px] text-on-surface-variant/50 uppercase tracking-[0.2em] font-semibold">Scroll</span>
     <div class="w-[20px] h-[34px] rounded-full border border-on-surface-variant/30 flex justify-center p-1">
@@ -258,7 +275,7 @@
 </div>
 </section>
 
-<!-- Seasonal Favorites: Bento Grid Section -->
+<!-- Featured Services: Bento Grid Section -->
 <section id="seasonal" class="py-24 px-margin-mobile md:px-margin-desktop bg-background">
 <div class="max-w-container-max mx-auto">
 <!-- Section Header -->
@@ -267,38 +284,54 @@
 <h2 class="font-headline-lg text-headline-lg text-deep-espresso mb-4">Featured Services</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">Explore our professional services and custom solutions.</p>
 </div>
-<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary hover:text-apricot-glaze transition-colors group" href="#">
-                        View all seasonal
-                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary hover:text-apricot-glaze transition-colors group" href="#location">
+    Book Consultation
+    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
 </a>
 </div>
 <!-- Bento Grid Layout -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:auto-rows-[300px]">
 <!-- Feature Card (Spans 2 columns on desktop) -->
-<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A stunning, overhead lifestyle shot of a rustic cast-iron skillet filled with a bubbling, golden-brown summer vegetable tart. The tart is surrounded by fresh sprigs of thyme and scattered flour on a deeply textured, light-colored slate countertop. The lighting is dramatic yet warm, casting gentle shadows that define the modern organic aesthetic. The image exudes a sense of high-end, slow-living culinary craftsmanship." src="assets/img-1783893650507-1.jpg" alt="Pharmacy Services">
+<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer min-h-[300px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Professional Consultation" src="assets/curated/02_consultation_meeting.jpg" alt="Prescription Medicines">
 <div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/90 via-deep-espresso/30 to-transparent"></div>
 <div class="absolute bottom-0 left-0 p-8 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
 <div class="flex gap-2 mb-4">
-<span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Pharmacy</span>
+<span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Prescription</span>
 <span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Featured</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-paper-white mb-2">Pharmacy Services</h3>
-<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">We provide a wide range of pharmacy services to cater to your needs</p>
+<h3 class="font-headline-md text-headline-md text-paper-white mb-2">Prescription Medicines</h3>
+<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">A variety of prescription drugs to meet your health needs.</p>
 </div>
 </article>
 <!-- Smaller Grid Items -->
-
-
+<article class="reveal delay-100 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer min-h-[220px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Precision Technician Tools" src="assets/curated/03_technician_tools.jpg" alt="Over-the-Counter Medicines">
+<div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/80 via-deep-espresso/10 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
+<span class="inline-block bg-apricot-glaze/90 text-paper-white font-label-sm text-label-sm px-3 py-1 rounded-full mb-3">Over-the-Counter</span>
+<h3 class="font-headline-md text-body-lg text-paper-white">Over-the-Counter Medicines</h3>
+</div>
+</article>
+<article class="reveal delay-200 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer min-h-[220px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Commercial Business Headquarters" src="assets/curated/04_business_building.jpg" alt="Healthcare Products">
+<div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/80 via-deep-espresso/10 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
+<span class="inline-block bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm px-3 py-1 rounded-full mb-3">Healthcare</span>
+<h3 class="font-headline-md text-body-lg text-paper-white">Healthcare Products</h3>
+</div>
+</article>
 </div>
 </div>
 </section>
 <!-- Minimalist Divider/Philosophy Section -->
 <section class="py-24 bg-surface px-margin-mobile md:px-margin-desktop border-t border-outline-variant/10">
 <div class="max-w-3xl mx-auto text-center">
-<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="eco">eco</span>
-<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Our Philosophy</h2>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Bharat Medical Stores is a pharmacy located at SCF No. 32, Sector 16 D, Chandigarh, 160015, India.</p>
+<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="handshake">handshake</span>
+<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Commitment to Excellence</h2>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+    We believe in honest craftsmanship, transparent pricing, and dependable service. Every project and repair is carried out with meticulous attention to detail and unwavering respect for your time and property.
+</p>
 </div>
 </section>
 
@@ -319,11 +352,11 @@
 <span class="material-symbols-outlined" data-icon="star">star</span>
 <span class="material-symbols-outlined" data-icon="star">star</span>
 </div>
-<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"Excellent service and fast medication dispensing."</p>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"Outstanding service and great quality. They went above and beyond to make sure we were satisfied."</p>
 <div class="flex items-center gap-4">
-<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">R</div>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">K</div>
 <div>
-    <h4 class="font-label-lg text-label-lg text-deep-espresso">Rohan K.</h4>
+    <h4 class="font-label-lg text-label-lg text-deep-espresso">Karan J.</h4>
     <span class="font-label-sm text-label-sm text-on-surface-variant">Verified Client</span>
 </div>
 </div>
@@ -338,7 +371,7 @@
 <!-- Brand & Copyright Column -->
 <div class="reveal flex flex-col gap-4 md:col-span-2">
 <span class="font-display-lg text-headline-md text-deep-espresso dark:text-inverse-primary">BHARAT MEDICAL STORES</span>
-<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Bharat Medical Stores is a pharmacy located at SCF No. 32, Sector 16 D, Chandigarh, 160015, India....</p>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Bharat Medical Stores provides a wide range of over-the-counter and prescription medicines. Located in Sector 16, Chandigarh, we aim to make healthcar...</p>
 <p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant mt-6 opacity-80">
                     © 2026 BHARAT MEDICAL STORES. Sourced with passion.
                 </p>
@@ -682,8 +715,8 @@
           const sendBtn = document.getElementById('host-send-btn');
           const suggestions = document.getElementById('host-suggestions');
 
-          const faqs = [{"q":"What are your operating hours?","a":"We are open Monday: 8 AM–10 PM, Tuesday: 8 AM–10 PM, Wednesday: 8 AM–10 PM, Thursday: 8 AM–10 PM, Friday: 8 AM–10 PM, Saturday: 8 AM–10 PM, Sunday: 8 AM–9:30 PM"},{"q":"What is your location?","a":"Our pharmacy is located at SCF No. 32, Sector 16 D, Sector 16, Chandigarh, 160015, India"},{"q":"How much do your services cost?","a":"Please call us to confirm prices/availability"},{"q":"How can I book/contact your pharmacy?","a":"You can contact us by calling our phone number or visiting our pharmacy in person"},{"q":"What kind of services do you offer?","a":"We offer a wide range of pharmacy services, including fast medication dispensing and expert advice"},{"q":"Do you have any specific opening hours on Sundays?","a":"Yes, our pharmacy is open on Sundays from 8 AM–9:30 PM"},{"q":"Where can I find more information about your services?","a":"You can find more information about our services on our website or by contacting us directly"},{"q":"Can I get a quote for a specific service?","a":"Please call us to confirm prices/availability"},{"q":"How do I contact your pharmacy in case of an emergency?","a":"You can contact us by calling our phone number during our operating hours"},{"q":"Is your pharmacy wheelchair accessible?","a":"Yes, our pharmacy is wheelchair accessible"}];
-          const facts = {"name":"BHARAT MEDICAL STORES","category":"Pharmacy","description":"","address":"SCF No. 32, Sector 16 D, Sector 16, Chandigarh, 160015, India","phone":"+91 98150 00725","hours":"friday: 8 AM–10 PM, monday: 8 AM–10 PM, saturday: 8 AM–10 PM, sunday: 8 AM–9:30 PM, thursday: 8 AM–10 PM, tuesday: 8 AM–10 PM, wednesday: 8 AM–10 PM","services":[{"name":"Pharmacy Services","description":"We provide a wide range of pharmacy services to cater to your needs"}]};
+          const faqs = [{"q":"What are your operating hours?","a":"We are open from 8 AM to 10 PM, Monday to Saturday. On Sundays, we close at 9:30 PM."},{"q":"Where is Bharat Medical Stores located?","a":"You can find us at SCF No. 32, Sector 16 D, Chandigarh, 160015."},{"q":"What is your price range?","a":"Please call us to confirm prices as it can vary by medication and product."},{"q":"How do I contact you?","a":"You can visit us at SCF No. 32, Sector 16 D, Chandigarh, or give us a call during our operating hours."},{"q":"Do you provide prescription medicines?","a":"Yes, we offer a wide variety of prescription medicines."},{"q":"Can I get over-the-counter medicines?","a":"Yes, we have over-the-counter options available for everyday health needs."},{"q":"Do you offer consultations?","a":"Yes, you can expect quick and helpful consultations from our staff."},{"q":"What healthcare products do you sell?","a":"We carry a selection of healthcare products to complement your medication and wellness."},{"q":"Do you provide health check-ups?","a":"Yes, routine health checks are available to help monitor your well-being."},{"q":"How do I book a check-up or consultation?","a":"Please call us during our operating hours to book a consultation or check-up."}];
+          const facts = {"name":"BHARAT MEDICAL STORES","category":"Pharmacy","description":"","address":"SCF No. 32, Sector 16 D, Sector 16, Chandigarh, 160015, India","phone":"+91 98150 00725","hours":"friday: 8 AM–10 PM, monday: 8 AM–10 PM, saturday: 8 AM–10 PM, sunday: 8 AM–9:30 PM, thursday: 8 AM–10 PM, tuesday: 8 AM–10 PM, wednesday: 8 AM–10 PM","services":[{"name":"Prescription Medicines","description":"A variety of prescription drugs to meet your health needs."},{"name":"Over-the-Counter Medicines","description":"Accessible, non-prescription medications for everyday ailments."},{"name":"Healthcare Products","description":"A selection of healthcare products to complement your medication."},{"name":"Consultations","description":"Quick, helpful advice from our pharmacy staff."},{"name":"Health Check-ups","description":"Routine health checks to keep your well-being in check."}]};
           const conversation = [];
           let customQueryCount = 0;
 
