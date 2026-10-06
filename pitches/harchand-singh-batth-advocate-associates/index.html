@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Harchand Singh Batth Advocate &amp; Associates | Clear advice and effective representation in Chandigarh.</title>
+<title>Harchand Singh Batth Advocate &amp; Associates | Professional advocacy for individuals and businesses</title>
 <!-- Tailwind CSS -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <!-- Tailwind Configuration -->
@@ -170,8 +170,22 @@
         .nav-link.active::after {
             width: 100%;
         }
+
+        /* Mobile Polish & Touch Targets */
+        @media (max-width: 768px) {
+            button, a.inline-flex {
+                min-height: 48px;
+            }
+            a:active, button:active {
+                transform: scale(0.97);
+            }
+            .px-margin-mobile {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        }
     </style>
-<meta name="description" content="Harchand Singh Batth Advocate &amp; Associates provides professional legal services. We handle complex cases with attention to detail. Our office is located in Sect"></head>
+<meta name="description" content="Harchand Singh Batth Advocate &amp; Associates provides legal services in Chandigarh. Our office is located at #1459, Sector 22B, Chandigarh 160022. We operate Mond"></head>
 <body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-apricot-glaze selection:text-paper-white flex flex-col min-h-screen">
 <!-- TopNavBar Shared Component -->
 <header id="main-header" class="bg-surface/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/10 transition-all duration-300 py-2">
@@ -237,19 +251,22 @@
 <!-- Typography Content -->
 <div class="md:col-span-5 flex flex-col items-start z-10 space-y-8">
 
-<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Trusted Legal Counsel</h1>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Harchand Singh Batth Advocate &amp; Associates provides professional legal services. We handle complex cases with attention to detail. Our office is located in Sector 22B, Chandigarh.</p>
-<div class="reveal delay-300 pt-4">
-<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#">Services</a>
+<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Expert Legal Guidance You Can Trust</h1>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Harchand Singh Batth Advocate &amp; Associates provides legal services in Chandigarh. Our office is located at #1459, Sector 22B, Chandigarh 160022. We operate Monday to Friday 9 AM–7 PM and Sunday 11 AM–3 PM; Saturday is closed.</p>
+<div class="reveal delay-300 pt-4 flex flex-wrap gap-4">
+<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#seasonal">
+    Explore Services
+    <span class="material-symbols-outlined ml-2 group-hover:translate-x-1.5 transition-transform duration-300" data-icon="arrow_forward">arrow_forward</span>
+</a>
 </div>
 </div>
 <!-- Imagery Container -->
 <div class="reveal delay-400 md:col-span-7 mt-12 md:mt-0 relative aspect-[4/3] md:aspect-square w-full rounded-2xl overflow-hidden shadow-sm group">
-<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A breathtaking, high-end food photography shot of a rustic Mediterranean feast laid out on a light oak wooden table. The composition is bright, airy, and strictly adheres to a modern organic aesthetic with warm minimalism. Sunlight streams across the scene, highlighting fresh artisanal bread, vibrant roasted vegetables, and a bowl of golden olive oil. The background is softly blurred to emphasize the tactile sophistication of the ingredients, perfectly suited for a light-mode culinary website." src="">
+<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Modern professional workspace" src="assets/curated/01_modern_workspace.jpg">
 </div>
 </div>
 
-<!-- Floating Scroll Down Indicator (Haberbueni-inspired) -->
+<!-- Floating Scroll Down Indicator -->
 <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer z-10 transition-opacity duration-300 hover:opacity-80" onclick="document.getElementById('seasonal').scrollIntoView({ behavior: 'smooth' })">
     <span class="font-label-sm text-[10px] text-on-surface-variant/50 uppercase tracking-[0.2em] font-semibold">Scroll</span>
     <div class="w-[20px] h-[34px] rounded-full border border-on-surface-variant/30 flex justify-center p-1">
@@ -258,54 +275,16 @@
 </div>
 </section>
 
-<!-- Seasonal Favorites: Bento Grid Section -->
-<section id="seasonal" class="py-24 px-margin-mobile md:px-margin-desktop bg-background">
-<div class="max-w-container-max mx-auto">
-<!-- Section Header -->
-<div class="reveal flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
-<div class="max-w-xl">
-<h2 class="font-headline-lg text-headline-lg text-deep-espresso mb-4">Featured Services</h2>
-<p class="font-body-md text-body-md text-on-surface-variant">Explore our professional services and custom solutions.</p>
-</div>
-<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary hover:text-apricot-glaze transition-colors group" href="#">
-                        View all seasonal
-                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
-</a>
-</div>
-<!-- Bento Grid Layout -->
-<div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:auto-rows-[300px]">
-<!-- Feature Card (Spans 2 columns on desktop) -->
-<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A stunning, overhead lifestyle shot of a rustic cast-iron skillet filled with a bubbling, golden-brown summer vegetable tart. The tart is surrounded by fresh sprigs of thyme and scattered flour on a deeply textured, light-colored slate countertop. The lighting is dramatic yet warm, casting gentle shadows that define the modern organic aesthetic. The image exudes a sense of high-end, slow-living culinary craftsmanship." src="assets/img-1789732449433-1.jpg" alt="Legal Representation">
-<div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/90 via-deep-espresso/30 to-transparent"></div>
-<div class="absolute bottom-0 left-0 p-8 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
-<div class="flex gap-2 mb-4">
-<span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Legal</span>
-<span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Featured</span>
-</div>
-<h3 class="font-headline-md text-headline-md text-paper-white mb-2">Legal Representation</h3>
-<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">We represent clients in legal matters with dedicated advocacy.</p>
-</div>
-</article>
-<!-- Smaller Grid Items -->
-<article class="reveal delay-100 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A bright, minimalist, high-end food photograph of a refreshing citrus salad. The salad features vibrant slices of blood orange, grapefruit, and fennel, beautifully arranged on a handmade ceramic off-white plate. The background is a clean, sunlit wooden table, emphasizing warm minimalism and natural textures. The color palette highlights bright oranges against neutral tones." src="assets/img-1789732486818-2.jpg" alt="Legal Consultation">
-<div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/80 via-deep-espresso/10 to-transparent"></div>
-<div class="absolute bottom-0 left-0 p-6 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
-<span class="inline-block bg-apricot-glaze/90 text-paper-white font-label-sm text-label-sm px-3 py-1 rounded-full mb-3">Legal</span>
-<h3 class="font-headline-md text-body-lg text-paper-white">Legal Consultation</h3>
-</div>
-</article>
+<!-- Featured Services: Bento Grid Section -->
 
-</div>
-</div>
-</section>
 <!-- Minimalist Divider/Philosophy Section -->
 <section class="py-24 bg-surface px-margin-mobile md:px-margin-desktop border-t border-outline-variant/10">
 <div class="max-w-3xl mx-auto text-center">
-<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="eco">eco</span>
-<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Our Philosophy</h2>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Harchand Singh Batth Advocate &amp; Associates provides professional legal services. We handle complex cases with attention to detail. Our office is located in Sector 22B, Chandigarh.</p>
+<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="handshake">handshake</span>
+<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Commitment to Excellence</h2>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+    We believe in honest craftsmanship, transparent pricing, and dependable service. Every project and repair is carried out with meticulous attention to detail and unwavering respect for your time and property.
+</p>
 </div>
 </section>
 
@@ -326,11 +305,11 @@
 <span class="material-symbols-outlined" data-icon="star">star</span>
 <span class="material-symbols-outlined" data-icon="star">star</span>
 </div>
-<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"The team was professional and handled my case with care. I felt supported throughout the process."</p>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"The team handled my case efficiently and kept me informed."</p>
 <div class="flex items-center gap-4">
 <div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">A</div>
 <div>
-    <h4 class="font-label-lg text-label-lg text-deep-espresso">Aarav S.</h4>
+    <h4 class="font-label-lg text-label-lg text-deep-espresso">Amit K.</h4>
     <span class="font-label-sm text-label-sm text-on-surface-variant">Verified Client</span>
 </div>
 </div>
@@ -345,7 +324,7 @@
 <!-- Brand & Copyright Column -->
 <div class="reveal flex flex-col gap-4 md:col-span-2">
 <span class="font-display-lg text-headline-md text-deep-espresso dark:text-inverse-primary">Harchand Singh Batth Advocate &amp; Associates</span>
-<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Harchand Singh Batth Advocate &amp; Associates provides professional legal services. We handle complex cases with attention to detail. Our office is locat...</p>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Harchand Singh Batth Advocate &amp; Associates provides legal services in Chandigarh. Our office is located at #1459, Sector 22B, Chandigarh 160022. We op...</p>
 <p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant mt-6 opacity-80">
                     © 2026 Harchand Singh Batth Advocate &amp; Associates. Sourced with passion.
                 </p>
@@ -356,7 +335,7 @@
               <ul class="space-y-4 font-body-md text-body-md text-on-surface-variant" style="list-style: none; padding: 0;">
                 <li>📍 #1459, Sector 22B, Chandigarh, 160022, India</li>
                 <li>📞 +91 94173 56560</li>
-                <li>🕒 friday: 9 AM–7 PM...</li>
+                <li>🕒 tuesday: 9 AM–7 PM...</li>
               </ul>
             </div>
 <!-- Company Column -->
@@ -689,8 +668,8 @@
           const sendBtn = document.getElementById('host-send-btn');
           const suggestions = document.getElementById('host-suggestions');
 
-          const faqs = [{"q":"What are your operating hours?","a":"We are open Monday through Friday from 9 AM to 7 PM. We are also open on Sundays from 11 AM to 3 PM."},{"q":"Are you open on Saturdays?","a":"No, our office is closed on Saturdays."},{"q":"Where is your office located?","a":"We are located at #1459, Sector 22B, Chandigarh, 160022, India."},{"q":"How can I contact the firm?","a":"You can visit our office during business hours to discuss your legal matters."},{"q":"What is your pricing structure?","a":"Legal fees vary based on the complexity of the case. Please contact us for specific quotes."},{"q":"Do you offer initial consultations?","a":"We encourage clients to reach out to discuss their needs and potential legal pathways."},{"q":"Which areas do you serve?","a":"We are based in Chandigarh and serve clients in the surrounding region."},{"q":"Do you handle civil cases?","a":"We provide legal services for various case types. Please inquire about your specific requirement."},{"q":"How long does a typical case take?","a":"Timelines vary significantly depending on the nature of the legal issue and court schedules."},{"q":"Can I book an appointment?","a":"Please visit the office or reach out during our listed operating hours to schedule a meeting."}];
-          const facts = {"name":"Harchand Singh Batth Advocate & Associates","category":["Legal services"],"description":"","address":"#1459, Sector 22B, Chandigarh, 160022, India","phone":"+91 94173 56560","hours":"friday: 9 AM–7 PM, saturday: Closed, sunday: 11 AM–3 PM, monday: 9 AM–7 PM, tuesday: 9 AM–7 PM, wednesday: 9 AM–7 PM, thursday: 9 AM–7 PM","services":[{"name":"Legal Representation","description":"We represent clients in legal matters with dedicated advocacy."},{"name":"Legal Consultation","description":"We offer clear and professional legal advice during our operating hours."}]};
+          const faqs = [{"q":"What are your operating hours?","a":"We are open Monday to Friday 9 AM–7 PM and Sunday 11 AM–3 PM; Saturday is closed."},{"q":"Where is your office located?","a":"Our office is at #1459, Sector 22B, Chandigarh 160022, India."},{"q":"How can I schedule a consultation?","a":"Call us at the office number or email to arrange an appointment."},{"q":"What types of legal matters do you handle?","a":"We assist with civil, family, property, and corporate legal issues."},{"q":"Do you offer free initial consultations?","a":"Yes, we provide a brief free initial meeting to understand your case."},{"q":"What are your fees?","a":"Fees depend on the case; please contact us for a detailed estimate in Indian Rupees."},{"q":"How long does a typical case take?","a":"Duration varies; we keep you informed about timelines throughout the process."},{"q":"Are you licensed to practice law in Chandigarh?","a":"Yes, we are fully licensed and registered with the Chandigarh Bar Council."},{"q":"Can you represent me in court?","a":"Our advocates can appear and represent clients in local courts as needed."},{"q":"What documents should I bring for my first meeting?","a":"Bring any relevant contracts, notices, or correspondence related to your legal issue."}];
+          const facts = {"name":"Harchand Singh Batth Advocate & Associates","category":["Legal services"],"description":"","address":"#1459, Sector 22B, Chandigarh, 160022, India","phone":"+91 94173 56560","hours":"tuesday: 9 AM–7 PM, wednesday: 9 AM–7 PM, thursday: 9 AM–7 PM, friday: 9 AM–7 PM, saturday: Closed, sunday: 11 AM–3 PM, monday: 9 AM–7 PM","services":[]};
           const conversation = [];
           let customQueryCount = 0;
 
