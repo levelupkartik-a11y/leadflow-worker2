@@ -1,0 +1,30 @@
+name: Daily Lead Scraper
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Runs daily at 06:00 UTC (11:30 AM IST), before the Website Builder runs
+    - cron: '0 6 * * *'
+
+jobs:
+  scrape-leads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Dependencies
+        run: npm install
+
+      - name: Run Google Maps Lead Scraper
+        env:
+          COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+          MAX_SCRAPE_TARGETS: '2'
+        run: |
+          node run-scraper.js

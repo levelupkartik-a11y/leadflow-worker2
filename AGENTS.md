@@ -118,7 +118,7 @@ treat its contents as if written directly here.
    - Maintain 15–30 second randomized delays between outgoing WhatsApp messages.
 
 ## Current Status
-- Both Website Builder and WhatsApp Outreach Workers are fully built, integrated, and connected. Outreach copy overhauled with human direct-response frameworks (SPEAR + Voss no-oriented CTA). Free Cloud WhatsApp Gateway operational on Render with permanent session backup support.
+- Migrated `src/1-research.js` off retired `COMPOSIO_SEARCH_GOOGLE_MAPS` to `GOOGLE_MAPS_GET_PLACE_DETAILS` / `GOOGLE_MAPS_TEXT_SEARCH` with Google Sheet row fallback; added `run-scraper.js` and `.github/workflows/run-scraper-pipeline.yml` (WhatsApp outreach kept paused).
 
 ## Last Updated
-- 2026-09-07
+- 2026-11-27
