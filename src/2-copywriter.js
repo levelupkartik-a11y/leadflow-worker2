@@ -100,12 +100,12 @@ Produce a JSON object with exactly these keys:
       "a": "We are open..."
     }
   ],
-  "cta": "...",
-  "tone_summary": "Brief summary of the determined tone and standout traits."
+  "cta": "..."
 }
 `;
 
-  const groqModels = ['qwen/qwen3.8-27b', 'openai/gpt-oss-120b', 'openai/gpt-oss-20b'];
+  let text = '';
+  const groqModels = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3.8-27b'];
   for (const model of groqModels) {
     try {
       const controller = new AbortController();
