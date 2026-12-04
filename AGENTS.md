@@ -118,7 +118,7 @@ treat its contents as if written directly here.
    - Maintain 15–30 second randomized delays between outgoing WhatsApp messages.
 
 ## Current Status
-- Migrated `src/1-research.js` off retired `COMPOSIO_SEARCH_GOOGLE_MAPS` to `GOOGLE_MAPS_GET_PLACE_DETAILS` / `GOOGLE_MAPS_TEXT_SEARCH` with Google Sheet row fallback; added `run-scraper.js` and `.github/workflows/run-scraper-pipeline.yml` (WhatsApp outreach kept paused).
+- Polished `src/8-whatsapp.js` pitches with `human-copywriter` (no-oriented CTAs, zero emojis); scheduled `Daily WhatsApp Outreach Worker` at `02:30 UTC` (8:00 AM IST, 5/day live mode) and added `keep-whatsapp-alive.yml` to keep Render awake.
 
 ## Last Updated
-- 2026-11-27
+- 2026-12-05

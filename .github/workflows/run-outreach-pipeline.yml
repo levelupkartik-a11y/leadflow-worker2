@@ -10,10 +10,10 @@ on:
       live_mode:
         description: 'Send to real leads (true) or test phone (false)'
         required: false
-        default: 'false'
+        default: 'true'
   schedule:
-    # Runs daily at 05:30 UTC (11:00 AM IST)
-    - cron: '30 5 * * *'
+    # Runs daily at 02:30 UTC (8:00 AM IST)
+    - cron: '30 2 * * *'
 
 jobs:
   outreach:
@@ -30,6 +30,14 @@ jobs:
       - name: Install Dependencies
         run: npm install
 
+      - name: Wake WhatsApp Gateway
+        env:
+          WHATSAPP_API_URL: ${{ secrets.WHATSAPP_API_URL }}
+        run: |
+          if [ -n "$WHATSAPP_API_URL" ]; then
+            curl -sf --max-time 60 "${WHATSAPP_API_URL%/}/health" || true
+          fi
+
       - name: Run WhatsApp Outreach Worker
         env:
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
@@ -38,6 +46,6 @@ jobs:
           WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
           WHATSAPP_ACCESS_TOKEN: ${{ secrets.WHATSAPP_ACCESS_TOKEN }}
           MAX_OUTREACH_PER_RUN: ${{ github.event.inputs.limit || '5' }}
-          TEST_OUTREACH_PHONE: ${{ (github.event.inputs.live_mode == 'true') && '' || '8264922342' }}
+          TEST_OUTREACH_PHONE: ${{ (github.event.name == 'workflow_dispatch' && github.event.inputs.live_mode == 'false') && '8264922342' || '' }}
         run: |
           node run-outreach.js --limit=${{ github.event.inputs.limit || '5' }}

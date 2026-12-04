@@ -1,0 +1,17 @@
+name: Keep WhatsApp Gateway Alive
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Ping Render free tier every 10 minutes so it stays awake and keeps the QR session alive
+    - cron: '*/10 * * * *'
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Render WhatsApp Gateway
+        env:
+          WHATSAPP_API_URL: ${{ secrets.WHATSAPP_API_URL }}
+        run: |
+          curl -sf --max-time 45 "${WHATSAPP_API_URL%/}/health"

@@ -15,29 +15,28 @@ function buildWhatsAppPitch(businessName, targetUrl, rating = '', category = '',
 
   const cleanCategory = category ? category.toLowerCase().replace(/[^a-zA-Z0-9\s&]/g, '').trim() : 'services';
   const areaPhrase = sheetName && sheetName !== 'Config' ? ` in ${sheetName}` : '';
-  const ratingPhrase = (rating && parseFloat(rating) >= 4.0) ? ` Really liked your ${rating}★ reviews!` : '';
+  const ratingNum = parseFloat(rating);
+  const ratingPhrase = (!isNaN(ratingNum) && ratingNum >= 4.0) ? ` Really liked your ${rating} rating.` : '';
 
   if (pitchType === 'ads') {
     // ─────────────── PITCH FOR BUSINESSES WITH AN EXISTING WEBSITE ───────────────
-    return `Hi ${cleanName} team, saw your business on Google Maps${areaPhrase} and checked out your website (${targetUrl}). Looks great!
+    return `Hi ${cleanName} team, saw your business on Google Maps${areaPhrase} and checked out your website (${targetUrl}) — really clean setup.
 
-You already have good ratings, but you can easily get 20 to 30 more customer calls and bookings every month through targeted Instagram and Google ads.
+You already have solid ratings, and there's an easy gap to bring in 20-30+ extra customer calls and bookings every month through targeted Instagram and Google ads (no locked-in retainers).
 
-We help local businesses${areaPhrase} get more direct customer inquiries without any fixed long-term contracts.
-
-Should I send you a quick 2-minute plan on how this works for ${cleanName}?`;
+Would you be against me sending over a quick 2-minute plan for ${cleanName}?`;
   }
 
   // ─────────────── PITCH FOR BUSINESSES WITHOUT A WEBSITE ───────────────
   return `Hi ${cleanName} team, saw your business on Google Maps${areaPhrase}.${ratingPhrase}
 
-Noticed you don't have an official website listed on your Google profile, so I made a quick demo website for you to see on your phone:
+Noticed you don't have an official website listed there yet, so I put together a quick mobile preview for you to check out:
 
 ${targetUrl}
 
-It has your photos, customer reviews, and a direct WhatsApp button so customers can message you easily to book.
+(It's just a fast initial demo with your photos, reviews, and a 1-tap WhatsApp booking button — the full custom site we build is much sharper.)
 
-Check it out once when you are free. If you like it or want to make any changes, let me know!`;
+Would you be opposed to taking a quick 1-minute look and telling me what you think?`;
 }
 
 /**
