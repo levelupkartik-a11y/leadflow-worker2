@@ -8,7 +8,8 @@ const {
   default: makeWASocket,
   useMultiFileAuthState,
   DisconnectReason,
-  fetchLatestBaileysVersion
+  fetchLatestBaileysVersion,
+  fetchLatestWaWebVersion
 } = require('@whiskeysockets/baileys');
 
 const app = express();
@@ -74,9 +75,19 @@ async function startWhatsApp() {
     }
 
     const { state, saveCreds } = await useMultiFileAuthState(AUTH_DIR);
-    const { version } = await fetchLatestBaileysVersion();
+    let version;
+    try {
+      const waWeb = await fetchLatestWaWebVersion();
+      if (waWeb?.version && waWeb.isLatest) {
+        version = waWeb.version;
+      }
+    } catch (e) {}
+    if (!version) {
+      const latest = await fetchLatestBaileysVersion();
+      version = latest.version;
+    }
 
-    console.log(`[WhatsApp Gateway] Starting Baileys version ${version.join('.')}...`);
+    console.log(`[WhatsApp Gateway] Starting Baileys WA Web version ${version.join('.')}...`);
     connectionState = 'connecting';
 
     sock = makeWASocket({
@@ -158,6 +169,10 @@ async function startWhatsApp() {
         const statusCode = lastDisconnect?.error?.output?.statusCode;
         const errMessage = lastDisconnect?.error?.message || 'unknown error';
         connectionState = 'disconnected';
+        if (statusCode === DisconnectReason.loggedOut) {
+          console.log('[WhatsApp Gateway] Session logged out (401). Clearing auth_info for fresh QR...');
+          fs.rmSync(AUTH_DIR, { recursive: true, force: true });
+        }
         console.log(`[WhatsApp Gateway] Connection closed (${statusCode}: ${errMessage}). Reconnecting in 3s...`);
         setTimeout(startWhatsApp, 3000);
       } else if (connection === 'open') {
