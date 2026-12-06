@@ -1,6 +1,6 @@
 require('dotenv').config();
 const { composioExecute } = require('./src/utils');
-const { normalizePhoneNumber, sendWhatsAppPitch } = require('./src/8-whatsapp');
+const { normalizePhoneNumber, sendWhatsAppPitch, checkGatewayConnected } = require('./src/8-whatsapp');
 
 const SPREADSHEET_ID = '1fWDfzFew_vKfKErtoBzahlyDbG_NMvcZDpXPSDaMJ9k';
 
@@ -32,6 +32,30 @@ async function main() {
       console.log(`🛡️ SAFE TEST MODE ACTIVE: All pitches divert to ${testPhone}`);
       console.log(`   (No actual leads will be messaged during this run)`);
       console.log(`======================================================\n`);
+    }
+  }
+
+  // Pre-flight gateway check: abort immediately if disconnected instead of marking rows FAILED
+  const gwStatus = await checkGatewayConnected();
+  if (!gwStatus.connected) {
+    console.error(`[Outreach Worker] ❌ WhatsApp Gateway is NOT connected (state=${gwStatus.state || 'unknown'}, error=${gwStatus.error || 'none'}). Aborting run.`);
+    process.exit(1);
+  }
+
+  // Pre-flight gateway check: abort immediately if disconnected so we never mark rows FAILED
+  if (process.env.WHATSAPP_API_URL && process.env.DRY_RUN_WHATSAPP !== 'true') {
+    const statusUrl = `${process.env.WHATSAPP_API_URL.replace(/\/$/, '')}/status`;
+    try {
+      const sRes = await fetch(statusUrl, { signal: AbortSignal.timeout(20000) });
+      const sJson = await sRes.json();
+      if (!sJson.connected) {
+        console.error(`[Outreach Worker] ❌ WhatsApp Gateway is disconnected (state=${sJson.state}). Aborting without modifying sheet.`);
+        process.exit(1);
+      }
+      console.log(`[Outreach Worker] 🟢 WhatsApp Gateway connected as ${sJson.phone}`);
+    } catch (e) {
+      console.error(`[Outreach Worker] ❌ Failed to reach WhatsApp Gateway (${e.message}). Aborting.`);
+      process.exit(1);
     }
   }
 
@@ -104,8 +128,15 @@ async function main() {
         continue;
       }
 
-      // 2. Must not already have a recorded WhatsApp status (e.g. SENT, SKIPPED)
-      if (whatsappStatus && (whatsappStatus === 'SENT' || whatsappStatus.startsWith('SKIPPED') || whatsappStatus.startsWith('FAILED'))) {
+      // 2. Must not already have a recorded WhatsApp status
+      if (whatsappStatus && (
+        whatsappStatus === 'SENT' ||
+        whatsappStatus === 'OPENER_SENT' ||
+        whatsappStatus === 'FOLLOWUP_SENT' ||
+        whatsappStatus.startsWith('REPLIED') ||
+        whatsappStatus.startsWith('SKIPPED') ||
+        whatsappStatus.startsWith('FAILED')
+      )) {
         continue;
       }
 
@@ -120,7 +151,7 @@ async function main() {
       console.log(`  - Pitch URL: ${generatedWebsite}`);
       console.log(`  - Rating: ${rating}★ | Category: ${category}`);
 
-      // Dispatch pitch
+      // Dispatch 2-step opener pitch
       const result = await sendWhatsAppPitch(
         rawPhone,
         businessName,
@@ -129,8 +160,15 @@ async function main() {
         category,
         rowId,
         sheetName,
-        'website'
+        'website',
+        { twoStep: true }
       );
+
+      if (result.disconnected) {
+        console.error('❌ WhatsApp Gateway disconnected mid-run. Stopping immediately to protect remaining rows.');
+        totalDispatched = maxLimit; // Break outer sheet loop too
+        break;
+      }
 
       if (result.success) {
         totalDispatched++;
@@ -143,7 +181,12 @@ async function main() {
           await sleep(delaySec * 1000);
         }
       } else {
-        console.log(`⚠️ Dispatch skipped/failed for "${businessName}":`, result.reason || result.error);
+        const errMsg = String(result.error || result.reason || '');
+        console.log(`⚠️ Dispatch skipped/failed for "${businessName}":`, errMsg);
+        if (errMsg.includes('not connected') || errMsg.includes('503')) {
+          console.error('[Outreach Worker] ❌ Gateway disconnected mid-run. Stopping immediately.');
+          process.exit(1);
+        }
       }
     }
   }

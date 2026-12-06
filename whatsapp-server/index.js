@@ -23,6 +23,14 @@ let sock = null;
 let currentQR = null;
 let connectionState = 'disconnected'; // 'disconnected' | 'connecting' | 'connected'
 let connectedUser = null;
+const pendingLeads = new Map(); // last10Digits -> { phone, businessName, followupText, state, createdAt }
+const inboxMessages = []; // recent incoming messages (capped at 200)
+
+function isAuthorized(req) {
+  const authHeader = req.headers['x-api-key'] || req.headers['authorization'];
+  const providedKey = authHeader ? authHeader.replace(/^Bearer\s+/i, '').trim() : req.query.api_key;
+  return providedKey === API_KEY;
+}
 
 process.on('uncaughtException', (err) => {
   console.error('[WhatsApp Gateway] Uncaught exception (recovered):', err.message);
@@ -43,8 +51,17 @@ async function startWhatsApp() {
       try {
         console.log('[WhatsApp Gateway] Restoring credentials from SESSION_DATA environment variable...');
         const decoded = Buffer.from(process.env.SESSION_DATA.trim(), 'base64').toString('utf8');
-        fs.writeFileSync(credsPath, decoded, 'utf8');
-        console.log('[WhatsApp Gateway] Credentials successfully restored from environment!');
+        const parsed = JSON.parse(decoded);
+        if (parsed && parsed.files && typeof parsed.files === 'object') {
+          for (const [fname, b64] of Object.entries(parsed.files)) {
+            if (fname.includes('/') || fname.includes('..')) continue;
+            fs.writeFileSync(path.join(AUTH_DIR, fname), Buffer.from(b64, 'base64'));
+          }
+          console.log(`[WhatsApp Gateway] Restored ${Object.keys(parsed.files).length} auth files from SESSION_DATA!`);
+        } else {
+          fs.writeFileSync(credsPath, decoded, 'utf8');
+          console.log('[WhatsApp Gateway] Credentials successfully restored from environment!');
+        }
       } catch (e) {
         console.error('[WhatsApp Gateway] Failed to restore SESSION_DATA:', e.message);
       }
@@ -71,6 +88,59 @@ async function startWhatsApp() {
     });
 
     sock.ev.on('creds.update', saveCreds);
+
+    sock.ev.on('messages.upsert', async ({ messages, type }) => {
+      if (type !== 'notify' || !Array.isArray(messages)) return;
+      for (const msg of messages) {
+        try {
+          if (msg.key.fromMe) continue;
+          const remoteJid = msg.key.remoteJid || '';
+          if (!remoteJid.endsWith('@s.whatsapp.net')) continue;
+
+          const text = (
+            msg.message?.conversation ||
+            msg.message?.extendedTextMessage?.text ||
+            msg.message?.imageMessage?.caption ||
+            ''
+          ).trim();
+          if (!text) continue;
+
+          const digits10 = remoteJid.split('@')[0].replace(/\D/g, '').slice(-10);
+          const entry = {
+            from: remoteJid.split('@')[0],
+            text,
+            timestamp: new Date().toISOString(),
+            pushName: msg.pushName || ''
+          };
+          inboxMessages.unshift(entry);
+          if (inboxMessages.length > 200) inboxMessages.pop();
+          console.log(`[WhatsApp Gateway] 📩 Reply from +${entry.from}: "${text.slice(0, 80)}"`);
+
+          const lead = pendingLeads.get(digits10);
+          if (lead && lead.state === 'awaiting_reply' && lead.followupText) {
+            lead.state = 'followup_queued';
+            const delayMs = (Math.floor(Math.random() * 10) + 12) * 1000;
+            console.log(`[WhatsApp Gateway] ⏳ Queueing 2-step followup to "${lead.businessName}" in ${delayMs / 1000}s...`);
+            setTimeout(async () => {
+              try {
+                if (connectionState === 'connected' && sock) {
+                  await sock.sendMessage(remoteJid, { text: lead.followupText });
+                  lead.state = 'followup_sent';
+                  console.log(`[WhatsApp Gateway] ✅ Sent 2-step followup to "${lead.businessName}" (+${entry.from})`);
+                } else {
+                  lead.state = 'awaiting_reply';
+                }
+              } catch (sendErr) {
+                lead.state = 'awaiting_reply';
+                console.error('[WhatsApp Gateway] Followup send error:', sendErr.message);
+              }
+            }, delayMs);
+          }
+        } catch (err) {
+          console.error('[WhatsApp Gateway] Incoming message handler error:', err.message);
+        }
+      }
+    });
 
     sock.ev.on('connection.update', async (update) => {
       const { connection, lastDisconnect, qr } = update;
@@ -125,20 +195,56 @@ app.get('/status', (req, res) => {
   });
 });
 
-// 2.5 Export Session Data for permanent Render Environment Variables
+// 2.5 Export Full Auth Session Data for permanent Render Environment Variables
 app.get('/session', (req, res) => {
   const credsPath = path.join(AUTH_DIR, 'creds.json');
   if (fs.existsSync(credsPath)) {
-    const raw = fs.readFileSync(credsPath, 'utf8');
-    const b64 = Buffer.from(raw, 'utf8').toString('base64');
+    const files = {};
+    for (const f of fs.readdirSync(AUTH_DIR)) {
+      if (f.endsWith('.json')) {
+        files[f] = fs.readFileSync(path.join(AUTH_DIR, f)).toString('base64');
+      }
+    }
+    const b64 = Buffer.from(JSON.stringify({ files }), 'utf8').toString('base64');
     res.json({
       success: true,
-      instructions: 'Add this base64 string as SESSION_DATA in Render Environment Variables so your session persists across any rebuilds.',
+      fileCount: Object.keys(files).length,
+      instructions: 'Add this base64 string as SESSION_DATA in Render Environment Variables so all Signal keys persist across rebuilds.',
       session_data: b64
     });
   } else {
     res.status(404).json({ success: false, error: 'No active credentials found. Connect via QR code first.' });
   }
+});
+
+// 2.6 Register a lead for automatic 2-step followup when they reply
+app.post('/register-lead', (req, res) => {
+  if (!isAuthorized(req)) return res.status(401).json({ success: false, error: 'Unauthorized' });
+  const { phone, businessName, followupText, sheetName, rowId } = req.body || {};
+  const digits10 = String(phone || '').replace(/\D/g, '').slice(-10);
+  if (!digits10 || !followupText) {
+    return res.status(400).json({ success: false, error: 'Missing phone or followupText' });
+  }
+  pendingLeads.set(digits10, {
+    phone: digits10,
+    businessName: businessName || '',
+    followupText,
+    sheetName: sheetName || '',
+    rowId: rowId || null,
+    state: 'awaiting_reply',
+    createdAt: new Date().toISOString()
+  });
+  res.json({ success: true, registered: digits10 });
+});
+
+// 2.7 Read incoming replies
+app.get('/messages', (req, res) => {
+  if (!isAuthorized(req)) return res.status(401).json({ success: false, error: 'Unauthorized' });
+  res.json({
+    success: true,
+    pendingLeads: pendingLeads.size,
+    messages: inboxMessages
+  });
 });
 
 // 3. Web UI for one-click QR scanning
@@ -222,10 +328,7 @@ app.get('/', (req, res) => {
 
 // 4. Send Message Endpoint (Called by GitHub Actions / Leadflow Worker)
 app.post('/send', async (req, res) => {
-  const authHeader = req.headers['x-api-key'] || req.headers['authorization'];
-  const providedKey = authHeader ? authHeader.replace(/^Bearer\s+/i, '').trim() : req.query.api_key;
-
-  if (providedKey !== API_KEY) {
+  if (!isAuthorized(req)) {
     return res.status(401).json({ success: false, error: 'Unauthorized: Invalid API key' });
   }
 
@@ -240,7 +343,7 @@ app.post('/send', async (req, res) => {
     }
   }
 
-  const { to, message } = req.body;
+  const { to, message, followUp, leadMeta } = req.body;
   if (!to || !message) {
     return res.status(400).json({ success: false, error: 'Missing required fields: "to" and "message"' });
   }
@@ -254,7 +357,19 @@ app.post('/send', async (req, res) => {
 
   try {
     const result = await sock.sendMessage(jid, { text: message });
-    console.log(`[WhatsApp Gateway] Sent message to ${digits} (ID: ${result?.key?.id})`);
+    if (followUp) {
+      const digits10 = digits.slice(-10);
+      pendingLeads.set(digits10, {
+        phone: digits10,
+        businessName: leadMeta?.businessName || '',
+        followupText: followUp,
+        sheetName: leadMeta?.sheetName || '',
+        rowId: leadMeta?.rowId || null,
+        state: 'awaiting_reply',
+        createdAt: new Date().toISOString()
+      });
+    }
+    console.log(`[WhatsApp Gateway] Sent message to ${digits} (ID: ${result?.key?.id})${followUp ? ' [follow-up armed]' : ''}`);
     return res.json({
       success: true,
       messageId: result?.key?.id,

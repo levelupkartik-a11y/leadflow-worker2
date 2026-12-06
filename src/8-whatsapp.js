@@ -3,6 +3,16 @@ const { composioExecute, withTimeout, normalizePhoneNumber } = require('./utils'
 const SPREADSHEET_ID = '1fWDfzFew_vKfKErtoBzahlyDbG_NMvcZDpXPSDaMJ9k';
 
 /**
+ * Builds a short, natural 1-line opener (no link in message #1).
+ */
+function buildOpenerMessage(businessName) {
+  const cleanName = businessName
+    ? businessName.split('-')[0].split('|')[0].split(',')[0].trim()
+    : 'there';
+  return `Hey, is this ${cleanName}?`;
+}
+
+/**
  * Builds high-converting personalized pitch copy for WhatsApp.
  * Optimized for Indian local business owners: simple, everyday English,
  * zero corporate buzzwords or AI jargon, friendly, direct, and conversational.
@@ -40,6 +50,23 @@ Would you be opposed to taking a quick 1-minute look and telling me what you thi
 }
 
 /**
+ * Checks if the Cloud WhatsApp Gateway is currently connected.
+ */
+async function checkGatewayConnected() {
+  if (!process.env.WHATSAPP_API_URL || process.env.DRY_RUN_WHATSAPP === 'true') {
+    return { connected: true, skipped: true };
+  }
+  const baseUrl = process.env.WHATSAPP_API_URL.replace(/\/(send|status|health)?$/, '');
+  try {
+    const res = await withTimeout(fetch(`${baseUrl}/status`), 25000, 'Gateway /status');
+    const json = await res.json();
+    return { connected: Boolean(json.connected), state: json.state, phone: json.phone };
+  } catch (err) {
+    return { connected: false, error: err.message };
+  }
+}
+
+/**
  * Dispatches WhatsApp message across available providers with graceful fallback.
  */
 async function sendWhatsAppPitch(phone, businessName, targetUrl, rating = '', category = '', rowId = null, sheetName = null, pitchType = 'website') {
@@ -72,9 +99,11 @@ async function sendWhatsAppPitch(phone, businessName, targetUrl, rating = '', ca
     return { success: false, skipped: true, reason: 'No live website URL' };
   }
 
-  const messageText = buildWhatsAppPitch(businessName, targetUrl, rating, category, pitchType, sheetName);
+  const useOpener = process.env.OUTREACH_OPENER !== 'false';
+  const followUpText = buildWhatsAppPitch(businessName, targetUrl, rating, category, pitchType, sheetName);
+  const messageText = useOpener ? buildOpenerMessage(businessName) : followUpText;
   console.log(`[Step 8] Target Phone: ${phoneInfo.formatted}`);
-  console.log(`[Step 8] Message Preview:\n---\n${messageText}\n---`);
+  console.log(`[Step 8] Message Preview (${useOpener ? 'OPENER' : 'FULL PITCH'}):\n---\n${messageText}\n---`);
 
   // 3. Provider Dispatch Logic
   let dispatchResult = null;
@@ -106,14 +135,25 @@ async function sendWhatsAppPitch(phone, businessName, targetUrl, rating = '', ca
             token: process.env.WHATSAPP_TOKEN,
             to: phoneInfo.digitsOnly,
             message: messageText,
-            body: messageText
+            body: messageText,
+            ...(useOpener ? {
+              followUp: followUpText,
+              leadMeta: { businessName, targetUrl, pitchType, sheetName, rowId }
+            } : {})
           })
         }),
         30000,
         'Free Cloud WhatsApp Gateway'
       );
       const json = await res.json();
-      if (!res.ok || json.success === false) throw new Error(json.error || JSON.stringify(json));
+      if (!res.ok || json.success === false) {
+        const errMsg = json.error || JSON.stringify(json);
+        const isDisconnected = res.status === 503 || errMsg.toLowerCase().includes('not connected');
+        if (isDisconnected) {
+          return { success: false, disconnected: true, error: errMsg };
+        }
+        throw new Error(errMsg);
+      }
       dispatchResult = { success: true, provider: 'cloud-gateway', messageId: json.messageId };
     } catch (err) {
       console.error('[Step 8] Free Cloud WhatsApp Gateway failed:', err.message);
@@ -265,7 +305,9 @@ async function updateWhatsAppSheetStatus(sheetName, rowId, statusText) {
 
 module.exports = {
   normalizePhoneNumber,
+  buildOpenerMessage,
   buildWhatsAppPitch,
+  checkGatewayConnected,
   sendWhatsAppPitch,
   updateWhatsAppSheetStatus
 };

@@ -118,7 +118,7 @@ treat its contents as if written directly here.
    - Maintain 15–30 second randomized delays between outgoing WhatsApp messages.
 
 ## Current Status
-- Polished `src/8-whatsapp.js` pitches with `human-copywriter` (no-oriented CTAs, zero emojis); scheduled `Daily WhatsApp Outreach Worker` at `02:30 UTC` (8:00 AM IST, 5/day live mode) and added `keep-whatsapp-alive.yml` to keep Render awake.
+- Switched outreach to 2-step opener (`"Hey, is this <Name>?"` + auto-followup on reply in `whatsapp-server/index.js`), added disconnect circuit-breaker to `run-outreach.js`, and upgraded `/session` to back up all `auth_info/` Signal key files.
 
 ## Last Updated
 - 2026-12-05
