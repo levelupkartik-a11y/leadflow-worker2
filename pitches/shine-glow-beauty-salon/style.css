@@ -69,6 +69,8 @@ html {
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
@@ -77,6 +79,7 @@ body {
   color: var(--text-main);
   line-height: 1.6;
   overflow-x: hidden;
+  max-width: 100%;
 }
 
 ::selection {
@@ -557,6 +560,46 @@ h1, h2, h3, h4, h5, h6, .font-display {
 @media (max-width: 1024px) {
   .hero-actions {
     justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    height: auto;
+    min-height: 56px;
+    padding: 10px 16px;
+    gap: 8px;
+  }
+  .nav-logo {
+    font-size: 1.1rem;
+    line-height: 1.2;
+    max-width: 65%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .navbar .btn-book-trigger {
+    display: none;
+  }
+  .hero-tagline {
+    max-width: 100%;
+    white-space: normal;
+    font-size: 0.72rem;
+    padding: 6px 12px;
+    line-height: 1.4;
+  }
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+  .hero-actions .btn {
+    width: 100%;
+    max-width: 320px;
   }
 }
 

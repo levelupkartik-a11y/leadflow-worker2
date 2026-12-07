@@ -1457,6 +1457,10 @@ Format the output strictly as a JSON object with a single key "faqs" containing 
         }
       }
 
+      if (!$('#mobile-overflow-guard').length) {
+        $('head').append('<style id="mobile-overflow-guard">html,body{overflow-x:hidden!important;max-width:100%!important;}</style>');
+      }
+
       let finalHtml = $.html();
       if (templateId === 'realestate') {
         const cityReal = researchData.address ? researchData.address.split(',').slice(-2, -1)[0]?.trim() || 'Chandigarh' : 'Chandigarh';
