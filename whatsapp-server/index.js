@@ -131,7 +131,8 @@ async function startWhatsApp() {
 
           const senderStr = (phoneJid || rawJid).split('@')[0].split(':')[0];
           const digits10 = senderStr.replace(/\D/g, '').slice(-10);
-          const lead = digits10 ? pendingLeads.get(digits10) : null;
+          const rawLidId = rawJid.endsWith('@lid') ? rawJid.split('@')[0].split(':')[0] : '';
+          const lead = (digits10 ? pendingLeads.get(digits10) : null) || (rawLidId ? pendingLeads.get(`lid:${rawLidId}`) : null);
 
           const entry = {
             from: senderStr,
@@ -392,7 +393,7 @@ app.post('/send', async (req, res) => {
     const result = await sock.sendMessage(jid, { text: message });
     if (followUp) {
       const digits10 = digits.slice(-10);
-      pendingLeads.set(digits10, {
+      const leadObj = {
         phone: digits10,
         businessName: leadMeta?.businessName || '',
         followupText: followUp,
@@ -400,7 +401,22 @@ app.post('/send', async (req, res) => {
         rowId: leadMeta?.rowId || null,
         state: 'awaiting_reply',
         createdAt: new Date().toISOString()
-      });
+      };
+      pendingLeads.set(digits10, leadObj);
+
+      // Also map WhatsApp @lid privacy ID if available so @lid replies always match
+      let lidKey = '';
+      try {
+        if (sock?.signalRepository?.lidMapping?.getLIDForPN) {
+          const lid = await sock.signalRepository.lidMapping.getLIDForPN(jid);
+          if (lid) lidKey = String(lid).split('@')[0].split(':')[0];
+        }
+      } catch (e) {}
+      if (lidKey) {
+        pendingLeads.set(`lid:${lidKey}`, leadObj);
+      }
+      console.log(`[WhatsApp Gateway] Registered 2-step followup for ${digits10}${lidKey ? ` (lid:${lidKey})` : ''} ("${leadObj.businessName}")`);
+    }
     }
     console.log(`[WhatsApp Gateway] Sent message to ${digits} (ID: ${result?.key?.id})${followUp ? ' [follow-up armed]' : ''}`);
     return res.json({
