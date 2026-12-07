@@ -104,38 +104,56 @@ async function startWhatsApp() {
       if (type !== 'notify' || !Array.isArray(messages)) return;
       for (const msg of messages) {
         try {
-          if (msg.key.fromMe) continue;
-          const remoteJid = msg.key.remoteJid || '';
-          if (!remoteJid.endsWith('@s.whatsapp.net')) continue;
+          if (!msg.message || msg.key.fromMe) continue;
+          const rawJid = msg.key.remoteJid || '';
+          if (!rawJid || rawJid.endsWith('@g.us') || rawJid === 'status@broadcast') continue;
+
+          // Resolve phone JID even when WhatsApp delivers via @lid privacy JID
+          let phoneJid = rawJid.endsWith('@s.whatsapp.net')
+            ? rawJid
+            : (msg.key.remoteJidAlt && msg.key.remoteJidAlt.endsWith('@s.whatsapp.net') ? msg.key.remoteJidAlt : '');
+
+          if (!phoneJid && rawJid.endsWith('@lid') && sock?.signalRepository?.lidMapping?.getPNForLID) {
+            try {
+              const pn = await sock.signalRepository.lidMapping.getPNForLID(rawJid);
+              if (pn) phoneJid = pn;
+            } catch (e) {}
+          }
 
           const text = (
             msg.message?.conversation ||
             msg.message?.extendedTextMessage?.text ||
             msg.message?.imageMessage?.caption ||
+            msg.message?.buttonsResponseMessage?.selectedDisplayText ||
             ''
           ).trim();
           if (!text) continue;
 
-          const digits10 = remoteJid.split('@')[0].replace(/\D/g, '').slice(-10);
+          const senderStr = (phoneJid || rawJid).split('@')[0].split(':')[0];
+          const digits10 = senderStr.replace(/\D/g, '').slice(-10);
+          const lead = digits10 ? pendingLeads.get(digits10) : null;
+
           const entry = {
-            from: remoteJid.split('@')[0],
+            from: senderStr,
+            rawJid,
+            businessName: lead?.businessName || null,
             text,
             timestamp: new Date().toISOString(),
             pushName: msg.pushName || ''
           };
           inboxMessages.unshift(entry);
           if (inboxMessages.length > 200) inboxMessages.pop();
-          console.log(`[WhatsApp Gateway] 📩 Reply from +${entry.from}: "${text.slice(0, 80)}"`);
+          console.log(`[WhatsApp Gateway] 📩 Reply from +${entry.from} (${rawJid}): "${text.slice(0, 80)}"`);
 
-          const lead = pendingLeads.get(digits10);
           if (lead && lead.state === 'awaiting_reply' && lead.followupText) {
             lead.state = 'followup_queued';
+            const replyTarget = phoneJid || rawJid;
             const delayMs = (Math.floor(Math.random() * 10) + 12) * 1000;
             console.log(`[WhatsApp Gateway] ⏳ Queueing 2-step followup to "${lead.businessName}" in ${delayMs / 1000}s...`);
             setTimeout(async () => {
               try {
                 if (connectionState === 'connected' && sock) {
-                  await sock.sendMessage(remoteJid, { text: lead.followupText });
+                  await sock.sendMessage(replyTarget, { text: lead.followupText });
                   lead.state = 'followup_sent';
                   console.log(`[WhatsApp Gateway] ✅ Sent 2-step followup to "${lead.businessName}" (+${entry.from})`);
                 } else {
