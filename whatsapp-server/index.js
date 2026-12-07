@@ -24,13 +24,57 @@ let sock = null;
 let currentQR = null;
 let connectionState = 'disconnected'; // 'disconnected' | 'connecting' | 'connected'
 let connectedUser = null;
-const pendingLeads = new Map(); // last10Digits -> { phone, businessName, followupText, state, createdAt }
+const pendingLeads = new Map(); // last10Digits or 'lid:<id>' -> leadObj
+const lidToPhone = new Map(); // lidId -> digits10
 const inboxMessages = []; // recent incoming messages (capped at 200)
 
 function isAuthorized(req) {
   const authHeader = req.headers['x-api-key'] || req.headers['authorization'];
   const providedKey = authHeader ? authHeader.replace(/^Bearer\s+/i, '').trim() : req.query.api_key;
   return providedKey === API_KEY;
+}
+
+/**
+ * Registers a lead in pendingLeads under both its 10-digit phone and its WhatsApp @lid ID
+ * (resolved via Baileys 6.7's USync onWhatsApp LID protocol).
+ */
+async function registerPendingLead(rawDigits, meta = {}) {
+  const digits = String(rawDigits || '').replace(/\D/g, '');
+  const digits10 = digits.slice(-10);
+  if (!digits10 || !meta.followupText) return null;
+
+  const fullDigits = digits.length >= 11 ? digits : `91${digits10}`;
+  const leadObj = {
+    phone: digits10,
+    businessName: meta.businessName || '',
+    followupText: meta.followupText,
+    sheetName: meta.sheetName || '',
+    rowId: meta.rowId || null,
+    state: 'awaiting_reply',
+    lid: null,
+    createdAt: new Date().toISOString()
+  };
+  pendingLeads.set(digits10, leadObj);
+
+  if (sock && connectionState === 'connected') {
+    try {
+      const check = await sock.onWhatsApp(fullDigits);
+      const rawLid = check?.[0]?.lid;
+      if (rawLid) {
+        const lidId = String(rawLid).split('@')[0].split(':')[0];
+        if (lidId) {
+          leadObj.lid = lidId;
+          pendingLeads.set(`lid:${lidId}`, leadObj);
+          lidToPhone.set(lidId, digits10);
+        }
+      }
+    } catch (e) {
+      console.warn(`[WhatsApp Gateway] onWhatsApp LID lookup warning for ${digits10}: ${e.message}`);
+    }
+  }
+
+  console.log(`[WhatsApp Gateway] Registered 2-step followup for ${digits10}${leadObj.lid ? ` (lid:${leadObj.lid})` : ''} ("${leadObj.businessName}")`);
+  return leadObj;
 }
 
 process.on('uncaughtException', (err) => {
@@ -100,6 +144,19 @@ async function startWhatsApp() {
 
     sock.ev.on('creds.update', saveCreds);
 
+    sock.ev.on('chats.phoneNumberShare', ({ lid, jid }) => {
+      const lidId = String(lid || '').split('@')[0].split(':')[0];
+      const digits10 = String(jid || '').split('@')[0].replace(/\D/g, '').slice(-10);
+      if (lidId && digits10) {
+        lidToPhone.set(lidId, digits10);
+        const existing = pendingLeads.get(digits10);
+        if (existing) {
+          existing.lid = lidId;
+          pendingLeads.set(`lid:${lidId}`, existing);
+        }
+      }
+    });
+
     sock.ev.on('messages.upsert', async ({ messages, type }) => {
       if (type !== 'notify' || !Array.isArray(messages)) return;
       for (const msg of messages) {
@@ -108,17 +165,9 @@ async function startWhatsApp() {
           const rawJid = msg.key.remoteJid || '';
           if (!rawJid || rawJid.endsWith('@g.us') || rawJid === 'status@broadcast') continue;
 
-          // Resolve phone JID even when WhatsApp delivers via @lid privacy JID
           let phoneJid = rawJid.endsWith('@s.whatsapp.net')
             ? rawJid
             : (msg.key.remoteJidAlt && msg.key.remoteJidAlt.endsWith('@s.whatsapp.net') ? msg.key.remoteJidAlt : '');
-
-          if (!phoneJid && rawJid.endsWith('@lid') && sock?.signalRepository?.lidMapping?.getPNForLID) {
-            try {
-              const pn = await sock.signalRepository.lidMapping.getPNForLID(rawJid);
-              if (pn) phoneJid = pn;
-            } catch (e) {}
-          }
 
           const text = (
             msg.message?.conversation ||
@@ -129,10 +178,28 @@ async function startWhatsApp() {
           ).trim();
           if (!text) continue;
 
-          const senderStr = (phoneJid || rawJid).split('@')[0].split(':')[0];
-          const digits10 = senderStr.replace(/\D/g, '').slice(-10);
           const rawLidId = rawJid.endsWith('@lid') ? rawJid.split('@')[0].split(':')[0] : '';
-          const lead = (digits10 ? pendingLeads.get(digits10) : null) || (rawLidId ? pendingLeads.get(`lid:${rawLidId}`) : null);
+          if (!phoneJid && rawLidId && lidToPhone.has(rawLidId)) {
+            phoneJid = `91${lidToPhone.get(rawLidId)}@s.whatsapp.net`;
+          }
+
+          const senderStr = (phoneJid || rawJid).split('@')[0].split(':')[0];
+          const digits10 = phoneJid ? senderStr.replace(/\D/g, '').slice(-10) : '';
+          let lead = (digits10 ? pendingLeads.get(digits10) : null) || (rawLidId ? pendingLeads.get(`lid:${rawLidId}`) : null);
+
+          // Last-resort fallback: match pushName against awaiting_reply businessName if LID wasn't cached
+          if (!lead && msg.pushName) {
+            const pNorm = msg.pushName.toLowerCase().replace(/[^a-z0-9\s]/g, '').trim();
+            for (const candidate of pendingLeads.values()) {
+              if (candidate.state !== 'awaiting_reply' || !candidate.businessName) continue;
+              const bClean = candidate.businessName.split(/[-|,]/)[0].toLowerCase().replace(/[^a-z0-9\s]/g, '').trim();
+              if (bClean.length >= 4 && (pNorm.includes(bClean) || bClean.includes(pNorm))) {
+                lead = candidate;
+                if (rawLidId) pendingLeads.set(`lid:${rawLidId}`, candidate);
+                break;
+              }
+            }
+          }
 
           const entry = {
             from: senderStr,
@@ -144,7 +211,7 @@ async function startWhatsApp() {
           };
           inboxMessages.unshift(entry);
           if (inboxMessages.length > 200) inboxMessages.pop();
-          console.log(`[WhatsApp Gateway] 📩 Reply from +${entry.from} (${rawJid}): "${text.slice(0, 80)}"`);
+          console.log(`[WhatsApp Gateway] 📩 Reply from +${entry.from} (${rawJid}, matched=${lead?.businessName || 'none'}): "${text.slice(0, 80)}"`);
 
           if (lead && lead.state === 'awaiting_reply' && lead.followupText) {
             lead.state = 'followup_queued';
@@ -156,7 +223,7 @@ async function startWhatsApp() {
                 if (connectionState === 'connected' && sock) {
                   await sock.sendMessage(replyTarget, { text: lead.followupText });
                   lead.state = 'followup_sent';
-                  console.log(`[WhatsApp Gateway] ✅ Sent 2-step followup to "${lead.businessName}" (+${entry.from})`);
+                  console.log(`[WhatsApp Gateway] ✅ Sent 2-step followup to "${lead.businessName}" (${replyTarget})`);
                 } else {
                   lead.state = 'awaiting_reply';
                 }
@@ -252,31 +319,29 @@ app.get('/session', (req, res) => {
 });
 
 // 2.6 Register a lead for automatic 2-step followup when they reply
-app.post('/register-lead', (req, res) => {
+app.post('/register-lead', async (req, res) => {
   if (!isAuthorized(req)) return res.status(401).json({ success: false, error: 'Unauthorized' });
   const { phone, businessName, followupText, sheetName, rowId } = req.body || {};
-  const digits10 = String(phone || '').replace(/\D/g, '').slice(-10);
-  if (!digits10 || !followupText) {
+  const lead = await registerPendingLead(phone, { businessName, followupText, sheetName, rowId });
+  if (!lead) {
     return res.status(400).json({ success: false, error: 'Missing phone or followupText' });
   }
-  pendingLeads.set(digits10, {
-    phone: digits10,
-    businessName: businessName || '',
-    followupText,
-    sheetName: sheetName || '',
-    rowId: rowId || null,
-    state: 'awaiting_reply',
-    createdAt: new Date().toISOString()
-  });
-  res.json({ success: true, registered: digits10 });
+  res.json({ success: true, registered: lead.phone, lid: lead.lid });
 });
 
-// 2.7 Read incoming replies
+// 2.7 Read incoming replies and registered followups
 app.get('/messages', (req, res) => {
   if (!isAuthorized(req)) return res.status(401).json({ success: false, error: 'Unauthorized' });
+  const registeredLeads = [];
+  for (const [key, val] of pendingLeads.entries()) {
+    if (!key.startsWith('lid:')) {
+      registeredLeads.push({ phone: key, lid: val.lid, businessName: val.businessName, state: val.state });
+    }
+  }
   res.json({
     success: true,
-    pendingLeads: pendingLeads.size,
+    pendingLeads: registeredLeads.length,
+    registeredLeads,
     messages: inboxMessages
   });
 });
@@ -392,30 +457,12 @@ app.post('/send', async (req, res) => {
   try {
     const result = await sock.sendMessage(jid, { text: message });
     if (followUp) {
-      const digits10 = digits.slice(-10);
-      const leadObj = {
-        phone: digits10,
-        businessName: leadMeta?.businessName || '',
+      await registerPendingLead(digits, {
+        businessName: leadMeta?.businessName,
         followupText: followUp,
-        sheetName: leadMeta?.sheetName || '',
-        rowId: leadMeta?.rowId || null,
-        state: 'awaiting_reply',
-        createdAt: new Date().toISOString()
-      };
-      pendingLeads.set(digits10, leadObj);
-
-      // Also map WhatsApp @lid privacy ID if available so @lid replies always match
-      let lidKey = '';
-      try {
-        if (sock?.signalRepository?.lidMapping?.getLIDForPN) {
-          const lid = await sock.signalRepository.lidMapping.getLIDForPN(jid);
-          if (lid) lidKey = String(lid).split('@')[0].split(':')[0];
-        }
-      } catch (e) {}
-      if (lidKey) {
-        pendingLeads.set(`lid:${lidKey}`, leadObj);
-      }
-      console.log(`[WhatsApp Gateway] Registered 2-step followup for ${digits10}${lidKey ? ` (lid:${lidKey})` : ''} ("${leadObj.businessName}")`);
+        sheetName: leadMeta?.sheetName,
+        rowId: leadMeta?.rowId
+      });
     }
     console.log(`[WhatsApp Gateway] Sent message to ${digits} (ID: ${result?.key?.id})${followUp ? ' [follow-up armed]' : ''}`);
     return res.json({

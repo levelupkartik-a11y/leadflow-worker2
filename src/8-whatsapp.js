@@ -248,10 +248,11 @@ async function sendWhatsAppPitch(phone, businessName, targetUrl, rating = '', ca
     };
   }
 
-  // 4. Update status in Google Sheet
-  if (rowId && sheetName) {
-    const statusText = dispatchResult.success 
-      ? (dispatchResult.simulated ? 'SIMULATED (Ready for Live)' : 'SENT')
+  // 4. Update status in Google Sheet (never overwrite real status with SIMULATED)
+  if (rowId && sheetName && !dispatchResult.simulated) {
+    const sentLabel = useOpener ? 'OPENER_SENT' : 'SENT';
+    const statusText = dispatchResult.success
+      ? sentLabel
       : `FAILED: ${dispatchResult.error || 'Unknown error'}`;
 
     await updateWhatsAppSheetStatus(sheetName, rowId, statusText);

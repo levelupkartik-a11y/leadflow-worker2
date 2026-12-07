@@ -41,5 +41,6 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
           REPLICATE_API_TOKEN: ${{ secrets.REPLICATE_API_TOKEN }}
+          DISABLE_WHATSAPP: 'true'
         run: |
           node index.js "${{ github.event.inputs.mapsLink }}" "${{ github.event.inputs.rowId }}" "${{ github.event.inputs.sheetName }}"
