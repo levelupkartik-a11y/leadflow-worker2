@@ -417,7 +417,6 @@ app.post('/send', async (req, res) => {
       }
       console.log(`[WhatsApp Gateway] Registered 2-step followup for ${digits10}${lidKey ? ` (lid:${lidKey})` : ''} ("${leadObj.businessName}")`);
     }
-    }
     console.log(`[WhatsApp Gateway] Sent message to ${digits} (ID: ${result?.key?.id})${followUp ? ' [follow-up armed]' : ''}`);
     return res.json({
       success: true,
