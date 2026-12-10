@@ -41,23 +41,7 @@ async function main() {
     console.error(`[Outreach Worker] ❌ WhatsApp Gateway is NOT connected (state=${gwStatus.state || 'unknown'}, error=${gwStatus.error || 'none'}). Aborting run.`);
     process.exit(1);
   }
-
-  // Pre-flight gateway check: abort immediately if disconnected so we never mark rows FAILED
-  if (process.env.WHATSAPP_API_URL && process.env.DRY_RUN_WHATSAPP !== 'true') {
-    const statusUrl = `${process.env.WHATSAPP_API_URL.replace(/\/$/, '')}/status`;
-    try {
-      const sRes = await fetch(statusUrl, { signal: AbortSignal.timeout(20000) });
-      const sJson = await sRes.json();
-      if (!sJson.connected) {
-        console.error(`[Outreach Worker] ❌ WhatsApp Gateway is disconnected (state=${sJson.state}). Aborting without modifying sheet.`);
-        process.exit(1);
-      }
-      console.log(`[Outreach Worker] 🟢 WhatsApp Gateway connected as ${sJson.phone}`);
-    } catch (e) {
-      console.error(`[Outreach Worker] ❌ Failed to reach WhatsApp Gateway (${e.message}). Aborting.`);
-      process.exit(1);
-    }
-  }
+  console.log(`[Outreach Worker] 🟢 WhatsApp Gateway connected as ${gwStatus.phone || 'ready'}`);
 
   console.log('[Outreach Worker] Fetching all sheet names...');
   let sheetNames = [];
@@ -73,7 +57,37 @@ async function main() {
     sheetNames = ['Sector 17 Chandigarh', 'Chandigarh'];
   }
 
+  // Pass 1: Read all sheets once and build a global Set of already-contacted 10-digit phones
+  const contactedPhones = new Set();
+  const sheetRowsCache = new Map();
+  const isAlreadyContactedStatus = (st) =>
+    st === 'SENT' || st === 'OPENER_SENT' || st === 'FOLLOWUP_SENT' || st.startsWith('REPLIED');
+
+  for (const sheetName of sheetNames) {
+    const isSheet1 = sheetName === 'Sector 17 Chandigarh';
+    try {
+      const valRes = await composioExecute('GOOGLESHEETS_VALUES_GET', {
+        spreadsheet_id: SPREADSHEET_ID,
+        range: `'${sheetName}'!A2:O500`,
+        value_render_option: 'FORMATTED_VALUE'
+      });
+      const rows = valRes?.data?.values || [];
+      sheetRowsCache.set(sheetName, rows);
+      for (const row of rows) {
+        const waStatus = (isSheet1 ? row[13] : row[14])?.trim() || '';
+        if (isAlreadyContactedStatus(waStatus)) {
+          const norm = normalizePhoneNumber(row[1]?.trim() || '');
+          if (norm.valid) contactedPhones.add(norm.digitsOnly.slice(-10));
+        }
+      }
+    } catch (e) {
+      console.error(`[Outreach Worker] Failed to read sheet "${sheetName}":`, e.message);
+    }
+  }
+  console.log(`[Outreach Worker] Cross-sheet dedup loaded ${contactedPhones.size} already-contacted phone(s).`);
+
   let totalDispatched = 0;
+  let consecutiveFailures = 0;
 
   for (const sheetName of sheetNames) {
     if (totalDispatched >= maxLimit) {
@@ -86,20 +100,7 @@ async function main() {
     console.log(`========================================`);
 
     const isSheet1 = sheetName === 'Sector 17 Chandigarh';
-    const range = `'${sheetName}'!A2:O500`;
-
-    let rows = [];
-    try {
-      const valRes = await composioExecute('GOOGLESHEETS_VALUES_GET', {
-        spreadsheet_id: SPREADSHEET_ID,
-        range: range,
-        value_render_option: 'FORMATTED_VALUE'
-      });
-      rows = valRes?.data?.values || [];
-    } catch (e) {
-      console.error(`[Outreach Worker] Failed to read sheet "${sheetName}":`, e.message);
-      continue;
-    }
+    const rows = sheetRowsCache.get(sheetName) || [];
 
     if (rows.length === 0) {
       console.log(`[Outreach Worker] No rows found in "${sheetName}".`);
@@ -130,19 +131,25 @@ async function main() {
 
       // 2. Must not already have a recorded WhatsApp status
       if (whatsappStatus && (
-        whatsappStatus === 'SENT' ||
-        whatsappStatus === 'OPENER_SENT' ||
-        whatsappStatus === 'FOLLOWUP_SENT' ||
-        whatsappStatus.startsWith('REPLIED') ||
+        isAlreadyContactedStatus(whatsappStatus) ||
         whatsappStatus.startsWith('SKIPPED') ||
         whatsappStatus.startsWith('FAILED')
       )) {
         continue;
       }
 
-      // 3. Must have a phone number
+      // 3. Must have a valid mobile number & must not already be contacted on another tab
       if (!rawPhone) {
         console.log(`[Skip] Row ${rowId} ("${businessName}"): No phone number provided.`);
+        continue;
+      }
+      const phoneCheck = normalizePhoneNumber(rawPhone);
+      if (!phoneCheck.valid) {
+        continue;
+      }
+      const digits10 = phoneCheck.digitsOnly.slice(-10);
+      if (contactedPhones.has(digits10)) {
+        console.log(`[Skip Duplicate] Row ${rowId} ("${businessName}", ${digits10}) already contacted on another tab.`);
         continue;
       }
 
@@ -171,6 +178,8 @@ async function main() {
       }
 
       if (result.success) {
+        contactedPhones.add(digits10);
+        consecutiveFailures = 0;
         totalDispatched++;
         console.log(`✅ Dispatched (${totalDispatched}/${maxLimit})`);
 
@@ -186,6 +195,13 @@ async function main() {
         if (errMsg.includes('not connected') || errMsg.includes('503')) {
           console.error('[Outreach Worker] ❌ Gateway disconnected mid-run. Stopping immediately.');
           process.exit(1);
+        }
+        if (!result.skipped) {
+          consecutiveFailures++;
+          if (consecutiveFailures >= 5) {
+            console.error(`[Outreach Worker] ❌ ${consecutiveFailures} consecutive dispatch failures (last: ${errMsg}). Aborting run to prevent marking remaining rows FAILED.`);
+            process.exit(1);
+          }
         }
       }
     }
