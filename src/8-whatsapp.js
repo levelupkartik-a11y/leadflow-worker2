@@ -57,12 +57,26 @@ async function checkGatewayConnected() {
     return { connected: true, skipped: true };
   }
   const baseUrl = process.env.WHATSAPP_API_URL.replace(/\/(send|status|health)?$/, '');
-  try {
-    const res = await withTimeout(fetch(`${baseUrl}/status`), 25000, 'Gateway /status');
-    const json = await res.json();
-    return { connected: Boolean(json.connected), state: json.state, phone: json.phone };
-  } catch (err) {
-    return { connected: false, error: err.message };
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const res = await withTimeout(fetch(`${baseUrl}/status`), 25000, 'Gateway /status');
+      const json = await res.json();
+      if (json.connected) {
+        return { connected: true, state: json.state, phone: json.phone };
+      }
+      if (attempt === 1 && json.state === 'connecting') {
+        console.log('[Step 8] Gateway is connecting, waiting 10s before retry...');
+        await new Promise(r => setTimeout(r, 10000));
+        continue;
+      }
+      return { connected: false, state: json.state, phone: json.phone, lastError: json.lastError };
+    } catch (err) {
+      if (attempt === 1) {
+        await new Promise(r => setTimeout(r, 5000));
+        continue;
+      }
+      return { connected: false, error: err.message };
+    }
   }
 }
 
@@ -148,6 +162,12 @@ async function sendWhatsAppPitch(phone, businessName, targetUrl, rating = '', ca
       const json = await res.json();
       if (!res.ok || json.success === false) {
         const errMsg = json.error || JSON.stringify(json);
+        if (json.skipped) {
+          if (rowId && sheetName && !isTestMode) {
+            await updateWhatsAppSheetStatus(sheetName, rowId, `SKIPPED: ${errMsg}`);
+          }
+          return { success: false, skipped: true, reason: errMsg };
+        }
         const isDisconnected = res.status === 503 || errMsg.toLowerCase().includes('not connected');
         if (isDisconnected) {
           return { success: false, disconnected: true, error: errMsg };

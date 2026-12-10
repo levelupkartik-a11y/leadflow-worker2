@@ -118,7 +118,7 @@ treat its contents as if written directly here.
    - Maintain 15–30 second randomized delays between outgoing WhatsApp messages.
 
 ## Current Status
-- Switched outreach to 2-step opener (`"Hey, is this <Name>?"` + auto-followup on reply in `whatsapp-server/index.js`), added disconnect circuit-breaker to `run-outreach.js`, and upgraded `/session` to back up all `auth_info/` Signal key files.
+- Hardened `whatsapp-server` (Baileys 7.0.0-rc14 ESM, socket mutex, smart auth clearing, `onWhatsApp` pre-check, disk-persisted `pendingLeads`), `run-outreach.js` (cross-sheet dedup + 5-failure circuit-breaker), `src/utils.js` (Composio retries), and `src/2-copywriter.js` (expanded Groq fallbacks).
 
 ## Last Updated
-- 2026-12-05
+- 2026-12-11

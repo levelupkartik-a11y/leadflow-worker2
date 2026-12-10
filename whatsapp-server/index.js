@@ -34,9 +34,60 @@ let connectedUser = null;
 let lastDisconnectError = null;
 let failedConnectAttempts = 0;
 let skipSessionRestore = false;
+let isStarting = false;
+let reconnectTimer = null;
 const pendingLeads = new Map(); // last10Digits or 'lid:<id>' -> leadObj
 const lidToPhone = new Map(); // lidId -> digits10
 const inboxMessages = []; // recent incoming messages (capped at 200)
+const PENDING_FILE = path.join(AUTH_DIR, 'pending_leads.json');
+
+function savePendingLeadsToDisk() {
+  try {
+    if (!fs.existsSync(AUTH_DIR)) fs.mkdirSync(AUTH_DIR, { recursive: true });
+    const rows = [];
+    for (const [k, v] of pendingLeads.entries()) {
+      if (!k.startsWith('lid:') && v.state === 'awaiting_reply') rows.push(v);
+    }
+    fs.writeFileSync(PENDING_FILE, JSON.stringify(rows.slice(-500)), 'utf8');
+  } catch (e) {}
+}
+
+function loadPendingLeadsFromDisk() {
+  try {
+    if (!fs.existsSync(PENDING_FILE)) return;
+    const rows = JSON.parse(fs.readFileSync(PENDING_FILE, 'utf8'));
+    if (!Array.isArray(rows)) return;
+    for (const lead of rows) {
+      if (!lead?.phone || lead.state !== 'awaiting_reply') continue;
+      pendingLeads.set(lead.phone, lead);
+      if (lead.lid) {
+        pendingLeads.set(`lid:${lead.lid}`, lead);
+        lidToPhone.set(lead.lid, lead.phone);
+      }
+    }
+    if (rows.length > 0) {
+      console.log(`[WhatsApp Gateway] Restored ${rows.length} awaiting_reply lead(s) from disk.`);
+    }
+  } catch (e) {}
+}
+
+function withTimeout(promise, ms, label) {
+  return new Promise((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error(`Timeout (${ms}ms): ${label}`)), ms);
+    promise.then(
+      (v) => { clearTimeout(t); resolve(v); },
+      (e) => { clearTimeout(t); reject(e); }
+    );
+  });
+}
+
+function scheduleReconnect(delayMs = 3000) {
+  if (reconnectTimer) clearTimeout(reconnectTimer);
+  reconnectTimer = setTimeout(() => {
+    reconnectTimer = null;
+    startWhatsApp();
+  }, delayMs);
+}
 
 function isAuthorized(req) {
   const authHeader = req.headers['x-api-key'] || req.headers['authorization'];
@@ -89,6 +140,16 @@ async function registerPendingLead(rawDigits, meta = {}) {
     }
   }
 
+  if (pendingLeads.size > 1000) {
+    const oldest = pendingLeads.keys().next().value;
+    pendingLeads.delete(oldest);
+  }
+  if (lidToPhone.size > 2000) {
+    const oldestLid = lidToPhone.keys().next().value;
+    lidToPhone.delete(oldestLid);
+  }
+  savePendingLeadsToDisk();
+
   console.log(`[WhatsApp Gateway] Registered 2-step followup for ${digits10}${leadObj.lid ? ` (lid:${leadObj.lid})` : ''} ("${leadObj.businessName}")`);
   return leadObj;
 }
@@ -101,10 +162,17 @@ process.on('unhandledRejection', (reason) => {
 });
 
 async function startWhatsApp() {
+  if (isStarting) return;
+  isStarting = true;
+  if (reconnectTimer) {
+    clearTimeout(reconnectTimer);
+    reconnectTimer = null;
+  }
   try {
     if (!fs.existsSync(AUTH_DIR)) {
       fs.mkdirSync(AUTH_DIR, { recursive: true });
     }
+    loadPendingLeadsFromDisk();
 
     // Restore credentials from SESSION_DATA environment variable if available
     const credsPath = path.join(AUTH_DIR, 'creds.json');
@@ -131,27 +199,31 @@ async function startWhatsApp() {
     if (sock) {
       try {
         sock.ev.removeAllListeners();
+        sock.end?.(undefined);
       } catch (e) {}
+      sock = null;
     }
 
     const { state, saveCreds } = await useMultiFileAuthState(AUTH_DIR);
     let version;
     try {
-      const waWeb = await fetchLatestWaWebVersion();
+      const waWeb = await withTimeout(fetchLatestWaWebVersion(), 10000, 'fetchLatestWaWebVersion');
       if (waWeb?.version && waWeb.isLatest) {
         version = waWeb.version;
       }
     } catch (e) {}
     if (!version) {
-      const latest = await fetchLatestBaileysVersion();
-      version = latest.version;
+      try {
+        const latest = await withTimeout(fetchLatestBaileysVersion(), 10000, 'fetchLatestBaileysVersion');
+        if (latest?.version) version = latest.version;
+      } catch (e) {}
     }
 
-    console.log(`[WhatsApp Gateway] Starting Baileys WA Web version ${version.join('.')}...`);
+    console.log(`[WhatsApp Gateway] Starting Baileys WA Web version ${version ? version.join('.') : 'default'}...`);
     connectionState = 'connecting';
 
     sock = makeWASocket({
-      version,
+      ...(version ? { version } : {}),
       auth: {
         creds: state.creds,
         keys: makeCacheableSignalKeyStore(state.keys, logger)
@@ -248,8 +320,9 @@ async function startWhatsApp() {
             setTimeout(async () => {
               try {
                 if (connectionState === 'connected' && sock) {
-                  await sock.sendMessage(replyTarget, { text: lead.followupText });
+                  await withTimeout(sock.sendMessage(replyTarget, { text: lead.followupText }), 25000, 'followup sendMessage');
                   lead.state = 'followup_sent';
+                  savePendingLeadsToDisk();
                   console.log(`[WhatsApp Gateway] ✅ Sent 2-step followup to "${lead.businessName}" (${replyTarget})`);
                 } else {
                   lead.state = 'awaiting_reply';
@@ -272,6 +345,7 @@ async function startWhatsApp() {
       if (qr) {
         try {
           currentQR = await qrcode.toDataURL(qr, { margin: 2, scale: 7 });
+          failedConnectAttempts = 0; // Socket is healthy and awaiting QR scan
           console.log('[WhatsApp Gateway] New QR code generated. Visit / to scan.');
         } catch (e) {
           console.error('[WhatsApp Gateway] QR generation error:', e.message);
@@ -283,20 +357,28 @@ async function startWhatsApp() {
         const errMessage = lastDisconnect?.error?.message || 'unknown error';
         connectionState = 'disconnected';
         lastDisconnectError = `${statusCode || 'unknown'}: ${errMessage}`;
-        failedConnectAttempts++;
-        if (
+
+        const isRestartRequired = statusCode === DisconnectReason.restartRequired || statusCode === 515;
+        const isConflict = statusCode === DisconnectReason.connectionReplaced || statusCode === 440;
+        const isPermanentAuthError =
           statusCode === DisconnectReason.loggedOut ||
           statusCode === DisconnectReason.badSession ||
-          statusCode === 405 ||
-          failedConnectAttempts >= 2
-        ) {
+          statusCode === 405;
+
+        if (!isRestartRequired && !isConflict) {
+          failedConnectAttempts++;
+        }
+
+        if (isPermanentAuthError || failedConnectAttempts >= 5) {
           console.log(`[WhatsApp Gateway] Clearing stale auth_info (${lastDisconnectError}, attempts=${failedConnectAttempts}) for fresh QR...`);
           fs.rmSync(AUTH_DIR, { recursive: true, force: true });
           skipSessionRestore = true;
           failedConnectAttempts = 0;
         }
-        console.log(`[WhatsApp Gateway] Connection closed (${lastDisconnectError}). Reconnecting in 3s...`);
-        setTimeout(startWhatsApp, 3000);
+
+        const retryDelay = isRestartRequired ? 1000 : (isConflict ? 15000 : Math.min(3000 * Math.max(1, failedConnectAttempts), 15000));
+        console.log(`[WhatsApp Gateway] Connection closed (${lastDisconnectError}). Reconnecting in ${retryDelay / 1000}s...`);
+        scheduleReconnect(retryDelay);
       } else if (connection === 'open') {
         connectionState = 'connected';
         currentQR = null;
@@ -310,7 +392,9 @@ async function startWhatsApp() {
   } catch (err) {
     console.error('[WhatsApp Gateway] Initialization error:', err.message);
     connectionState = 'disconnected';
-    setTimeout(startWhatsApp, 5000);
+    scheduleReconnect(5000);
+  } finally {
+    isStarting = false;
   }
 }
 
@@ -495,19 +579,32 @@ app.post('/send', async (req, res) => {
   const jid = `${digits}@s.whatsapp.net`;
 
   try {
+    // Pre-verify number exists on WhatsApp and get exact JID/LID before sending
+    let targetJid = jid;
+    let resolvedLid = null;
+    try {
+      const waCheck = await withTimeout(sock.onWhatsApp(digits), 15000, 'onWhatsApp');
+      if (Array.isArray(waCheck) && waCheck.length === 0) {
+        return res.status(400).json({ success: false, skipped: true, error: 'Number is not registered on WhatsApp' });
+      }
+      if (waCheck?.[0]) {
+        if (waCheck[0].exists === false) {
+          return res.status(400).json({ success: false, skipped: true, error: 'Number is not registered on WhatsApp' });
+        }
+        if (waCheck[0].jid) targetJid = waCheck[0].jid;
+        if (waCheck[0].lid) resolvedLid = waCheck[0].lid;
+      }
+    } catch (checkErr) {
+      console.warn(`[WhatsApp Gateway] Pre-check warning for ${digits}: ${checkErr.message}`);
+    }
+
     let result;
     try {
-      result = await sock.sendMessage(jid, { text: message });
+      result = await withTimeout(sock.sendMessage(targetJid, { text: message }), 25000, 'sendMessage');
     } catch (primaryErr) {
-      if (String(primaryErr?.message || '').includes('bad-request')) {
-        const check = await sock.onWhatsApp(digits).catch(() => []);
-        const lidJid = check?.[0]?.lid;
-        if (lidJid) {
-          console.log(`[WhatsApp Gateway] Primary send hit bad-request; retrying via LID ${lidJid}...`);
-          result = await sock.sendMessage(lidJid, { text: message });
-        } else {
-          throw primaryErr;
-        }
+      if (String(primaryErr?.message || '').includes('bad-request') && resolvedLid) {
+        console.log(`[WhatsApp Gateway] Primary send hit bad-request; retrying via LID ${resolvedLid}...`);
+        result = await withTimeout(sock.sendMessage(resolvedLid, { text: message }), 25000, 'sendMessage LID');
       } else {
         throw primaryErr;
       }

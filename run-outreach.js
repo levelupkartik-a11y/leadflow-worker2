@@ -66,6 +66,7 @@ async function main() {
   for (const sheetName of sheetNames) {
     const isSheet1 = sheetName === 'Sector 17 Chandigarh';
     try {
+      await sleep(300); // Avoid Composio Google Sheets burst rate limits
       const valRes = await composioExecute('GOOGLESHEETS_VALUES_GET', {
         spreadsheet_id: SPREADSHEET_ID,
         range: `'${sheetName}'!A2:O500`,

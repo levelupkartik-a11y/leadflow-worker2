@@ -1,33 +1,49 @@
-async function composioExecute(actionSlug, args = {}) {
+async function composioExecute(actionSlug, args = {}, maxRetries = 2) {
   const apiKey = process.env.COMPOSIO_API_KEY;
   if (!apiKey) throw new Error('COMPOSIO_API_KEY is missing');
-  
-  const url = `https://backend.composio.dev/api/v3.1/tools/execute/${actionSlug}`;
-  
-  const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 45000); // 45s timeout covers fetch + body read
 
-  try {
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-api-key': apiKey },
-      body: JSON.stringify({ entity_id: 'one', arguments: args }),
-      signal: controller.signal,
-    });
-    
-    // NOTE: Do NOT clear the timeout here - keep it active to cover res.json() body streaming too
-    const json = await res.json();
-    clearTimeout(timeoutId); // Only clear AFTER full body is read
-    
-    if (!res.ok) throw new Error(`HTTP ${res.status} on ${actionSlug}: ${JSON.stringify(json)}`);
-    return json;
-  } catch (err) {
-    clearTimeout(timeoutId);
-    if (err.name === 'AbortError') {
-      throw new Error(`Composio request timed out after 45s on ${actionSlug}`);
+  const url = `https://backend.composio.dev/api/v3.1/tools/execute/${actionSlug}`;
+  let lastErr;
+
+  for (let attempt = 0; attempt <= maxRetries; attempt++) {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 45000); // 45s timeout covers fetch + body read
+
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-api-key': apiKey },
+        body: JSON.stringify({ entity_id: 'one', arguments: args }),
+        signal: controller.signal,
+      });
+
+      // NOTE: Do NOT clear the timeout here - keep it active to cover res.json() body streaming too
+      const json = await res.json();
+      clearTimeout(timeoutId); // Only clear AFTER full body is read
+
+      if (!res.ok) {
+        const err = new Error(`HTTP ${res.status} on ${actionSlug}: ${JSON.stringify(json)}`);
+        if ((res.status === 429 || res.status >= 500) && attempt < maxRetries) {
+          lastErr = err;
+          await new Promise(r => setTimeout(r, 2000 * (attempt + 1)));
+          continue;
+        }
+        throw err;
+      }
+      return json;
+    } catch (err) {
+      clearTimeout(timeoutId);
+      const isTimeout = err.name === 'AbortError';
+      lastErr = isTimeout ? new Error(`Composio request timed out after 45s on ${actionSlug}`) : err;
+      const isRetryable = isTimeout || /ECONNRESET|ETIMEDOUT|fetch failed|429|502|503|504/i.test(lastErr.message);
+      if (isRetryable && attempt < maxRetries) {
+        await new Promise(r => setTimeout(r, 2000 * (attempt + 1)));
+        continue;
+      }
+      throw lastErr;
     }
-    throw err;
   }
+  throw lastErr;
 }
 
 function withTimeout(promise, ms, label) {
