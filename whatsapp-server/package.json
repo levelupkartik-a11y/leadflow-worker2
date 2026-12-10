@@ -3,17 +3,18 @@
   "version": "1.0.0",
   "description": "Free cloud-hosted WhatsApp Web gateway for LeadFlow automated outreach",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.24",
+    "@whiskeysockets/baileys": "7.0.0-rc14",
     "cors": "^2.8.5",
     "express": "^4.19.2",
     "pino": "^8.20.0",
     "qrcode": "^1.5.3"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.0.0"
   }
 }

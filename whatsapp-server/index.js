@@ -1,16 +1,23 @@
-const express = require('express');
-const cors = require('cors');
-const qrcode = require('qrcode');
-const pino = require('pino');
-const path = require('path');
-const fs = require('fs');
-const {
-  default: makeWASocket,
+import express from 'express';
+import cors from 'cors';
+import qrcode from 'qrcode';
+import pino from 'pino';
+import path from 'path';
+import fs from 'fs';
+import { fileURLToPath } from 'url';
+import makeWASocket, {
   useMultiFileAuthState,
+  makeCacheableSignalKeyStore,
+  Browsers,
   DisconnectReason,
   fetchLatestBaileysVersion,
   fetchLatestWaWebVersion
-} = require('@whiskeysockets/baileys');
+} from '@whiskeysockets/baileys';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const logger = pino({ level: 'silent' });
+const sentMessagesStore = new Map(); // id -> message object for Baileys getMessage retries
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -58,10 +65,16 @@ async function registerPendingLead(rawDigits, meta = {}) {
 
   if (sock && connectionState === 'connected') {
     try {
-      const check = await sock.onWhatsApp(fullDigits);
-      const rawLid = check?.[0]?.lid;
-      if (rawLid) {
-        const lidId = String(rawLid).split('@')[0].split(':')[0];
+      let lidRaw = null;
+      if (sock?.signalRepository?.lidMapping?.getLIDForPN) {
+        lidRaw = await sock.signalRepository.lidMapping.getLIDForPN(`${fullDigits}@s.whatsapp.net`).catch(() => null);
+      }
+      if (!lidRaw) {
+        const check = await sock.onWhatsApp(fullDigits);
+        lidRaw = check?.[0]?.lid;
+      }
+      if (lidRaw) {
+        const lidId = String(lidRaw).split('@')[0].split(':')[0];
         if (lidId) {
           leadObj.lid = lidId;
           pendingLeads.set(`lid:${lidId}`, leadObj);
@@ -69,7 +82,7 @@ async function registerPendingLead(rawDigits, meta = {}) {
         }
       }
     } catch (e) {
-      console.warn(`[WhatsApp Gateway] onWhatsApp LID lookup warning for ${digits10}: ${e.message}`);
+      console.warn(`[WhatsApp Gateway] LID lookup warning for ${digits10}: ${e.message}`);
     }
   }
 
@@ -136,10 +149,15 @@ async function startWhatsApp() {
 
     sock = makeWASocket({
       version,
-      auth: state,
+      auth: {
+        creds: state.creds,
+        keys: makeCacheableSignalKeyStore(state.keys, logger)
+      },
       printQRInTerminal: false,
-      logger: pino({ level: 'silent' }),
-      browser: ['LeadFirst AI Outreach', 'Chrome', '124.0.0.0']
+      logger,
+      browser: Browsers.macOS('Desktop'),
+      defaultQueryTimeoutMs: 60000,
+      getMessage: async (key) => sentMessagesStore.get(key?.id) || undefined
     });
 
     sock.ev.on('creds.update', saveCreds);
@@ -179,6 +197,12 @@ async function startWhatsApp() {
           if (!text) continue;
 
           const rawLidId = rawJid.endsWith('@lid') ? rawJid.split('@')[0].split(':')[0] : '';
+          if (!phoneJid && rawLidId && sock?.signalRepository?.lidMapping?.getPNForLID) {
+            try {
+              const pn = await sock.signalRepository.lidMapping.getPNForLID(rawJid);
+              if (pn) phoneJid = pn;
+            } catch (e) {}
+          }
           if (!phoneJid && rawLidId && lidToPhone.has(rawLidId)) {
             phoneJid = `91${lidToPhone.get(rawLidId)}@s.whatsapp.net`;
           }
@@ -292,7 +316,8 @@ app.get('/status', (req, res) => {
   res.json({
     connected: connectionState === 'connected',
     state: connectionState,
-    phone: connectedUser ? `+${connectedUser}` : null
+    phone: connectedUser ? `+${connectedUser}` : null,
+    baileys: '7.0.0-rc14'
   });
 });
 
@@ -455,7 +480,32 @@ app.post('/send', async (req, res) => {
   const jid = `${digits}@s.whatsapp.net`;
 
   try {
-    const result = await sock.sendMessage(jid, { text: message });
+    let result;
+    try {
+      result = await sock.sendMessage(jid, { text: message });
+    } catch (primaryErr) {
+      if (String(primaryErr?.message || '').includes('bad-request')) {
+        const check = await sock.onWhatsApp(digits).catch(() => []);
+        const lidJid = check?.[0]?.lid;
+        if (lidJid) {
+          console.log(`[WhatsApp Gateway] Primary send hit bad-request; retrying via LID ${lidJid}...`);
+          result = await sock.sendMessage(lidJid, { text: message });
+        } else {
+          throw primaryErr;
+        }
+      } else {
+        throw primaryErr;
+      }
+    }
+
+    if (result?.key?.id && result?.message) {
+      sentMessagesStore.set(result.key.id, result.message);
+      if (sentMessagesStore.size > 500) {
+        const firstKey = sentMessagesStore.keys().next().value;
+        sentMessagesStore.delete(firstKey);
+      }
+    }
+
     if (followUp) {
       await registerPendingLead(digits, {
         businessName: leadMeta?.businessName,
@@ -471,8 +521,12 @@ app.post('/send', async (req, res) => {
       to: digits
     });
   } catch (err) {
-    console.error(`[WhatsApp Gateway] Send failed to ${digits}:`, err.message);
-    return res.status(500).json({ success: false, error: err.message });
+    console.error(`[WhatsApp Gateway] Send failed to ${digits}:`, err.message, err.data || '');
+    return res.status(500).json({
+      success: false,
+      error: err.message,
+      details: err.data || err.output?.payload || null
+    });
   }
 });
 
