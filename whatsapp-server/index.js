@@ -31,6 +31,9 @@ let sock = null;
 let currentQR = null;
 let connectionState = 'disconnected'; // 'disconnected' | 'connecting' | 'connected'
 let connectedUser = null;
+let lastDisconnectError = null;
+let failedConnectAttempts = 0;
+let skipSessionRestore = false;
 const pendingLeads = new Map(); // last10Digits or 'lid:<id>' -> leadObj
 const lidToPhone = new Map(); // lidId -> digits10
 const inboxMessages = []; // recent incoming messages (capped at 200)
@@ -105,7 +108,7 @@ async function startWhatsApp() {
 
     // Restore credentials from SESSION_DATA environment variable if available
     const credsPath = path.join(AUTH_DIR, 'creds.json');
-    if (!fs.existsSync(credsPath) && process.env.SESSION_DATA) {
+    if (!skipSessionRestore && !fs.existsSync(credsPath) && process.env.SESSION_DATA) {
       try {
         console.log('[WhatsApp Gateway] Restoring credentials from SESSION_DATA environment variable...');
         const decoded = Buffer.from(process.env.SESSION_DATA.trim(), 'base64').toString('utf8');
@@ -279,15 +282,26 @@ async function startWhatsApp() {
         const statusCode = lastDisconnect?.error?.output?.statusCode;
         const errMessage = lastDisconnect?.error?.message || 'unknown error';
         connectionState = 'disconnected';
-        if (statusCode === DisconnectReason.loggedOut) {
-          console.log('[WhatsApp Gateway] Session logged out (401). Clearing auth_info for fresh QR...');
+        lastDisconnectError = `${statusCode || 'unknown'}: ${errMessage}`;
+        failedConnectAttempts++;
+        if (
+          statusCode === DisconnectReason.loggedOut ||
+          statusCode === DisconnectReason.badSession ||
+          statusCode === 405 ||
+          failedConnectAttempts >= 2
+        ) {
+          console.log(`[WhatsApp Gateway] Clearing stale auth_info (${lastDisconnectError}, attempts=${failedConnectAttempts}) for fresh QR...`);
           fs.rmSync(AUTH_DIR, { recursive: true, force: true });
+          skipSessionRestore = true;
+          failedConnectAttempts = 0;
         }
-        console.log(`[WhatsApp Gateway] Connection closed (${statusCode}: ${errMessage}). Reconnecting in 3s...`);
+        console.log(`[WhatsApp Gateway] Connection closed (${lastDisconnectError}). Reconnecting in 3s...`);
         setTimeout(startWhatsApp, 3000);
       } else if (connection === 'open') {
         connectionState = 'connected';
         currentQR = null;
+        lastDisconnectError = null;
+        failedConnectAttempts = 0;
         connectedUser = sock.user?.id ? sock.user.id.split(':')[0] : 'Linked Device';
         console.log(`[WhatsApp Gateway] 🟢 Successfully connected as: +${connectedUser}`);
       }
@@ -317,7 +331,8 @@ app.get('/status', (req, res) => {
     connected: connectionState === 'connected',
     state: connectionState,
     phone: connectedUser ? `+${connectedUser}` : null,
-    baileys: '7.0.0-rc14'
+    baileys: '7.0.0-rc14',
+    lastError: lastDisconnectError
   });
 });
 
