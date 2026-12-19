@@ -64,6 +64,7 @@ async function ensureSheetExists(sheetName, existingSheets) {
 
 async function getExistingKeys(sheetName) {
   const keys = new Set();
+  let rowCount = 0;
   try {
     const res = await composioExecute('GOOGLESHEETS_VALUES_GET', {
       spreadsheet_id: SPREADSHEET_ID,
@@ -71,6 +72,7 @@ async function getExistingKeys(sheetName) {
       value_render_option: 'FORMATTED_VALUE'
     });
     const rows = res?.data?.values || [];
+    rowCount = rows.length;
     for (const r of rows) {
       const name = (r[0] || '').trim().toLowerCase();
       const phone = (r[1] || '').replace(/\D/g, '').slice(-10);
@@ -83,7 +85,7 @@ async function getExistingKeys(sheetName) {
   } catch (e) {
     console.warn(`[Scraper] Could not read existing rows in "${sheetName}": ${e.message}`);
   }
-  return keys;
+  return { keys, rowCount };
 }
 
 async function main() {
@@ -132,7 +134,7 @@ async function main() {
       if (!existingSheets.includes(target)) existingSheets.push(target);
     }
 
-    const existingKeys = await getExistingKeys(target);
+    const { keys: existingKeys, rowCount: existingRowCount } = await getExistingKeys(target);
     const newRows = [];
     let quotaExhausted = false;
 
@@ -200,13 +202,21 @@ async function main() {
     console.log(`[Scraper] Found ${newRows.length} new valid mobile leads for "${target}".`);
 
     if (!dryRun && newRows.length > 0) {
-      await composioExecute('GOOGLESHEETS_VALUES_APPEND', {
-        spreadsheet_id: SPREADSHEET_ID,
-        range: `'${target}'!A1`,
-        value_input_option: 'USER_ENTERED',
-        values: newRows
-      });
-      console.log(`[Scraper] Appended ${newRows.length} rows to "${target}".`);
+      const startRow = existingRowCount + 2;
+      const chunkSize = 100;
+      for (let i = 0; i < newRows.length; i += chunkSize) {
+        const chunk = newRows.slice(i, i + chunkSize);
+        const batchRes = await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
+          spreadsheet_id: SPREADSHEET_ID,
+          sheet_name: target,
+          first_cell_location: `A${startRow + i}`,
+          values: chunk
+        });
+        if (batchRes?.successful === false) {
+          throw new Error(`GOOGLESHEETS_BATCH_UPDATE failed for "${target}" at row ${startRow + i}: ${batchRes?.error || 'unknown error'}`);
+        }
+      }
+      console.log(`[Scraper] Appended ${newRows.length} rows to "${target}" starting at row ${startRow}.`);
     }
 
     if (!dryRun && !quotaExhausted) {
