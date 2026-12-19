@@ -230,7 +230,7 @@ async function startWhatsApp() {
       },
       printQRInTerminal: false,
       logger,
-      browser: Browsers.macOS('Desktop'),
+      browser: Browsers.ubuntu('Chrome'),
       defaultQueryTimeoutMs: 60000,
       getMessage: async (key) => sentMessagesStore.get(key?.id) || undefined
     });
@@ -440,6 +440,21 @@ app.get('/session', (req, res) => {
   } else {
     res.status(404).json({ success: false, error: 'No active credentials found. Connect via QR code first.' });
   }
+});
+
+// 2.6 Force-clear stale auth and regenerate QR (protected by API_KEY)
+app.post('/reset', (req, res) => {
+  if (!isAuthorized(req)) return res.status(401).json({ success: false, error: 'Unauthorized' });
+  try {
+    fs.rmSync(AUTH_DIR, { recursive: true, force: true });
+  } catch (e) {}
+  skipSessionRestore = true;
+  failedConnectAttempts = 0;
+  currentQR = null;
+  connectionState = 'disconnected';
+  lastDisconnectError = null;
+  scheduleReconnect(500);
+  res.json({ success: true, message: 'Auth cleared and reconnecting for fresh QR' });
 });
 
 // 2.6 Register a lead for automatic 2-step followup when they reply
