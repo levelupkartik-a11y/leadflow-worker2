@@ -107,9 +107,7 @@ Produce a JSON object with exactly these keys:
   let text = '';
   const groqModels = [
     'openai/gpt-oss-120b',
-    'llama-3.3-70b-versatile',
     'openai/gpt-oss-20b',
-    'llama-3.1-8b-instant',
     'qwen/qwen3.8-27b'
   ];
   for (const model of groqModels) {
@@ -166,8 +164,18 @@ Produce a JSON object with exactly these keys:
         text = response.text;
         success = true;
       } catch (geminiErr) {
-        if (geminiErr.status === 429 || geminiErr.message.includes('429') || geminiErr.message.includes('quota') || geminiErr.message.includes('exhausted')) {
-          console.log(`[Step 2] Gemini copywriting rate limited, sleeping 20s (retries left: ${retries - 1})...`);
+        const msg = String(geminiErr.message || '');
+        if (
+          geminiErr.status === 429 ||
+          geminiErr.status === 503 ||
+          msg.includes('429') ||
+          msg.includes('503') ||
+          msg.includes('quota') ||
+          msg.includes('exhausted') ||
+          msg.includes('UNAVAILABLE') ||
+          msg.includes('high demand')
+        ) {
+          console.log(`[Step 2] Gemini copywriting transient error (${geminiErr.status || 'retryable'}), sleeping 20s (retries left: ${retries - 1})...`);
           await new Promise(r => setTimeout(r, 20000));
           retries--;
         } else {
