@@ -31,7 +31,8 @@ Description: ${description}
 2. "beauty and salon": Use for hair salons, nail salons, beauty salons, spas, barbershops, personal styling, cosmetics.
 3. "realestate": Use for real estate agents, property management, builders, brokers.
 4. "New folder (4)": Use for restaurants, cafes, bakeries, bars, dhabas, food delivery, catering, and other food/beverage services.
-5. "New folder (5)": Use for gyms, fitness centers, sports clubs, retail shops, local services, contractors, and all other business types.
+5. "Landingpagetemplate": Use for gyms, fitness centers, e-commerce boutiques, and specific product/membership sellers.
+6. "New folder (5)": Use for sports clubs, retail shops, local services, contractors, and all other business types.
 
 Return ONLY a JSON object with a single key "selected_template" containing the selected template ID.
 Do not output any markdown formatting, explanation, or extra keys.

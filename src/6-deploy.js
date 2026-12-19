@@ -29,7 +29,7 @@ async function getDeterministicProjectName(businessName, rowId, sheetName) {
     const colLetter = (sheetName === 'Sector 17 Chandigarh') ? 'K' : 'N';
     const res = await composioExecute('GOOGLESHEETS_VALUES_GET', {
       spreadsheet_id: '1fWDfzFew_vKfKErtoBzahlyDbG_NMvcZDpXPSDaMJ9k',
-      range: `${sheetName}!${colLetter}1:${colLetter}100`,
+      range: `'${sheetName}'!${colLetter}1:${colLetter}1000`,
       value_render_option: 'FORMATTED_VALUE'
     });
 
@@ -126,19 +126,26 @@ async function deployToCloudflare(buildDir, businessName, rowId, sheetName) {
     // 5. Commit and push back to GitHub
     console.log('[GitHub] Committing new pitch to pitches/ directory...');
     try {
-      execSync(`git add pitches/${projectName}`, { cwd: repoRootDir, stdio: 'ignore' });
-      execSync(`git commit -m "Add pitch: ${projectName}"`, { cwd: repoRootDir, stdio: 'ignore' });
+      execSync(`git add "pitches/${projectName}"`, { cwd: repoRootDir, encoding: 'utf8', stdio: 'pipe' });
+      if (fs.existsSync(functionsDest)) {
+        execSync('git add pitches/functions', { cwd: repoRootDir, encoding: 'utf8', stdio: 'pipe' });
+      }
+      execSync(`git commit -m "Add pitch: ${projectName}"`, { cwd: repoRootDir, encoding: 'utf8', stdio: 'pipe' });
       try {
-        execSync(`git pull --rebase origin main`, { cwd: repoRootDir, env: envWithGit, stdio: 'ignore' });
-      } catch (pullErr) {}
+        execSync(`git pull --rebase origin main`, { cwd: repoRootDir, env: envWithGit, encoding: 'utf8', stdio: 'pipe' });
+      } catch (pullErr) {
+        console.warn('[GitHub] git pull --rebase origin main warning:', pullErr.stderr || pullErr.message);
+      }
       execSync(`git -c credential.helper="" -c core.askpass="" push origin main`, { 
         cwd: repoRootDir, 
         env: envWithGit, 
+        encoding: 'utf8',
         stdio: 'pipe' 
       });
       console.log(`[GitHub] Pushed pitch ${projectName} to remote.`);
     } catch (commitErr) {
-      console.log('[GitHub] Pitch commit/push notice:', commitErr.message);
+      const detail = [commitErr.stderr, commitErr.stdout, commitErr.message].filter(Boolean).join(' | ').trim();
+      console.error(`[GitHub] ERROR: Pitch commit/push FAILED for "${projectName}": ${detail}`);
     }
 
     // 6. Deploy the pitches folder to Cloudflare Pages (single project "leadflow-pitches")
@@ -177,9 +184,6 @@ async function deployToCloudflare(buildDir, businessName, rowId, sheetName) {
 
   } catch (err) {
     console.error('[Step 6] Deployment Pipeline FAILED.');
-    try {
-      fs.rmSync(tempCloneDir, { recursive: true, force: true });
-    } catch (e) {}
     throw err;
   }
 }

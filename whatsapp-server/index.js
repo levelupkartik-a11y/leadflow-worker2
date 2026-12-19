@@ -246,6 +246,7 @@ async function startWhatsApp() {
         if (existing) {
           existing.lid = lidId;
           pendingLeads.set(`lid:${lidId}`, existing);
+          savePendingLeadsToDisk();
         }
       }
     });
@@ -420,13 +421,16 @@ app.get('/status', (req, res) => {
   });
 });
 
-// 2.5 Export Full Auth Session Data for permanent Render Environment Variables
+// 2.5 Export Full Auth Session Data for permanent Render Environment Variables (protected by API_KEY)
 app.get('/session', (req, res) => {
+  if (!isAuthorized(req)) {
+    return res.status(401).json({ success: false, error: 'Unauthorized: Invalid API key' });
+  }
   const credsPath = path.join(AUTH_DIR, 'creds.json');
   if (fs.existsSync(credsPath)) {
     const files = {};
     for (const f of fs.readdirSync(AUTH_DIR)) {
-      if (f.endsWith('.json')) {
+      if (f.endsWith('.json') && f !== 'pending_leads.json') {
         files[f] = fs.readFileSync(path.join(AUTH_DIR, f)).toString('base64');
       }
     }

@@ -161,8 +161,9 @@ async function runQualityCheck(buildDir, researchData, copyData) {
                console.log(`[QA] Image rejected by Vision. Reason: ${matchResult.reason}. Retrying...`);
                let betterPrompt = `A professional stock photo of ${researchData.category} representing: ${contextText}. Specific details needed: ${matchResult.reason}`;
                const newLocalPath = await regenerateImage(buildDir, img, betterPrompt, i);
-               if (newLocalPath && fs.existsSync(newLocalPath)) {
-                  base64Image = fs.readFileSync(newLocalPath, 'base64');
+               const fullNewLocalPath = newLocalPath ? path.join(buildDir, newLocalPath) : null;
+               if (fullNewLocalPath && fs.existsSync(fullNewLocalPath)) {
+                  base64Image = fs.readFileSync(fullNewLocalPath, 'base64');
                   matchResult = await checkImageMatch(base64Image, contextText);
                }
                retries--;

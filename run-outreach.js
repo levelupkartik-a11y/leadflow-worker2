@@ -38,7 +38,7 @@ async function main() {
   // Pre-flight gateway check: abort immediately if disconnected instead of marking rows FAILED
   const gwStatus = await checkGatewayConnected();
   if (!gwStatus.connected) {
-    console.error(`[Outreach Worker] ❌ WhatsApp Gateway is NOT connected (state=${gwStatus.state || 'unknown'}, error=${gwStatus.error || 'none'}). Aborting run.`);
+    console.error(`[Outreach Worker] ❌ WhatsApp Gateway is NOT connected (state=${gwStatus.state || 'unknown'}, error=${gwStatus.error || gwStatus.lastError || 'none'}). Aborting run.`);
     process.exit(1);
   }
   console.log(`[Outreach Worker] 🟢 WhatsApp Gateway connected as ${gwStatus.phone || 'ready'}`);
@@ -69,7 +69,7 @@ async function main() {
       await sleep(300); // Avoid Composio Google Sheets burst rate limits
       const valRes = await composioExecute('GOOGLESHEETS_VALUES_GET', {
         spreadsheet_id: SPREADSHEET_ID,
-        range: `'${sheetName}'!A2:O500`,
+        range: `'${sheetName}'!A2:O1000`,
         value_render_option: 'FORMATTED_VALUE'
       });
       const rows = valRes?.data?.values || [];
@@ -185,8 +185,7 @@ async function main() {
       category,
       rowId,
       sheetName,
-      pitchType,
-      { twoStep: true }
+      pitchType
     );
 
     if (result.disconnected) {

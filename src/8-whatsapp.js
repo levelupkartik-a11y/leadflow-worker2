@@ -57,16 +57,16 @@ async function checkGatewayConnected() {
     return { connected: true, skipped: true };
   }
   const baseUrl = process.env.WHATSAPP_API_URL.replace(/\/(send|status|health)?$/, '');
-  for (let attempt = 1; attempt <= 2; attempt++) {
+  for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       const res = await withTimeout(fetch(`${baseUrl}/status`), 25000, 'Gateway /status');
       const json = await res.json();
       if (json.connected) {
         return { connected: true, state: json.state, phone: json.phone };
       }
-      if (attempt === 1 && json.state === 'connecting') {
-        console.log('[Step 8] Gateway is connecting, waiting 10s before retry...');
-        await new Promise(r => setTimeout(r, 10000));
+      if (attempt < 3 && json.state === 'connecting') {
+        console.log(`[Step 8] Gateway is connecting, waiting 15s before retry (${attempt}/2)...`);
+        await new Promise(r => setTimeout(r, 15000));
         continue;
       }
       return { connected: false, state: json.state, phone: json.phone, lastError: json.lastError };
@@ -268,8 +268,8 @@ async function sendWhatsAppPitch(phone, businessName, targetUrl, rating = '', ca
     };
   }
 
-  // 4. Update status in Google Sheet (never overwrite real status with SIMULATED)
-  if (rowId && sheetName && !dispatchResult.simulated) {
+  // 4. Update status in Google Sheet (never overwrite real status with SIMULATED or in test mode)
+  if (rowId && sheetName && !dispatchResult.simulated && !isTestMode) {
     const sentLabel = useOpener ? 'OPENER_SENT' : 'SENT';
     const statusText = dispatchResult.success
       ? sentLabel
@@ -307,8 +307,8 @@ async function updateWhatsAppSheetStatus(sheetName, rowId, statusText) {
       values: [[statusText]]
     });
 
-    // 3. For Sheet 2+, if sent/simulated, update Column H ("Status") from "New" to "Outreached"
-    if (!isSheet1 && (statusText === 'SENT' || statusText.startsWith('SIMULATED'))) {
+    // 3. For Sheet 2+, if sent/opener_sent/simulated, update Column H ("Status") from "New" to "Outreached"
+    if (!isSheet1 && (statusText === 'SENT' || statusText === 'OPENER_SENT' || statusText.startsWith('SIMULATED'))) {
       await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
         spreadsheet_id: SPREADSHEET_ID,
         sheet_name: sheetName,

@@ -37,4 +37,6 @@ jobs:
           MAX_BUILDS_PER_DAY: 500
           DISABLE_WHATSAPP: 'true'
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           node run-sheets.js

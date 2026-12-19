@@ -28,15 +28,16 @@ async function reportBackToSheet(liveUrl, sheetName, rowId, reviewsCount, isShee
     });
 
     const isFailure = liveUrl.startsWith('NEEDS REVIEW');
+    const isSkipped = liveUrl.startsWith('SKIPPED:');
     await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
       spreadsheet_id: SPREADSHEET_ID, sheet_name: sheetName,
       first_cell_location: `K${rowId}`, value_input_option: 'RAW',
-      values: [[isFailure ? '-' : liveUrl]],
+      values: [[(isFailure || isSkipped) ? '-' : liveUrl]],
     });
     await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
       spreadsheet_id: SPREADSHEET_ID, sheet_name: sheetName,
       first_cell_location: `M${rowId}`, value_input_option: 'RAW',
-      values: [[isFailure ? liveUrl : 'PASSED']],
+      values: [[(isFailure || isSkipped) ? liveUrl : 'PASSED']],
     });
     await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
       spreadsheet_id: SPREADSHEET_ID, sheet_name: sheetName,
@@ -73,17 +74,18 @@ async function reportBackToSheet(liveUrl, sheetName, rowId, reviewsCount, isShee
     });
 
     const isFailure = liveUrl.startsWith('NEEDS REVIEW');
+    const isSkipped = liveUrl.startsWith('SKIPPED:');
 
     // Write generated URL to N ("made websites") — never to I ("Website")
     await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
       spreadsheet_id: SPREADSHEET_ID, sheet_name: sheetName,
       first_cell_location: `N${rowId}`, value_input_option: 'RAW',
-      values: [[isFailure ? '-' : liveUrl]],
+      values: [[(isFailure || isSkipped) ? '-' : liveUrl]],
     });
     await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
       spreadsheet_id: SPREADSHEET_ID, sheet_name: sheetName,
       first_cell_location: `M${rowId}`, value_input_option: 'RAW',
-      values: [[isFailure ? liveUrl : 'PASSED']],
+      values: [[(isFailure || isSkipped) ? liveUrl : 'PASSED']],
     });
     await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
       spreadsheet_id: SPREADSHEET_ID, sheet_name: sheetName,

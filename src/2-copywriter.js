@@ -43,10 +43,10 @@ Body Copy: ${referenceKit.style_guide.body_copy}
 Testimonials Rule: ${referenceKit.style_guide.testimonials}
 
 **CURRENCY RULE:**
-- All pricing, rates, fees, or cost-related content MUST be written in Indian Rupees (?), NEVER dollars ($).
+- All pricing, rates, fees, or cost-related content MUST be written in Indian Rupees (₹), NEVER dollars ($).
 - Do not use the word "dollars" or "USD".
-- If you mention pricing in the copy, use realistic Indian pricing (e.g., "starts at ?499" instead of "$49").
-- Translate any maps price level indicator ($ / $$ / $$$) to a rupee-appropriate range (e.g., ?200-?500 for $$, or premium pricing for $$$), never copy the dollar symbols literally.
+- If you mention pricing in the copy, use realistic Indian pricing (e.g., "starts at ₹499" instead of "$49").
+- Translate any maps price level indicator ($ / $$ / $$$) to a rupee-appropriate range (e.g., ₹200-₹500 for $$, or premium pricing for $$$), never copy the dollar symbols literally.
 
 **CRITICAL RULE - NEVER INVENT PEOPLE:**
 - Do NOT invent, fabricate, or hallucinate any named individuals - staff members, doctors, founders, employees, or any other person associated with the business.
@@ -111,8 +111,10 @@ Produce a JSON object with exactly these keys:
     'qwen/qwen3.8-27b'
   ];
   for (const model of groqModels) {
+    const controller = new AbortController();
+    let abortTimer = null;
     try {
-      const controller = new AbortController();
+      abortTimer = setTimeout(() => controller.abort(), 60000);
       const groqRes = await withTimeout(
         fetch('https://api.groq.com/openai/v1/chat/completions', {
           method: 'POST',
@@ -140,7 +142,10 @@ Produce a JSON object with exactly these keys:
         break; // Successfully got JSON
       }
     } catch (groqErr) {
+      controller.abort();
       console.warn(`[Step 2] Groq model ${model} failed: ${groqErr.message}. Trying next model...`);
+    } finally {
+      if (abortTimer) clearTimeout(abortTimer);
     }
   }
 

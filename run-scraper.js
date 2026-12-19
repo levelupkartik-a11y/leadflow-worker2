@@ -45,45 +45,92 @@ function mapAutoCategory(types = [], fallbackCategory = '') {
 async function ensureSheetExists(sheetName, existingSheets) {
   if (existingSheets.includes(sheetName)) return;
   console.log(`[Scraper] Creating new sheet tab "${sheetName}"...`);
-  await composioExecute('GOOGLESHEETS_CREATE_GOOGLE_SHEET1', {
-    spreadsheet_id: SPREADSHEET_ID,
-    title: sheetName
-  }).catch(async () => {
-    await composioExecute('GOOGLESHEETS_ADD_SHEET', {
+  let created = false;
+  let lastErr = '';
+
+  try {
+    const addRes = await composioExecute('GOOGLESHEETS_ADD_SHEET', {
       spreadsheet_id: SPREADSHEET_ID,
       title: sheetName
     });
-  });
-  await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
+    if (addRes?.successful !== false) {
+      created = true;
+    } else {
+      lastErr = addRes?.error || addRes?.data?.message || 'GOOGLESHEETS_ADD_SHEET returned successful=false';
+      console.warn(`[Scraper] GOOGLESHEETS_ADD_SHEET failed for "${sheetName}": ${lastErr}`);
+    }
+  } catch (e) {
+    lastErr = e.message;
+    console.warn(`[Scraper] GOOGLESHEETS_ADD_SHEET threw for "${sheetName}": ${lastErr}`);
+  }
+
+  if (!created) {
+    try {
+      const createRes = await composioExecute('GOOGLESHEETS_CREATE_GOOGLE_SHEET1', {
+        spreadsheet_id: SPREADSHEET_ID,
+        title: sheetName
+      });
+      if (createRes?.successful !== false) {
+        created = true;
+      } else {
+        const fbErr = createRes?.error || createRes?.data?.message || 'GOOGLESHEETS_CREATE_GOOGLE_SHEET1 returned successful=false';
+        lastErr = `${lastErr}; fallback: ${fbErr}`;
+      }
+    } catch (e) {
+      lastErr = `${lastErr}; fallback: ${e.message}`;
+    }
+  }
+
+  if (!created) {
+    throw new Error(`Failed to create sheet tab "${sheetName}": ${lastErr}`);
+  }
+
+  const headerRes = await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
     spreadsheet_id: SPREADSHEET_ID,
     sheet_name: sheetName,
     first_cell_location: 'A1',
     values: [SHEET_HEADERS]
   });
+  if (headerRes?.successful === false) {
+    throw new Error(`Failed to write headers to "${sheetName}" A1: ${headerRes?.error || headerRes?.data?.message || 'unknown error'}`);
+  }
 }
 
-async function getExistingKeys(sheetName) {
+async function getExistingKeys(sheetName, { allowMissing = false } = {}) {
   const keys = new Set();
   let rowCount = 0;
+  let res;
   try {
-    const res = await composioExecute('GOOGLESHEETS_VALUES_GET', {
+    res = await composioExecute('GOOGLESHEETS_VALUES_GET', {
       spreadsheet_id: SPREADSHEET_ID,
-      range: `'${sheetName}'!A2:G1000`,
+      range: `'${sheetName}'!A2:G5000`,
       value_render_option: 'FORMATTED_VALUE'
     });
-    const rows = res?.data?.values || [];
-    rowCount = rows.length;
-    for (const r of rows) {
-      const name = (r[0] || '').trim().toLowerCase();
-      const phone = (r[1] || '').replace(/\D/g, '').slice(-10);
-      const url = (r[6] || '').trim();
-      const pidMatch = url.match(/place_id:([A-Za-z0-9_-]+)/);
-      if (name) keys.add(`name:${name}`);
-      if (phone) keys.add(`phone:${phone}`);
-      if (pidMatch) keys.add(`pid:${pidMatch[1]}`);
-    }
   } catch (e) {
-    console.warn(`[Scraper] Could not read existing rows in "${sheetName}": ${e.message}`);
+    if (allowMissing) {
+      console.warn(`[Scraper] Dry-run: sheet "${sheetName}" not readable (${e.message}); assuming empty.`);
+      return { keys, rowCount };
+    }
+    throw new Error(`Failed to read existing rows in "${sheetName}": ${e.message}`);
+  }
+  if (res?.successful === false) {
+    const msg = res?.error || res?.data?.message || 'GOOGLESHEETS_VALUES_GET returned successful=false';
+    if (allowMissing) {
+      console.warn(`[Scraper] Dry-run: sheet "${sheetName}" not readable (${msg}); assuming empty.`);
+      return { keys, rowCount };
+    }
+    throw new Error(`Failed to read existing rows in "${sheetName}": ${msg}`);
+  }
+  const rows = res?.data?.values || [];
+  rowCount = rows.length;
+  for (const r of rows) {
+    const name = (r[0] || '').trim().toLowerCase();
+    const phone = (r[1] || '').replace(/\D/g, '').slice(-10);
+    const url = (r[6] || '').trim();
+    const pidMatch = url.match(/place_id:([A-Za-z0-9_-]+)/);
+    if (name) keys.add(`name:${name}`);
+    if (phone) keys.add(`phone:${phone}`);
+    if (pidMatch) keys.add(`pid:${pidMatch[1]}`);
   }
   return { keys, rowCount };
 }
@@ -134,7 +181,7 @@ async function main() {
       if (!existingSheets.includes(target)) existingSheets.push(target);
     }
 
-    const { keys: existingKeys, rowCount: existingRowCount } = await getExistingKeys(target);
+    const { keys: existingKeys, rowCount: existingRowCount } = await getExistingKeys(target, { allowMissing: dryRun });
     const newRows = [];
     let quotaExhausted = false;
 
@@ -194,6 +241,11 @@ async function main() {
           ]);
         }
       } catch (err) {
+        if (/429|quota/i.test(err.message || '')) {
+          console.warn(`  [Scraper] Google Maps API 429/quota error on "${q}": ${err.message}. Stopping further queries for this run.`);
+          quotaExhausted = true;
+          break;
+        }
         console.warn(`  [Scraper] Query "${q}" error: ${err.message}`);
       }
       await sleep(500);
@@ -220,12 +272,15 @@ async function main() {
     }
 
     if (!dryRun && !quotaExhausted) {
-      await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
+      const doneRes = await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
         spreadsheet_id: SPREADSHEET_ID,
         sheet_name: 'Config',
         first_cell_location: `B${rowId}`,
         values: [['Done', today]]
       });
+      if (doneRes?.successful === false) {
+        throw new Error(`Failed to mark "${target}" as Done in Config row ${rowId}: ${doneRes?.error || doneRes?.data?.message || 'unknown error'}`);
+      }
       console.log(`[Scraper] Marked "${target}" as Done in Config.`);
     }
 

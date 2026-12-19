@@ -189,32 +189,6 @@ async function processImages(researchData, copyData, buildDir, templateId) {
         }
       }
 
-      const prompt = `
-You need to pick or generate the best image for a specific slot on a website.
-Business Name: ${researchData.title}
-Category: ${researchData.category}
-Image Slot Context (Surrounding Text/HTML):
-${contextText}
-${parentHtml}
-
-Available Real Photos from the Business:
-${availablePhotos.map((url, idx) => `[ID: ${idx}] ${url}`).join('\n')}
-
-Task: Decide if one of the real photos fits this slot perfectly. If so, return its ID. If no real photo fits, or there are no photos left, you must provide a detailed prompt to generate a high-quality, realistic stock photo.
-
-CRITICAL RULE: The generation_prompt MUST strictly and directly reflect the specific heading or text of this section.
-- If the section mentions "Chinese Cuisine", the prompt MUST explicitly describe "Chinese food, stir-fry, noodles".
-- If it mentions "Non-Vegetarian", it MUST describe a "meat dish".
-- DO NOT use generic prompts. Tailor the visual exactly to the text context.
-
-Output strictly as JSON:
-{
-  "action": "use_real_photo" | "generate_new",
-  "selected_photo_id": <number or null>,
-  "generation_prompt": "<detailed prompt if action is generate_new, else null>"
-}
-`;
-
       let decision;
       if (!isAvatar) {
         const prompt = `
@@ -339,18 +313,19 @@ Output strictly as JSON:
       let attempt = 1;
 
       for (attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
-        // On retries, generate a fresh Pollinations URL with a simplified prompt
-        if (attempt > 1 && basePrompt) {
-          const retryPrompt = `Professional photo of ${researchData.category} representing ${contextText.slice(0, 60)}`;
-          const retrySeed = Math.floor(Math.random() * 1000000);
-          finalUrl = `https://image.pollinations.ai/prompt/${retryEncoded}?nologo=true&seed=${retrySeed}`;
-          await sleep(8000); // extra pause before retry
-        }
-
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 60000); // 60s timeout for full download
 
         try {
+          // On retries, generate a fresh Pollinations URL with a simplified prompt
+          if (attempt > 1 && basePrompt) {
+            const retryPrompt = `Professional photo of ${researchData.category} representing ${contextText.slice(0, 60)}`;
+            const retryEncoded = encodeURIComponent(retryPrompt);
+            const retrySeed = Math.floor(Math.random() * 1000000);
+            finalUrl = `https://image.pollinations.ai/prompt/${retryEncoded}?nologo=true&seed=${retrySeed}`;
+            await sleep(8000); // extra pause before retry
+          }
+
           console.log(`  Downloading image for slot ${imgId} (attempt ${attempt})...`);
           const imgRes = await fetch(finalUrl, { signal: controller.signal });
           if (!imgRes.ok) throw new Error(`HTTP ${imgRes.status}: ${imgRes.statusText}`);
