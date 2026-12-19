@@ -174,25 +174,41 @@ async function startWhatsApp() {
     }
     loadPendingLeadsFromDisk();
 
-    // Restore credentials from SESSION_DATA environment variable if available
+    // Restore credentials from Render Secret File (preferred, avoids env arg limit) or SESSION_DATA env var
     const credsPath = path.join(AUTH_DIR, 'creds.json');
-    if (!skipSessionRestore && !fs.existsSync(credsPath) && process.env.SESSION_DATA) {
+    let rawSessionData = '';
+    let sessionSource = '';
+    for (const secretPath of ['/etc/secrets/session_data.txt', '/etc/secrets/SESSION_DATA']) {
+      if (fs.existsSync(secretPath)) {
+        const content = fs.readFileSync(secretPath, 'utf8').trim();
+        if (content) {
+          rawSessionData = content;
+          sessionSource = secretPath;
+          break;
+        }
+      }
+    }
+    if (!rawSessionData && process.env.SESSION_DATA) {
+      rawSessionData = process.env.SESSION_DATA.trim();
+      sessionSource = 'SESSION_DATA env var';
+    }
+    if (!skipSessionRestore && !fs.existsSync(credsPath) && rawSessionData) {
       try {
-        console.log('[WhatsApp Gateway] Restoring credentials from SESSION_DATA environment variable...');
-        const decoded = Buffer.from(process.env.SESSION_DATA.trim(), 'base64').toString('utf8');
+        console.log(`[WhatsApp Gateway] Restoring credentials from ${sessionSource}...`);
+        const decoded = Buffer.from(rawSessionData, 'base64').toString('utf8');
         const parsed = JSON.parse(decoded);
         if (parsed && parsed.files && typeof parsed.files === 'object') {
           for (const [fname, b64] of Object.entries(parsed.files)) {
             if (fname.includes('/') || fname.includes('..')) continue;
             fs.writeFileSync(path.join(AUTH_DIR, fname), Buffer.from(b64, 'base64'));
           }
-          console.log(`[WhatsApp Gateway] Restored ${Object.keys(parsed.files).length} auth files from SESSION_DATA!`);
+          console.log(`[WhatsApp Gateway] Restored ${Object.keys(parsed.files).length} auth files from ${sessionSource}!`);
         } else {
           fs.writeFileSync(credsPath, decoded, 'utf8');
-          console.log('[WhatsApp Gateway] Credentials successfully restored from environment!');
+          console.log(`[WhatsApp Gateway] Credentials successfully restored from ${sessionSource}!`);
         }
       } catch (e) {
-        console.error('[WhatsApp Gateway] Failed to restore SESSION_DATA:', e.message);
+        console.error(`[WhatsApp Gateway] Failed to restore session from ${sessionSource}:`, e.message);
       }
     }
 
@@ -438,7 +454,7 @@ app.get('/session', (req, res) => {
     res.json({
       success: true,
       fileCount: Object.keys(files).length,
-      instructions: 'Add this base64 string as SESSION_DATA in Render Environment Variables so all Signal keys persist across rebuilds.',
+      instructions: 'Save this base64 string as a Render Secret File named session_data.txt (NOT an Environment Variable, to avoid buildctl argument list too long).',
       session_data: b64
     });
   } else {
