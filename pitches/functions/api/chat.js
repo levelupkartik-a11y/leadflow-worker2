@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SANKALP REAL ESTATES",
+  "name": "Brij Properties Sachin Walia",
   "category": "Professional Services",
-  "description": "SANKALP REAL ESTATES is a trusted Professional Services located at SPACEJAM, SCO 50-51, Sector 34A, Sector 34, Chandigarh, 160035, India.",
-  "address": "SPACEJAM, SCO 50-51, Sector 34A, Sector 34, Chandigarh, 160035, India",
-  "phone": "+91 89685 96877",
+  "description": "Brij Properties Sachin Walia is a trusted Professional Services located at First Floor, Cabin No. 102, S.C.O. 144-145, Sector 34B, Sector 34, Chandigarh, 160022, India.",
+  "address": "First Floor, Cabin No. 102, S.C.O. 144-145, Sector 34B, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 90561 11777",
   "hours": "",
   "services": []
 };
