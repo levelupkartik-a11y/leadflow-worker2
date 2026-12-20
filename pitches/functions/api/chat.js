@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BHARAT MEDICAL STORES",
-  "category": "Health & Wellness",
-  "description": "BHARAT MEDICAL STORES is a trusted Health & Wellness located at SCF No. 32, Sector 16 D, Sector 16, Chandigarh, 160015, India.",
-  "address": "SCF No. 32, Sector 16 D, Sector 16, Chandigarh, 160015, India",
-  "phone": "+91 98150 00725",
+  "name": "Meharsons Electronics Pvt Ltd",
+  "category": "Retail",
+  "description": "Meharsons Electronics Pvt Ltd is a trusted Retail located at SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98884 36699",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness Products",
-      "description": "Offers a wide range of health and wellness items, including supplements, first aid kits and personal care products."
-    },
-    {
-      "name": "Medical Supplies",
-      "description": "Provides essential medical equipment and supplies for everyday health needs."
+      "name": "Electronics Retail",
+      "description": "We provide retail services for electronics in the Chandigarh area."
     }
   ]
 };
