@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Amara Hotel",
-  "category": "Food & Beverage",
-  "description": "Amara Hotel is a trusted Food & Beverage located at SCO 135-137, 43B, Sector 43, Chandigarh, 160022, India.",
-  "address": "SCO 135-137, 43B, Sector 43, Chandigarh, 160022, India",
-  "phone": "+91 88725 00334",
+  "name": "Hotel Chandigarh Elite",
+  "category": "Other",
+  "description": "Hotel Chandigarh Elite is a trusted Other located at SCO 2910, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 2910, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 81469 71222",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "Enjoy quality meals at our trusted establishment."
+      "name": "Guest Accommodation",
+      "description": "Comfortable rooms for travelers seeking a reliable base in Chandigarh."
     },
     {
-      "name": "Beverage Service",
-      "description": "Sip on a variety of drinks during your visit."
+      "name": "Central Location Access",
+      "description": "Strategically positioned in Sector 22 for easy city navigation."
     }
   ]
 };
