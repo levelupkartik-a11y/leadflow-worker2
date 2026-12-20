@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "COFFEE SHOT",
-  "category": "Food & Beverage",
-  "description": "COFFEE SHOT is a trusted Food & Beverage located at Shop No 133, near Garg Namkin, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop No 133, near Garg Namkin, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 70825 02368",
+  "name": "Hawk Travels",
+  "category": "Other",
+  "description": "Hawk Travels is a trusted Other located at 2nd Floor, SCO 364/65/66, Sector 34A, Sector 34, Chandigarh, 160022, India.",
+  "address": "2nd Floor, SCO 364/65/66, Sector 34A, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98141 89807",
   "hours": "",
   "services": [
     {
-      "name": "Coffee Beverages",
-      "description": "Freshly prepared coffee drinks for your daily energy boost."
-    },
-    {
-      "name": "Quick Snacks",
-      "description": "Simple food options to accompany your beverage order."
+      "name": "Travel Services",
+      "description": "Comprehensive travel assistance located in Sector 34A, Chandigarh."
     }
   ]
 };
