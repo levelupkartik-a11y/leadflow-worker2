@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sai Medicos",
+  "name": "CHEMIST Pawan Medicos",
   "category": "Health & Wellness",
-  "description": "Sai Medicos is a trusted Health & Wellness located at Booth No 50 Sec, 44C, Chandigarh, 160043, India.",
-  "address": "Booth No 50 Sec, 44C, Chandigarh, 160043, India",
-  "phone": "+91 70094 54898",
+  "description": "CHEMIST Pawan Medicos is a trusted Health & Wellness located at Sector 51A, Police Colony, Sector 51, Chandigarh, 160043, India.",
+  "address": "Sector 51A, Police Colony, Sector 51, Chandigarh, 160043, India",
+  "phone": "+91 89687 01234",
   "hours": "",
   "services": [
     {
-      "name": "Health And Wellness Services",
-      "description": "Professional health and wellness services tailored to your needs."
+      "name": "Health and Wellness Products",
+      "description": "Offering a variety of health and wellness supplies at our Chandigarh location."
     }
   ]
 };
