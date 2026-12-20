@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vicky auto deal &Tyre puncher shop",
+  "name": "sandeep auto repair",
   "category": "Home Services",
-  "description": "Vicky auto deal &Tyre puncher shop is a trusted Home Services located at Income Tax Colony, 43B, Sector 43, Chandigarh, 160043, India.",
-  "address": "Income Tax Colony, 43B, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 94173 60225",
+  "description": "sandeep auto repair is a trusted Home Services located at PQ57+7JC, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
+  "address": "PQ57+7JC, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
+  "phone": "+91 99153 35744",
   "hours": "",
   "services": [
     {
-      "name": "Auto Deal Services",
-      "description": "Trusted auto deal services available locally in Chandigarh."
+      "name": "Vehicle Maintenance",
+      "description": "General vehicle repair and maintenance services provided by trusted professionals."
     },
     {
-      "name": "Tyre Puncher Repair",
-      "description": "Quick and efficient tyre puncture repair services."
+      "name": "Home Services Auto Care",
+      "description": "Conveniently located auto repair services right in Burail Village, Chandigarh."
     }
   ]
 };
