@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Suraj painter contractor",
-  "category": "Home Services",
-  "description": "Suraj painter contractor is a trusted Home Services located at Raghuvanshi complex, 820, Burail, Burail Village, Sector 45A, Chandigarh, 160047, India.",
-  "address": "Raghuvanshi complex, 820, Burail, Burail Village, Sector 45A, Chandigarh, 160047, India",
-  "phone": "+91 90410 57199",
+  "name": "Amara Hotel",
+  "category": "Food & Beverage",
+  "description": "Amara Hotel is a trusted Food & Beverage located at SCO 135-137, 43B, Sector 43, Chandigarh, 160022, India.",
+  "address": "SCO 135-137, 43B, Sector 43, Chandigarh, 160022, India",
+  "phone": "+91 88725 00334",
   "hours": "",
   "services": [
     {
-      "name": "Home Painting",
-      "description": "Professional painting services for residential properties."
+      "name": "Food Service",
+      "description": "Enjoy quality meals at our trusted establishment."
     },
     {
-      "name": "Contractor Work",
-      "description": "General contracting support for home improvement projects."
+      "name": "Beverage Service",
+      "description": "Sip on a variety of drinks during your visit."
     }
   ]
 };
