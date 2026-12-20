@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hair Lounge",
+  "name": "Life Style Beauty Parlour",
   "category": "Beauty & Personal Care",
-  "description": "Hair Lounge is a trusted Beauty & Personal Care located at Ground floor, SCO-289, next to Raymond's, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "Ground floor, SCO-289, next to Raymond's, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 91151 05356",
+  "description": "Life Style Beauty Parlour is a trusted Beauty & Personal Care located at Booth no.11, Mini Market, 43B, Sector 43, Chandigarh, 160043, India.",
+  "address": "Booth no.11, Mini Market, 43B, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 90417 24341",
   "hours": "",
-  "services": [
-    {
-      "name": "Hair Styling & Care",
-      "description": "Professional hair care services tailored to your personal style."
-    },
-    {
-      "name": "Personal Grooming",
-      "description": "Essential beauty and personal care treatments in Sector 35."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
