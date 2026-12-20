@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Roshan Kirana Store",
+  "name": "Devish Departmental Store",
   "category": "Retail",
-  "description": "Roshan Kirana Store is a trusted Retail located at Shop No 43, Market, near Sbi Bank, 44C, Sector 43, Chandigarh, 160043, India.",
-  "address": "Shop No 43, Market, near Sbi Bank, 44C, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 98722 82565",
+  "description": "Devish Departmental Store is a trusted Retail located at Booth No. 15, Sector 42 C, Chandigarh, 160036, India.",
+  "address": "Booth No. 15, Sector 42 C, Chandigarh, 160036, India",
+  "phone": "+91 94785 93080",
   "hours": "",
   "services": [
     {
-      "name": "Retail Goods",
-      "description": "Offering everyday retail products at our Chandigarh location."
+      "name": "General Retail",
+      "description": "We provide a trusted shopping experience for local residents and visitors."
     }
   ]
 };
