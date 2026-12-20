@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "𝗣𝗹𝘂𝗺𝗯𝗲𝗿 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 Parmod",
+  "name": "HelpIndoor Electrician in Chandigarh",
   "category": "Home Services",
-  "description": "𝗣𝗹𝘂𝗺𝗯𝗲𝗿 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 Parmod is a trusted Home Services located at 52, Kajheri, Kajheri 52, Sector 52, Chandigarh, 160036, India.",
-  "address": "52, Kajheri, Kajheri 52, Sector 52, Chandigarh, 160036, India",
-  "phone": "+91 99884 47149",
+  "description": "HelpIndoor Electrician in Chandigarh is a trusted Home Services located at Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India.",
+  "address": "Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India",
+  "phone": "+91 99887 75550",
   "hours": "",
   "services": [
     {
-      "name": "General Plumbing",
-      "description": "Comprehensive plumbing solutions for residential homes in Sector 52."
-    },
-    {
-      "name": "Home Maintenance",
-      "description": "Routine maintenance and repair services for your plumbing system."
+      "name": "Electrical Repairs & Maintenance",
+      "description": "Professional electrical repairs, installations, and maintenance for homes."
     }
   ]
 };
