@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BHIM LOCK AND KEYS",
+  "name": "Avtar Singh Key Maker | Zirakpur Key Maker",
   "category": "Other",
-  "description": "BHIM LOCK AND KEYS is a trusted Other located at SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98155 43888",
+  "description": "Avtar Singh Key Maker | Zirakpur Key Maker is a trusted Other located at Sector 34 Chandigarh.",
+  "address": "Sector 34 Chandigarh",
+  "phone": "+91 98781 43038",
   "hours": "",
   "services": [
     {
-      "name": "Lock Repair and Replacement",
-      "description": "Professional repair and replacement services for all types of locks."
+      "name": "Key Duplication",
+      "description": "Exact copies of house, office, and vehicle keys made on the spot."
     },
     {
-      "name": "Key Duplication",
-      "description": "Fast and accurate key duplication services for homes, offices, and vehicles."
+      "name": "Lock Repair & Replacement",
+      "description": "Fixing or replacing faulty locks for homes and commercial spaces."
+    },
+    {
+      "name": "Emergency Lockout Assistance",
+      "description": "Quick response to unlock doors when you’re locked out, available 24/7."
     }
   ]
 };
