@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Harvinder Singh G",
+  "name": "Arun Communication",
   "category": "Retail",
-  "description": "Harvinder Singh G is a trusted Retail located at Shop No 1, Sector 43, Chandigarh, 160043, India.",
-  "address": "Shop No 1, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 75080 47102",
+  "description": "Arun Communication is a trusted Retail located at near Parking, Sector 43, Chandigarh, 160043, India.",
+  "address": "near Parking, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 98725 57126",
   "hours": "",
   "services": [
     {
-      "name": "Retail Sales",
-      "description": "General retail goods available in store."
+      "name": "General Retail",
+      "description": "Browse our selection of retail items in a convenient location."
+    },
+    {
+      "name": "Local Convenience",
+      "description": "Access our store easily with parking available immediately nearby."
     }
   ]
 };
