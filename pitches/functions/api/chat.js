@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sodhi Law Firm",
+  "name": "GUJRAL LAW ASSOCIATES",
   "category": "Professional Services",
-  "description": "Sodhi Law Firm is a trusted Professional Services located at House no.#1362, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "House no.#1362, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 99881 27645",
+  "description": "GUJRAL LAW ASSOCIATES is a trusted Professional Services located at 1230, Sector 34C Rd, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "1230, Sector 34C Rd, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 91500 01230",
   "hours": "",
-  "services": [
-    {
-      "name": "Legal Consultation",
-      "description": "Initial meeting to understand your case and advise next steps."
-    },
-    {
-      "name": "Litigation Support",
-      "description": "Representation in civil and criminal courts."
-    },
-    {
-      "name": "Corporate Advisory",
-      "description": "Guidance on business contracts and regulatory compliance."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
