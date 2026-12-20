@@ -76,13 +76,30 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Lavish looks salon",
+  "name": "Juliet Hair Salon",
   "category": "Beauty & Personal Care",
-  "description": "Lavish looks salon is a trusted Beauty & Personal Care located at Sco 3, Near, gurudwara rood, near Flower market, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Sco 3, Near, gurudwara rood, near Flower market, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98721 86734",
+  "description": "Juliet Hair Salon is a trusted Beauty & Personal Care located at BOOTH NO 114, Main Market Rd, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "BOOTH NO 114, Main Market Rd, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98722 14786",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Hair Cutting",
+      "description": "Precision cuts tailored to your style and face shape."
+    },
+    {
+      "name": "Hair Coloring",
+      "description": "Professional coloring using high‑quality pigments for lasting shine."
+    },
+    {
+      "name": "Hair Styling",
+      "description": "Special occasion or everyday styling with expert techniques."
+    },
+    {
+      "name": "Hair Treatments",
+      "description": "Nourishing treatments to improve hair health and texture."
+    }
+  ]
 };
     
     const systemPrompt = {
