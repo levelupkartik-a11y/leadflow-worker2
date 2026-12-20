@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Electrical Works || Electrician in Chandigarh || HOME SERVICES",
+  "name": "Chandigarh electrician",
   "category": "Home Services",
-  "description": "Electrical Works || Electrician in Chandigarh || HOME SERVICES is a trusted Home Services located at 3000, 23C, Sector 23, Chandigarh, 160023, India.",
-  "address": "3000, 23C, Sector 23, Chandigarh, 160023, India",
-  "phone": "+91 79730 60764",
+  "description": "Chandigarh electrician is a trusted Home Services located at Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 70099 27322",
   "hours": "",
   "services": [
     {
-      "name": "Home Electrical Services",
-      "description": "Comprehensive electrical solutions for residential properties in Chandigarh."
+      "name": "Electrical Repairs",
+      "description": "Reliable repair services for your home."
     },
     {
-      "name": "Electrician Services",
-      "description": "Skilled electrician support for various home electrical requirements."
+      "name": "Home Electrification",
+      "description": "Professional installation and maintenance."
     }
   ]
 };
