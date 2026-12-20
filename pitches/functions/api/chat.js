@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "PRATAP BROTHERS CHEMIST",
+  "name": "Pahwa Medicos",
   "category": "Health & Wellness",
-  "description": "PRATAP BROTHERS CHEMIST is a trusted Health & Wellness located at BOOTH 297, near CBI BANK, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "BOOTH 297, near CBI BANK, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 78887 67740",
+  "description": "Pahwa Medicos is a trusted Health & Wellness located at 4-5, Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India.",
+  "address": "4-5, Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India",
+  "phone": "+91 98144 68682",
   "hours": "",
-  "services": [
-    {
-      "name": "Health & Wellness Products",
-      "description": "Essential health and wellness items available at our Chandigarh location."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
