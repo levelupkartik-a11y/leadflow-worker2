@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Grocery Store",
+  "name": "Garment Palace",
   "category": "Retail",
-  "description": "Grocery Store is a trusted Retail located at SHOP NO - 07 A, 4, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "SHOP NO - 07 A, 4, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 6284 253 162",
+  "description": "Garment Palace is a trusted Retail located at S C O 5, 1st, near Gurudwara, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "S C O 5, 1st, near Gurudwara, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 94171 74193",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Men's Apparel",
+      "description": "Shirts, trousers, and jackets for everyday and formal wear"
+    },
+    {
+      "name": "Women's Apparel",
+      "description": "Dresses, tops, and ethnic wear for all occasions"
+    },
+    {
+      "name": "Kids' Clothing",
+      "description": "Comfortable and stylish outfits for boys and girls"
+    }
+  ]
 };
     
     const systemPrompt = {
