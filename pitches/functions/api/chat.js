@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Classic Bakery",
+  "name": "Mom's cake",
   "category": "Food & Beverage",
-  "description": "Classic Bakery is a trusted Food & Beverage located at Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India.",
-  "address": "Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India",
-  "phone": "+91 98786 84168",
+  "description": "Mom's cake is a trusted Food & Beverage located at 1218, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "1218, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98722 57760",
   "hours": "",
   "services": [
     {
-      "name": "Food and Beverage Offerings",
-      "description": "Enjoy a selection of food and beverage items at our Chandigarh location."
+      "name": "Cakes and Pastries",
+      "description": "Delicious freshly baked cakes and pastries prepared for your special occasions."
+    },
+    {
+      "name": "Food and Beverages",
+      "description": "A variety of tasty food and beverage options available at our location."
     }
   ]
 };
