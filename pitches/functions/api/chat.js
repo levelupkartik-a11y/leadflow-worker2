@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rajindra Furnishing House",
+  "name": "Mahavir Furniture & Furnishings",
   "category": "Retail",
-  "description": "Rajindra Furnishing House is a trusted Retail located at Shop No 232, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop No 232, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 94173 22226",
+  "description": "Mahavir Furniture & Furnishings is a trusted Retail located at Shop-218-219, Furniture Market, SCO 166, Bay, Sector 34C, Chandigarh, 160022, India.",
+  "address": "Shop-218-219, Furniture Market, SCO 166, Bay, Sector 34C, Chandigarh, 160022, India",
+  "phone": "+91 90414 94911",
   "hours": "",
   "services": [
     {
-      "name": "Retail Services",
-      "description": "General retail services offered at our Chandigarh location."
+      "name": "Furniture Retail",
+      "description": "Explore our collection of quality furniture items for your home."
+    },
+    {
+      "name": "Furnishings",
+      "description": "Find the right furnishings to match your home decor."
     }
   ]
 };
