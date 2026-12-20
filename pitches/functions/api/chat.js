@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Lahori Dhaba",
-  "category": "Food & Beverage",
-  "description": "Lahori Dhaba is a trusted Food & Beverage located at 395, Sector 44D, Sector 44, Chandigarh, 160043, India.",
-  "address": "395, Sector 44D, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 90413 60999",
+  "name": "Hair4U Unisex Salon",
+  "category": "Beauty & Personal Care",
+  "description": "Hair4U Unisex Salon is a trusted Beauty & Personal Care located at First Floor, SCO 287, above Rajesh sweets, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India.",
+  "address": "First Floor, SCO 287, above Rajesh sweets, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India",
+  "phone": "+91 79735 13599",
   "hours": "",
   "services": [
     {
-      "name": "Dine-In",
-      "description": "Enjoy our full menu at our Sector 44D location."
+      "name": "Hair Styling",
+      "description": "Tailored haircuts and styling services for all hair types."
     },
     {
-      "name": "Food Service",
-      "description": "Serving delicious dishes in Chandigarh."
+      "name": "Beauty Treatments",
+      "description": "Comprehensive personal care treatments to rejuvenate your look."
     }
   ]
 };
