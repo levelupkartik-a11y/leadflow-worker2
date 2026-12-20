@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "S R JEWELLERS",
+  "name": "Urban Furniture House",
   "category": "Retail",
-  "description": "S R JEWELLERS is a trusted Retail located at SCO 368, 44D, Main Market Rd, near KOTAK MAHINDRA BANK, Sector 44D, Sector 45, Chandigarh, 160043, India.",
-  "address": "SCO 368, 44D, Main Market Rd, near KOTAK MAHINDRA BANK, Sector 44D, Sector 45, Chandigarh, 160043, India",
-  "phone": "+91 77175 55723",
+  "description": "Urban Furniture House is a trusted Retail located at Shop No. 224, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop No. 224, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 72772 73573",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Furniture Sales",
+      "description": "Providing a wide range of home and office furniture."
+    }
+  ]
 };
     
     const systemPrompt = {
