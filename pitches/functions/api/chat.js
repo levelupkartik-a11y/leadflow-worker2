@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "J. S. Rishi Tailors",
-  "category": "Other",
-  "description": "J. S. Rishi Tailors is a trusted Other located at S c o no 292 / 1, City Center, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "S c o no 292 / 1, City Center, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98882 10574",
+  "name": "Asha Boutique. The ladies' hub",
+  "category": "Retail",
+  "description": "Asha Boutique. The ladies' hub is a trusted Retail located at H. No. - 1204, At Ground, SECTOR-46B, near St. Marry's School, 46B, Sector 46, Chandigarh, 160047, India.",
+  "address": "H. No. - 1204, At Ground, SECTOR-46B, near St. Marry's School, 46B, Sector 46, Chandigarh, 160047, India",
+  "phone": "+91 88821 91552",
   "hours": "",
-  "services": [
-    {
-      "name": "Custom Tailoring",
-      "description": "Tailored garments crafted to your measurements."
-    },
-    {
-      "name": "Alterations",
-      "description": "Adjust existing clothing for a perfect fit."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
