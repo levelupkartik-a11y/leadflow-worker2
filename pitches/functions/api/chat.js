@@ -76,29 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Malwa Tyre Service",
-  "category": [
-    "Tire shop",
-    "Wheel alignment service"
-  ],
-  "description": "",
-  "address": "SCO 3001, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98886 78267",
-  "hours": "tuesday: 9 AM–8 PM, wednesday: 9 AM–8 PM, thursday: 9 AM–8 PM, friday: 9 AM–8 PM, saturday: 9 AM–8 PM, sunday: 9 AM–4 PM, monday: 9 AM–8 PM",
-  "services": [
-    {
-      "name": "New Tyre Sales",
-      "description": "Find a wide range of new tyres for all vehicle types. We help you choose the best fit."
-    },
-    {
-      "name": "Tyre Fitting",
-      "description": "Professional and efficient fitting of your new tyres. Ensures safety and optimal performance."
-    },
-    {
-      "name": "Wheel Alignment",
-      "description": "Precise wheel alignment service for better handling and tyre longevity. Corrects vehicle pulling issues."
-    }
-  ]
+  "name": "Viram - The Spa",
+  "category": "Beauty & Personal Care",
+  "description": "Viram - The Spa is a trusted Beauty & Personal Care located at Block No.10, Viram - First Floor, Hyatt Centric, Sector 17A, Sector 17, Chandigarh, 160017, India.",
+  "address": "Block No.10, Viram - First Floor, Hyatt Centric, Sector 17A, Sector 17, Chandigarh, 160017, India",
+  "phone": "+91 82830 55515",
+  "hours": "",
+  "services": []
 };
     
     const systemPrompt = {
