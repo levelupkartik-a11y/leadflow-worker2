@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "A To Z Keys",
-  "category": "Other",
-  "description": "A To Z Keys is a trusted Other located at Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 83603 76236",
+  "name": "Ajay Singh Key Maker",
+  "category": "Home Services",
+  "description": "Ajay Singh Key Maker is a trusted Home Services located at Bay Shop No. 95, Sector 27-D, Sector 27D, Sector 27 D, Sector 27, Chandigarh, 160019, India.",
+  "address": "Bay Shop No. 95, Sector 27-D, Sector 27D, Sector 27 D, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 88727 35789",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Key Cutting",
+      "description": "Professional key duplication and lock solutions for homes"
+    }
+  ]
 };
     
     const systemPrompt = {
