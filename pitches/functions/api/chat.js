@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rentify Realty",
-  "category": "Professional Services",
-  "description": "Rentify Realty is a trusted Professional Services located at Sco 89, 44C, Sector 44, Chandigarh, 160043, India.",
-  "address": "Sco 89, 44C, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 76963 24877",
+  "name": "Davinder Car Repair",
+  "category": "Home Services",
+  "description": "Davinder Car Repair is a trusted Home Services located at Shop No 55 Scooter Market, 43B, Chandigarh, 160043, India.",
+  "address": "Shop No 55 Scooter Market, 43B, Chandigarh, 160043, India",
+  "phone": "+91 98140 98746",
   "hours": "",
   "services": [
     {
-      "name": "Professional Services",
-      "description": "Reliable and professional services tailored to your needs at our Chandigarh location."
+      "name": "General Home Services",
+      "description": "Reliable and professional home services located in Chandigarh."
     }
   ]
 };
