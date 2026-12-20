@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ciao Bella",
-  "category": "Beauty & Personal Care",
-  "description": "Ciao Bella is a trusted Beauty & Personal Care located at Sco 496, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Sco 496, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98889 55800",
+  "name": "Dr Vikas Sandhir(MD Medicine)",
+  "category": "Health & Wellness",
+  "description": "Dr Vikas Sandhir(MD Medicine) is a trusted Health & Wellness located at House No, 1644, 34D, Sector 34, Chandigarh, 160022, India.",
+  "address": "House No, 1644, 34D, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98556 86875",
   "hours": "",
   "services": []
 };

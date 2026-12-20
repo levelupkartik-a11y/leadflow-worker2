@@ -1059,7 +1059,7 @@ p.lead {
   }
 }
 
-/* Mobile Screen Typography Override for Small Phones */
+/* Mobile Screen Typography Override & Touch Target Polish */
 @media (max-width: 480px) {
   h1, .text-h1 {
     font-size: 2rem !important; /* ~32px */
@@ -1070,5 +1070,23 @@ p.lead {
   h3, .text-h3 {
     font-size: 1.35rem !important; /* ~21px */
   }
+  .btn {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    width: 100%;
+    text-align: center;
+  }
+  .btn:active {
+    transform: scale(0.97);
+  }
+  .hero-cta-group {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
 }
+
 
