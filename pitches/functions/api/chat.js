@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Viram - The Spa",
-  "category": "Beauty & Personal Care",
-  "description": "Viram - The Spa is a trusted Beauty & Personal Care located at Block No.10, Viram - First Floor, Hyatt Centric, Sector 17A, Sector 17, Chandigarh, 160017, India.",
-  "address": "Block No.10, Viram - First Floor, Hyatt Centric, Sector 17A, Sector 17, Chandigarh, 160017, India",
-  "phone": "+91 82830 55515",
+  "name": "RadeOnn",
+  "category": "Professional Services",
+  "description": "RadeOnn is a trusted Professional Services located at RadeOnn SCO No. 50,51 TF Sector 34 A Chandigarh Mob, Sector 34B, Chandigarh, 160022, India.",
+  "address": "RadeOnn SCO No. 50,51 TF Sector 34 A Chandigarh Mob, Sector 34B, Chandigarh, 160022, India",
+  "phone": "+91 75270 11121",
   "hours": "",
   "services": []
 };
