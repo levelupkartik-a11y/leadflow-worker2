@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Baker's Lounge Brinda Sweets 46C",
+  "name": "SISHPAL CONFECTIONERY",
   "category": "Food & Beverage",
-  "description": "Baker's Lounge Brinda Sweets 46C is a trusted Food & Beverage located at SCO 87, Sector 46C, Sector 46, Chandigarh, 160047, India.",
-  "address": "SCO 87, Sector 46C, Sector 46, Chandigarh, 160047, India",
-  "phone": "+91 96469 18018",
+  "description": "SISHPAL CONFECTIONERY is a trusted Food & Beverage located at SISHPAUL CONFECTIONERY, MAIN, 43 Bus Stand Rd, Sector 43, Chandigarh, 160043, India.",
+  "address": "SISHPAUL CONFECTIONERY, MAIN, 43 Bus Stand Rd, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 99882 10754",
   "hours": "",
   "services": [
     {
-      "name": "Food and Beverage Services",
-      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
-    },
-    {
-      "name": "Sweets and Bakery Items",
-      "description": "Discover delicious sweets and baked goods available in Sector 46C."
+      "name": "Confectionery Items",
+      "description": "Delicious variety of food and beverage products available for all visitors."
     }
   ]
 };
