@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Sambhav jain",
+  "name": "AD Sharma And Associates Advocate Punjab and Haryana High court",
   "category": "Professional Services",
-  "description": "Advocate Sambhav jain is a trusted Professional Services located at District and session court, Sector 43, Chandigarh, 160043, India.",
-  "address": "District and session court, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 80917 65203",
+  "description": "AD Sharma And Associates Advocate Punjab and Haryana High court is a trusted Professional Services located at 1511, 43B, Sector 43, Chandigarh, 160043, India.",
+  "address": "1511, 43B, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 99880 83416",
   "hours": "",
   "services": [
     {
-      "name": "Court Advocacy",
-      "description": "Legal representation within the District and Session Court."
+      "name": "Legal Consultation",
+      "description": "Personalized advice on civil, criminal, and corporate matters"
     },
     {
-      "name": "Legal Consultation",
-      "description": "Professional local legal services for clients in Chandigarh."
+      "name": "Court Representation",
+      "description": "Professional advocacy in the Punjab and Haryana High Court"
+    },
+    {
+      "name": "Legal Documentation",
+      "description": "Drafting and reviewing contracts, agreements, and legal filings"
     }
   ]
 };
