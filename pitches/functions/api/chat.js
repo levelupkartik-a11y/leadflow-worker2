@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hair4U Unisex Salon",
+  "name": "Ciao Bella",
   "category": "Beauty & Personal Care",
-  "description": "Hair4U Unisex Salon is a trusted Beauty & Personal Care located at First Floor, SCO 287, above Rajesh sweets, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India.",
-  "address": "First Floor, SCO 287, above Rajesh sweets, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India",
-  "phone": "+91 79735 13599",
+  "description": "Ciao Bella is a trusted Beauty & Personal Care located at Sco 496, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "Sco 496, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98889 55800",
   "hours": "",
   "services": []
 };
