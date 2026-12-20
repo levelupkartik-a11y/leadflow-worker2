@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brewloft Coffee & Co.",
+  "name": "Coffee Full Day",
   "category": "Food & Beverage",
-  "description": "Brewloft Coffee & Co. is a trusted Food & Beverage located at Sco - 3, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Sco - 3, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 97799 80009",
+  "description": "Coffee Full Day is a trusted Food & Beverage located at Booth no. 163, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Booth no. 163, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 94171 33209",
   "hours": "",
   "services": [
     {
-      "name": "Coffee Drinks",
-      "description": "Enjoy a hot cup of fresh coffee."
-    },
-    {
-      "name": "Beverages",
-      "description": "Choose from various refreshing drink options."
+      "name": "Food & Beverages",
+      "description": "Enjoy a selection of drinks and food items at our booth."
     }
   ]
 };
