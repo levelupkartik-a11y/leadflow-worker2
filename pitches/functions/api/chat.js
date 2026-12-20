@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Fancy Hair Dressers Ladies & Gents",
-  "category": "Beauty & Personal Care",
-  "description": "Fancy Hair Dressers Ladies & Gents is a trusted Beauty & Personal Care located at shop no 07, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
-  "address": "shop no 07, Sector 43-A, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 94782 73428",
+  "name": "Jasleen Cakery(Home Bakery)",
+  "category": "Food & Beverage",
+  "description": "Jasleen Cakery(Home Bakery) is a trusted Food & Beverage located at 135, Sector 44 A, Sector 44, Chandigarh, 160043, India.",
+  "address": "135, Sector 44 A, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 98150 63569",
   "hours": "",
   "services": [
     {
-      "name": "Hair Styling",
-      "description": "Professional hair care and styling for ladies and gents."
+      "name": "Custom Cake Orders",
+      "description": "We bake custom cakes for birthdays and celebrations."
     },
     {
-      "name": "Personal Care",
-      "description": "Quality beauty and personal care treatments tailored to your needs."
+      "name": "Home Baked Treats",
+      "description": "Enjoy fresh baked items prepared in our home kitchen."
     }
   ]
 };
