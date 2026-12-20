@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "New Vishal Furniture",
+  "name": "Unique Furniture",
   "category": "Retail",
-  "description": "New Vishal Furniture is a trusted Retail located at Shop No, 220-246-247, Sarovar Path, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop No, 220-246-247, Sarovar Path, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98155 91751",
+  "description": "Unique Furniture is a trusted Retail located at Shop no. 221, near post office, Furniture Market, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop no. 221, near post office, Furniture Market, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98154 20942",
   "hours": "",
   "services": [
     {
-      "name": "Living Room Sets",
-      "description": "Comfortable sofas, coffee tables and entertainment units for modern homes"
+      "name": "Retail Furniture Sales",
+      "description": "Browse a selection of furniture pieces. The store operates as a retail shop."
     },
     {
-      "name": "Bedroom Collections",
-      "description": "Beds, wardrobes and nightstands crafted for comfort and style"
-    },
-    {
-      "name": "Office Furniture",
-      "description": "Desks, chairs and storage solutions for functional workspaces"
+      "name": "In-Market Location",
+      "description": "Conveniently situated within the Furniture Market. Located near the post office in Sector 34C."
     }
   ]
 };
