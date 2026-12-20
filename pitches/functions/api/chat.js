@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "HelpIndoor Electrician in Chandigarh",
+  "name": "KIYAN ELECTRICIAN ELECTRICALS",
   "category": "Home Services",
-  "description": "HelpIndoor Electrician in Chandigarh is a trusted Home Services located at Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India.",
-  "address": "Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India",
-  "phone": "+91 99887 75550",
+  "description": "KIYAN ELECTRICIAN ELECTRICALS is a trusted Home Services located at 577, 25D, Slum, Sector 25, Chandigarh, 160014, India.",
+  "address": "577, 25D, Slum, Sector 25, Chandigarh, 160014, India",
+  "phone": "+91 79864 99485",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Repairs & Maintenance",
-      "description": "Professional electrical repairs, installations, and maintenance for homes."
+      "name": "Electrical Repairs",
+      "description": "Fast, reliable repair of switches, outlets, and circuit issues for homes."
+    },
+    {
+      "name": "Wiring Installation",
+      "description": "Professional new wiring and rewiring to meet safety standards."
+    },
+    {
+      "name": "Lighting Solutions",
+      "description": "Installation and upgrade of indoor and outdoor lighting fixtures."
     }
   ]
 };
