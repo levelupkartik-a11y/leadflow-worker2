@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Muskan Unisex salon",
-  "category": "Beauty & Personal Care",
-  "description": "Muskan Unisex salon is a trusted Beauty & Personal Care located at Booth No.147-148, Sector 34-C, Chandigarh, 160022, India.",
-  "address": "Booth No.147-148, Sector 34-C, Chandigarh, 160022, India",
-  "phone": "+91 75083 02607",
+  "name": "Re Nu Me : Luxury Unisex Salon",
+  "category": "Health & Wellness",
+  "description": "Re Nu Me : Luxury Unisex Salon is a trusted Health & Wellness located at SCO 423/424 1st floor, 35C, Chandigarh, 160022, India.",
+  "address": "SCO 423/424 1st floor, 35C, Chandigarh, 160022, India",
+  "phone": "+91 98763 99429",
   "hours": "",
   "services": []
 };
