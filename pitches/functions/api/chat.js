@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Saheb-2-Karam Properties {SINCE 2009}",
+  "name": "Bhagwati Associates",
   "category": "Professional Services",
-  "description": "Saheb-2-Karam Properties {SINCE 2009} is a trusted Professional Services located at 3292, near Divya Public School, Sector 44D, Sector 44, Chandigarh, 160043, India.",
-  "address": "3292, near Divya Public School, Sector 44D, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 98786 90761",
+  "description": "Bhagwati Associates is a trusted Professional Services located at SCO 287, First Floor, Sector 35D, Chandigarh, 160022, India.",
+  "address": "SCO 287, First Floor, Sector 35D, Chandigarh, 160022, India",
+  "phone": "+91 76964 09555",
   "hours": "",
   "services": [
     {
-      "name": "Property Consultation",
-      "description": "Professional guidance for your property needs in Chandigarh."
-    },
-    {
-      "name": "Local Market Expertise",
-      "description": "Leverage our knowledge of the Sector 44 area and surrounding regions."
+      "name": "Professional Services",
+      "description": "Expert professional services tailored to your requirements."
     }
   ]
 };
