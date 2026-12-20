@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Glazo School Makeup And Hair",
-  "category": "Beauty & Personal Care",
-  "description": "Glazo School Makeup And Hair is a trusted Beauty & Personal Care located at SCO 210-211, First Floor, Sector 34B, Sector 34, Chandigarh, 160022, India.",
-  "address": "SCO 210-211, First Floor, Sector 34B, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 90561 70361",
+  "name": "Sameer Car Mechanic in Chandigarh",
+  "category": "Home Services",
+  "description": "Sameer Car Mechanic in Chandigarh is a trusted Home Services located at Sector 22C, Sector 22, Chandigarh, 160032, India.",
+  "address": "Sector 22C, Sector 22, Chandigarh, 160032, India",
+  "phone": "+91 98881 74536",
   "hours": "",
-  "services": [
-    {
-      "name": "Makeup Application",
-      "description": "Professional makeup services tailored for students and special occasions."
-    },
-    {
-      "name": "Hair Styling",
-      "description": "Expert hair styling services to complete your overall look."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
