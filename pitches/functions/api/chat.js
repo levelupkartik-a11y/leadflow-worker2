@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "CHEMIST Pawan Medicos",
+  "name": "Nav Superb Medicos",
   "category": "Health & Wellness",
-  "description": "CHEMIST Pawan Medicos is a trusted Health & Wellness located at Sector 51A, Police Colony, Sector 51, Chandigarh, 160043, India.",
-  "address": "Sector 51A, Police Colony, Sector 51, Chandigarh, 160043, India",
-  "phone": "+91 89687 01234",
+  "description": "Nav Superb Medicos is a trusted Health & Wellness located at booths, No. 421 D, Sector 44, Chandigarh, 160043, India.",
+  "address": "booths, No. 421 D, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 98883 47387",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness Products",
-      "description": "Offering a variety of health and wellness supplies at our Chandigarh location."
+      "name": "Health And Wellness Products",
+      "description": "Essential health and wellness items to support your daily well-being."
+    },
+    {
+      "name": "Local Health Support",
+      "description": "Accessible health and wellness supplies conveniently located in Sector 44."
     }
   ]
 };
