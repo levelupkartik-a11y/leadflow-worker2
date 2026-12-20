@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Swami Medical Store",
+  "name": "Sai Medicos",
   "category": "Health & Wellness",
-  "description": "Swami Medical Store is a trusted Health & Wellness located at Shop No Hop No 345, Sector 44, Chandigarh, 160043, India.",
-  "address": "Shop No Hop No 345, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 84271 88374",
+  "description": "Sai Medicos is a trusted Health & Wellness located at Booth No 50 Sec, 44C, Chandigarh, 160043, India.",
+  "address": "Booth No 50 Sec, 44C, Chandigarh, 160043, India",
+  "phone": "+91 70094 54898",
   "hours": "",
   "services": [
     {
-      "name": "Medical Retail",
-      "description": "We sell essential medical supplies and wellness products."
-    },
-    {
-      "name": "Local Health Access",
-      "description": "Conveniently located in Sector 44 for quick visits."
+      "name": "Health And Wellness Services",
+      "description": "Professional health and wellness services tailored to your needs."
     }
   ]
 };
