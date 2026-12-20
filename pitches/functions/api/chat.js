@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Blue Lotus Spa",
+  "name": "Ganga Spa",
   "category": "Beauty & Personal Care",
-  "description": "The Blue Lotus Spa is a trusted Beauty & Personal Care located at 375-376, near Liquor And Wine Shop, 35B, Sector 35, Chandigarh, 160022, India.",
-  "address": "375-376, near Liquor And Wine Shop, 35B, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 6284 839 389",
+  "description": "Ganga Spa is a trusted Beauty & Personal Care located at 1st Floor, Sco 437-438A, above Oven Fresh, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "1st Floor, Sco 437-438A, above Oven Fresh, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 77078 37139",
   "hours": "",
   "services": [
     {
-      "name": "Beauty Treatments",
-      "description": "Personal care services at our Sector 35 spa."
+      "name": "Personal Care",
+      "description": "Professional personal care services for your daily routine."
+    },
+    {
+      "name": "Beauty Services",
+      "description": "Aesthetic treatments designed to enhance your natural look."
     }
   ]
 };
