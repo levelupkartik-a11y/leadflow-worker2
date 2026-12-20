@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Prince Unisex Salon",
+  "name": "Choppers Unisex Salon",
   "category": "Beauty & Personal Care",
-  "description": "Prince Unisex Salon is a trusted Beauty & Personal Care located at 4, 43B, Sector 43, Chandigarh, 160043, India.",
-  "address": "4, 43B, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 98157 90276",
+  "description": "Choppers Unisex Salon is a trusted Beauty & Personal Care located at 44C, 2, 45D, Sector 44, Chandigarh, 160043, India.",
+  "address": "44C, 2, 45D, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 78892 40769",
   "hours": "",
   "services": [
     {
-      "name": "Unisex Hair Care",
-      "description": "Professional grooming services for both men and women."
+      "name": "Hair Care",
+      "description": "Professional haircuts, styling, and treatments tailored to your personal look."
     },
     {
-      "name": "Personal Styling",
-      "description": "Expert styling solutions tailored to your personal preferences."
+      "name": "Personal Care",
+      "description": "Essential beauty and grooming services in a comfortable environment."
     }
   ]
 };
