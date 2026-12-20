@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Garment Palace",
+  "name": "Ritu Stationers",
   "category": "Retail",
-  "description": "Garment Palace is a trusted Retail located at S C O 5, 1st, near Gurudwara, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "S C O 5, 1st, near Gurudwara, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 94171 74193",
+  "description": "Ritu Stationers is a trusted Retail located at Shop No. 72, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop No. 72, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 95926 77000",
   "hours": "",
   "services": [
     {
-      "name": "Men's Apparel",
-      "description": "Shirts, trousers, and jackets for everyday and formal wear"
+      "name": "Stationery Supplies",
+      "description": "Wide range of pens, paper, notebooks, and art materials for home, school, and office"
     },
     {
-      "name": "Women's Apparel",
-      "description": "Dresses, tops, and ethnic wear for all occasions"
+      "name": "Printing & Copying",
+      "description": "Fast printing, photocopying, and binding services for documents and projects"
     },
     {
-      "name": "Kids' Clothing",
-      "description": "Comfortable and stylish outfits for boys and girls"
+      "name": "Gift Items",
+      "description": "Unique greeting cards, gift wraps, and small accessories for special occasions"
     }
   ]
 };
