@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sachdeva - 34",
-  "category": "Food & Beverage",
-  "description": "Sachdeva - 34 is a trusted Food & Beverage located at Shop No. 159, Sub. City Center, Sector 34C, Chandigarh, 160022, India.",
-  "address": "Shop No. 159, Sub. City Center, Sector 34C, Chandigarh, 160022, India",
-  "phone": "+91 98789 88180",
+  "name": "Lavish looks salon",
+  "category": "Beauty & Personal Care",
+  "description": "Lavish looks salon is a trusted Beauty & Personal Care located at Sco 3, Near, gurudwara rood, near Flower market, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Sco 3, Near, gurudwara rood, near Flower market, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98721 86734",
   "hours": "",
   "services": []
 };
