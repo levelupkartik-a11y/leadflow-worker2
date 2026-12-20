@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Forever Spa",
+  "name": "Tritam luxury Spa and Beauty",
   "category": "Health & Wellness",
-  "description": "Forever Spa is a trusted Health & Wellness located at Sco- 414, 2nd Floor, above Halt Supplements Store, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Sco- 414, 2nd Floor, above Halt Supplements Store, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 95602 64398",
+  "description": "Tritam luxury Spa and Beauty is a trusted Health & Wellness located at SCO 1096-97 First Floor 22 B Near to Croma Central In Market Landmark Hotel Picadaily Line Central In Market, Chandigarh, 160022, India.",
+  "address": "SCO 1096-97 First Floor 22 B Near to Croma Central In Market Landmark Hotel Picadaily Line Central In Market, Chandigarh, 160022, India",
+  "phone": "+91 98785 29429",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness Services",
-      "description": "Professional wellness treatments tailored to help you relax and rejuvenate."
+      "name": "Spa Services",
+      "description": "Relax and unwind with our professional spa treatments designed to rejuvenate your mind and body."
+    },
+    {
+      "name": "Beauty Treatments",
+      "description": "Enhance your natural glow with our range of beauty and wellness services."
     }
   ]
 };
