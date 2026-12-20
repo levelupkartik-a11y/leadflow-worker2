@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shahnawaz",
+  "name": "Vicky auto deal &Tyre puncher shop",
   "category": "Home Services",
-  "description": "Shahnawaz is a trusted Home Services located at Unnamed Road, Sector 43, Chandigarh, 160043, India.",
-  "address": "Unnamed Road, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 94182 57861",
+  "description": "Vicky auto deal &Tyre puncher shop is a trusted Home Services located at Income Tax Colony, 43B, Sector 43, Chandigarh, 160043, India.",
+  "address": "Income Tax Colony, 43B, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 94173 60225",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Auto Deal Services",
+      "description": "Trusted auto deal services available locally in Chandigarh."
+    },
+    {
+      "name": "Tyre Puncher Repair",
+      "description": "Quick and efficient tyre puncture repair services."
+    }
+  ]
 };
     
     const systemPrompt = {
