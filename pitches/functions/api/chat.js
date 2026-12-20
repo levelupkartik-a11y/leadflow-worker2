@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rajinder Medical Store",
+  "name": "PAB REMEDIES CHEMIST",
   "category": "Health & Wellness",
-  "description": "Rajinder Medical Store is a trusted Health & Wellness located at Booth No 354 -D, Sector 32D, Sector 32, Chandigarh, 160030, India.",
-  "address": "Booth No 354 -D, Sector 32D, Sector 32, Chandigarh, 160030, India",
-  "phone": "+91 99158 96868",
+  "description": "PAB REMEDIES CHEMIST is a trusted Health & Wellness located at BOTH NO 426, Sector 44D, Sector 44, Chandigarh, 160043, India.",
+  "address": "BOTH NO 426, Sector 44D, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 99882 87080",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Pharmaceutical Products",
+      "description": "Access to necessary health and wellness items."
+    },
+    {
+      "name": "Health Advice",
+      "description": "Guidance available for customers visiting the store."
+    }
+  ]
 };
     
     const systemPrompt = {
