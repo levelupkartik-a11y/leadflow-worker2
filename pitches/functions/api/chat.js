@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "MD MOMIN plumber",
+  "name": "𝗣𝗹𝘂𝗺𝗯𝗲𝗿 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 Parmod",
   "category": "Home Services",
-  "description": "MD MOMIN plumber is a trusted Home Services located at Small Flats, 1078 /A, Dhanas, Chandigarh, 160025, India.",
-  "address": "Small Flats, 1078 /A, Dhanas, Chandigarh, 160025, India",
-  "phone": "+91 98783 90480",
+  "description": "𝗣𝗹𝘂𝗺𝗯𝗲𝗿 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 Parmod is a trusted Home Services located at 52, Kajheri, Kajheri 52, Sector 52, Chandigarh, 160036, India.",
+  "address": "52, Kajheri, Kajheri 52, Sector 52, Chandigarh, 160036, India",
+  "phone": "+91 99884 47149",
   "hours": "",
   "services": [
     {
       "name": "General Plumbing",
-      "description": "Repair and maintenance for standard home plumbing issues."
+      "description": "Comprehensive plumbing solutions for residential homes in Sector 52."
     },
     {
-      "name": "Leak Repair",
-      "description": "Locating and fixing water leaks in your home or flat."
-    },
-    {
-      "name": "Fixture Installation",
-      "description": "Installation of taps, faucets, and other plumbing fixtures."
+      "name": "Home Maintenance",
+      "description": "Routine maintenance and repair services for your plumbing system."
     }
   ]
 };
