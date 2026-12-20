@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "PAB REMEDIES CHEMIST",
+  "name": "Medicine Chamber",
   "category": "Health & Wellness",
-  "description": "PAB REMEDIES CHEMIST is a trusted Health & Wellness located at BOTH NO 426, Sector 44D, Sector 44, Chandigarh, 160043, India.",
-  "address": "BOTH NO 426, Sector 44D, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 99882 87080",
+  "description": "Medicine Chamber is a trusted Health & Wellness located at 420, Himalaya Marg, Sector 44 A, Sector 44D, Sector 44, Chandigarh, 160043, India.",
+  "address": "420, Himalaya Marg, Sector 44 A, Sector 44D, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 98725 44420",
   "hours": "",
   "services": [
     {
-      "name": "Health And Wellness Products",
-      "description": "Essential items and remedies to support your daily health and wellness needs."
-    },
-    {
-      "name": "Chemist Services",
-      "description": "Professional chemist services conveniently located in Sector 44, Chandigarh."
+      "name": "Health and Wellness Products",
+      "description": "Essential health and wellness items available at our Chandigarh location."
     }
   ]
 };
