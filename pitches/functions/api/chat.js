@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kirpa Immigration Private Limited",
+  "name": "SANKALP REAL ESTATES",
   "category": "Professional Services",
-  "description": "Kirpa Immigration Private Limited is a trusted Professional Services located at Office 303, 3rd Floor, SCO 142-143, Sector 34A, Sector 34, Chandigarh, 160022, India.",
-  "address": "Office 303, 3rd Floor, SCO 142-143, Sector 34A, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 95920 20304",
+  "description": "SANKALP REAL ESTATES is a trusted Professional Services located at SPACEJAM, SCO 50-51, Sector 34A, Sector 34, Chandigarh, 160035, India.",
+  "address": "SPACEJAM, SCO 50-51, Sector 34A, Sector 34, Chandigarh, 160035, India",
+  "phone": "+91 89685 96877",
   "hours": "",
   "services": []
 };
