@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Swarna Ethnics",
+  "name": "Brand Shop",
   "category": "Retail",
-  "description": "Swarna Ethnics is a trusted Retail located at Booth No. 40, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Booth No. 40, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98885 34040",
+  "description": "Brand Shop is a trusted Retail located at SCO 18, 19, Sector 23-C, 23C, Sector 23, Chandigarh, 160023, India.",
+  "address": "SCO 18, 19, Sector 23-C, 23C, Sector 23, Chandigarh, 160023, India",
+  "phone": "+91 99887 81095",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Product Selection",
+      "description": "Help customers find the best branded items for their needs."
+    },
+    {
+      "name": "Customer Assistance",
+      "description": "Friendly staff provide guidance and answer queries."
+    },
+    {
+      "name": "In-Store Returns",
+      "description": "Easy return process for purchased items within the store."
+    }
+  ]
 };
     
     const systemPrompt = {
