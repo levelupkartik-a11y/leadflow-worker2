@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Meharsons Electronics Pvt Ltd",
+  "name": "Chandigarh Electronics",
   "category": "Retail",
-  "description": "Meharsons Electronics Pvt Ltd is a trusted Retail located at SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98884 36699",
+  "description": "Chandigarh Electronics is a trusted Retail located at Booths, 166, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "Booths, 166, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 83600 80966",
   "hours": "",
   "services": [
     {
-      "name": "Electronics Retail",
-      "description": "We provide retail services for electronics in the Chandigarh area."
+      "name": "Retail Store",
+      "description": "Visit our local retail outlet for electronics."
     }
   ]
 };
