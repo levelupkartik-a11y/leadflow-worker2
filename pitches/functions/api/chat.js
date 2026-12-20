@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Parveen Store",
+  "name": "Angels Stationery & Gift Centre",
   "category": "Retail",
-  "description": "Parveen Store is a trusted Retail located at Booth No. 97-98 , City Center, Sector 34 C, Chandigarh, 160022, India.",
-  "address": "Booth No. 97-98 , City Center, Sector 34 C, Chandigarh, 160022, India",
-  "phone": "+91 94176 30060",
+  "description": "Angels Stationery & Gift Centre is a trusted Retail located at SCO 2, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "SCO 2, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 70876 81819",
   "hours": "",
   "services": [
     {
-      "name": "Grocery Essentials",
-      "description": "Fresh produce, pantry staples and snacks for everyday cooking."
+      "name": "Stationery Essentials",
+      "description": "Pens, notebooks, and office basics for students and professionals"
     },
     {
-      "name": "Home Goods",
-      "description": "Practical items for household maintenance and decor."
+      "name": "Gift Collection",
+      "description": "Handpicked gifts for birthdays, festivals, and special occasions"
     },
     {
-      "name": "Personal Care",
-      "description": "Basic toiletries and grooming products at affordable prices."
+      "name": "Personalized Items",
+      "description": "Customizable cards, mugs, and accessories for a personal touch"
     }
   ]
 };
