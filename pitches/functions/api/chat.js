@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ram Chaat Bhandar (Ambala wale)",
+  "name": "BITS&BITES",
   "category": "Food & Beverage",
-  "description": "Ram Chaat Bhandar (Ambala wale) is a trusted Food & Beverage located at 75, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "75, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 93151 10439",
+  "description": "BITS&BITES is a trusted Food & Beverage located at shop no 99 and 138 , sector 34-c near gurudwara sahib, Chandigarh, 160022, India.",
+  "address": "shop no 99 and 138 , sector 34-c near gurudwara sahib, Chandigarh, 160022, India",
+  "phone": "+91 98887 58430",
   "hours": "",
   "services": [
     {
-      "name": "Traditional Chaat",
-      "description": "A mix of tangy, spicy, and sweet flavors using authentic recipes."
+      "name": "Dine‑in",
+      "description": "Enjoy meals comfortably at our convenient location"
     },
     {
-      "name": "Fresh Snacks",
-      "description": "Crispy samosas, pakoras, and other popular street snacks."
+      "name": "Takeaway",
+      "description": "Quickly pick up your order for on‑the‑go enjoyment"
     },
     {
-      "name": "Beverages",
-      "description": "Cold drinks and traditional Indian beverages to complement the chaat."
+      "name": "Delivery",
+      "description": "Get food delivered to your doorstep within Chandigarh"
     }
   ]
 };
