@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NEW 6-10 SUPER MARKET",
+  "name": "LIQUOR AND WINE SHOP",
   "category": "Retail",
-  "description": "NEW 6-10 SUPER MARKET is a trusted Retail located at Shop No 380, near UCO Bank, Sector 44D, Sector 44, Chandigarh, 160043, India.",
-  "address": "Shop No 380, near UCO Bank, Sector 44D, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 97817 33429",
+  "description": "LIQUOR AND WINE SHOP is a trusted Retail located at Shop no 154, Attawa Chowk, near kaul farm, Village Atawa, Sector 42, Chandigarh, 160036, India.",
+  "address": "Shop no 154, Attawa Chowk, near kaul farm, Village Atawa, Sector 42, Chandigarh, 160036, India",
+  "phone": "+91 88720 98826",
   "hours": "",
   "services": [
     {
-      "name": "Grocery Retail",
-      "description": "Visit our physical store to buy daily essentials."
+      "name": "Wine Selection",
+      "description": "A range of Indian and imported wines for every palate"
     },
     {
-      "name": "Location Access",
-      "description": "Easy to find near UCO Bank in Sector 44D."
+      "name": "Spirits & Liqueurs",
+      "description": "Premium whiskies, vodkas, rums and liqueurs"
+    },
+    {
+      "name": "Beer & Craft Brews",
+      "description": "Popular lagers and craft beers from local and national breweries"
     }
   ]
 };
