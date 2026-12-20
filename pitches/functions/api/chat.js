@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Oven Fresh",
+  "name": "Jasleen Cakery(Home Bakery)",
   "category": "Food & Beverage",
-  "description": "Oven Fresh is a trusted Food & Beverage located at Sco 437-438, 35C, Chandigarh, 160022, India.",
-  "address": "Sco 437-438, 35C, Chandigarh, 160022, India",
-  "phone": "+91 98888 77766",
+  "description": "Jasleen Cakery(Home Bakery) is a trusted Food & Beverage located at 135, Sector 44 A, Sector 44, Chandigarh, 160043, India.",
+  "address": "135, Sector 44 A, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 98150 63569",
   "hours": "",
-  "services": [
-    {
-      "name": "Bakery Items",
-      "description": "Freshly baked breads and pastries made on-site."
-    },
-    {
-      "name": "Hot Meals",
-      "description": "Warm, ready-to-serve dishes using local ingredients."
-    },
-    {
-      "name": "Delivery",
-      "description": "Convenient delivery service within the city."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
