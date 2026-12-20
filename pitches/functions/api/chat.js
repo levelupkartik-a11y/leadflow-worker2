@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NEW CAPITAL BAKERY",
-  "category": "Food & Beverage",
-  "description": "NEW CAPITAL BAKERY is a trusted Food & Beverage located at 29, Sarovar Path, Sector 21C, Sector 21, Chandigarh, 160022, India.",
-  "address": "29, Sarovar Path, Sector 21C, Sector 21, Chandigarh, 160022, India",
-  "phone": "+91 80548 05451",
+  "name": "AROUND THE CLOCK",
+  "category": "Retail",
+  "description": "AROUND THE CLOCK is a trusted Retail located at Sco No -4, near Gurudwara, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Sco No -4, near Gurudwara, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 6284 896 394",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Convenient Shopping",
+      "description": "Browse a wide range of everyday items right in the heart of Sector 34."
+    },
+    {
+      "name": "Customer Assistance",
+      "description": "Our friendly staff help you find what you need quickly and efficiently."
+    }
+  ]
 };
     
     const systemPrompt = {
