@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Gurcharan Singh Kaushal (Lawyer in Chandigarh)",
+  "name": "Advocate Pardhuman Garg office",
   "category": "Professional Services",
-  "description": "Advocate Gurcharan Singh Kaushal (Lawyer in Chandigarh) is a trusted Professional Services located at Chamber No. 453, District Court Complex, Sector 43, Chandigarh, 160036, India.",
-  "address": "Chamber No. 453, District Court Complex, Sector 43, Chandigarh, 160036, India",
-  "phone": "+91 99143 62246",
+  "description": "Advocate Pardhuman Garg office is a trusted Professional Services located at House no.1491, 43B, Sector 43, Chandigarh, 160043, India.",
+  "address": "House no.1491, 43B, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 98766 30014",
   "hours": "",
   "services": [
     {
       "name": "Legal Consultation",
-      "description": "Professional legal advice on various matters."
+      "description": "Professional legal advice and guidance."
     },
     {
       "name": "Court Representation",
-      "description": "Advocacy services at the District Court Complex."
+      "description": "Advocacy services for legal proceedings."
     }
   ]
 };
