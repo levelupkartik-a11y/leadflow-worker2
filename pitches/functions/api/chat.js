@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shiv Electrician and Ac technician",
+  "name": "Mukesh kumar electrician",
   "category": "Home Services",
-  "description": "Shiv Electrician and Ac technician is a trusted Home Services located at B, Sector 30, Sector 20, Chandigarh, 160030, India.",
-  "address": "B, Sector 30, Sector 20, Chandigarh, 160030, India",
-  "phone": "+91 97799 99791",
+  "description": "Mukesh kumar electrician is a trusted Home Services located at near Old PNB, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
+  "address": "near Old PNB, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 79866 76294",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Repairs",
-      "description": "Expert handling of household electrical issues."
+      "name": "Home Electrical Services",
+      "description": "We provide general electrical assistance for your home. Services are tailored to your specific needs."
     },
     {
-      "name": "AC Maintenance",
-      "description": "Technician-led service for air conditioning units."
+      "name": "Local Assistance",
+      "description": "We serve the Sector 45 and Burail area. Contact us for reliable local support."
     }
   ]
 };
