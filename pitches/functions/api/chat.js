@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sameer Car Mechanic in Chandigarh",
+  "name": "Shahnawaz",
   "category": "Home Services",
-  "description": "Sameer Car Mechanic in Chandigarh is a trusted Home Services located at Sector 22C, Sector 22, Chandigarh, 160032, India.",
-  "address": "Sector 22C, Sector 22, Chandigarh, 160032, India",
-  "phone": "+91 62837 48685",
+  "description": "Shahnawaz is a trusted Home Services located at Unnamed Road, Sector 43, Chandigarh, 160043, India.",
+  "address": "Unnamed Road, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 94182 57861",
   "hours": "",
-  "services": [
-    {
-      "name": "Car Repair Services",
-      "description": "Professional mechanical repairs and servicing for your car."
-    },
-    {
-      "name": "Home Services",
-      "description": "Convenient mechanical assistance delivered to your location in Chandigarh."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
