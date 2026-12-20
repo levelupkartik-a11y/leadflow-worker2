@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BK 37",
+  "name": "Classic Bakery",
   "category": "Food & Beverage",
-  "description": "BK 37 is a trusted Food & Beverage located at Booth no, 118 Sector, Sector 37 C, Sector 37, Chandigarh, 160036, India.",
-  "address": "Booth no, 118 Sector, Sector 37 C, Sector 37, Chandigarh, 160036, India",
-  "phone": "+91 80541 48436",
+  "description": "Classic Bakery is a trusted Food & Beverage located at Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India.",
+  "address": "Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India",
+  "phone": "+91 98786 84168",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Service",
-      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
+      "name": "Food and Beverage Offerings",
+      "description": "Enjoy a selection of food and beverage items at our Chandigarh location."
     }
   ]
 };
