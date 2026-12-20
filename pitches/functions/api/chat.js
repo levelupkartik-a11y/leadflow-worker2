@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Irfan plumber",
+  "name": "MD MOMIN plumber",
   "category": "Home Services",
-  "description": "Irfan plumber is a trusted Home Services located at ४९ D, Sector 50, Chandigarh, 160047, India.",
-  "address": "४९ D, Sector 50, Chandigarh, 160047, India",
-  "phone": "+91 82944 95386",
+  "description": "MD MOMIN plumber is a trusted Home Services located at Small Flats, 1078 /A, Dhanas, Chandigarh, 160025, India.",
+  "address": "Small Flats, 1078 /A, Dhanas, Chandigarh, 160025, India",
+  "phone": "+91 98783 90480",
   "hours": "",
   "services": [
     {
-      "name": "Plumbing Services",
-      "description": "Professional plumbing services for residential and commercial needs."
+      "name": "General Plumbing",
+      "description": "Repair and maintenance for standard home plumbing issues."
+    },
+    {
+      "name": "Leak Repair",
+      "description": "Locating and fixing water leaks in your home or flat."
+    },
+    {
+      "name": "Fixture Installation",
+      "description": "Installation of taps, faucets, and other plumbing fixtures."
     }
   ]
 };
