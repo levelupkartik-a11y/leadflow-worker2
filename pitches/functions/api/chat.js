@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Khalsa Key Maker",
+  "name": "Jibachh housh penter Chandigarh in Mohali",
   "category": "Home Services",
-  "description": "Khalsa Key Maker is a trusted Home Services located at Shop no. 1, chowk, near Nijjer Road, Sector 126, tourist, Model Town, Kharar, Mundi Kharar, Punjab 140301, India.",
-  "address": "Shop no. 1, chowk, near Nijjer Road, Sector 126, tourist, Model Town, Kharar, Mundi Kharar, Punjab 140301, India",
-  "phone": "+91 88470 04423",
+  "description": "Jibachh housh penter Chandigarh in Mohali is a trusted Home Services located at 45b, khera mandir, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
+  "address": "45b, khera mandir, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 88378 81676",
   "hours": "",
   "services": [
     {
-      "name": "Key Cutting",
-      "description": "Precise key cutting services for homes and vehicles."
+      "name": "General Home Maintenance",
+      "description": "We handle essential upkeep tasks for your home. Our services are designed to keep your space functional."
     },
     {
-      "name": "Lock Repair",
-      "description": "Reliable repair services for residential lock issues."
+      "name": "Local Support in Sector 45",
+      "description": "Conveniently located in Burail Village, we serve the immediate neighborhood. This ensures quick response times for local clients."
     }
   ]
 };
