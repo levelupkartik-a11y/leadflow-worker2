@@ -76,16 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Suraj painter contractor",
+  "name": "Yogesh painter textures dico",
   "category": "Home Services",
-  "description": "Suraj painter contractor is a trusted Home Services located at Raghuvanshi complex, 820, Burail, Burail Village, Sector 45A, Chandigarh, 160047, India.",
-  "address": "Raghuvanshi complex, 820, Burail, Burail Village, Sector 45A, Chandigarh, 160047, India",
-  "phone": "+91 90410 57199",
+  "description": "Yogesh painter textures dico is a trusted Home Services located at 255, Phase - II, Kishangarh, Chandigarh, 160101, India.",
+  "address": "255, Phase - II, Kishangarh, Chandigarh, 160101, India",
+  "phone": "+91 82186 14377",
   "hours": "",
   "services": [
     {
-      "name": "Painting Services",
-      "description": "Professional interior and exterior painting for homes, using quality materials and skilled workmanship"
+      "name": "Interior Painting",
+      "description": "Fresh, even coats for walls, ceilings and trims, enhancing any room's look"
+    },
+    {
+      "name": "Exterior Painting",
+      "description": "Durable paint application that protects your home against weather while improving curb appeal"
+    },
+    {
+      "name": "Wall Texturing",
+      "description": "Custom texture finishes create depth and character on interior surfaces"
+    },
+    {
+      "name": "Surface Preparation",
+      "description": "Cleaning, sanding and priming ensure optimal paint adhesion and long‑lasting results"
     }
   ]
 };
