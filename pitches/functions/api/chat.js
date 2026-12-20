@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Oven Fresh",
-  "category": "Food & Beverage",
-  "description": "Oven Fresh is a trusted Food & Beverage located at Sco 437-438, 35C, Chandigarh, 160022, India.",
-  "address": "Sco 437-438, 35C, Chandigarh, 160022, India",
-  "phone": "+91 98888 77766",
+  "name": "Aarav Bakers",
+  "category": "Other",
+  "description": "Aarav Bakers is a trusted Other located at Shiv Mandir Rd, near Hotel Himachal palace, Kajheri, Kajheri Village, Sector 52, Kajheri, Chandigarh, 160036, India.",
+  "address": "Shiv Mandir Rd, near Hotel Himachal palace, Kajheri, Kajheri Village, Sector 52, Kajheri, Chandigarh, 160036, India",
+  "phone": "+91 99155 82941",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Services",
-      "description": "Enjoy a variety of food and beverage offerings at our Chandigarh location."
+      "name": "Fresh Bakery Items",
+      "description": "We bake breads, pastries, and cakes using traditional recipes."
     }
   ]
 };
