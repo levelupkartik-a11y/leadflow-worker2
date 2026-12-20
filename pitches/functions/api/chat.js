@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kuldeep Emporium",
+  "name": "Ahalya Garments",
   "category": "Retail",
-  "description": "Kuldeep Emporium is a trusted Retail located at SCO-85, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "SCO-85, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 99922 41356",
+  "description": "Ahalya Garments is a trusted Retail located at inside Exibition Ground, near Petrol Pumb, 34D, Sector 34, Chandigarh, 160022, India.",
+  "address": "inside Exibition Ground, near Petrol Pumb, 34D, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 78765 29282",
   "hours": "",
   "services": [
     {
-      "name": "Retail Sales",
-      "description": "Purchase everyday items from a trusted local store"
+      "name": "Apparel Selection",
+      "description": "Browse a curated selection of garments suitable for various occasions."
+    },
+    {
+      "name": "In-Store Shopping",
+      "description": "Visit our location near the petrol pump for a direct in-person experience."
     }
   ]
 };
