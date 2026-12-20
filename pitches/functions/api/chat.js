@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Puneet Chhabra",
-  "category": "Professional Services",
-  "description": "Advocate Puneet Chhabra is a trusted Professional Services located at chamber no. 248, District Court, 43B, Sector 43, Chandigarh, 160036, India.",
-  "address": "chamber no. 248, District Court, 43B, Sector 43, Chandigarh, 160036, India",
-  "phone": "+91 73073 44444",
+  "name": "Sher Singh Rathore and Associates",
+  "category": "Other",
+  "description": "Sher Singh Rathore and Associates is a trusted Other located at 406, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
+  "address": "406, Sector 43-A, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 94170 88130",
   "hours": "",
   "services": [
     {
-      "name": "Court Representation",
-      "description": "Legal advocacy at the District Court Chandigarh."
+      "name": "General Services",
+      "description": "Trusted professional services based in Chandigarh."
     },
     {
-      "name": "Legal Consultation",
-      "description": "Professional legal advice from our office."
+      "name": "Local Consultation",
+      "description": "Accessible support for clients in Sector 43."
     }
   ]
 };
