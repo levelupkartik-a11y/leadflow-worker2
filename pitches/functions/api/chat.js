@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Boss mechanics chandigarh",
+  "name": "Saini Autos",
   "category": "Home Services",
-  "description": "Boss mechanics chandigarh is a trusted Home Services located at near petrol pump, Sector 43, Chandigarh, 160043, India.",
-  "address": "near petrol pump, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 99156 27687",
+  "description": "Saini Autos is a trusted Home Services located at Booth No 68, Sector 43-B, (Near Petrol Pump), Scooter Market, Chandigarh, 160043, India.",
+  "address": "Booth No 68, Sector 43-B, (Near Petrol Pump), Scooter Market, Chandigarh, 160043, India",
+  "phone": "+91 94173 97423",
   "hours": "",
   "services": [
     {
       "name": "General Home Services",
-      "description": "Professional home services delivered right to your doorstep in Chandigarh."
+      "description": "Professional home services provided at our Chandigarh location."
     }
   ]
 };
