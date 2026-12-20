@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "GG WELLNESS CLUB",
+  "name": "Paik Clinic - Rheumatology/ Gynae",
   "category": "Health & Wellness",
-  "description": "GG WELLNESS CLUB is a trusted Health & Wellness located at 1450, Sector 42 B, 42B, Sector 42, Chandigarh, 160036, India.",
-  "address": "1450, Sector 42 B, 42B, Sector 42, Chandigarh, 160036, India",
-  "phone": "+91 98883 10444",
+  "description": "Paik Clinic - Rheumatology/ Gynae is a trusted Health & Wellness located at House no 704, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
+  "address": "House no 704, Sector 43-A, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 62399 43704",
   "hours": "",
   "services": [
     {
-      "name": "Wellness Services",
-      "description": "General health and wellness support located in Chandigarh."
+      "name": "Rheumatology Consultations",
+      "description": "Specialized diagnosis and treatment for joint and autoimmune disorders."
+    },
+    {
+      "name": "Gynecology Services",
+      "description": "Comprehensive care for women's reproductive health and wellness."
     }
   ]
 };
