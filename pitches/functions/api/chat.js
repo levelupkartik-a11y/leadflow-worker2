@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Automotive Mechanics Garage",
-  "category": "Retail",
-  "description": "Automotive Mechanics Garage is a trusted Retail located at Airport Road Light Chownk, Plot Old, near Sunny water tanker, Old airport lights, Raipur Khurd, Raipur, Chandigarh, 160002, India.",
-  "address": "Airport Road Light Chownk, Plot Old, near Sunny water tanker, Old airport lights, Raipur Khurd, Raipur, Chandigarh, 160002, India",
-  "phone": "+91 98889 83972",
+  "name": "Hair Lounge",
+  "category": "Beauty & Personal Care",
+  "description": "Hair Lounge is a trusted Beauty & Personal Care located at Ground floor, SCO-289, next to Raymond's, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "Ground floor, SCO-289, next to Raymond's, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 91151 05356",
   "hours": "",
   "services": [
     {
-      "name": "Retail Automotive Services",
-      "description": "Professional automotive services and repairs provided at our Chandigarh location."
+      "name": "Hair Styling & Care",
+      "description": "Professional hair care services tailored to your personal style."
+    },
+    {
+      "name": "Personal Grooming",
+      "description": "Essential beauty and personal care treatments in Sector 35."
     }
   ]
 };
