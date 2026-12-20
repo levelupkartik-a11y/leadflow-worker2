@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hotel Chandigarh Elite",
+  "name": "The Kaptain's Retreat",
   "category": "Other",
-  "description": "Hotel Chandigarh Elite is a trusted Other located at SCO 2910, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 2910, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 81469 71222",
+  "description": "The Kaptain's Retreat is a trusted Other located at 303-304, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India.",
+  "address": "303-304, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 90411 10246",
   "hours": "",
   "services": [
     {
-      "name": "Guest Accommodation",
-      "description": "Comfortable rooms for travelers seeking a reliable base in Chandigarh."
+      "name": "General Services",
+      "description": "We provide our core services with a focus on quality and reliability."
     },
     {
-      "name": "Central Location Access",
-      "description": "Strategically positioned in Sector 22 for easy city navigation."
+      "name": "Customer Support",
+      "description": "Our staff is ready to assist you with any questions you may have."
     }
   ]
 };
