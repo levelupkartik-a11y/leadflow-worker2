@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gopal Sweets Chandigarh",
+  "name": "GUR KI ASEES",
   "category": "Food & Beverage",
-  "description": "Gopal Sweets Chandigarh is a trusted Food & Beverage located at 417-18, Sub. City Center, 35C, Sector 35, Chandigarh, Punjab 160022, India.",
-  "address": "417-18, Sub. City Center, 35C, Sector 35, Chandigarh, Punjab 160022, India",
-  "phone": "+91 97813 00687",
+  "description": "GUR KI ASEES is a trusted Food & Beverage located at BOOTH NO 410, BOOTH MARKET, Sector 44D, Sector 44, Chandigarh, 160043, India.",
+  "address": "BOOTH NO 410, BOOTH MARKET, Sector 44D, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 98885 08787",
   "hours": "",
   "services": [
     {
-      "name": "Traditional Indian Sweets",
-      "description": "Enjoy a selection of classic Indian confections. Perfect for daily treats or special occasions."
+      "name": "Fresh Food Service",
+      "description": "We prepare and serve fresh food and beverages. The menu is designed for consistent quality."
     },
     {
-      "name": "In-Store Purchases",
-      "description": "Visit our Sector 35 location to buy sweets. Located within Sub. City Center."
+      "name": "Market Location Access",
+      "description": "Visit us easily at Booth No 410. We are situated within the busy Booth Market area."
     }
   ]
 };
