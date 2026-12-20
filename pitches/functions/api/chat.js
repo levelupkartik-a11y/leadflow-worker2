@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Unique Furniture",
+  "name": "Luxmi Furniture",
   "category": "Retail",
-  "description": "Unique Furniture is a trusted Retail located at Shop no. 221, near post office, Furniture Market, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop no. 221, near post office, Furniture Market, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98154 20942",
+  "description": "Luxmi Furniture is a trusted Retail located at Shop No 248-249, 256-257, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop No 248-249, 256-257, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98038 87777",
   "hours": "",
   "services": [
     {
-      "name": "Retail Furniture Sales",
-      "description": "Browse a selection of furniture pieces. The store operates as a retail shop."
-    },
-    {
-      "name": "In-Market Location",
-      "description": "Conveniently situated within the Furniture Market. Located near the post office in Sector 34C."
+      "name": "Furniture Retail",
+      "description": "Visit our store to explore our retail furniture collection in Chandigarh."
     }
   ]
 };
