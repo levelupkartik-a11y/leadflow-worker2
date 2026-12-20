@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hair Empires - The Luxury Salon !",
+  "name": "Fancy Hair Dressers Ladies & Gents",
   "category": "Beauty & Personal Care",
-  "description": "Hair Empires - The Luxury Salon ! is a trusted Beauty & Personal Care located at SCO 138-139-140, 43B, Sector 43, Chandigarh, 160043, India.",
-  "address": "SCO 138-139-140, 43B, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 88720 04343",
+  "description": "Fancy Hair Dressers Ladies & Gents is a trusted Beauty & Personal Care located at shop no 07, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
+  "address": "shop no 07, Sector 43-A, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 94782 73428",
   "hours": "",
   "services": [
     {
-      "name": "Hair Care",
-      "description": "Professional hair styling, treatments, and cuts tailored to your unique look."
+      "name": "Hair Styling",
+      "description": "Professional hair care and styling for ladies and gents."
     },
     {
       "name": "Personal Care",
-      "description": "Comprehensive beauty and personal care services in a luxury setting."
+      "description": "Quality beauty and personal care treatments tailored to your needs."
     }
   ]
 };
