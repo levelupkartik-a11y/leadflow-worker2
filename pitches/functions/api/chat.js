@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Masala Art - Hotel Metro 43",
+  "name": "Gopal Sweets Chandigarh",
   "category": "Food & Beverage",
-  "description": "The Masala Art - Hotel Metro 43 is a trusted Food & Beverage located at Hotel Metro 43, SCO 115 & 116 43B, Sector 44, Chandigarh 160043, India.",
-  "address": "Hotel Metro 43, SCO 115 & 116 43B, Sector 44, Chandigarh 160043, India",
-  "phone": "+91 97793 66688",
+  "description": "Gopal Sweets Chandigarh is a trusted Food & Beverage located at 417-18, Sub. City Center, 35C, Sector 35, Chandigarh, Punjab 160022, India.",
+  "address": "417-18, Sub. City Center, 35C, Sector 35, Chandigarh, Punjab 160022, India",
+  "phone": "+91 97813 00687",
   "hours": "",
   "services": [
     {
-      "name": "Food and Beverage Service",
-      "description": "Dining options provided as part of the hotel facility."
+      "name": "Traditional Indian Sweets",
+      "description": "Enjoy a selection of classic Indian confections. Perfect for daily treats or special occasions."
+    },
+    {
+      "name": "In-Store Purchases",
+      "description": "Visit our Sector 35 location to buy sweets. Located within Sub. City Center."
     }
   ]
 };
