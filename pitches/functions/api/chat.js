@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Asha Boutique. The ladies' hub",
+  "name": "Reya's Elite Pet Arcade",
   "category": "Retail",
-  "description": "Asha Boutique. The ladies' hub is a trusted Retail located at H. No. - 1204, At Ground, SECTOR-46B, near St. Marry's School, 46B, Sector 46, Chandigarh, 160047, India.",
-  "address": "H. No. - 1204, At Ground, SECTOR-46B, near St. Marry's School, 46B, Sector 46, Chandigarh, 160047, India",
-  "phone": "+91 88821 91552",
+  "description": "Reya's Elite Pet Arcade is a trusted Retail located at City Center, Quiet Office-7, opposite Khukhrain Bhawan, Sector 35A, Sector 35, Chandigarh, 160022, India.",
+  "address": "City Center, Quiet Office-7, opposite Khukhrain Bhawan, Sector 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 94780 89295",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Pet Toy Sales",
+      "description": "Wide selection of durable toys for all breeds."
+    },
+    {
+      "name": "Interactive Play Zones",
+      "description": "Safe spaces for dogs to run, jump, and socialize."
+    },
+    {
+      "name": "Pet Care Advice",
+      "description": "Expert tips on grooming, nutrition, and behavior."
+    }
+  ]
 };
     
     const systemPrompt = {
