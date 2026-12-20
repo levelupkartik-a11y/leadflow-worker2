@@ -76,28 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Badri Plumber & Contractor",
+  "name": "Arman plumber",
   "category": "Home Services",
-  "description": "Badri Plumber & Contractor is a trusted Home Services located at House No.843, near Old PNB Bank, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
-  "address": "House No.843, near Old PNB Bank, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 98762 38791",
+  "description": "Arman plumber is a trusted Home Services located at House no 2621, Block A, Sector 49, Chandigarh, 160047, India.",
+  "address": "House no 2621, Block A, Sector 49, Chandigarh, 160047, India",
+  "phone": "+91 62831 02989",
   "hours": "",
   "services": [
     {
-      "name": "Leak Repair",
-      "description": "Fixing pipe leaks promptly for homes and businesses."
+      "name": "Home Plumbing",
+      "description": "General plumbing services for residential homes in Chandigarh."
     },
     {
-      "name": "Pipe Installation",
-      "description": "Installing new pipes for construction and renovation projects."
-    },
-    {
-      "name": "Drain Cleaning",
-      "description": "Clearing clogged drains to restore proper flow."
-    },
-    {
-      "name": "Fixture Installation",
-      "description": "Installing faucets, toilets, and other fixtures."
+      "name": "Home Services",
+      "description": "Trusted maintenance and repair services for your home."
     }
   ]
 };
