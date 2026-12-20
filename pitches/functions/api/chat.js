@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Healing Pharmacy",
+  "name": "Saini Medical Store",
   "category": "Health & Wellness",
-  "description": "Healing Pharmacy is a trusted Health & Wellness located at ground, Sco 18-19, inside Healing Hospital, Sector 34A, Sector 34, Chandigarh, 160022, India.",
-  "address": "ground, Sco 18-19, inside Healing Hospital, Sector 34A, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 99154 43191",
+  "description": "Saini Medical Store is a trusted Health & Wellness located at opp. kashturba Gandhi Aashram, Sector 34B, Yamunanagar, Chandigarh, 160022, India.",
+  "address": "opp. kashturba Gandhi Aashram, Sector 34B, Yamunanagar, Chandigarh, 160022, India",
+  "phone": "+91 98127 96258",
   "hours": "",
   "services": []
 };
