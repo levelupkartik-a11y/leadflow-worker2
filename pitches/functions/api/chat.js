@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Tulum Restaurant",
+  "name": "Chef Kapoor's",
   "category": "Food & Beverage",
-  "description": "Tulum Restaurant is a trusted Food & Beverage located at sco 165-167, Sector 34B, Sector 34, Chandigarh, 160022, India.",
-  "address": "sco 165-167, Sector 34B, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 70713 70711",
+  "description": "Chef Kapoor's is a trusted Food & Beverage located at Booth No. 41, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Booth No. 41, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 76962 03474",
   "hours": "",
   "services": [
     {
-      "name": "Dine-In",
-      "description": "Enjoy freshly prepared meals in a comfortable indoor setting"
-    },
-    {
-      "name": "Takeaway",
-      "description": "Order your favorite dishes to enjoy at home or on the go"
+      "name": "Food & Beverage Offerings",
+      "description": "Serves a variety of dishes and drinks from our booth in Sector 34, Chandigarh."
     }
   ]
 };
