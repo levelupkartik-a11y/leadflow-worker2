@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rocking",
+  "name": "Sai Gems & Jewellers",
   "category": "Retail",
-  "description": "Rocking is a trusted Retail located at house no.3209, Sector 35D, lane-1 Jan Marg, d, •, Sector 35, Chandigarh, 160022, India.",
-  "address": "house no.3209, Sector 35D, lane-1 Jan Marg, d, •, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98150 67329",
+  "description": "Sai Gems & Jewellers is a trusted Retail located at Shop No. 42-43, Sector 38C, Sector 38, Chandigarh, 160014, India.",
+  "address": "Shop No. 42-43, Sector 38C, Sector 38, Chandigarh, 160014, India",
+  "phone": "+91 98155 04978",
   "hours": "",
-  "services": [
-    {
-      "name": "General Retail",
-      "description": "Visit our store in Sector 35D for retail goods."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
