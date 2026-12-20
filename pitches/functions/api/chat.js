@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brij Property Sandeep Walia",
+  "name": "Inderjit Properties",
   "category": "Professional Services",
-  "description": "Brij Property Sandeep Walia is a trusted Professional Services located at 1st Floor, S.C.O, 144-145, Dakshin Marg, Sector 34A, Chandigarh, 160022, India.",
-  "address": "1st Floor, S.C.O, 144-145, Dakshin Marg, Sector 34A, Chandigarh, 160022, India",
-  "phone": "+91 90562 22111",
+  "description": "Inderjit Properties is a trusted Professional Services located at GF, SCO 188-190, Sub. City Center, Sector 34A, Sector 34, Chandigarh, 160022, India.",
+  "address": "GF, SCO 188-190, Sub. City Center, Sector 34A, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98140 07777",
   "hours": "",
   "services": [
     {
-      "name": "Property Buying Assistance",
-      "description": "We help you find and purchase the right property with expert guidance."
+      "name": "Property Consultation",
+      "description": "Expert advice on buying, selling, and managing properties."
     },
     {
-      "name": "Property Selling Assistance",
-      "description": "We market and negotiate the sale of your property for optimal results."
-    },
-    {
-      "name": "Rental Management",
-      "description": "We manage rental listings and tenant relations for hassle‑free leasing."
+      "name": "Real Estate Assistance",
+      "description": "Support throughout the transaction process with transparent guidance."
     }
   ]
 };
