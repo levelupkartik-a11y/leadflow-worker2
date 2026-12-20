@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Life Style Beauty Parlour",
+  "name": "Relax Zone Thai Spa",
   "category": "Beauty & Personal Care",
-  "description": "Life Style Beauty Parlour is a trusted Beauty & Personal Care located at Booth no.11, Mini Market, 43B, Sector 43, Chandigarh, 160043, India.",
-  "address": "Booth no.11, Mini Market, 43B, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 90417 24341",
+  "description": "Relax Zone Thai Spa is a trusted Beauty & Personal Care located at 2ND FLOOR, Sco-453-54, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "2ND FLOOR, Sco-453-54, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 99915 35050",
   "hours": "",
   "services": []
 };
