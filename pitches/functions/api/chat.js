@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sunder Emporium",
+  "name": "Harvinder Singh G",
   "category": "Retail",
-  "description": "Sunder Emporium is a trusted Retail located at Inner Market, S.C.O. 94, near Congress Bhawan, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Inner Market, S.C.O. 94, near Congress Bhawan, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 70877 83535",
+  "description": "Harvinder Singh G is a trusted Retail located at Shop No 1, Sector 43, Chandigarh, 160043, India.",
+  "address": "Shop No 1, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 75080 47102",
   "hours": "",
   "services": [
     {
-      "name": "General Retail",
-      "description": "Visit our store in Sector 35 to browse our available selection."
-    },
-    {
-      "name": "In-Store Service",
-      "description": "Receive direct service at our Inner Market location."
+      "name": "Retail Sales",
+      "description": "General retail goods available in store."
     }
   ]
 };
