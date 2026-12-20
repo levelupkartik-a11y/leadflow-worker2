@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Aneesh Maini",
-  "category": "Health & Wellness",
-  "description": "Dr Aneesh Maini is a trusted Health & Wellness located at 1609, near get well pet clinic, Sector 44 B, 44B, Sector 44, Chandigarh, 160043, India.",
-  "address": "1609, near get well pet clinic, Sector 44 B, 44B, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 84110 40319",
+  "name": "Advocate Puneet Chhabra",
+  "category": "Professional Services",
+  "description": "Advocate Puneet Chhabra is a trusted Professional Services located at chamber no. 248, District Court, 43B, Sector 43, Chandigarh, 160036, India.",
+  "address": "chamber no. 248, District Court, 43B, Sector 43, Chandigarh, 160036, India",
+  "phone": "+91 73073 44444",
   "hours": "",
   "services": [
     {
-      "name": "Health Consultations",
-      "description": "Professional guidance for your overall health."
+      "name": "Court Representation",
+      "description": "Legal advocacy at the District Court Chandigarh."
     },
     {
-      "name": "Wellness Support",
-      "description": "Supportive care to maintain your well-being."
+      "name": "Legal Consultation",
+      "description": "Professional legal advice from our office."
     }
   ]
 };
