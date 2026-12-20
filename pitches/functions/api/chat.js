@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NANDANI KUMARI STORE",
+  "name": "BHARAT MEDICAL STORES",
   "category": "Health & Wellness",
-  "description": "NANDANI KUMARI STORE is a trusted Health & Wellness located at Booth No 26, Food Market, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Booth No 26, Food Market, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 96316 82001",
+  "description": "BHARAT MEDICAL STORES is a trusted Health & Wellness located at SCF No. 32, Sector 16 D, Sector 16, Chandigarh, 160015, India.",
+  "address": "SCF No. 32, Sector 16 D, Sector 16, Chandigarh, 160015, India",
+  "phone": "+91 98150 00725",
   "hours": "",
   "services": [
     {
       "name": "Health & Wellness Products",
-      "description": "A range of natural supplements, herbal remedies, and wellness items for daily health."
+      "description": "Offers a wide range of health and wellness items, including supplements, first aid kits and personal care products."
+    },
+    {
+      "name": "Medical Supplies",
+      "description": "Provides essential medical equipment and supplies for everyday health needs."
     }
   ]
 };
