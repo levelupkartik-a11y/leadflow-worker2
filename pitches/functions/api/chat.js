@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chandigarh Auto Repair",
+  "name": "Shri Ram Auto repair",
   "category": "Home Services",
-  "description": "Chandigarh Auto Repair is a trusted Home Services located at Shop No 1961/2, near Saini Gurudwara, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
-  "address": "Shop No 1961/2, near Saini Gurudwara, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
-  "phone": "+91 89688 60624",
+  "description": "Shri Ram Auto repair is a trusted Home Services located at PP6V+J99, Kajheri Village, Sector 52, Chandigarh, 160036, India.",
+  "address": "PP6V+J99, Kajheri Village, Sector 52, Chandigarh, 160036, India",
+  "phone": "+91 89681 51548",
   "hours": "",
   "services": [
     {
-      "name": "General Vehicle Repair",
-      "description": "Professional auto repair services located conveniently in Burail Village, Sector 45-B, Chandigarh."
+      "name": "General Auto Repair",
+      "description": "Reliable mechanical repairs and maintenance services for your vehicle."
     },
     {
-      "name": "Home Services Auto Care",
-      "description": "Trusted automotive home services near Saini Gurudwara for your convenience."
+      "name": "Vehicle Diagnostics",
+      "description": "Accurate troubleshooting and problem identification for your car."
     }
   ]
 };
