@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mahavir Furniture & Furnishings",
+  "name": "Furniture Palace",
   "category": "Retail",
-  "description": "Mahavir Furniture & Furnishings is a trusted Retail located at Shop-218-219, Furniture Market, SCO 166, Bay, Sector 34C, Chandigarh, 160022, India.",
-  "address": "Shop-218-219, Furniture Market, SCO 166, Bay, Sector 34C, Chandigarh, 160022, India",
-  "phone": "+91 90414 94911",
+  "description": "Furniture Palace is a trusted Retail located at Booth No. 194, Opposite Government High School, Sub. City Center, Sector 34C, Chandigarh, 160022, India.",
+  "address": "Booth No. 194, Opposite Government High School, Sub. City Center, Sector 34C, Chandigarh, 160022, India",
+  "phone": "+91 95920 99097",
   "hours": "",
   "services": [
     {
-      "name": "Furniture Retail",
-      "description": "Explore our collection of quality furniture items for your home."
+      "name": "Living Room Furniture",
+      "description": "Sofas, coffee tables, and accent pieces crafted for comfort and style."
     },
     {
-      "name": "Furnishings",
-      "description": "Find the right furnishings to match your home decor."
+      "name": "Bedroom Furniture",
+      "description": "Beds, wardrobes, and nightstands to create restful sleep environments."
+    },
+    {
+      "name": "Office Furniture",
+      "description": "Desks, chairs, and storage solutions that enhance productivity."
     }
   ]
 };
