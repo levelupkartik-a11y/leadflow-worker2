@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "New Style",
-  "category": "Beauty & Personal Care",
-  "description": "New Style is a trusted Beauty & Personal Care located at Bijwara Market, Sector 22D, Sec 22d, Chandigarh, 160022, India.",
-  "address": "Bijwara Market, Sector 22D, Sec 22d, Chandigarh, 160022, India",
-  "phone": "+91 97799 59106",
+  "name": "Classic 44",
+  "category": "Food & Beverage",
+  "description": "Classic 44 is a trusted Food & Beverage located at Booth no, 32, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Booth no, 32, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 82848 58334",
   "hours": "",
   "services": [
     {
-      "name": "Beauty Services",
-      "description": "Professional beauty treatments at our Sector 22D location."
+      "name": "Quick Bites",
+      "description": "Ready‑to‑eat snacks prepared fresh daily"
     },
     {
-      "name": "Personal Care",
-      "description": "Essential personal care services for clients in Chandigarh."
+      "name": "Beverages",
+      "description": "Cold drinks and traditional Indian refreshments"
     }
   ]
 };
