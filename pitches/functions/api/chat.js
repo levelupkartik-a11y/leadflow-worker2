@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Angels Stationery & Gift Centre",
+  "name": "CHANDIGARH HARDWARE",
   "category": "Retail",
-  "description": "Angels Stationery & Gift Centre is a trusted Retail located at SCO 2, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "SCO 2, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 70876 81819",
+  "description": "CHANDIGARH HARDWARE is a trusted Retail located at Booth No 209, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Booth No 209, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98151 55569",
   "hours": "",
-  "services": [
-    {
-      "name": "Stationery Essentials",
-      "description": "Pens, notebooks, and office basics for students and professionals"
-    },
-    {
-      "name": "Gift Collection",
-      "description": "Handpicked gifts for birthdays, festivals, and special occasions"
-    },
-    {
-      "name": "Personalized Items",
-      "description": "Customizable cards, mugs, and accessories for a personal touch"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
