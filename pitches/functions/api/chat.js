@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Classic 44",
+  "name": "Mom's cake",
   "category": "Food & Beverage",
-  "description": "Classic 44 is a trusted Food & Beverage located at Booth no, 32, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Booth no, 32, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 82848 58334",
+  "description": "Mom's cake is a trusted Food & Beverage located at 1218, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "1218, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98722 57760",
   "hours": "",
   "services": [
     {
-      "name": "Quick Bites",
-      "description": "Ready‑to‑eat snacks prepared fresh daily"
+      "name": "Custom Cakes",
+      "description": "Freshly prepared cakes for birthdays and celebrations."
     },
     {
-      "name": "Beverages",
-      "description": "Cold drinks and traditional Indian refreshments"
+      "name": "Baked Goods",
+      "description": "Variety of pastries and desserts available daily."
     }
   ]
 };
