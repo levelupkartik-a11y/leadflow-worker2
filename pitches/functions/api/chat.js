@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BeeBabe",
-  "category": "Food & Beverage",
-  "description": "BeeBabe is a trusted Food & Beverage located at SCF 29/30, 1st floor, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCF 29/30, 1st floor, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 84272 92929",
+  "name": "NOOR CREATION",
+  "category": "Retail",
+  "description": "NOOR CREATION is a trusted Retail located at Shop No 151, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop No 151, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 99144 01295",
   "hours": "",
-  "services": [
-    {
-      "name": "Dining",
-      "description": "Enjoy on-site dining experience with a variety of dishes."
-    },
-    {
-      "name": "Takeaway",
-      "description": "Convenient takeaway options for busy days."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
