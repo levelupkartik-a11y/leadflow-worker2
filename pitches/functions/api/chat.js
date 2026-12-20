@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NANUZ EXPORT",
-  "category": "Retail",
-  "description": "NANUZ EXPORT is a trusted Retail located at Computer Market, SCO 70, Tribune Rd, near Gurudwra Chowk, 20C, Sector 20, Chandigarh, 160020, India.",
-  "address": "Computer Market, SCO 70, Tribune Rd, near Gurudwra Chowk, 20C, Sector 20, Chandigarh, 160020, India",
-  "phone": "+91 98881 01136",
+  "name": "BeeBabe",
+  "category": "Food & Beverage",
+  "description": "BeeBabe is a trusted Food & Beverage located at SCF 29/30, 1st floor, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCF 29/30, 1st floor, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 84272 92929",
   "hours": "",
   "services": [
     {
-      "name": "In-Store Shopping",
-      "description": "Browse a wide range of products in person."
+      "name": "Dining",
+      "description": "Enjoy on-site dining experience with a variety of dishes."
     },
     {
-      "name": "Customer Assistance",
-      "description": "Get help from friendly staff with product queries."
+      "name": "Takeaway",
+      "description": "Convenient takeaway options for busy days."
     }
   ]
 };
