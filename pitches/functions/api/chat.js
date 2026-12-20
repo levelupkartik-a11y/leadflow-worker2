@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vinod Rathour painter mistre Chandigarh in mohali",
-  "category": "Home Services",
-  "description": "Vinod Rathour painter mistre Chandigarh in mohali is a trusted Home Services located at Sector 48A, Sector 48, Chandigarh, 160047, India.",
-  "address": "Sector 48A, Sector 48, Chandigarh, 160047, India",
-  "phone": "+91 98765 32057",
+  "name": "Paradise Hotel Chd",
+  "category": "Other",
+  "description": "Paradise Hotel Chd is a trusted Other located at S.C.O 13A, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "S.C.O 13A, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 98786 29644",
   "hours": "",
   "services": [
     {
-      "name": "Interior Painting",
-      "description": "Precise painting of walls, ceilings and trims for a fresh, clean look."
+      "name": "Room Accommodation",
+      "description": "Spacious rooms with modern amenities for a restful night."
     },
     {
-      "name": "Exterior Painting",
-      "description": "Durable exterior coats protect your home against weather while enhancing curb appeal."
+      "name": "Dining Services",
+      "description": "On‑site dining serving a variety of local and international dishes."
     },
     {
-      "name": "Wall & Ceiling Finishing",
-      "description": "Smooth finishing for walls and ceilings to prepare surfaces for painting or decoration."
+      "name": "Event & Conference Space",
+      "description": "Flexible spaces for meetings, celebrations, and small events."
     }
   ]
 };
