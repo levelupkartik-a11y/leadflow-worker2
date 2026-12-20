@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chef Kapoor's",
+  "name": "Ram Chaat Bhandar (Ambala wale)",
   "category": "Food & Beverage",
-  "description": "Chef Kapoor's is a trusted Food & Beverage located at Booth No. 41, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Booth No. 41, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 76962 03474",
+  "description": "Ram Chaat Bhandar (Ambala wale) is a trusted Food & Beverage located at 75, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "75, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 93151 10439",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Offerings",
-      "description": "Serves a variety of dishes and drinks from our booth in Sector 34, Chandigarh."
+      "name": "Traditional Chaat",
+      "description": "A mix of tangy, spicy, and sweet flavors using authentic recipes."
+    },
+    {
+      "name": "Fresh Snacks",
+      "description": "Crispy samosas, pakoras, and other popular street snacks."
+    },
+    {
+      "name": "Beverages",
+      "description": "Cold drinks and traditional Indian beverages to complement the chaat."
     }
   ]
 };
