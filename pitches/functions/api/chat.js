@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ahalya Garments",
+  "name": "saroha clothing brand",
   "category": "Retail",
-  "description": "Ahalya Garments is a trusted Retail located at inside Exibition Ground, near Petrol Pumb, 34D, Sector 34, Chandigarh, 160022, India.",
-  "address": "inside Exibition Ground, near Petrol Pumb, 34D, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 78765 29282",
+  "description": "saroha clothing brand is a trusted Retail located at Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 99963 92484",
   "hours": "",
   "services": [
     {
-      "name": "Apparel Selection",
-      "description": "Browse a curated selection of garments suitable for various occasions."
+      "name": "Clothing Sales",
+      "description": "Browse our diverse selection of apparel at our Sector 34 store."
     },
     {
-      "name": "In-Store Shopping",
-      "description": "Visit our location near the petrol pump for a direct in-person experience."
+      "name": "Retail Assistance",
+      "description": "Get help finding the right fit from our friendly staff."
     }
   ]
 };
