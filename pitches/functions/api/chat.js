@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "GUR KI ASEES",
+  "name": "Lahori Dhaba",
   "category": "Food & Beverage",
-  "description": "GUR KI ASEES is a trusted Food & Beverage located at BOOTH NO 410, BOOTH MARKET, Sector 44D, Sector 44, Chandigarh, 160043, India.",
-  "address": "BOOTH NO 410, BOOTH MARKET, Sector 44D, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 98885 08787",
+  "description": "Lahori Dhaba is a trusted Food & Beverage located at 395, Sector 44D, Sector 44, Chandigarh, 160043, India.",
+  "address": "395, Sector 44D, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 90413 60999",
   "hours": "",
   "services": [
     {
-      "name": "Fresh Food Service",
-      "description": "We prepare and serve fresh food and beverages. The menu is designed for consistent quality."
+      "name": "Dine-In",
+      "description": "Enjoy our full menu at our Sector 44D location."
     },
     {
-      "name": "Market Location Access",
-      "description": "Visit us easily at Booth No 410. We are situated within the busy Booth Market area."
+      "name": "Food Service",
+      "description": "Serving delicious dishes in Chandigarh."
     }
   ]
 };
