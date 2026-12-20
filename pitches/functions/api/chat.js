@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Nav Superb Medicos",
+  "name": "GULAB DOCTOR",
   "category": "Health & Wellness",
-  "description": "Nav Superb Medicos is a trusted Health & Wellness located at booths, No. 421 D, Sector 44, Chandigarh, 160043, India.",
-  "address": "booths, No. 421 D, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 98883 47387",
+  "description": "GULAB DOCTOR is a trusted Health & Wellness located at SHOP NO 203, BUS STAND, BACK SIDE ROAD, Sector 43, Chandigarh, 160043, India.",
+  "address": "SHOP NO 203, BUS STAND, BACK SIDE ROAD, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 82849 77306",
   "hours": "",
   "services": [
     {
-      "name": "Health And Wellness Products",
-      "description": "Essential health and wellness items to support your daily well-being."
+      "name": "Health & Wellness Services",
+      "description": "Professional health and wellness care tailored to your needs."
     },
     {
-      "name": "Local Health Support",
-      "description": "Accessible health and wellness supplies conveniently located in Sector 44."
+      "name": "Consultation",
+      "description": "Speak with us for guidance on your health and wellness journey."
     }
   ]
 };
