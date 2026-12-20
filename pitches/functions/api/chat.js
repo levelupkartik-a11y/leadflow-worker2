@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Juliet Hair Salon",
+  "name": "99 Institute of Beauty & Wellness, Chandigarh",
   "category": "Beauty & Personal Care",
-  "description": "Juliet Hair Salon is a trusted Beauty & Personal Care located at BOOTH NO 114, Main Market Rd, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "BOOTH NO 114, Main Market Rd, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98722 14786",
+  "description": "99 Institute of Beauty & Wellness, Chandigarh is a trusted Beauty & Personal Care located at Sec 34-A, SCO-193,194 & 195, near Sham Fashion Mall, opposite Petrol Pump, Chandigarh, 160022, India.",
+  "address": "Sec 34-A, SCO-193,194 & 195, near Sham Fashion Mall, opposite Petrol Pump, Chandigarh, 160022, India",
+  "phone": "+91 93178 88999",
   "hours": "",
-  "services": [
-    {
-      "name": "Hair Cutting",
-      "description": "Precision cuts tailored to your style and face shape."
-    },
-    {
-      "name": "Hair Coloring",
-      "description": "Professional coloring using high‑quality pigments for lasting shine."
-    },
-    {
-      "name": "Hair Styling",
-      "description": "Special occasion or everyday styling with expert techniques."
-    },
-    {
-      "name": "Hair Treatments",
-      "description": "Nourishing treatments to improve hair health and texture."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
