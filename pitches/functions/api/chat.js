@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Manana Car Mechanic",
+  "name": "Chandigarh Auto Repair",
   "category": "Home Services",
-  "description": "Manana Car Mechanic is a trusted Home Services located at Shop No 3 (Backside, Motor Market, 43B, Sector 43, Chandigarh, 160043, India.",
-  "address": "Shop No 3 (Backside, Motor Market, 43B, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 88720 50553",
+  "description": "Chandigarh Auto Repair is a trusted Home Services located at Shop No 1961/2, near Saini Gurudwara, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
+  "address": "Shop No 1961/2, near Saini Gurudwara, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
+  "phone": "+91 89688 60624",
   "hours": "",
   "services": [
     {
-      "name": "Vehicle Maintenance",
-      "description": "Professional car mechanic services located in Sector 43, Chandigarh."
+      "name": "General Vehicle Repair",
+      "description": "Professional auto repair services located conveniently in Burail Village, Sector 45-B, Chandigarh."
     },
     {
-      "name": "Car Repairs",
-      "description": "Trusted home services and mechanical work for your vehicle."
+      "name": "Home Services Auto Care",
+      "description": "Trusted automotive home services near Saini Gurudwara for your convenience."
     }
   ]
 };
