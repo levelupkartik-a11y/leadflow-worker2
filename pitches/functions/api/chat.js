@@ -76,13 +76,30 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Saini Medical Store",
+  "name": "PRATAP BROTHERS CHEMIST",
   "category": "Health & Wellness",
-  "description": "Saini Medical Store is a trusted Health & Wellness located at opp. kashturba Gandhi Aashram, Sector 34B, Yamunanagar, Chandigarh, 160022, India.",
-  "address": "opp. kashturba Gandhi Aashram, Sector 34B, Yamunanagar, Chandigarh, 160022, India",
-  "phone": "+91 98127 96258",
+  "description": "PRATAP BROTHERS CHEMIST is a trusted Health & Wellness located at BOOTH 297, near CBI BANK, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "BOOTH 297, near CBI BANK, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 78887 67740",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Prescription Medicines",
+      "description": "Accurate dispensing of doctor‑prescribed medicines with careful verification."
+    },
+    {
+      "name": "OTC Health Products",
+      "description": "Wide selection of over‑the‑counter vitamins, supplements, and first‑aid supplies."
+    },
+    {
+      "name": "Medical Equipment",
+      "description": "Blood pressure monitors, glucometers, and other home‑care devices."
+    },
+    {
+      "name": "Health Consultation",
+      "description": "Basic health advice and product recommendations from knowledgeable staff."
+    }
+  ]
 };
     
     const systemPrompt = {
