@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "My Pets Mart",
-  "category": "Health & Wellness",
-  "description": "My Pets Mart is a trusted Health & Wellness located at PQFH+V62, Bayshop, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India.",
-  "address": "PQFH+V62, Bayshop, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India",
-  "phone": "+91 95010 10960",
+  "name": "Sarfraz Plumber",
+  "category": "Home Services",
+  "description": "Sarfraz Plumber is a trusted Home Services located at No 1788, near YOUNG DWELLERS COMPLEX, Sector-49A, Chandigarh, 160047, India.",
+  "address": "No 1788, near YOUNG DWELLERS COMPLEX, Sector-49A, Chandigarh, 160047, India",
+  "phone": "+91 83600 86283",
   "hours": "",
-  "services": [
-    {
-      "name": "Pet Health Services",
-      "description": "Trusted wellness and health solutions for your pets."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
