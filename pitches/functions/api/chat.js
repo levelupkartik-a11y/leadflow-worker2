@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ritu Stationers",
-  "category": "Retail",
-  "description": "Ritu Stationers is a trusted Retail located at Shop No. 72, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop No. 72, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 95926 77000",
+  "name": "Advocate Dipanshu Kapur",
+  "category": "Professional Services",
+  "description": "Advocate Dipanshu Kapur is a trusted Professional Services located at House No 1680, 34D, Sector 34, Chandigarh, 160022, India.",
+  "address": "House No 1680, 34D, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98885 74001",
   "hours": "",
-  "services": [
-    {
-      "name": "Stationery Supplies",
-      "description": "Wide range of pens, paper, notebooks, and art materials for home, school, and office"
-    },
-    {
-      "name": "Printing & Copying",
-      "description": "Fast printing, photocopying, and binding services for documents and projects"
-    },
-    {
-      "name": "Gift Items",
-      "description": "Unique greeting cards, gift wraps, and small accessories for special occasions"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
