@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "AMS Genesis Legal",
+  "name": "Advocate Mandeep Singh Saini Mani",
   "category": "Professional Services",
-  "description": "AMS Genesis Legal is a trusted Professional Services located at Second Floor, 1412, Sector 34C, Chandigarh, 160022, India.",
-  "address": "Second Floor, 1412, Sector 34C, Chandigarh, 160022, India",
-  "phone": "+91 95826 75827",
+  "description": "Advocate Mandeep Singh Saini Mani is a trusted Professional Services located at 1736, 34D, Sector 34, Chandigarh, 160022, India.",
+  "address": "1736, 34D, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98885 62029",
   "hours": "",
   "services": [
     {
-      "name": "Legal Services",
-      "description": "Professional legal advice and representation for individuals and businesses."
+      "name": "Legal Consultation",
+      "description": "One‑hour session covering case evaluation and next steps."
+    },
+    {
+      "name": "Court Representation",
+      "description": "Attend hearings and advocate for your rights in civil and criminal matters."
+    },
+    {
+      "name": "Document Drafting",
+      "description": "Prepare contracts, wills, and legal notices with precision."
     }
   ]
 };
