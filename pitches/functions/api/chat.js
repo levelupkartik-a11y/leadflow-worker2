@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Vikas Sandhir(MD Medicine)",
-  "category": "Health & Wellness",
-  "description": "Dr Vikas Sandhir(MD Medicine) is a trusted Health & Wellness located at House No, 1644, 34D, Sector 34, Chandigarh, 160022, India.",
-  "address": "House No, 1644, 34D, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98556 86875",
+  "name": "Parveen Store",
+  "category": "Retail",
+  "description": "Parveen Store is a trusted Retail located at Booth No. 97-98 , City Center, Sector 34 C, Chandigarh, 160022, India.",
+  "address": "Booth No. 97-98 , City Center, Sector 34 C, Chandigarh, 160022, India",
+  "phone": "+91 94176 30060",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Grocery Essentials",
+      "description": "Fresh produce, pantry staples and snacks for everyday cooking."
+    },
+    {
+      "name": "Home Goods",
+      "description": "Practical items for household maintenance and decor."
+    },
+    {
+      "name": "Personal Care",
+      "description": "Basic toiletries and grooming products at affordable prices."
+    }
+  ]
 };
     
     const systemPrompt = {
