@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Pardhuman Garg office",
+  "name": "Vikrant Guleria Advocate, Chamber no.445, Sector 43, Chandigarh",
   "category": "Professional Services",
-  "description": "Advocate Pardhuman Garg office is a trusted Professional Services located at House no.1491, 43B, Sector 43, Chandigarh, 160043, India.",
-  "address": "House no.1491, 43B, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 98766 30014",
+  "description": "Vikrant Guleria Advocate, Chamber no.445, Sector 43, Chandigarh is a trusted Professional Services located at Chamber no 445, Lawyers Chamber Complex, Sector 43, Chandigarh, 160043, India.",
+  "address": "Chamber no 445, Lawyers Chamber Complex, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 98140 04923",
   "hours": "",
   "services": [
     {
-      "name": "Legal Consultation",
-      "description": "Professional legal advice and guidance."
+      "name": "Professional Services",
+      "description": "Expert legal guidance and professional services tailored to your needs."
     },
     {
-      "name": "Court Representation",
-      "description": "Advocacy services for legal proceedings."
+      "name": "Legal Consultation",
+      "description": "Consult with Vikrant Guleria Advocate at our Sector 43 chamber in Chandigarh."
     }
   ]
 };
