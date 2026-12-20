@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Haryana General Store",
+  "name": "SHEIKH SHEIKH ZAMEER STORE",
   "category": "Retail",
-  "description": "Haryana General Store is a trusted Retail located at SCO 443-444, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "SCO 443-444, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98880 88777",
+  "description": "SHEIKH SHEIKH ZAMEER STORE is a trusted Retail located at SCO 14, HUB CITY CENTRE, 34D, Sector 34, Chandigarh, 160022, India.",
+  "address": "SCO 14, HUB CITY CENTRE, 34D, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 94052 04189",
   "hours": "",
-  "services": [
-    {
-      "name": "General Retail",
-      "description": "We offer a range of general store goods. Our location is convenient for residents in Sector 35."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
