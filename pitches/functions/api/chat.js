@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Dipanshu Kapur",
+  "name": "Sodhi Law Firm",
   "category": "Professional Services",
-  "description": "Advocate Dipanshu Kapur is a trusted Professional Services located at House No 1680, 34D, Sector 34, Chandigarh, 160022, India.",
-  "address": "House No 1680, 34D, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98885 74001",
+  "description": "Sodhi Law Firm is a trusted Professional Services located at House no.#1362, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "House no.#1362, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 99881 27645",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Legal Consultation",
+      "description": "Initial meeting to understand your case and advise next steps."
+    },
+    {
+      "name": "Litigation Support",
+      "description": "Representation in civil and criminal courts."
+    },
+    {
+      "name": "Corporate Advisory",
+      "description": "Guidance on business contracts and regulatory compliance."
+    }
+  ]
 };
     
     const systemPrompt = {
