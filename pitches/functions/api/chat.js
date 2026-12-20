@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jasleen Cakery(Home Bakery)",
+  "name": "NEW CAPITAL BAKERY",
   "category": "Food & Beverage",
-  "description": "Jasleen Cakery(Home Bakery) is a trusted Food & Beverage located at 135, Sector 44 A, Sector 44, Chandigarh, 160043, India.",
-  "address": "135, Sector 44 A, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 98150 63569",
+  "description": "NEW CAPITAL BAKERY is a trusted Food & Beverage located at 29, Sarovar Path, Sector 21C, Sector 21, Chandigarh, 160022, India.",
+  "address": "29, Sarovar Path, Sector 21C, Sector 21, Chandigarh, 160022, India",
+  "phone": "+91 80548 05451",
   "hours": "",
   "services": []
 };
