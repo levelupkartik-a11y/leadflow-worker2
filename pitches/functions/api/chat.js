@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Arun Communication",
+  "name": "Roshan Kirana Store",
   "category": "Retail",
-  "description": "Arun Communication is a trusted Retail located at near Parking, Sector 43, Chandigarh, 160043, India.",
-  "address": "near Parking, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 98725 57126",
+  "description": "Roshan Kirana Store is a trusted Retail located at Shop No 43, Market, near Sbi Bank, 44C, Sector 43, Chandigarh, 160043, India.",
+  "address": "Shop No 43, Market, near Sbi Bank, 44C, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 98722 82565",
   "hours": "",
   "services": [
     {
-      "name": "General Retail",
-      "description": "Browse our selection of retail items in a convenient location."
-    },
-    {
-      "name": "Local Convenience",
-      "description": "Access our store easily with parking available immediately nearby."
+      "name": "Retail Goods",
+      "description": "Offering everyday retail products at our Chandigarh location."
     }
   ]
 };
