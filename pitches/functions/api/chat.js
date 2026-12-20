@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "99 Institute of Beauty & Wellness, Chandigarh",
+  "name": "Lunec salon",
   "category": "Beauty & Personal Care",
-  "description": "99 Institute of Beauty & Wellness, Chandigarh is a trusted Beauty & Personal Care located at Sec 34-A, SCO-193,194 & 195, near Sham Fashion Mall, opposite Petrol Pump, Chandigarh, 160022, India.",
-  "address": "Sec 34-A, SCO-193,194 & 195, near Sham Fashion Mall, opposite Petrol Pump, Chandigarh, 160022, India",
-  "phone": "+91 93178 88999",
+  "description": "Lunec salon is a trusted Beauty & Personal Care located at FIRST FLOOR, S C O 5, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "FIRST FLOOR, S C O 5, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 99979 01117",
   "hours": "",
   "services": []
 };
