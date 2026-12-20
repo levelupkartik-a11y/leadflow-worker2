@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Aggarwal Electricals",
+  "name": "Electrical Works || Electrician in Chandigarh || HOME SERVICES",
   "category": "Home Services",
-  "description": "Aggarwal Electricals is a trusted Home Services located at Shop No. 131, Sub. City Center, Sector 34C, Chandigarh, 160022, India.",
-  "address": "Shop No. 131, Sub. City Center, Sector 34C, Chandigarh, 160022, India",
-  "phone": "+91 98761 13131",
+  "description": "Electrical Works || Electrician in Chandigarh || HOME SERVICES is a trusted Home Services located at 3000, 23C, Sector 23, Chandigarh, 160023, India.",
+  "address": "3000, 23C, Sector 23, Chandigarh, 160023, India",
+  "phone": "+91 79730 60764",
   "hours": "",
   "services": [
     {
-      "name": "Home Services",
-      "description": "General electrical services for residential clients in the Chandigarh area."
+      "name": "Home Electrical Services",
+      "description": "Comprehensive electrical solutions for residential properties in Chandigarh."
+    },
+    {
+      "name": "Electrician Services",
+      "description": "Skilled electrician support for various home electrical requirements."
     }
   ]
 };
