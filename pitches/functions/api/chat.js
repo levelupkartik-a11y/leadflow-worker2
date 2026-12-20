@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rama Property Consultants",
+  "name": "Saheb-2-Karam Properties {SINCE 2009}",
   "category": "Professional Services",
-  "description": "Rama Property Consultants is a trusted Professional Services located at House 40 Army Complex, Sector 44 A, Chandigarh, 160043, India.",
-  "address": "House 40 Army Complex, Sector 44 A, Chandigarh, 160043, India",
-  "phone": "+91 97804 18830",
+  "description": "Saheb-2-Karam Properties {SINCE 2009} is a trusted Professional Services located at 3292, near Divya Public School, Sector 44D, Sector 44, Chandigarh, 160043, India.",
+  "address": "3292, near Divya Public School, Sector 44D, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 98786 90761",
   "hours": "",
   "services": [
     {
-      "name": "Property Consulting",
-      "description": "Professional guidance for property transactions."
+      "name": "Property Consultation",
+      "description": "Professional guidance for your property needs in Chandigarh."
     },
     {
-      "name": "Local Market Advice",
-      "description": "Insights into the Chandigarh real estate market."
-    },
-    {
-      "name": "Client Consultations",
-      "description": "Direct support for your specific property queries."
+      "name": "Local Market Expertise",
+      "description": "Leverage our knowledge of the Sector 44 area and surrounding regions."
     }
   ]
 };
