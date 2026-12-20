@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kamlesh Malik",
+  "name": "Advocate Sambhav jain",
   "category": "Professional Services",
-  "description": "Kamlesh Malik is a trusted Professional Services located at Chamber No. 28, District Court, near ISBT - 43, Sector 43, Chandigarh, 160043, India.",
-  "address": "Chamber No. 28, District Court, near ISBT - 43, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 94173 05287",
+  "description": "Advocate Sambhav jain is a trusted Professional Services located at District and session court, Sector 43, Chandigarh, 160043, India.",
+  "address": "District and session court, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 80917 65203",
   "hours": "",
   "services": [
     {
-      "name": "Professional Consultation",
-      "description": "Trusted professional support located at the District Court."
+      "name": "Court Advocacy",
+      "description": "Legal representation within the District and Session Court."
+    },
+    {
+      "name": "Legal Consultation",
+      "description": "Professional local legal services for clients in Chandigarh."
     }
   ]
 };
