@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Haryana General Store",
-  "category": "Retail",
-  "description": "Haryana General Store is a trusted Retail located at SCO 443-444, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "SCO 443-444, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98880 88777",
+  "name": "PAB REMEDIES CHEMIST",
+  "category": "Health & Wellness",
+  "description": "PAB REMEDIES CHEMIST is a trusted Health & Wellness located at BOTH NO 426, Sector 44D, Sector 44, Chandigarh, 160043, India.",
+  "address": "BOTH NO 426, Sector 44D, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 99882 87080",
   "hours": "",
   "services": [
     {
-      "name": "General Retail Shopping",
-      "description": "Find a wide selection of everyday retail products conveniently located in Sector 35, Chandigarh."
+      "name": "Health And Wellness Products",
+      "description": "Essential items and remedies to support your daily health and wellness needs."
+    },
+    {
+      "name": "Chemist Services",
+      "description": "Professional chemist services conveniently located in Sector 44, Chandigarh."
     }
   ]
 };
