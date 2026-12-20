@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Goel property",
+  "name": "Rama Property Consultants",
   "category": "Professional Services",
-  "description": "Goel property is a trusted Professional Services located at Booth no.29, 44C, market, Chandigarh, 160043, India.",
-  "address": "Booth no.29, 44C, market, Chandigarh, 160043, India",
-  "phone": "+91 98782 25245",
+  "description": "Rama Property Consultants is a trusted Professional Services located at House 40 Army Complex, Sector 44 A, Chandigarh, 160043, India.",
+  "address": "House 40 Army Complex, Sector 44 A, Chandigarh, 160043, India",
+  "phone": "+91 97804 18830",
   "hours": "",
   "services": [
     {
-      "name": "Property Consultation",
-      "description": "Professional guidance on property matters in Chandigarh."
+      "name": "Property Consulting",
+      "description": "Professional guidance for property transactions."
     },
     {
-      "name": "Local Market Knowledge",
-      "description": "Insight into the 44C market area and surrounding regions."
+      "name": "Local Market Advice",
+      "description": "Insights into the Chandigarh real estate market."
+    },
+    {
+      "name": "Client Consultations",
+      "description": "Direct support for your specific property queries."
     }
   ]
 };
