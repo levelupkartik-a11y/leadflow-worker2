@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Billu Auto Repair",
-  "category": "Retail",
-  "description": "Billu Auto Repair is a trusted Retail located at Shop No. 2028, Sector 45-A, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
-  "address": "Shop No. 2028, Sector 45-A, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 98721 52111",
+  "name": "Manana Car Mechanic",
+  "category": "Home Services",
+  "description": "Manana Car Mechanic is a trusted Home Services located at Shop No 3 (Backside, Motor Market, 43B, Sector 43, Chandigarh, 160043, India.",
+  "address": "Shop No 3 (Backside, Motor Market, 43B, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 88720 50553",
   "hours": "",
   "services": [
     {
-      "name": "General Auto Repair",
-      "description": "Professional retail auto repair services for your vehicle needs."
+      "name": "Vehicle Maintenance",
+      "description": "Professional car mechanic services located in Sector 43, Chandigarh."
+    },
+    {
+      "name": "Car Repairs",
+      "description": "Trusted home services and mechanical work for your vehicle."
     }
   ]
 };
