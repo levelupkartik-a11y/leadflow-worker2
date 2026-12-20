@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "R.K Electrician Raushan",
-  "category": "Home Services",
-  "description": "R.K Electrician Raushan is a trusted Home Services located at Dev samaj college, kumhar maholl, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India.",
-  "address": "Dev samaj college, kumhar maholl, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 92625 31055",
+  "name": "Arihant Electricals",
+  "category": "Retail",
+  "description": "Arihant Electricals is a trusted Retail located at S.C.O. 59, Circular Rd, Burail, Ekta Market, Sector 45C, Sector 45, Chandigarh, 160047, India.",
+  "address": "S.C.O. 59, Circular Rd, Burail, Ekta Market, Sector 45C, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 98765 55525",
   "hours": "",
   "services": [
     {
-      "name": "Home Electrical Repair",
-      "description": "We fix common household electrical issues efficiently."
-    },
-    {
-      "name": "General Electrician Services",
-      "description": "Comprehensive electrical support for residential properties."
+      "name": "Electrical Supply Store",
+      "description": "We operate a retail shop. We serve the local community in Sector 45."
     }
   ]
 };
