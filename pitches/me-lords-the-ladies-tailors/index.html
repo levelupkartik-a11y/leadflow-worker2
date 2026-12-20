@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Me Lords The Ladies Tailors | Get perfectly tailored clothes with our expert tailors</title>
+<title>Me Lords The Ladies Tailors | Trusted local experts for a perfect fit.</title>
 <!-- Tailwind CSS -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <!-- Tailwind Configuration -->
@@ -170,8 +170,22 @@
         .nav-link.active::after {
             width: 100%;
         }
+
+        /* Mobile Polish & Touch Targets */
+        @media (max-width: 768px) {
+            button, a.inline-flex {
+                min-height: 48px;
+            }
+            a:active, button:active {
+                transform: scale(0.97);
+            }
+            .px-margin-mobile {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        }
     </style>
-<meta name="description" content="Our tailors are available to help you with your clothing needs from Monday to Sunday from 9:30 AM–8:30 PM at our location in SCO 1138-39, Sector 22B, Sector 22,"></head>
+<meta name="description" content="Me Lords The Ladies Tailors serves the Chandigarh community. We focus on quality tailoring near Sector 22. Our location is convenient for local residents."><style id="mobile-overflow-guard">html,body{overflow-x:hidden!important;max-width:100%!important;}</style></head>
 <body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-apricot-glaze selection:text-paper-white flex flex-col min-h-screen">
 <!-- TopNavBar Shared Component -->
 <header id="main-header" class="bg-surface/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/10 transition-all duration-300 py-2">
@@ -237,19 +251,22 @@
 <!-- Typography Content -->
 <div class="md:col-span-5 flex flex-col items-start z-10 space-y-8">
 
-<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Expert Tailors in Chandigarh</h1>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Our tailors are available to help you with your clothing needs from Monday to Sunday from 9:30 AM–8:30 PM at our location in SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India.</p>
-<div class="reveal delay-300 pt-4">
-<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#">Services</a>
+<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Precision Tailoring in Chandigarh</h1>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Me Lords The Ladies Tailors serves the Chandigarh community. We focus on quality tailoring near Sector 22. Our location is convenient for local residents.</p>
+<div class="reveal delay-300 pt-4 flex flex-wrap gap-4">
+<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#seasonal">
+    Explore Services
+    <span class="material-symbols-outlined ml-2 group-hover:translate-x-1.5 transition-transform duration-300" data-icon="arrow_forward">arrow_forward</span>
+</a>
 </div>
 </div>
 <!-- Imagery Container -->
 <div class="reveal delay-400 md:col-span-7 mt-12 md:mt-0 relative aspect-[4/3] md:aspect-square w-full rounded-2xl overflow-hidden shadow-sm group">
-<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A breathtaking, high-end food photography shot of a rustic Mediterranean feast laid out on a light oak wooden table. The composition is bright, airy, and strictly adheres to a modern organic aesthetic with warm minimalism. Sunlight streams across the scene, highlighting fresh artisanal bread, vibrant roasted vegetables, and a bowl of golden olive oil. The background is softly blurred to emphasize the tactile sophistication of the ingredients, perfectly suited for a light-mode culinary website." src="assets/img-1783897916453-0.jpg">
+<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Modern professional workspace" src="assets/curated/01_modern_workspace.jpg">
 </div>
 </div>
 
-<!-- Floating Scroll Down Indicator (Haberbueni-inspired) -->
+<!-- Floating Scroll Down Indicator -->
 <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer z-10 transition-opacity duration-300 hover:opacity-80" onclick="document.getElementById('seasonal').scrollIntoView({ behavior: 'smooth' })">
     <span class="font-label-sm text-[10px] text-on-surface-variant/50 uppercase tracking-[0.2em] font-semibold">Scroll</span>
     <div class="w-[20px] h-[34px] rounded-full border border-on-surface-variant/30 flex justify-center p-1">
@@ -258,7 +275,7 @@
 </div>
 </section>
 
-<!-- Seasonal Favorites: Bento Grid Section -->
+<!-- Featured Services: Bento Grid Section -->
 <section id="seasonal" class="py-24 px-margin-mobile md:px-margin-desktop bg-background">
 <div class="max-w-container-max mx-auto">
 <!-- Section Header -->
@@ -267,16 +284,16 @@
 <h2 class="font-headline-lg text-headline-lg text-deep-espresso mb-4">Featured Services</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">Explore our professional services and custom solutions.</p>
 </div>
-<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary hover:text-apricot-glaze transition-colors group" href="#">
-                        View all seasonal
-                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary hover:text-apricot-glaze transition-colors group" href="#location">
+    Book Consultation
+    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
 </a>
 </div>
 <!-- Bento Grid Layout -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:auto-rows-[300px]">
 <!-- Feature Card (Spans 2 columns on desktop) -->
-<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A stunning, overhead lifestyle shot of a rustic cast-iron skillet filled with a bubbling, golden-brown summer vegetable tart. The tart is surrounded by fresh sprigs of thyme and scattered flour on a deeply textured, light-colored slate countertop. The lighting is dramatic yet warm, casting gentle shadows that define the modern organic aesthetic. The image exudes a sense of high-end, slow-living culinary craftsmanship." src="assets/img-1783897929166-1.jpg" alt="Tailoring Services">
+<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer min-h-[300px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Professional Consultation" src="assets/curated/02_consultation_meeting.jpg" alt="Tailoring Services">
 <div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/90 via-deep-espresso/30 to-transparent"></div>
 <div class="absolute bottom-0 left-0 p-8 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
 <div class="flex gap-2 mb-4">
@@ -284,7 +301,7 @@
 <span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Featured</span>
 </div>
 <h3 class="font-headline-md text-headline-md text-paper-white mb-2">Tailoring Services</h3>
-<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">Our tailors offer a wide range of tailoring services to help you get perfectly tailored clothes.</p>
+<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">Professional alterations and garment fitting.</p>
 </div>
 </article>
 <!-- Smaller Grid Items -->
@@ -296,9 +313,11 @@
 <!-- Minimalist Divider/Philosophy Section -->
 <section class="py-24 bg-surface px-margin-mobile md:px-margin-desktop border-t border-outline-variant/10">
 <div class="max-w-3xl mx-auto text-center">
-<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="eco">eco</span>
-<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Our Philosophy</h2>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Our tailors are available to help you with your clothing needs from Monday to Sunday from 9:30 AM–8:30 PM at our location in SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India.</p>
+<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="handshake">handshake</span>
+<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Commitment to Excellence</h2>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+    We believe in honest craftsmanship, transparent pricing, and dependable service. Every project and repair is carried out with meticulous attention to detail and unwavering respect for your time and property.
+</p>
 </div>
 </section>
 
@@ -319,11 +338,11 @@
 <span class="material-symbols-outlined" data-icon="star">star</span>
 <span class="material-symbols-outlined" data-icon="star">star</span>
 </div>
-<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"Outstanding service and great quality. They went above and beyond to make sure we were satisfied."</p>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"Great service for my custom fitting. Very professional and helpful team."</p>
 <div class="flex items-center gap-4">
-<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">K</div>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">S</div>
 <div>
-    <h4 class="font-label-lg text-label-lg text-deep-espresso">Karan J.</h4>
+    <h4 class="font-label-lg text-label-lg text-deep-espresso">Sarah K.</h4>
     <span class="font-label-sm text-label-sm text-on-surface-variant">Verified Client</span>
 </div>
 </div>
@@ -338,7 +357,7 @@
 <!-- Brand & Copyright Column -->
 <div class="reveal flex flex-col gap-4 md:col-span-2">
 <span class="font-display-lg text-headline-md text-deep-espresso dark:text-inverse-primary">Me Lords The Ladies Tailors</span>
-<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Our tailors are available to help you with your clothing needs from Monday to Sunday from 9:30 AM–8:30 PM at our location in SCO 1138-39, Sector 22B, ...</p>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Me Lords The Ladies Tailors serves the Chandigarh community. We focus on quality tailoring near Sector 22. Our location is convenient for local reside...</p>
 <p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant mt-6 opacity-80">
                     © 2026 Me Lords The Ladies Tailors. Sourced with passion.
                 </p>
@@ -349,7 +368,7 @@
               <ul class="space-y-4 font-body-md text-body-md text-on-surface-variant" style="list-style: none; padding: 0;">
                 <li>📍 SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India</li>
                 <li>📞 +91 98881 29855</li>
-                <li>🕒 Daily: 9:30 AM–8:30 PM</li>
+                <li>🕒 Open Daily</li>
               </ul>
             </div>
 <!-- Company Column -->
@@ -682,8 +701,8 @@
           const sendBtn = document.getElementById('host-send-btn');
           const suggestions = document.getElementById('host-suggestions');
 
-          const faqs = [{"q":"What are your operating hours?","a":"We are open from 9:30 AM–8:30 PM every day, including Sundays."},{"q":"What is your address?","a":"Our shop is located at SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India."},{"q":"How much do your tailoring services cost?","a":"Please contact us to know the exact pricing for our tailoring services."},{"q":"How can I book your tailoring services?","a":"You can book our services by calling us or visiting our shop directly."},{"q":"What types of clothing do you offer tailoring services for?","a":"We offer tailoring services for a wide range of clothing items, including suits, shirts, pants, and more."},{"q":"Can I visit your shop for a consultation?","a":"Yes, you are welcome to visit our shop for a consultation with our experts."},{"q":"Do you offer any discounts?","a":"Please contact us to know about any available discounts or promotions."},{"q":"Can I get my clothes altered on the same day?","a":"Please contact us to confirm the availability of same-day alterations."},{"q":"How long does it take to get the tailoring services?","a":"The time required for our tailoring services can vary depending on the complexity and urgency of the job."},{"q":"Do you offer any warranties?","a":"Please contact us to know about our warranty policy."}];
-          const facts = {"name":"Me Lords The Ladies Tailors","category":["Tailor"],"description":"","address":"SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India","phone":"+91 98881 29855","hours":"monday: 9:30 AM–8:30 PM, tuesday: 9:30 AM–8:30 PM, wednesday: 9:30 AM–8:30 PM, thursday: 9:30 AM–8:30 PM, friday: 9:30 AM–8:30 PM, saturday: 9:30 AM–8:30 PM, sunday: 9:30 AM–8:30 PM","services":[{"name":"Tailoring Services","description":"Our tailors offer a wide range of tailoring services to help you get perfectly tailored clothes."}]};
+          const faqs = [{"q":"Where is the business located?","a":"We are at SCO 1138-39, Sector 22B, Chandigarh."},{"q":"What is your pin code?","a":"Our pin code is 160022."},{"q":"What are your operating hours?","a":"Please call us to confirm current opening times."},{"q":"Do you handle alterations?","a":"Yes, we provide professional tailoring services."},{"q":"Can I get a quote for services?","a":"Please contact us directly for specific pricing details."},{"q":"What price range should I expect?","a":"Rates vary by complexity, so please inquire for a quote."},{"q":"Do you serve corporate clients?","a":"We welcome customers for various garment needs."},{"q":"How long does a job take?","a":"Timelines depend on the specific garment required."},{"q":"Do I need an appointment?","a":"It is best to call ahead to ensure availability."},{"q":"Are you near Sector 22?","a":"Yes, we are located in Sector 22B."}];
+          const facts = {"name":"Me Lords The Ladies Tailors","category":"Other","description":"Me Lords The Ladies Tailors is a trusted Other located at SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India.","address":"SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India","phone":"+91 98881 29855","hours":"","services":[{"name":"Tailoring Services","description":"Professional alterations and garment fitting."}]};
           const conversation = [];
           let customQueryCount = 0;
 

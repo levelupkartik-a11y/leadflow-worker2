@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shivansh- The Handloom",
-  "category": "Retail",
-  "description": "Shivansh- The Handloom is a trusted Retail located at Shop No.71 Sector, Sector 34C, Chandigarh, 160022, India.",
-  "address": "Shop No.71 Sector, Sector 34C, Chandigarh, 160022, India",
-  "phone": "+91 99146 12099",
+  "name": "Me Lords The Ladies Tailors",
+  "category": "Other",
+  "description": "Me Lords The Ladies Tailors is a trusted Other located at SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98881 29855",
   "hours": "",
   "services": [
     {
-      "name": "Handloom Collection",
-      "description": "Curated selection of handloom textiles for home décor and fashion."
+      "name": "Tailoring Services",
+      "description": "Professional alterations and garment fitting."
     }
   ]
 };
