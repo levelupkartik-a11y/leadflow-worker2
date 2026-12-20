@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brij Properties Sachin Walia",
+  "name": "Bdesk Chandigarh",
   "category": "Professional Services",
-  "description": "Brij Properties Sachin Walia is a trusted Professional Services located at First Floor, Cabin No. 102, S.C.O. 144-145, Sector 34B, Sector 34, Chandigarh, 160022, India.",
-  "address": "First Floor, Cabin No. 102, S.C.O. 144-145, Sector 34B, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 90561 11777",
+  "description": "Bdesk Chandigarh is a trusted Professional Services located at Sub. City Center, Sector 34B, Sector 34, Chandigarh, 160022, India.",
+  "address": "Sub. City Center, Sector 34B, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98880 05697",
   "hours": "",
   "services": []
 };
