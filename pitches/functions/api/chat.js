@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chandigarh Electronics",
+  "name": "Future Systems",
   "category": "Retail",
-  "description": "Chandigarh Electronics is a trusted Retail located at Booths, 166, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "Booths, 166, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 83600 80966",
+  "description": "Future Systems is a trusted Retail located at S.C.O. 87-88, 1st floor, Sector 34A, Chandigarh, 160022, India.",
+  "address": "S.C.O. 87-88, 1st floor, Sector 34A, Chandigarh, 160022, India",
+  "phone": "+91 98150 03000",
   "hours": "",
-  "services": [
-    {
-      "name": "Retail Store",
-      "description": "Visit our local retail outlet for electronics."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
