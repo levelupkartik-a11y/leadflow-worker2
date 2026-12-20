@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mom's cake",
+  "name": "Baker's Lounge Brinda Sweets 46C",
   "category": "Food & Beverage",
-  "description": "Mom's cake is a trusted Food & Beverage located at 1218, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "1218, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98722 57760",
+  "description": "Baker's Lounge Brinda Sweets 46C is a trusted Food & Beverage located at SCO 87, Sector 46C, Sector 46, Chandigarh, 160047, India.",
+  "address": "SCO 87, Sector 46C, Sector 46, Chandigarh, 160047, India",
+  "phone": "+91 96469 18018",
   "hours": "",
   "services": [
     {
-      "name": "Cakes and Pastries",
-      "description": "Delicious freshly baked cakes and pastries prepared for your special occasions."
+      "name": "Food and Beverage Services",
+      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
     },
     {
-      "name": "Food and Beverages",
-      "description": "A variety of tasty food and beverage options available at our location."
+      "name": "Sweets and Bakery Items",
+      "description": "Discover delicious sweets and baked goods available in Sector 46C."
     }
   ]
 };
