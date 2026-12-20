@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Anand Electricals & Electronics",
-  "category": "Retail",
-  "description": "Anand Electricals & Electronics is a trusted Retail located at Booth No. 142, Sub. City Center, Sector 34C, Chandigarh, 160022, India.",
-  "address": "Booth No. 142, Sub. City Center, Sector 34C, Chandigarh, 160022, India",
-  "phone": "+91 98885 13605",
+  "name": "A To Z Keys",
+  "category": "Other",
+  "description": "A To Z Keys is a trusted Other located at Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 83603 76236",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Retail",
-      "description": "Browse a selection of electrical products for daily use."
-    },
-    {
-      "name": "Electronics Retail",
-      "description": "Shop for various electronic items at our Chandigarh location."
+      "name": "Key Services",
+      "description": "General key solutions and services."
     }
   ]
 };
