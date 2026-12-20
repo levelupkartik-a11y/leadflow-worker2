@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sher Singh Rathore and Associates",
-  "category": "Other",
-  "description": "Sher Singh Rathore and Associates is a trusted Other located at 406, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
-  "address": "406, Sector 43-A, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 94170 88130",
+  "name": "Advocate Gurcharan Singh Kaushal (Lawyer in Chandigarh)",
+  "category": "Professional Services",
+  "description": "Advocate Gurcharan Singh Kaushal (Lawyer in Chandigarh) is a trusted Professional Services located at Chamber No. 453, District Court Complex, Sector 43, Chandigarh, 160036, India.",
+  "address": "Chamber No. 453, District Court Complex, Sector 43, Chandigarh, 160036, India",
+  "phone": "+91 99143 62246",
   "hours": "",
   "services": [
     {
-      "name": "General Services",
-      "description": "Trusted professional services based in Chandigarh."
+      "name": "Legal Consultation",
+      "description": "Professional legal advice on various matters."
     },
     {
-      "name": "Local Consultation",
-      "description": "Accessible support for clients in Sector 43."
+      "name": "Court Representation",
+      "description": "Advocacy services at the District Court Complex."
     }
   ]
 };
