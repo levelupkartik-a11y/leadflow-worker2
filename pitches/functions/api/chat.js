@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BITS&BITES",
+  "name": "Coffee All Day",
   "category": "Food & Beverage",
-  "description": "BITS&BITES is a trusted Food & Beverage located at shop no 99 and 138 , sector 34-c near gurudwara sahib, Chandigarh, 160022, India.",
-  "address": "shop no 99 and 138 , sector 34-c near gurudwara sahib, Chandigarh, 160022, India",
-  "phone": "+91 98887 58430",
+  "description": "Coffee All Day is a trusted Food & Beverage located at Booth Number 162, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Booth Number 162, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 78885 72434",
   "hours": "",
   "services": [
     {
-      "name": "Dine‑in",
-      "description": "Enjoy meals comfortably at our convenient location"
+      "name": "Espresso Drinks",
+      "description": "Rich espresso‑based beverages prepared on demand."
     },
     {
-      "name": "Takeaway",
-      "description": "Quickly pick up your order for on‑the‑go enjoyment"
+      "name": "Filter Coffee",
+      "description": "Smooth filtered coffee made from selected beans."
     },
     {
-      "name": "Delivery",
-      "description": "Get food delivered to your doorstep within Chandigarh"
+      "name": "Light Snacks",
+      "description": "Assorted pastries and sandwiches to complement your coffee."
     }
   ]
 };
