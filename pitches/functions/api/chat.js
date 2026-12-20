@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "K Jaipur Diamonds",
+  "name": "Nikka Mal Babu Ram Ludhianawale Jewellers (P) ltd.",
   "category": "Retail",
-  "description": "K Jaipur Diamonds is a trusted Retail located at SCO 104, Inner Market, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "SCO 104, Inner Market, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 94173 59275",
+  "description": "Nikka Mal Babu Ram Ludhianawale Jewellers (P) ltd. is a trusted Retail located at SCO-96, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "SCO-96, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98141 61511",
   "hours": "",
-  "services": [
-    {
-      "name": "Retail Shopping",
-      "description": "Explore our retail offerings at our Chandigarh location."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
