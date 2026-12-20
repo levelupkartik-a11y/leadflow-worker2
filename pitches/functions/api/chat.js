@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Re Nu Me : Luxury Unisex Salon",
-  "category": "Health & Wellness",
-  "description": "Re Nu Me : Luxury Unisex Salon is a trusted Health & Wellness located at SCO 423/424 1st floor, 35C, Chandigarh, 160022, India.",
-  "address": "SCO 423/424 1st floor, 35C, Chandigarh, 160022, India",
-  "phone": "+91 98763 99429",
+  "name": "Ciao Bella",
+  "category": "Beauty & Personal Care",
+  "description": "Ciao Bella is a trusted Beauty & Personal Care located at Sco 496, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "Sco 496, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98889 55800",
   "hours": "",
   "services": []
 };
