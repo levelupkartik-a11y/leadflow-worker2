@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hair4U Unisex Salon",
-  "category": "Beauty & Personal Care",
-  "description": "Hair4U Unisex Salon is a trusted Beauty & Personal Care located at First Floor, SCO 287, above Rajesh sweets, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India.",
-  "address": "First Floor, SCO 287, above Rajesh sweets, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India",
-  "phone": "+91 79735 13599",
+  "name": "HEADLINE SALON FOR MEN AND WOMEN",
+  "category": "Health & Wellness",
+  "description": "HEADLINE SALON FOR MEN AND WOMEN is a trusted Health & Wellness located at Booth No. 69 first floor, 44C, Chandigarh, 160043, India.",
+  "address": "Booth No. 69 first floor, 44C, Chandigarh, 160043, India",
+  "phone": "+91 97791 39750",
   "hours": "",
   "services": [
     {
-      "name": "Hair Styling",
-      "description": "Tailored haircuts and styling services for all hair types."
-    },
-    {
-      "name": "Beauty Treatments",
-      "description": "Comprehensive personal care treatments to rejuvenate your look."
+      "name": "Health and Wellness Services",
+      "description": "We offer trusted health and wellness care for men and women."
     }
   ]
 };
