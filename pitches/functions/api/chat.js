@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bobby Electronics",
+  "name": "Verma Electronics and car accessories",
   "category": "Retail",
-  "description": "Bobby Electronics is a trusted Retail located at S.C.O. 107 City Center, Sector 35, Chandigarh, 160022, India.",
-  "address": "S.C.O. 107 City Center, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98885 00016",
+  "description": "Verma Electronics and car accessories is a trusted Retail located at Shop No.233, Market Road, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "Shop No.233, Market Road, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 78378 14110",
   "hours": "",
   "services": [
     {
-      "name": "Electronics Retail",
-      "description": "We operate as a trusted retail store in Chandigarh."
+      "name": "Electronics",
+      "description": "Wide selection of phones, laptops, and accessories."
+    },
+    {
+      "name": "Car Accessories",
+      "description": "High quality car audio, GPS, and seat covers for all vehicle models."
     }
   ]
 };
