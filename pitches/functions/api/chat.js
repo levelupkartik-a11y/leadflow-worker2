@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Inderjit Properties",
+  "name": "Mittal Real Estate provider",
   "category": "Professional Services",
-  "description": "Inderjit Properties is a trusted Professional Services located at GF, SCO 188-190, Sub. City Center, Sector 34A, Sector 34, Chandigarh, 160022, India.",
-  "address": "GF, SCO 188-190, Sub. City Center, Sector 34A, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98140 07777",
+  "description": "Mittal Real Estate provider is a trusted Professional Services located at 2444, Sector 23 C, Sector 23, Chandigarh, 160023, India.",
+  "address": "2444, Sector 23 C, Sector 23, Chandigarh, 160023, India",
+  "phone": "+91 98553 81414",
   "hours": "",
-  "services": [
-    {
-      "name": "Property Consultation",
-      "description": "Expert advice on buying, selling, and managing properties."
-    },
-    {
-      "name": "Real Estate Assistance",
-      "description": "Support throughout the transaction process with transparent guidance."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
