@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "2 BHK Flats in Chandigarh",
+  "name": "Rentify Realty",
   "category": "Professional Services",
-  "description": "2 BHK Flats in Chandigarh is a trusted Professional Services located at PPFV+3CG, 42C, Sector 42, Chandigarh, 160036, India.",
-  "address": "PPFV+3CG, 42C, Sector 42, Chandigarh, 160036, India",
-  "phone": "+91 93150 78923",
+  "description": "Rentify Realty is a trusted Professional Services located at Sco 89, 44C, Sector 44, Chandigarh, 160043, India.",
+  "address": "Sco 89, 44C, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 76963 24877",
   "hours": "",
   "services": [
     {
       "name": "Professional Services",
-      "description": "Reliable and trusted professional services tailored to your needs in Chandigarh."
+      "description": "Reliable and professional services tailored to your needs at our Chandigarh location."
     }
   ]
 };
