@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Coffee Full Day",
+  "name": "Chai sutta bar Chandigarh sec 34c",
   "category": "Food & Beverage",
-  "description": "Coffee Full Day is a trusted Food & Beverage located at Booth no. 163, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Booth no. 163, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 94171 33209",
+  "description": "Chai sutta bar Chandigarh sec 34c is a trusted Food & Beverage located at Booth no 26, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Booth no 26, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 90500 93707",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverages",
-      "description": "Enjoy a selection of drinks and food items at our booth."
+      "name": "Chai Service",
+      "description": "Enjoy a hot cup of chai prepared for you."
+    },
+    {
+      "name": "Cigarette Sales",
+      "description": "Purchase cigarettes available at our booth."
     }
   ]
 };
