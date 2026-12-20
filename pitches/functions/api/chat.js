@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jibachh housh penter Chandigarh in Mohali",
+  "name": "Narayan house painting in Chandigarh",
   "category": "Home Services",
-  "description": "Jibachh housh penter Chandigarh in Mohali is a trusted Home Services located at 45b, khera mandir, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
-  "address": "45b, khera mandir, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 88378 81676",
+  "description": "Narayan house painting in Chandigarh is a trusted Home Services located at 1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
+  "address": "1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
+  "phone": "+91 91157 03851",
   "hours": "",
   "services": [
     {
-      "name": "General Home Maintenance",
-      "description": "We handle essential upkeep tasks for your home. Our services are designed to keep your space functional."
-    },
-    {
-      "name": "Local Support in Sector 45",
-      "description": "Conveniently located in Burail Village, we serve the immediate neighborhood. This ensures quick response times for local clients."
+      "name": "House Painting",
+      "description": "Professional painting services for residential homes in Chandigarh."
     }
   ]
 };
