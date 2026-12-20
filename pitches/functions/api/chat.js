@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SHEIKH SHEIKH ZAMEER STORE",
-  "category": "Retail",
-  "description": "SHEIKH SHEIKH ZAMEER STORE is a trusted Retail located at SCO 14, HUB CITY CENTRE, 34D, Sector 34, Chandigarh, 160022, India.",
-  "address": "SCO 14, HUB CITY CENTRE, 34D, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 94052 04189",
+  "name": "COSMED",
+  "category": "Health & Wellness",
+  "description": "COSMED is a trusted Health & Wellness located at Sco 183, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Sco 183, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 99151 99980",
   "hours": "",
   "services": []
 };
