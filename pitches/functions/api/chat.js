@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vikrant Guleria Advocate, Chamber no.445, Sector 43, Chandigarh",
+  "name": "Kamlesh Malik",
   "category": "Professional Services",
-  "description": "Vikrant Guleria Advocate, Chamber no.445, Sector 43, Chandigarh is a trusted Professional Services located at Chamber no 445, Lawyers Chamber Complex, Sector 43, Chandigarh, 160043, India.",
-  "address": "Chamber no 445, Lawyers Chamber Complex, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 98140 04923",
+  "description": "Kamlesh Malik is a trusted Professional Services located at Chamber No. 28, District Court, near ISBT - 43, Sector 43, Chandigarh, 160043, India.",
+  "address": "Chamber No. 28, District Court, near ISBT - 43, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 94173 05287",
   "hours": "",
   "services": [
     {
-      "name": "Professional Services",
-      "description": "Expert legal guidance and professional services tailored to your needs."
-    },
-    {
-      "name": "Legal Consultation",
-      "description": "Consult with Vikrant Guleria Advocate at our Sector 43 chamber in Chandigarh."
+      "name": "Professional Consultation",
+      "description": "Trusted professional support located at the District Court."
     }
   ]
 };
