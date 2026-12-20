@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Coffee All Day",
+  "name": "Sachdeva - 34",
   "category": "Food & Beverage",
-  "description": "Coffee All Day is a trusted Food & Beverage located at Booth Number 162, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Booth Number 162, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 78885 72434",
+  "description": "Sachdeva - 34 is a trusted Food & Beverage located at Shop No. 159, Sub. City Center, Sector 34C, Chandigarh, 160022, India.",
+  "address": "Shop No. 159, Sub. City Center, Sector 34C, Chandigarh, 160022, India",
+  "phone": "+91 98789 88180",
   "hours": "",
-  "services": [
-    {
-      "name": "Espresso Drinks",
-      "description": "Rich espresso‑based beverages prepared on demand."
-    },
-    {
-      "name": "Filter Coffee",
-      "description": "Smooth filtered coffee made from selected beans."
-    },
-    {
-      "name": "Light Snacks",
-      "description": "Assorted pastries and sandwiches to complement your coffee."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
