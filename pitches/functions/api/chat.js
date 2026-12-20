@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Verka Milk Booth 34/1",
+  "name": "Grocery Store",
   "category": "Retail",
-  "description": "Verka Milk Booth 34/1 is a trusted Retail located at PQ87+P4G, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "PQ87+P4G, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98161 16126",
+  "description": "Grocery Store is a trusted Retail located at SHOP NO - 07 A, 4, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "SHOP NO - 07 A, 4, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 6284 253 162",
   "hours": "",
-  "services": [
-    {
-      "name": "Verka Milk",
-      "description": "Fresh, pure milk sourced daily for a wholesome start to your day."
-    },
-    {
-      "name": "Dairy Products",
-      "description": "A range of dairy items like butter and curd for everyday use."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
