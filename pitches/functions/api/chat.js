@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "THE KEY ZONE",
+  "name": "BHIM LOCK AND KEYS",
   "category": "Other",
-  "description": "THE KEY ZONE is a trusted Other located at Booths, Bijwara Market, 140, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booths, Bijwara Market, 140, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 83600 05048",
+  "description": "BHIM LOCK AND KEYS is a trusted Other located at SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98155 43888",
   "hours": "",
   "services": [
     {
-      "name": "General Services",
-      "description": "Access our local services at our market location."
+      "name": "Lock Repair and Replacement",
+      "description": "Professional repair and replacement services for all types of locks."
+    },
+    {
+      "name": "Key Duplication",
+      "description": "Fast and accurate key duplication services for homes, offices, and vehicles."
     }
   ]
 };
