@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "COSMED",
+  "name": "Healing Pharmacy",
   "category": "Health & Wellness",
-  "description": "COSMED is a trusted Health & Wellness located at Sco 183, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Sco 183, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 99151 99980",
+  "description": "Healing Pharmacy is a trusted Health & Wellness located at ground, Sco 18-19, inside Healing Hospital, Sector 34A, Sector 34, Chandigarh, 160022, India.",
+  "address": "ground, Sco 18-19, inside Healing Hospital, Sector 34A, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 99154 43191",
   "hours": "",
   "services": []
 };
