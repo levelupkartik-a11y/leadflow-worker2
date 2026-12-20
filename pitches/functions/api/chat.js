@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Akram plumber",
+  "name": "Irfan plumber",
   "category": "Home Services",
-  "description": "Akram plumber is a trusted Home Services located at BLOCK-22, SHIV SHAKTI ENCLAVE, 2562, Sector 49C, Sector 49, Chandigarh, 160047, India.",
-  "address": "BLOCK-22, SHIV SHAKTI ENCLAVE, 2562, Sector 49C, Sector 49, Chandigarh, 160047, India",
-  "phone": "+91 94175 54110",
+  "description": "Irfan plumber is a trusted Home Services located at ४९ D, Sector 50, Chandigarh, 160047, India.",
+  "address": "४९ D, Sector 50, Chandigarh, 160047, India",
+  "phone": "+91 82944 95386",
   "hours": "",
   "services": [
     {
-      "name": "General Plumbing",
-      "description": "Comprehensive plumbing assistance for residential properties."
-    },
-    {
-      "name": "Home Repairs",
-      "description": "Practical solutions for common household plumbing issues."
-    },
-    {
-      "name": "Water Leak Detection",
-      "description": "Identifying and fixing leaks to prevent damage."
+      "name": "Plumbing Services",
+      "description": "Professional plumbing services for residential and commercial needs."
     }
   ]
 };
