@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Aarav Bakers",
-  "category": "Other",
-  "description": "Aarav Bakers is a trusted Other located at Shiv Mandir Rd, near Hotel Himachal palace, Kajheri, Kajheri Village, Sector 52, Kajheri, Chandigarh, 160036, India.",
-  "address": "Shiv Mandir Rd, near Hotel Himachal palace, Kajheri, Kajheri Village, Sector 52, Kajheri, Chandigarh, 160036, India",
-  "phone": "+91 99155 82941",
+  "name": "Uttam Sweets and Bakers",
+  "category": "Food & Beverage",
+  "description": "Uttam Sweets and Bakers is a trusted Food & Beverage located at S.C.O, 372, Himalaya Marg, Sector 44D, Sector 44, Chandigarh, 160043, India.",
+  "address": "S.C.O, 372, Himalaya Marg, Sector 44D, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 98156 66233",
   "hours": "",
   "services": [
     {
-      "name": "Fresh Bakery Items",
-      "description": "We bake breads, pastries, and cakes using traditional recipes."
+      "name": "Sweets and Bakery",
+      "description": "Enjoy a variety of freshly prepared food and beverage items at our Chandigarh location."
     }
   ]
 };
