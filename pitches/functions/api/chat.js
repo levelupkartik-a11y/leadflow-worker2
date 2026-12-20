@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Arihant Electricals",
-  "category": "Retail",
-  "description": "Arihant Electricals is a trusted Retail located at S.C.O. 59, Circular Rd, Burail, Ekta Market, Sector 45C, Sector 45, Chandigarh, 160047, India.",
-  "address": "S.C.O. 59, Circular Rd, Burail, Ekta Market, Sector 45C, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 98765 55525",
+  "name": "Shiv Electrician and Ac technician",
+  "category": "Home Services",
+  "description": "Shiv Electrician and Ac technician is a trusted Home Services located at B, Sector 30, Sector 20, Chandigarh, 160030, India.",
+  "address": "B, Sector 30, Sector 20, Chandigarh, 160030, India",
+  "phone": "+91 97799 99791",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Supply Store",
-      "description": "We operate a retail shop. We serve the local community in Sector 45."
+      "name": "Electrical Repairs",
+      "description": "Expert handling of household electrical issues."
+    },
+    {
+      "name": "AC Maintenance",
+      "description": "Technician-led service for air conditioning units."
     }
   ]
 };
