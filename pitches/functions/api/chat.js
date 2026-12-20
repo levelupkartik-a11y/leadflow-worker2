@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SAHIL STORE",
+  "name": "Haryana General Store",
   "category": "Retail",
-  "description": "SAHIL STORE is a trusted Retail located at Booth No 55 Ground Floor, Main Market, 34D, Sector 34, Chandigarh, 160022, India.",
-  "address": "Booth No 55 Ground Floor, Main Market, 34D, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 70174 49332",
+  "description": "Haryana General Store is a trusted Retail located at SCO 443-444, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "SCO 443-444, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98880 88777",
   "hours": "",
   "services": [
     {
-      "name": "Product Sales",
-      "description": "We sell a variety of household items, groceries, and personal care products."
-    },
-    {
-      "name": "Customer Assistance",
-      "description": "Staff help locate items and answer product questions in-store."
+      "name": "General Retail",
+      "description": "We offer a range of general store goods. Our location is convenient for residents in Sector 35."
     }
   ]
 };
