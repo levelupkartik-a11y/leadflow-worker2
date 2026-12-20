@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Fateh Travel india tours",
-  "category": "Other",
-  "description": "Fateh Travel india tours is a trusted Other located at SHOP NO - 07 A, 118, Shiva Markit, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "SHOP NO - 07 A, 118, Shiva Markit, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98143 20121",
+  "name": "Tulum Restaurant",
+  "category": "Food & Beverage",
+  "description": "Tulum Restaurant is a trusted Food & Beverage located at sco 165-167, Sector 34B, Sector 34, Chandigarh, 160022, India.",
+  "address": "sco 165-167, Sector 34B, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 70713 70711",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dine-In",
+      "description": "Enjoy freshly prepared meals in a comfortable indoor setting"
+    },
+    {
+      "name": "Takeaway",
+      "description": "Order your favorite dishes to enjoy at home or on the go"
+    }
+  ]
 };
     
     const systemPrompt = {
