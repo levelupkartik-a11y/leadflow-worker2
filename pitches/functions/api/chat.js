@@ -76,20 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ankit Sharma Law Firm",
-  "category": "Other",
-  "description": "Ankit Sharma Law Firm is a trusted Other located at Cabin No: 124, Om Shanti Palace, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India.",
-  "address": "Cabin No: 124, Om Shanti Palace, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 70878 39188",
+  "name": "Advocate Mohit Sareen 43",
+  "category": "Professional Services",
+  "description": "Advocate Mohit Sareen 43 is a trusted Professional Services located at Chamber No 144 First Floor, Chandigarh 160043, India.",
+  "address": "Chamber No 144 First Floor, Chandigarh 160043, India",
+  "phone": "+91 98156 24937",
   "hours": "",
   "services": [
     {
-      "name": "General Legal Counsel",
-      "description": "Direct legal advice and representation from our Chandigarh office."
+      "name": "Civil Litigation",
+      "description": "Representing clients in civil disputes, including contract and tort cases."
     },
     {
-      "name": "Legal Consultation",
-      "description": "Discuss your specific legal needs with our team in Sector 45."
+      "name": "Criminal Defense",
+      "description": "Defending individuals facing criminal charges, ensuring fair legal representation."
+    },
+    {
+      "name": "Corporate Legal Advice",
+      "description": "Assisting businesses with contracts, compliance, and regulatory matters."
+    },
+    {
+      "name": "Family Law",
+      "description": "Handling divorce, child custody, and marital property matters."
     }
   ]
 };
