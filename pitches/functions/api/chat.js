@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "AROUND THE CLOCK",
+  "name": "SAHIL STORE",
   "category": "Retail",
-  "description": "AROUND THE CLOCK is a trusted Retail located at Sco No -4, near Gurudwara, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Sco No -4, near Gurudwara, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 6284 896 394",
+  "description": "SAHIL STORE is a trusted Retail located at Booth No 55 Ground Floor, Main Market, 34D, Sector 34, Chandigarh, 160022, India.",
+  "address": "Booth No 55 Ground Floor, Main Market, 34D, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 70174 49332",
   "hours": "",
   "services": [
     {
-      "name": "Convenient Shopping",
-      "description": "Browse a wide range of everyday items right in the heart of Sector 34."
+      "name": "Product Sales",
+      "description": "We sell a variety of household items, groceries, and personal care products."
     },
     {
       "name": "Customer Assistance",
-      "description": "Our friendly staff help you find what you need quickly and efficiently."
+      "description": "Staff help locate items and answer product questions in-store."
     }
   ]
 };
