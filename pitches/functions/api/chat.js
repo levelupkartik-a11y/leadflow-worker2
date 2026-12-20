@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hotel Metro 43",
+  "name": "The Masala Art - Hotel Metro 43",
   "category": "Food & Beverage",
-  "description": "Hotel Metro 43 is a trusted Food & Beverage located at SCO No. 115, 116, near petrolpump, 43B, Sector 43, Chandigarh, 160043, India.",
-  "address": "SCO No. 115, 116, near petrolpump, 43B, Sector 43, Chandigarh, 160043, India",
+  "description": "The Masala Art - Hotel Metro 43 is a trusted Food & Beverage located at Hotel Metro 43, SCO 115 & 116 43B, Sector 44, Chandigarh 160043, India.",
+  "address": "Hotel Metro 43, SCO 115 & 116 43B, Sector 44, Chandigarh 160043, India",
   "phone": "+91 97793 66688",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Service",
-      "description": "We provide dining options in Sector 43, Chandigarh."
+      "name": "Food and Beverage Service",
+      "description": "Dining options provided as part of the hotel facility."
     }
   ]
 };
