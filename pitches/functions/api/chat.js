@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "FLYING TRAVELS",
+  "name": "Fateh Travel india tours",
   "category": "Other",
-  "description": "FLYING TRAVELS is a trusted Other located at Plot no 9, Transport Area, Sector 26, Chandigarh, 160019, India.",
-  "address": "Plot no 9, Transport Area, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98821 03472",
+  "description": "Fateh Travel india tours is a trusted Other located at SHOP NO - 07 A, 118, Shiva Markit, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "SHOP NO - 07 A, 118, Shiva Markit, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98143 20121",
   "hours": "",
   "services": []
 };
