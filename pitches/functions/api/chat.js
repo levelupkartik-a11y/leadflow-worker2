@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "MAHESH AUTO WORK",
-  "category": "Home Services",
-  "description": "MAHESH AUTO WORK is a trusted Home Services located at SHOP NO 1, near HEALTH DEPARTMENT, Sector 34A, Sector 34, Chandigarh, 160022, India.",
-  "address": "SHOP NO 1, near HEALTH DEPARTMENT, Sector 34A, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98765 45429",
+  "name": "Relax Zone Thai Spa",
+  "category": "Beauty & Personal Care",
+  "description": "Relax Zone Thai Spa is a trusted Beauty & Personal Care located at 2ND FLOOR, Sco-453-54, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "2ND FLOOR, Sco-453-54, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 99915 35050",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Thai Massage",
+      "description": "Deep muscle relaxation using traditional Thai techniques."
+    },
+    {
+      "name": "Facial Therapy",
+      "description": "Gentle cleansing and moisturizing for refreshed skin."
+    },
+    {
+      "name": "Body Wrap",
+      "description": "Detoxifying and moisturizing wrap to soothe the body."
+    }
+  ]
 };
     
     const systemPrompt = {
