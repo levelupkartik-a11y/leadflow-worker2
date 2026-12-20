@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mom's cake",
+  "name": "Oven Fresh",
   "category": "Food & Beverage",
-  "description": "Mom's cake is a trusted Food & Beverage located at 1218, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "1218, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98722 57760",
+  "description": "Oven Fresh is a trusted Food & Beverage located at Sco 437-438, 35C, Chandigarh, 160022, India.",
+  "address": "Sco 437-438, 35C, Chandigarh, 160022, India",
+  "phone": "+91 98888 77766",
   "hours": "",
   "services": [
     {
-      "name": "Custom Cakes",
-      "description": "Freshly prepared cakes for birthdays and celebrations."
+      "name": "Bakery Items",
+      "description": "Freshly baked breads and pastries made on-site."
     },
     {
-      "name": "Baked Goods",
-      "description": "Variety of pastries and desserts available daily."
+      "name": "Hot Meals",
+      "description": "Warm, ready-to-serve dishes using local ingredients."
+    },
+    {
+      "name": "Delivery",
+      "description": "Convenient delivery service within the city."
     }
   ]
 };
