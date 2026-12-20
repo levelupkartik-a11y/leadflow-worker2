@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hawk Travels",
-  "category": "Other",
-  "description": "Hawk Travels is a trusted Other located at 2nd Floor, SCO 364/65/66, Sector 34A, Sector 34, Chandigarh, 160022, India.",
-  "address": "2nd Floor, SCO 364/65/66, Sector 34A, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98141 89807",
+  "name": "TheChef43",
+  "category": "Food & Beverage",
+  "description": "TheChef43 is a trusted Food & Beverage located at Site# 8, ISBT Complex, Bus Stand, Sector 43, Chandigarh, 160043, India.",
+  "address": "Site# 8, ISBT Complex, Bus Stand, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 90419 42996",
   "hours": "",
   "services": [
     {
-      "name": "Travel Services",
-      "description": "Comprehensive travel assistance located in Sector 34A, Chandigarh."
+      "name": "Dine‑in",
+      "description": "Enjoy your meal in our comfortable seating area at the ISBT Complex."
+    },
+    {
+      "name": "Takeaway",
+      "description": "Order ahead and pick up your food quickly without waiting."
+    },
+    {
+      "name": "Delivery",
+      "description": "Get your favorite dishes delivered to your home or office in Chandigarh."
     }
   ]
 };
