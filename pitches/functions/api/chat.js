@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Future Systems",
+  "name": "Gadil Electronics",
   "category": "Retail",
-  "description": "Future Systems is a trusted Retail located at S.C.O. 87-88, 1st floor, Sector 34A, Chandigarh, 160022, India.",
-  "address": "S.C.O. 87-88, 1st floor, Sector 34A, Chandigarh, 160022, India",
-  "phone": "+91 98150 03000",
+  "description": "Gadil Electronics is a trusted Retail located at S C O 105, 1st Floor, Cabin No. 3, 35C, Chandigarh, 160022, India.",
+  "address": "S C O 105, 1st Floor, Cabin No. 3, 35C, Chandigarh, 160022, India",
+  "phone": "+91 98761 18462",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Electronics Retail",
+      "description": "We provide general retail services for electronics products."
+    }
+  ]
 };
     
     const systemPrompt = {
