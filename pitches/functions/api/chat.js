@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Me Lords The Ladies Tailors",
+  "name": "Yaqub Sons Tailor & Cloth House",
   "category": "Other",
-  "description": "Me Lords The Ladies Tailors is a trusted Other located at SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98881 29855",
+  "description": "Yaqub Sons Tailor & Cloth House is a trusted Other located at Shop No. 115, Main Market, Sector 41D, Badheri, Sector 41, Chandigarh, 160036, India.",
+  "address": "Shop No. 115, Main Market, Sector 41D, Badheri, Sector 41, Chandigarh, 160036, India",
+  "phone": "+91 98723 54332",
   "hours": "",
   "services": [
     {
-      "name": "Tailoring Services",
-      "description": "Professional alterations and garment fitting."
+      "name": "Bespoke Tailoring",
+      "description": "Custom-made suits, shirts, and trousers tailored to your measurements."
+    },
+    {
+      "name": "Alterations",
+      "description": "Adjustments and repairs for any garment to fit perfectly."
+    },
+    {
+      "name": "Dress Repairs",
+      "description": "Minor fixes and mending of clothes to extend garment life."
     }
   ]
 };
