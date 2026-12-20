@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sai Gems & Jewellers",
+  "name": "K Jaipur Diamonds",
   "category": "Retail",
-  "description": "Sai Gems & Jewellers is a trusted Retail located at Shop No. 42-43, Sector 38C, Sector 38, Chandigarh, 160014, India.",
-  "address": "Shop No. 42-43, Sector 38C, Sector 38, Chandigarh, 160014, India",
-  "phone": "+91 98155 04978",
+  "description": "K Jaipur Diamonds is a trusted Retail located at SCO 104, Inner Market, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "SCO 104, Inner Market, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 94173 59275",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Retail Shopping",
+      "description": "Explore our retail offerings at our Chandigarh location."
+    }
+  ]
 };
     
     const systemPrompt = {
