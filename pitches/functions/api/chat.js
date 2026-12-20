@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NOOR CREATION",
+  "name": "Sawan Jewellers",
   "category": "Retail",
-  "description": "NOOR CREATION is a trusted Retail located at Shop No 151, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop No 151, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 99144 01295",
+  "description": "Sawan Jewellers is a trusted Retail located at S.C.O. 97, Inner Market, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "S.C.O. 97, Inner Market, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 97811 78888",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Jewellery Retail",
+      "description": "Browse our selection of fine jewellery. High-quality designs for every occasion."
+    }
+  ]
 };
     
     const systemPrompt = {
