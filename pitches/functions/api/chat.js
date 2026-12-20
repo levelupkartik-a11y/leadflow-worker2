@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jasleen Cakery(Home Bakery)",
+  "name": "Oven Fresh",
   "category": "Food & Beverage",
-  "description": "Jasleen Cakery(Home Bakery) is a trusted Food & Beverage located at 135, Sector 44 A, Sector 44, Chandigarh, 160043, India.",
-  "address": "135, Sector 44 A, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 98150 63569",
+  "description": "Oven Fresh is a trusted Food & Beverage located at Sco 437-438, 35C, Chandigarh, 160022, India.",
+  "address": "Sco 437-438, 35C, Chandigarh, 160022, India",
+  "phone": "+91 98888 77766",
   "hours": "",
   "services": [
     {
-      "name": "Custom Cake Orders",
-      "description": "We bake custom cakes for birthdays and celebrations."
-    },
-    {
-      "name": "Home Baked Treats",
-      "description": "Enjoy fresh baked items prepared in our home kitchen."
+      "name": "Food & Beverage Services",
+      "description": "Enjoy a variety of food and beverage offerings at our Chandigarh location."
     }
   ]
 };
