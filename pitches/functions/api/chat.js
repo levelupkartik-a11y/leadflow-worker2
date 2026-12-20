@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "sandeep auto repair",
+  "name": "Boss mechanics chandigarh",
   "category": "Home Services",
-  "description": "sandeep auto repair is a trusted Home Services located at PQ57+7JC, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
-  "address": "PQ57+7JC, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
-  "phone": "+91 99153 35744",
+  "description": "Boss mechanics chandigarh is a trusted Home Services located at near petrol pump, Sector 43, Chandigarh, 160043, India.",
+  "address": "near petrol pump, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 99156 27687",
   "hours": "",
   "services": [
     {
-      "name": "Vehicle Maintenance",
-      "description": "General vehicle repair and maintenance services provided by trusted professionals."
-    },
-    {
-      "name": "Home Services Auto Care",
-      "description": "Conveniently located auto repair services right in Burail Village, Chandigarh."
+      "name": "General Home Services",
+      "description": "Professional home services delivered right to your doorstep in Chandigarh."
     }
   ]
 };
