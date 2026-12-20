@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "TheChef43",
+  "name": "Hotel Metro 43",
   "category": "Food & Beverage",
-  "description": "TheChef43 is a trusted Food & Beverage located at Site# 8, ISBT Complex, Bus Stand, Sector 43, Chandigarh, 160043, India.",
-  "address": "Site# 8, ISBT Complex, Bus Stand, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 90419 42996",
+  "description": "Hotel Metro 43 is a trusted Food & Beverage located at SCO No. 115, 116, near petrolpump, 43B, Sector 43, Chandigarh, 160043, India.",
+  "address": "SCO No. 115, 116, near petrolpump, 43B, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 97793 66688",
   "hours": "",
   "services": [
     {
-      "name": "Dine‑in",
-      "description": "Enjoy your meal in our comfortable seating area at the ISBT Complex."
-    },
-    {
-      "name": "Takeaway",
-      "description": "Order ahead and pick up your food quickly without waiting."
-    },
-    {
-      "name": "Delivery",
-      "description": "Get your favorite dishes delivered to your home or office in Chandigarh."
+      "name": "Food & Beverage Service",
+      "description": "We provide dining options in Sector 43, Chandigarh."
     }
   ]
 };
