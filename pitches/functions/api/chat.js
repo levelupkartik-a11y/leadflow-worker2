@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Krishna motors luxury cars spare parts",
-  "category": "Beauty & Personal Care",
-  "description": "Krishna motors luxury cars spare parts is a trusted Beauty & Personal Care located at Shop no 23 sector 45 Burail motor market road, A, near Jwala mandir, Sector 45, Chandigarh, 160047, India.",
-  "address": "Shop no 23 sector 45 Burail motor market road, A, near Jwala mandir, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 88475 60231",
+  "name": "Automotive Mechanics Garage",
+  "category": "Retail",
+  "description": "Automotive Mechanics Garage is a trusted Retail located at Airport Road Light Chownk, Plot Old, near Sunny water tanker, Old airport lights, Raipur Khurd, Raipur, Chandigarh, 160002, India.",
+  "address": "Airport Road Light Chownk, Plot Old, near Sunny water tanker, Old airport lights, Raipur Khurd, Raipur, Chandigarh, 160002, India",
+  "phone": "+91 98889 83972",
   "hours": "",
   "services": [
     {
-      "name": "Luxury Car Spare Parts",
-      "description": "Specialized parts for luxury vehicles."
-    },
-    {
-      "name": "Motor Market Showroom",
-      "description": "Local shop in Burail Motor Market Road."
+      "name": "Retail Automotive Services",
+      "description": "Professional automotive services and repairs provided at our Chandigarh location."
     }
   ]
 };
