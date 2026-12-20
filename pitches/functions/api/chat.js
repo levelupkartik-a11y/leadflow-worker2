@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ganga Spa",
-  "category": "Beauty & Personal Care",
-  "description": "Ganga Spa is a trusted Beauty & Personal Care located at 1st Floor, Sco 437-438A, above Oven Fresh, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "1st Floor, Sco 437-438A, above Oven Fresh, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 77078 37139",
+  "name": "Top Style Hair Salon",
+  "category": "Food & Beverage",
+  "description": "Top Style Hair Salon is a trusted Food & Beverage located at ooth No. 118, Chandigarh, 160022, India.",
+  "address": "ooth No. 118, Chandigarh, 160022, India",
+  "phone": "+91 75082 34270",
   "hours": "",
-  "services": [
-    {
-      "name": "Personal Care",
-      "description": "Professional personal care services for your daily routine."
-    },
-    {
-      "name": "Beauty Services",
-      "description": "Aesthetic treatments designed to enhance your natural look."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
