@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Joshi Furnishers",
+  "name": "Rajindra Furnishing House",
   "category": "Retail",
-  "description": "Joshi Furnishers is a trusted Retail located at 34, Shop No. 186, Sector 34-C Sector 34 c, near gurdwara, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "34, Shop No. 186, Sector 34-C Sector 34 c, near gurdwara, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98761 06325",
+  "description": "Rajindra Furnishing House is a trusted Retail located at Shop No 232, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop No 232, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 94173 22226",
   "hours": "",
   "services": [
     {
-      "name": "Home Furniture",
-      "description": "Wide range of living room, bedroom, and dining sets."
-    },
-    {
-      "name": "Office Furniture",
-      "description": "Ergonomic desks, chairs, and storage solutions for businesses."
-    },
-    {
-      "name": "Custom Furniture Solutions",
-      "description": "Tailored designs to fit unique spaces and preferences."
+      "name": "Retail Services",
+      "description": "General retail services offered at our Chandigarh location."
     }
   ]
 };
