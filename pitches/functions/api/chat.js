@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "DR TARANDEEP SINGH",
-  "category": "Other",
-  "description": "DR TARANDEEP SINGH is a trusted Other located at House no- 784, Ground floor, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
-  "address": "House no- 784, Ground floor, Sector 43-A, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 97797 77502",
+  "name": "NEW 6-10 SUPER MARKET",
+  "category": "Retail",
+  "description": "NEW 6-10 SUPER MARKET is a trusted Retail located at Shop No 380, near UCO Bank, Sector 44D, Sector 44, Chandigarh, 160043, India.",
+  "address": "Shop No 380, near UCO Bank, Sector 44D, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 97817 33429",
   "hours": "",
   "services": [
     {
-      "name": "General Consultation",
-      "description": "Professional consultation and healthcare services tailored to your needs."
+      "name": "Grocery Retail",
+      "description": "Visit our physical store to buy daily essentials."
     },
     {
-      "name": "Patient Care",
-      "description": "Dedicated and reliable support for individuals seeking medical attention."
+      "name": "Location Access",
+      "description": "Easy to find near UCO Bank in Sector 44D."
     }
   ]
 };
