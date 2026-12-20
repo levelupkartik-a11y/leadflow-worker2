@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SISHPAL CONFECTIONERY",
-  "category": "Food & Beverage",
-  "description": "SISHPAL CONFECTIONERY is a trusted Food & Beverage located at SISHPAUL CONFECTIONERY, MAIN, 43 Bus Stand Rd, Sector 43, Chandigarh, 160043, India.",
-  "address": "SISHPAUL CONFECTIONERY, MAIN, 43 Bus Stand Rd, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 99882 10754",
+  "name": "Haryana General Store",
+  "category": "Retail",
+  "description": "Haryana General Store is a trusted Retail located at SCO 443-444, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "SCO 443-444, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98880 88777",
   "hours": "",
   "services": [
     {
-      "name": "Confectionery Items",
-      "description": "Delicious variety of food and beverage products available for all visitors."
+      "name": "General Retail Shopping",
+      "description": "Find a wide selection of everyday retail products conveniently located in Sector 35, Chandigarh."
     }
   ]
 };
