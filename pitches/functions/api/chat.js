@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Uttam Sweets and Bakers",
+  "name": "BK 37",
   "category": "Food & Beverage",
-  "description": "Uttam Sweets and Bakers is a trusted Food & Beverage located at S.C.O, 372, Himalaya Marg, Sector 44D, Sector 44, Chandigarh, 160043, India.",
-  "address": "S.C.O, 372, Himalaya Marg, Sector 44D, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 98156 66233",
+  "description": "BK 37 is a trusted Food & Beverage located at Booth no, 118 Sector, Sector 37 C, Sector 37, Chandigarh, 160036, India.",
+  "address": "Booth no, 118 Sector, Sector 37 C, Sector 37, Chandigarh, 160036, India",
+  "phone": "+91 80541 48436",
   "hours": "",
   "services": [
     {
-      "name": "Sweets and Bakery",
-      "description": "Enjoy a variety of freshly prepared food and beverage items at our Chandigarh location."
+      "name": "Food & Beverage Service",
+      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
     }
   ]
 };
