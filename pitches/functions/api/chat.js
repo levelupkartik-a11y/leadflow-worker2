@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Paradise Hotel Chd",
+  "name": "FLYING TRAVELS",
   "category": "Other",
-  "description": "Paradise Hotel Chd is a trusted Other located at S.C.O 13A, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "S.C.O 13A, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 98786 29644",
+  "description": "FLYING TRAVELS is a trusted Other located at Plot no 9, Transport Area, Sector 26, Chandigarh, 160019, India.",
+  "address": "Plot no 9, Transport Area, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98821 03472",
   "hours": "",
-  "services": [
-    {
-      "name": "Room Accommodation",
-      "description": "Spacious rooms with modern amenities for a restful night."
-    },
-    {
-      "name": "Dining Services",
-      "description": "On‑site dining serving a variety of local and international dishes."
-    },
-    {
-      "name": "Event & Conference Space",
-      "description": "Flexible spaces for meetings, celebrations, and small events."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
