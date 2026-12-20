@@ -76,15 +76,15 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Medicine Chamber",
+  "name": "PRATAP BROTHERS CHEMIST",
   "category": "Health & Wellness",
-  "description": "Medicine Chamber is a trusted Health & Wellness located at 420, Himalaya Marg, Sector 44 A, Sector 44D, Sector 44, Chandigarh, 160043, India.",
-  "address": "420, Himalaya Marg, Sector 44 A, Sector 44D, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 98725 44420",
+  "description": "PRATAP BROTHERS CHEMIST is a trusted Health & Wellness located at BOOTH 297, near CBI BANK, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "BOOTH 297, near CBI BANK, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 78887 67740",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness Products",
+      "name": "Health & Wellness Products",
       "description": "Essential health and wellness items available at our Chandigarh location."
     }
   ]
