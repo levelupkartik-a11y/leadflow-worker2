@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Devish Departmental Store",
-  "category": "Retail",
-  "description": "Devish Departmental Store is a trusted Retail located at Booth No. 15, Sector 42 C, Chandigarh, 160036, India.",
-  "address": "Booth No. 15, Sector 42 C, Chandigarh, 160036, India",
-  "phone": "+91 94785 93080",
+  "name": "Dr Aneesh Maini",
+  "category": "Health & Wellness",
+  "description": "Dr Aneesh Maini is a trusted Health & Wellness located at 1609, near get well pet clinic, Sector 44 B, 44B, Sector 44, Chandigarh, 160043, India.",
+  "address": "1609, near get well pet clinic, Sector 44 B, 44B, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 84110 40319",
   "hours": "",
   "services": [
     {
-      "name": "General Retail",
-      "description": "We provide a trusted shopping experience for local residents and visitors."
+      "name": "Health Consultations",
+      "description": "Professional guidance for your overall health."
+    },
+    {
+      "name": "Wellness Support",
+      "description": "Supportive care to maintain your well-being."
     }
   ]
 };
