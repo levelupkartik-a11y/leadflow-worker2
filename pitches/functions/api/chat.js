@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ravi bajaj auto",
-  "category": "Automotive",
-  "description": "Ravi bajaj auto is a trusted Automotive located at Shop no. 24, moto Market, Sector 52B, Sector 52, Chandigarh, 160062, India.",
-  "address": "Shop no. 24, moto Market, Sector 52B, Sector 52, Chandigarh, 160062, India",
-  "phone": "+91 94658 78263",
+  "name": "Krishna motors luxury cars spare parts",
+  "category": "Beauty & Personal Care",
+  "description": "Krishna motors luxury cars spare parts is a trusted Beauty & Personal Care located at Shop no 23 sector 45 Burail motor market road, A, near Jwala mandir, Sector 45, Chandigarh, 160047, India.",
+  "address": "Shop no 23 sector 45 Burail motor market road, A, near Jwala mandir, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 88475 60231",
   "hours": "",
   "services": [
     {
-      "name": "Automotive Services",
-      "description": "Professional automotive care and support at our Chandigarh location."
+      "name": "Luxury Car Spare Parts",
+      "description": "Specialized parts for luxury vehicles."
+    },
+    {
+      "name": "Motor Market Showroom",
+      "description": "Local shop in Burail Motor Market Road."
     }
   ]
 };
