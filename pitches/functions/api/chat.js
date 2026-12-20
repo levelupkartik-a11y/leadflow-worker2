@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Evergreen Academy preparatory school",
-  "category": "Education",
-  "description": "Evergreen Academy preparatory school is a trusted Education located at 1194, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "1194, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 99152 69902",
+  "name": "Glazo School Makeup And Hair",
+  "category": "Beauty & Personal Care",
+  "description": "Glazo School Makeup And Hair is a trusted Beauty & Personal Care located at SCO 210-211, First Floor, Sector 34B, Sector 34, Chandigarh, 160022, India.",
+  "address": "SCO 210-211, First Floor, Sector 34B, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 90561 70361",
   "hours": "",
   "services": [
     {
-      "name": "Comprehensive Curriculum",
-      "description": "Covers key subjects with focus on conceptual understanding and skill development."
+      "name": "Makeup Application",
+      "description": "Professional makeup services tailored for students and special occasions."
     },
     {
-      "name": "Exam Preparation Programs",
-      "description": "Targeted coaching for board exams and competitive tests to boost confidence."
-    },
-    {
-      "name": "Personalized Tutoring",
-      "description": "One‑on‑one sessions address individual learning needs and improve performance."
+      "name": "Hair Styling",
+      "description": "Expert hair styling services to complete your overall look."
     }
   ]
 };
