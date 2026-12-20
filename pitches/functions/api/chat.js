@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Perfect Diamonds",
+  "name": "S R JEWELLERS",
   "category": "Retail",
-  "description": "Perfect Diamonds is a trusted Retail located at Inner Market, Sco 102, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Inner Market, Sco 102, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98766 96775",
+  "description": "S R JEWELLERS is a trusted Retail located at SCO 368, 44D, Main Market Rd, near KOTAK MAHINDRA BANK, Sector 44D, Sector 45, Chandigarh, 160043, India.",
+  "address": "SCO 368, 44D, Main Market Rd, near KOTAK MAHINDRA BANK, Sector 44D, Sector 45, Chandigarh, 160043, India",
+  "phone": "+91 77175 55723",
   "hours": "",
-  "services": [
-    {
-      "name": "Diamond Sales",
-      "description": "Browse and purchase certified diamonds and fine jewelry."
-    },
-    {
-      "name": "In-Store Consultation",
-      "description": "Meet our team at Inner Market, Sector 35 for expert advice."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
