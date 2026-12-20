@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bdesk Chandigarh",
+  "name": "RadeOnn",
   "category": "Professional Services",
-  "description": "Bdesk Chandigarh is a trusted Professional Services located at Sub. City Center, Sector 34B, Sector 34, Chandigarh, 160022, India.",
-  "address": "Sub. City Center, Sector 34B, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98880 05697",
+  "description": "RadeOnn is a trusted Professional Services located at RadeOnn SCO No. 50,51 TF Sector 34 A Chandigarh Mob, Sector 34B, Chandigarh, 160022, India.",
+  "address": "RadeOnn SCO No. 50,51 TF Sector 34 A Chandigarh Mob, Sector 34B, Chandigarh, 160022, India",
+  "phone": "+91 75270 11121",
   "hours": "",
   "services": []
 };
