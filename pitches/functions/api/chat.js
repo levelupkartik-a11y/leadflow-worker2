@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "GUJRAL LAW ASSOCIATES",
+  "name": "AMS Genesis Legal",
   "category": "Professional Services",
-  "description": "GUJRAL LAW ASSOCIATES is a trusted Professional Services located at 1230, Sector 34C Rd, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "1230, Sector 34C Rd, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 91500 01230",
+  "description": "AMS Genesis Legal is a trusted Professional Services located at Second Floor, 1412, Sector 34C, Chandigarh, 160022, India.",
+  "address": "Second Floor, 1412, Sector 34C, Chandigarh, 160022, India",
+  "phone": "+91 95826 75827",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Legal Services",
+      "description": "Professional legal advice and representation for individuals and businesses."
+    }
+  ]
 };
     
     const systemPrompt = {
