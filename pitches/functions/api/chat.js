@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Babe Di Hatti",
+  "name": "Swarna Ethnics",
   "category": "Retail",
-  "description": "Babe Di Hatti is a trusted Retail located at SCO No.87, 44C, Sector 44, Chandigarh, 160043, India.",
-  "address": "SCO No.87, 44C, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 98559 68877",
+  "description": "Swarna Ethnics is a trusted Retail located at Booth No. 40, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "Booth No. 40, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98885 34040",
   "hours": "",
-  "services": [
-    {
-      "name": "Retail Shopping",
-      "description": "Explore our retail offerings at our Chandigarh location."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
