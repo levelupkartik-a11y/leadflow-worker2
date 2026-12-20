@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Uttam Spa 35 (Luxury)",
+  "name": "The Blue Lotus Spa",
   "category": "Beauty & Personal Care",
-  "description": "Uttam Spa 35 (Luxury) is a trusted Beauty & Personal Care located at Sco 409- 410 2nd Floor, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Sco 409- 410 2nd Floor, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 90507 75080",
+  "description": "The Blue Lotus Spa is a trusted Beauty & Personal Care located at 375-376, near Liquor And Wine Shop, 35B, Sector 35, Chandigarh, 160022, India.",
+  "address": "375-376, near Liquor And Wine Shop, 35B, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 6284 839 389",
   "hours": "",
   "services": [
     {
-      "name": "Spa Treatments",
-      "description": "Relaxing spa services designed for deep relaxation."
-    },
-    {
-      "name": "Personal Care",
-      "description": "Professional beauty services for your personal needs."
+      "name": "Beauty Treatments",
+      "description": "Personal care services at our Sector 35 spa."
     }
   ]
 };
