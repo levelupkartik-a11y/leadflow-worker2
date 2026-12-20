@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Relax Zone Thai Spa",
-  "category": "Beauty & Personal Care",
-  "description": "Relax Zone Thai Spa is a trusted Beauty & Personal Care located at 2ND FLOOR, Sco-453-54, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "2ND FLOOR, Sco-453-54, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 99915 35050",
+  "name": "Forever Spa",
+  "category": "Health & Wellness",
+  "description": "Forever Spa is a trusted Health & Wellness located at Sco- 414, 2nd Floor, above Halt Supplements Store, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "Sco- 414, 2nd Floor, above Halt Supplements Store, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 95602 64398",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Health and Wellness Services",
+      "description": "Professional wellness treatments tailored to help you relax and rejuvenate."
+    }
+  ]
 };
     
     const systemPrompt = {
