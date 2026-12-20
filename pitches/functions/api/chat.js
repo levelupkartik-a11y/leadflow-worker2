@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Top Style Hair Salon",
-  "category": "Food & Beverage",
-  "description": "Top Style Hair Salon is a trusted Food & Beverage located at ooth No. 118, Chandigarh, 160022, India.",
-  "address": "ooth No. 118, Chandigarh, 160022, India",
-  "phone": "+91 75082 34270",
+  "name": "New Style",
+  "category": "Beauty & Personal Care",
+  "description": "New Style is a trusted Beauty & Personal Care located at Bijwara Market, Sector 22D, Sec 22d, Chandigarh, 160022, India.",
+  "address": "Bijwara Market, Sector 22D, Sec 22d, Chandigarh, 160022, India",
+  "phone": "+91 97799 59106",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Beauty Services",
+      "description": "Professional beauty treatments at our Sector 22D location."
+    },
+    {
+      "name": "Personal Care",
+      "description": "Essential personal care services for clients in Chandigarh."
+    }
+  ]
 };
     
     const systemPrompt = {
