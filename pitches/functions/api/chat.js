@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gujral property consultant | #chandigarhProperty",
+  "name": "MAINI PROPERTIES",
   "category": "Professional Services",
-  "description": "Gujral property consultant | #chandigarhProperty is a trusted Professional Services located at Sector 44D, Sector 44, Chandigarh, 160043, India.",
-  "address": "Sector 44D, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 97803 88001",
+  "description": "MAINI PROPERTIES is a trusted Professional Services located at BOOTH NO- 10, Sector 51A, Sector 51, Chandigarh, 160043, India.",
+  "address": "BOOTH NO- 10, Sector 51A, Sector 51, Chandigarh, 160043, India",
+  "phone": "+91 99888 53341",
   "hours": "",
   "services": [
     {
-      "name": "Property Consultation",
-      "description": "Professional advice for property transactions in Chandigarh."
-    },
-    {
-      "name": "Local Market Expertise",
-      "description": "Detailed knowledge of the Sector 44 area and surroundings."
+      "name": "Property Management",
+      "description": "Professional support for property-related services in the Chandigarh area."
     }
   ]
 };
