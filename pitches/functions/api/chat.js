@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Fine Tailors",
-  "category": "Retail",
-  "description": "Fine Tailors is a trusted Retail located at Booth No.85, Janta Market, Sector 27-D, Chandigarh, 160019, India.",
-  "address": "Booth No.85, Janta Market, Sector 27-D, Chandigarh, 160019, India",
-  "phone": "+91 79731 59812",
+  "name": "Rahul Key Maker",
+  "category": "Home Services",
+  "description": "Rahul Key Maker is a trusted Home Services located at Sector 26 Chandigarh.",
+  "address": "Sector 26 Chandigarh",
+  "phone": "+91 85916 22282",
   "hours": "",
   "services": []
 };
