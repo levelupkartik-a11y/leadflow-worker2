@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Paik Clinic - Rheumatology/ Gynae",
+  "name": "Bhardwaj Clinic",
   "category": "Health & Wellness",
-  "description": "Paik Clinic - Rheumatology/ Gynae is a trusted Health & Wellness located at House no 704, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
-  "address": "House no 704, Sector 43-A, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 62399 43704",
+  "description": "Bhardwaj Clinic is a trusted Health & Wellness located at Flat number 57, Sector 44 A, Sector 44, Chandigarh, 160043, India.",
+  "address": "Flat number 57, Sector 44 A, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 98728 74439",
   "hours": "",
   "services": [
     {
-      "name": "Rheumatology Consultations",
-      "description": "Specialized diagnosis and treatment for joint and autoimmune disorders."
-    },
-    {
-      "name": "Gynecology Services",
-      "description": "Comprehensive care for women's reproductive health and wellness."
+      "name": "Wellness Care",
+      "description": "Comprehensive health and wellness services available at our clinic."
     }
   ]
 };
