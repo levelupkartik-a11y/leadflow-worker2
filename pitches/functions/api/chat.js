@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Tritam luxury Spa and Beauty",
-  "category": "Health & Wellness",
-  "description": "Tritam luxury Spa and Beauty is a trusted Health & Wellness located at SCO 1096-97 First Floor 22 B Near to Croma Central In Market Landmark Hotel Picadaily Line Central In Market, Chandigarh, 160022, India.",
-  "address": "SCO 1096-97 First Floor 22 B Near to Croma Central In Market Landmark Hotel Picadaily Line Central In Market, Chandigarh, 160022, India",
-  "phone": "+91 98785 29429",
+  "name": "Hair Empires - The Luxury Salon !",
+  "category": "Beauty & Personal Care",
+  "description": "Hair Empires - The Luxury Salon ! is a trusted Beauty & Personal Care located at SCO 138-139-140, 43B, Sector 43, Chandigarh, 160043, India.",
+  "address": "SCO 138-139-140, 43B, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 88720 04343",
   "hours": "",
   "services": [
     {
-      "name": "Spa Services",
-      "description": "Relax and unwind with our professional spa treatments designed to rejuvenate your mind and body."
+      "name": "Hair Care",
+      "description": "Professional hair styling, treatments, and cuts tailored to your unique look."
     },
     {
-      "name": "Beauty Treatments",
-      "description": "Enhance your natural glow with our range of beauty and wellness services."
+      "name": "Personal Care",
+      "description": "Comprehensive beauty and personal care services in a luxury setting."
     }
   ]
 };
