@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Davinder Car Repair",
+  "name": "Sameer Car Mechanic in Chandigarh",
   "category": "Home Services",
-  "description": "Davinder Car Repair is a trusted Home Services located at Shop No 55 Scooter Market, 43B, Chandigarh, 160043, India.",
-  "address": "Shop No 55 Scooter Market, 43B, Chandigarh, 160043, India",
-  "phone": "+91 98140 98746",
+  "description": "Sameer Car Mechanic in Chandigarh is a trusted Home Services located at Sector 22C, Sector 22, Chandigarh, 160032, India.",
+  "address": "Sector 22C, Sector 22, Chandigarh, 160032, India",
+  "phone": "+91 62837 48685",
   "hours": "",
   "services": [
     {
-      "name": "General Home Services",
-      "description": "Reliable and professional home services located in Chandigarh."
+      "name": "Car Repair Services",
+      "description": "Professional mechanical repairs and servicing for your car."
+    },
+    {
+      "name": "Home Services",
+      "description": "Convenient mechanical assistance delivered to your location in Chandigarh."
     }
   ]
 };
