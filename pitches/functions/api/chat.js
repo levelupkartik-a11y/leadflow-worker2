@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Guyzone",
+  "name": "Babe Di Hatti",
   "category": "Retail",
-  "description": "Guyzone is a trusted Retail located at Sco no. 99, beside Park, 44C, Sector 44, Chandigarh, 160043, India.",
-  "address": "Sco no. 99, beside Park, 44C, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 97792 99770",
+  "description": "Babe Di Hatti is a trusted Retail located at SCO No.87, 44C, Sector 44, Chandigarh, 160043, India.",
+  "address": "SCO No.87, 44C, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 98559 68877",
   "hours": "",
   "services": [
     {
       "name": "Retail Shopping",
-      "description": "Explore our wide range of retail products available in store."
+      "description": "Explore our retail offerings at our Chandigarh location."
     }
   ]
 };
