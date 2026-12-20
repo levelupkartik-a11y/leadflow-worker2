@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Negi Associates",
+  "name": "Gujral property consultant | #chandigarhProperty",
   "category": "Professional Services",
-  "description": "Negi Associates is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
-  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98779 82678",
+  "description": "Gujral property consultant | #chandigarhProperty is a trusted Professional Services located at Sector 44D, Sector 44, Chandigarh, 160043, India.",
+  "address": "Sector 44D, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 97803 88001",
   "hours": "",
   "services": [
     {
-      "name": "Professional Consultation",
-      "description": "We provide professional services tailored to your needs."
+      "name": "Property Consultation",
+      "description": "Professional advice for property transactions in Chandigarh."
+    },
+    {
+      "name": "Local Market Expertise",
+      "description": "Detailed knowledge of the Sector 44 area and surroundings."
     }
   ]
 };
