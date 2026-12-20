@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "HEADLINE SALON FOR MEN AND WOMEN",
+  "name": "Re Nu Me : Luxury Unisex Salon",
   "category": "Health & Wellness",
-  "description": "HEADLINE SALON FOR MEN AND WOMEN is a trusted Health & Wellness located at Booth No. 69 first floor, 44C, Chandigarh, 160043, India.",
-  "address": "Booth No. 69 first floor, 44C, Chandigarh, 160043, India",
-  "phone": "+91 97791 39750",
+  "description": "Re Nu Me : Luxury Unisex Salon is a trusted Health & Wellness located at SCO 423/424 1st floor, 35C, Chandigarh, 160022, India.",
+  "address": "SCO 423/424 1st floor, 35C, Chandigarh, 160022, India",
+  "phone": "+91 98763 99429",
   "hours": "",
-  "services": [
-    {
-      "name": "Health and Wellness Services",
-      "description": "We offer trusted health and wellness care for men and women."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
