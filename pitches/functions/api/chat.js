@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chandan tea shop",
+  "name": "COFFEE SHOT",
   "category": "Food & Beverage",
-  "description": "Chandan tea shop is a trusted Food & Beverage located at Unnamed Road, Sub. City Center, Sector 34A, Sector 34, Chandigarh, 160022, India.",
-  "address": "Unnamed Road, Sub. City Center, Sector 34A, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 88727 56676",
+  "description": "COFFEE SHOT is a trusted Food & Beverage located at Shop No 133, near Garg Namkin, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop No 133, near Garg Namkin, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 70825 02368",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Coffee Beverages",
+      "description": "Freshly prepared coffee drinks for your daily energy boost."
+    },
+    {
+      "name": "Quick Snacks",
+      "description": "Simple food options to accompany your beverage order."
+    }
+  ]
 };
     
     const systemPrompt = {
