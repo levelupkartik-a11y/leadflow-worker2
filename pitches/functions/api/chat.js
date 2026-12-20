@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Furniture Palace",
+  "name": "Shivansh- The Handloom",
   "category": "Retail",
-  "description": "Furniture Palace is a trusted Retail located at Booth No. 194, Opposite Government High School, Sub. City Center, Sector 34C, Chandigarh, 160022, India.",
-  "address": "Booth No. 194, Opposite Government High School, Sub. City Center, Sector 34C, Chandigarh, 160022, India",
-  "phone": "+91 95920 99097",
+  "description": "Shivansh- The Handloom is a trusted Retail located at Shop No.71 Sector, Sector 34C, Chandigarh, 160022, India.",
+  "address": "Shop No.71 Sector, Sector 34C, Chandigarh, 160022, India",
+  "phone": "+91 99146 12099",
   "hours": "",
   "services": [
     {
-      "name": "Living Room Furniture",
-      "description": "Sofas, coffee tables, and accent pieces crafted for comfort and style."
-    },
-    {
-      "name": "Bedroom Furniture",
-      "description": "Beds, wardrobes, and nightstands to create restful sleep environments."
-    },
-    {
-      "name": "Office Furniture",
-      "description": "Desks, chairs, and storage solutions that enhance productivity."
+      "name": "Handloom Collection",
+      "description": "Curated selection of handloom textiles for home décor and fashion."
     }
   ]
 };
