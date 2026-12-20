@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "AD Sharma And Associates Advocate Punjab and Haryana High court",
-  "category": "Professional Services",
-  "description": "AD Sharma And Associates Advocate Punjab and Haryana High court is a trusted Professional Services located at 1511, 43B, Sector 43, Chandigarh, 160043, India.",
-  "address": "1511, 43B, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 99880 83416",
+  "name": "Ankit Sharma Law Firm",
+  "category": "Other",
+  "description": "Ankit Sharma Law Firm is a trusted Other located at Cabin No: 124, Om Shanti Palace, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India.",
+  "address": "Cabin No: 124, Om Shanti Palace, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 70878 39188",
   "hours": "",
   "services": [
     {
+      "name": "General Legal Counsel",
+      "description": "Direct legal advice and representation from our Chandigarh office."
+    },
+    {
       "name": "Legal Consultation",
-      "description": "Personalized advice on civil, criminal, and corporate matters"
-    },
-    {
-      "name": "Court Representation",
-      "description": "Professional advocacy in the Punjab and Haryana High Court"
-    },
-    {
-      "name": "Legal Documentation",
-      "description": "Drafting and reviewing contracts, agreements, and legal filings"
+      "description": "Discuss your specific legal needs with our team in Sector 45."
     }
   ]
 };
