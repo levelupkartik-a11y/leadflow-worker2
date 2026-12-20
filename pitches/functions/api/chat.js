@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gadil Electronics",
+  "name": "Bobby Electronics",
   "category": "Retail",
-  "description": "Gadil Electronics is a trusted Retail located at S C O 105, 1st Floor, Cabin No. 3, 35C, Chandigarh, 160022, India.",
-  "address": "S C O 105, 1st Floor, Cabin No. 3, 35C, Chandigarh, 160022, India",
-  "phone": "+91 98761 18462",
+  "description": "Bobby Electronics is a trusted Retail located at S.C.O. 107 City Center, Sector 35, Chandigarh, 160022, India.",
+  "address": "S.C.O. 107 City Center, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98885 00016",
   "hours": "",
   "services": [
     {
       "name": "Electronics Retail",
-      "description": "We provide general retail services for electronics products."
+      "description": "We operate as a trusted retail store in Chandigarh."
     }
   ]
 };
