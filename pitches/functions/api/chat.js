@@ -76,28 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Yogesh painter textures dico",
+  "name": "Vinod Rathour painter mistre Chandigarh in mohali",
   "category": "Home Services",
-  "description": "Yogesh painter textures dico is a trusted Home Services located at 255, Phase - II, Kishangarh, Chandigarh, 160101, India.",
-  "address": "255, Phase - II, Kishangarh, Chandigarh, 160101, India",
-  "phone": "+91 82186 14377",
+  "description": "Vinod Rathour painter mistre Chandigarh in mohali is a trusted Home Services located at Sector 48A, Sector 48, Chandigarh, 160047, India.",
+  "address": "Sector 48A, Sector 48, Chandigarh, 160047, India",
+  "phone": "+91 98765 32057",
   "hours": "",
   "services": [
     {
       "name": "Interior Painting",
-      "description": "Fresh, even coats for walls, ceilings and trims, enhancing any room's look"
+      "description": "Precise painting of walls, ceilings and trims for a fresh, clean look."
     },
     {
       "name": "Exterior Painting",
-      "description": "Durable paint application that protects your home against weather while improving curb appeal"
+      "description": "Durable exterior coats protect your home against weather while enhancing curb appeal."
     },
     {
-      "name": "Wall Texturing",
-      "description": "Custom texture finishes create depth and character on interior surfaces"
-    },
-    {
-      "name": "Surface Preparation",
-      "description": "Cleaning, sanding and priming ensure optimal paint adhesion and long‑lasting results"
+      "name": "Wall & Ceiling Finishing",
+      "description": "Smooth finishing for walls and ceilings to prepare surfaces for painting or decoration."
     }
   ]
 };
