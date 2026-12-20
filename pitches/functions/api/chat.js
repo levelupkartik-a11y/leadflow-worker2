@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "MAINI PROPERTIES",
+  "name": "Goel property",
   "category": "Professional Services",
-  "description": "MAINI PROPERTIES is a trusted Professional Services located at BOOTH NO- 10, Sector 51A, Sector 51, Chandigarh, 160043, India.",
-  "address": "BOOTH NO- 10, Sector 51A, Sector 51, Chandigarh, 160043, India",
-  "phone": "+91 99888 53341",
+  "description": "Goel property is a trusted Professional Services located at Booth no.29, 44C, market, Chandigarh, 160043, India.",
+  "address": "Booth no.29, 44C, market, Chandigarh, 160043, India",
+  "phone": "+91 98782 25245",
   "hours": "",
   "services": [
     {
-      "name": "Property Management",
-      "description": "Professional support for property-related services in the Chandigarh area."
+      "name": "Property Consultation",
+      "description": "Professional guidance on property matters in Chandigarh."
+    },
+    {
+      "name": "Local Market Knowledge",
+      "description": "Insight into the 44C market area and surrounding regions."
     }
   ]
 };
