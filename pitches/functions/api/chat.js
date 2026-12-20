@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Negi Associates",
-  "category": "Professional Services",
-  "description": "Negi Associates is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
-  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98779 82678",
+  "name": "Evergreen Academy preparatory school",
+  "category": "Education",
+  "description": "Evergreen Academy preparatory school is a trusted Education located at 1194, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "1194, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 99152 69902",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Comprehensive Curriculum",
+      "description": "Covers key subjects with focus on conceptual understanding and skill development."
+    },
+    {
+      "name": "Exam Preparation Programs",
+      "description": "Targeted coaching for board exams and competitive tests to boost confidence."
+    },
+    {
+      "name": "Personalized Tutoring",
+      "description": "One‑on‑one sessions address individual learning needs and improve performance."
+    }
+  ]
 };
     
     const systemPrompt = {
