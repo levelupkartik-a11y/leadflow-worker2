@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bhagwati Associates",
+  "name": "2 BHK Flats in Chandigarh",
   "category": "Professional Services",
-  "description": "Bhagwati Associates is a trusted Professional Services located at SCO 287, First Floor, Sector 35D, Chandigarh, 160022, India.",
-  "address": "SCO 287, First Floor, Sector 35D, Chandigarh, 160022, India",
-  "phone": "+91 76964 09555",
+  "description": "2 BHK Flats in Chandigarh is a trusted Professional Services located at PPFV+3CG, 42C, Sector 42, Chandigarh, 160036, India.",
+  "address": "PPFV+3CG, 42C, Sector 42, Chandigarh, 160036, India",
+  "phone": "+91 93150 78923",
   "hours": "",
   "services": [
     {
       "name": "Professional Services",
-      "description": "Expert professional services tailored to your requirements."
+      "description": "Reliable and trusted professional services tailored to your needs in Chandigarh."
     }
   ]
 };
