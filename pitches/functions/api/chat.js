@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Singh Keys",
-  "category": "Other",
-  "description": "Singh Keys is a trusted Other located at Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India.",
-  "address": "Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India",
-  "phone": "+91 98882 81520",
+  "name": "Khalsa Key Maker",
+  "category": "Home Services",
+  "description": "Khalsa Key Maker is a trusted Home Services located at Shop no. 1, chowk, near Nijjer Road, Sector 126, tourist, Model Town, Kharar, Mundi Kharar, Punjab 140301, India.",
+  "address": "Shop no. 1, chowk, near Nijjer Road, Sector 126, tourist, Model Town, Kharar, Mundi Kharar, Punjab 140301, India",
+  "phone": "+91 88470 04423",
   "hours": "",
   "services": [
     {
-      "name": "General Services",
-      "description": "We provide trusted local services. Please contact us for availability."
+      "name": "Key Cutting",
+      "description": "Precise key cutting services for homes and vehicles."
+    },
+    {
+      "name": "Lock Repair",
+      "description": "Reliable repair services for residential lock issues."
     }
   ]
 };
