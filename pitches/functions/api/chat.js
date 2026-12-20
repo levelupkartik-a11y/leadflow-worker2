@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Urban Furniture House",
+  "name": "New Vishal Furniture",
   "category": "Retail",
-  "description": "Urban Furniture House is a trusted Retail located at Shop No. 224, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop No. 224, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 72772 73573",
+  "description": "New Vishal Furniture is a trusted Retail located at Shop No, 220-246-247, Sarovar Path, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop No, 220-246-247, Sarovar Path, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98155 91751",
   "hours": "",
   "services": [
     {
-      "name": "Furniture Sales",
-      "description": "Providing a wide range of home and office furniture."
+      "name": "Living Room Sets",
+      "description": "Comfortable sofas, coffee tables and entertainment units for modern homes"
+    },
+    {
+      "name": "Bedroom Collections",
+      "description": "Beds, wardrobes and nightstands crafted for comfort and style"
+    },
+    {
+      "name": "Office Furniture",
+      "description": "Desks, chairs and storage solutions for functional workspaces"
     }
   ]
 };
