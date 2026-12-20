@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brand Shop",
+  "name": "Rocking",
   "category": "Retail",
-  "description": "Brand Shop is a trusted Retail located at SCO 18, 19, Sector 23-C, 23C, Sector 23, Chandigarh, 160023, India.",
-  "address": "SCO 18, 19, Sector 23-C, 23C, Sector 23, Chandigarh, 160023, India",
-  "phone": "+91 99887 81095",
+  "description": "Rocking is a trusted Retail located at house no.3209, Sector 35D, lane-1 Jan Marg, d, •, Sector 35, Chandigarh, 160022, India.",
+  "address": "house no.3209, Sector 35D, lane-1 Jan Marg, d, •, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98150 67329",
   "hours": "",
   "services": [
     {
-      "name": "Product Selection",
-      "description": "Help customers find the best branded items for their needs."
-    },
-    {
-      "name": "Customer Assistance",
-      "description": "Friendly staff provide guidance and answer queries."
-    },
-    {
-      "name": "In-Store Returns",
-      "description": "Easy return process for purchased items within the store."
+      "name": "General Retail",
+      "description": "Visit our store in Sector 35D for retail goods."
     }
   ]
 };
