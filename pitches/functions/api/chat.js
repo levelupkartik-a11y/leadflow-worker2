@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sawan Jewellers",
+  "name": "Perfect Diamonds",
   "category": "Retail",
-  "description": "Sawan Jewellers is a trusted Retail located at S.C.O. 97, Inner Market, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "S.C.O. 97, Inner Market, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 97811 78888",
+  "description": "Perfect Diamonds is a trusted Retail located at Inner Market, Sco 102, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "Inner Market, Sco 102, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98766 96775",
   "hours": "",
   "services": [
     {
-      "name": "Jewellery Retail",
-      "description": "Browse our selection of fine jewellery. High-quality designs for every occasion."
+      "name": "Diamond Sales",
+      "description": "Browse and purchase certified diamonds and fine jewelry."
+    },
+    {
+      "name": "In-Store Consultation",
+      "description": "Meet our team at Inner Market, Sector 35 for expert advice."
     }
   ]
 };
