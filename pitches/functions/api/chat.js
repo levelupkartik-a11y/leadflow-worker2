@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "GULAB DOCTOR",
-  "category": "Health & Wellness",
-  "description": "GULAB DOCTOR is a trusted Health & Wellness located at SHOP NO 203, BUS STAND, BACK SIDE ROAD, Sector 43, Chandigarh, 160043, India.",
-  "address": "SHOP NO 203, BUS STAND, BACK SIDE ROAD, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 82849 77306",
+  "name": "Meharsons Electronics Pvt Ltd",
+  "category": "Retail",
+  "description": "Meharsons Electronics Pvt Ltd is a trusted Retail located at SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98884 36699",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness Services",
-      "description": "Professional health and wellness care tailored to your needs."
+      "name": "Electronics Sales",
+      "description": "Wide range of TVs, phones, appliances, and accessories."
     },
     {
-      "name": "Consultation",
-      "description": "Speak with us for guidance on your health and wellness journey."
+      "name": "Customer Support",
+      "description": "Assistance with product selection, warranties, and after‑sale service."
     }
   ]
 };
