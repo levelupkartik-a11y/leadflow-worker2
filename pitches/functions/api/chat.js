@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sameer Car Mechanic in Chandigarh",
+  "name": "MAHESH AUTO WORK",
   "category": "Home Services",
-  "description": "Sameer Car Mechanic in Chandigarh is a trusted Home Services located at Sector 22C, Sector 22, Chandigarh, 160032, India.",
-  "address": "Sector 22C, Sector 22, Chandigarh, 160032, India",
-  "phone": "+91 98881 74536",
+  "description": "MAHESH AUTO WORK is a trusted Home Services located at SHOP NO 1, near HEALTH DEPARTMENT, Sector 34A, Sector 34, Chandigarh, 160022, India.",
+  "address": "SHOP NO 1, near HEALTH DEPARTMENT, Sector 34A, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98765 45429",
   "hours": "",
   "services": []
 };
