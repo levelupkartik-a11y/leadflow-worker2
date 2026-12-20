@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sukhmani Homoeo Pharmacy & Dr. Chadha Homoeopathic Clinic",
+  "name": "Rajinder Medical Store",
   "category": "Health & Wellness",
-  "description": "Sukhmani Homoeo Pharmacy & Dr. Chadha Homoeopathic Clinic is a trusted Health & Wellness located at Shop no-110, near Gurudwara Guru Teg Bhadhur Sahib ji, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop no-110, near Gurudwara Guru Teg Bhadhur Sahib ji, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 84270 88000",
+  "description": "Rajinder Medical Store is a trusted Health & Wellness located at Booth No 354 -D, Sector 32D, Sector 32, Chandigarh, 160030, India.",
+  "address": "Booth No 354 -D, Sector 32D, Sector 32, Chandigarh, 160030, India",
+  "phone": "+91 99158 96868",
   "hours": "",
-  "services": [
-    {
-      "name": "Homoeopathic Consultations",
-      "description": "Professional medical advice and treatment plans from Dr. Chadha."
-    },
-    {
-      "name": "Homoeopathic Medicines",
-      "description": "Restock your supply of homeopathic remedies at our pharmacy."
-    },
-    {
-      "name": "Health & Wellness Advice",
-      "description": "Guidance on maintaining general health and wellness routines."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
