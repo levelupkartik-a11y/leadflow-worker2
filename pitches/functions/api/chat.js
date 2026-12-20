@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mittal Real Estate provider",
+  "name": "Negi Associates",
   "category": "Professional Services",
-  "description": "Mittal Real Estate provider is a trusted Professional Services located at 2444, Sector 23 C, Sector 23, Chandigarh, 160023, India.",
-  "address": "2444, Sector 23 C, Sector 23, Chandigarh, 160023, India",
-  "phone": "+91 98553 81414",
+  "description": "Negi Associates is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
+  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98779 82678",
   "hours": "",
   "services": []
 };

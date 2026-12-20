@@ -1,19 +1,112 @@
-<!DOCTYPE html><html class="light" lang="en"><head>
-    <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <title>Negi Associates | Trusted real estate guidance in Chandigarh</title>
-    
-    <!-- Tailwind CSS CDN with forms & container queries -->
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    
-    <!-- Premium Google Fonts pairing: Playfair Display (Serif) + Hanken Grotesk (Sans) -->
-    <link href="https://fonts.googleapis.com" rel="preconnect">
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
-    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
-    
-    <!-- Material Symbols for premium iconography -->
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
-    <style>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Negi Associates | Reliable advice right where you need it</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e4e2dd",
+                        "on-tertiary-container": "#7098a0",
+                        "inverse-primary": "#f5b9a1",
+                        "surface-bright": "#fbf9f4",
+                        "error": "#ba1a1a",
+                        "outline": "#84746e",
+                        "tertiary-container": "#002f36",
+                        "primary-fixed-dim": "#f5b9a1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1c19",
+                        "outline-variant": "#d6c3bc",
+                        "surface-container": "#f0eee9",
+                        "deep-espresso": "#432010",
+                        "on-background": "#1b1c19",
+                        "tertiary": "#00191d",
+                        "surface-container-high": "#eae8e3",
+                        "charcoal-ink": "#1A1A1A",
+                        "surface-tint": "#815340",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#663c2a",
+                        "on-secondary-container": "#663e00",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#321205",
+                        "primary-fixed": "#ffdbcd",
+                        "secondary": "#865300",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#001f24",
+                        "tertiary-fixed-dim": "#a5cdd6",
+                        "surface-container-low": "#f5f3ee",
+                        "primary-container": "#432010",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#ffb961",
+                        "inverse-surface": "#30312e",
+                        "tertiary-fixed": "#c1eaf2",
+                        "surface-dim": "#dbdad5",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-tertiary-fixed-variant": "#254c54",
+                        "paper-white": "#FFFFFF",
+                        "on-secondary-fixed-variant": "#653e00",
+                        "secondary-fixed": "#ffddb8",
+                        "background": "#fbf9f4",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#51443f",
+                        "apricot-glaze": "#F59C00",
+                        "on-secondary-fixed": "#2b1700",
+                        "surface": "#fbf9f4",
+                        "secondary-container": "#fca20f",
+                        "primary": "#2a0c02",
+                        "on-primary-container": "#b9846e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display", "serif"],
+                        "label-lg": ["Hanken Grotesk", "sans-serif"],
+                        "body-lg": ["Hanken Grotesk", "sans-serif"],
+                        "headline-lg": ["Playfair Display", "serif"],
+                        "headline-md": ["Playfair Display", "serif"],
+                        "display-lg-mobile": ["Playfair Display", "serif"],
+                        "body-md": ["Hanken Grotesk", "sans-serif"],
+                        "label-sm": ["Hanken Grotesk", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+<style>
         .material-symbols-outlined {
             font-family: 'Material Symbols Outlined' !important;
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
@@ -30,444 +123,305 @@
             -webkit-font-feature-settings: 'liga';
             -webkit-font-smoothing: antialiased;
         }
-    </style>
-    
-    <!-- Custom Style Sheet -->
-    <link rel="stylesheet" href="style.css">
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
 
-    <!-- Tailwind Config -->
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "heritage-gold": "#D3A550",
-                        "heritage-gold-dark": "#B88E3E",
-                        "onyx-black": "#010203",
-                        "alabaster-silk": "#F9F7F2",
-                        "graphite": "#454545",
-                        "charcoal": "#1C1C1E",
-                        "soft-gray": "#F4F4F6",
-                        "ink": "#111111",
-                        "border-gold": "rgba(211, 165, 80, 0.2)",
-                    },
-                    spacing: {
-                        "container-max": "1440px",
-                        "gutter": "32px",
-                        "stack-lg": "48px",
-                        "stack-md": "24px",
-                        "stack-sm": "12px",
-                        "section-gap": "120px",
-                    },
-                    fontFamily: {
-                        "serif": ["Playfair Display", "Georgia", "serif"],
-                        "sans": ["Hanken Grotesk", "system-ui", "sans-serif"],
-                    }
-                }
+        /* Custom scroll-reveal styles inspired by haberbueni.ch */
+        .reveal {
+            opacity: 0;
+            transform: translateY(32px);
+            transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+        
+        .reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Custom delay classes */
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+        .delay-400 { transition-delay: 400ms; }
+        .delay-500 { transition-delay: 500ms; }
+
+        /* Elegant menu hover line animation */
+        .nav-link {
+            position: relative;
+            padding-bottom: 2px;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: currentColor;
+            transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Mobile Polish & Touch Targets */
+        @media (max-width: 768px) {
+            button, a.inline-flex {
+                min-height: 48px;
+            }
+            a:active, button:active {
+                transform: scale(0.97);
+            }
+            .px-margin-mobile {
+                padding-left: 16px;
+                padding-right: 16px;
             }
         }
-    </script>
-<meta name="description" content="Negi Associates offers professional real estate consulting, buying, selling, and rental services in Chandigarh. Our team assists clients throughout every step, "></head>
-<body class="bg-alabaster-silk text-ink font-sans antialiased selection:bg-heritage-gold selection:text-onyx-black overflow-x-hidden">
+    </style>
+<meta name="description" content="Negi Associates offers dependable professional services from its ground‑floor office in Sector 35, Chandigarh. Our team focuses on delivering clear, practical s"><style id="mobile-overflow-guard">html,body{overflow-x:hidden!important;max-width:100%!important;}</style></head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-apricot-glaze selection:text-paper-white flex flex-col min-h-screen">
+<!-- TopNavBar Shared Component -->
+<header id="main-header" class="bg-surface/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/10 transition-all duration-300 py-2">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto w-full">
+<!-- Brand -->
+<a class="font-display-lg text-headline-md text-deep-espresso dark:text-inverse-primary tracking-tight transition-transform duration-300 hover:scale-105" href="#">Negi Associates</a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex items-center gap-8 font-label-lg text-label-lg">
+<a class="nav-link active text-secondary dark:text-secondary-fixed-dim hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors duration-300" href="#">Home</a>
+<a class="nav-link text-on-surface-variant dark:text-surface-variant hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors duration-300" href="#">Services</a>
+<a class="nav-link text-on-surface-variant dark:text-surface-variant hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors duration-300" href="#">About</a>
+<a class="nav-link text-on-surface-variant dark:text-surface-variant hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors duration-300" href="#">Contact</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-6">
+<!-- Search Bar Placeholder (on_right logic) -->
+<button class="text-on-surface hover:text-apricot-glaze transition-colors duration-300 scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<!-- Trailing Primary Action -->
+<a class="hidden md:inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-6 py-2.5 rounded-full hover:bg-apricot-glaze transition-colors duration-300 scale-95 hover:scale-100 active:scale-95 transition-all" href="#">
+                    Sign In
+                </a>
+<!-- Mobile Menu Toggle -->
+<button id="mobile-menu-btn" class="md:hidden text-on-surface hover:text-apricot-glaze transition-colors duration-300">
+<span class="material-symbols-outlined text-[28px]" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</header>
 
-    <!-- Top Navigation Bar -->
-    <header id="main-header" class="fixed top-0 w-full z-50 transition-all duration-500 ease-out border-b border-transparent">
-        <div class="flex justify-between items-center px-6 py-4 md:px-12 max-w-container-max mx-auto">
-            <!-- Logo -->
-            <a class="flex-shrink-0 focus-visible:outline-gold" href="#" aria-label="Signature Realty NJ Home">
-                <span class="font-serif text-lg md:text-xl text-white font-semibold tracking-wider">Negi Associates</span>
-            </a>
-            
-            <!-- Desktop Nav Links -->
-            <nav class="hidden lg:flex items-center gap-8" aria-label="Main Navigation">
-                <a class="nav-link text-xs uppercase tracking-widest text-white/85 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Properties</a>
-                <a class="nav-link text-xs uppercase tracking-widest text-white/85 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Sell</a>
-                <a class="nav-link text-xs uppercase tracking-widest text-white/85 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Buy</a>
-                <a class="nav-link text-xs uppercase tracking-widest text-white/85 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Why Us</a>
-                <a class="nav-link text-xs uppercase tracking-widest text-white/85 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Careers</a>
-                <a class="nav-link text-xs uppercase tracking-widest text-white/85 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Shop</a>
-                <a class="nav-link text-xs uppercase tracking-widest text-white/85 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Contact</a>
-            </nav>
-            
-            <!-- Quick Actions -->
-            <div class="flex items-center gap-4 text-white" id="header-actions">
-                <button class="hover:text-heritage-gold transition-colors duration-300 p-2 flex items-center justify-center focus-visible:outline-gold" aria-label="Search properties">
-                    <span class="material-symbols-outlined">search</span>
-                </button>
-                <button class="hover:text-heritage-gold transition-colors duration-300 p-2 flex items-center justify-center focus-visible:outline-gold" aria-label="User account">
-                    <span class="material-symbols-outlined">person</span>
-                </button>
-                <!-- Mobile menu toggle button -->
-                <button id="mobile-menu-btn" class="lg:hidden hover:text-heritage-gold transition-colors duration-300 p-2 flex items-center justify-center focus-visible:outline-gold" aria-label="Toggle Navigation Menu" aria-expanded="false">
-                    <span class="material-symbols-outlined">menu</span>
+<!-- Mobile Drawer Menu (Off-Canvas overlay) -->
+<div id="mobile-menu-drawer" class="fixed inset-0 z-50 translate-x-full transition-transform duration-500 ease-in-out pointer-events-none">
+    <!-- Overlay backdrop -->
+    <div id="mobile-menu-overlay" class="absolute inset-0 bg-deep-espresso/30 backdrop-blur-sm opacity-0 transition-opacity duration-500 ease-in-out pointer-events-auto cursor-pointer"></div>
+    <!-- Drawer content -->
+    <div class="absolute right-0 top-0 h-full w-80 max-w-[85vw] bg-surface-bright p-8 shadow-2xl flex flex-col justify-between pointer-events-auto">
+        <div>
+            <!-- Close Button -->
+            <div class="flex justify-between items-center mb-12">
+                <span class="font-display-lg text-headline-md text-deep-espresso tracking-tight">Negi Associates</span>
+                <button id="mobile-menu-close" class="text-on-surface hover:text-apricot-glaze transition-colors">
+                    <span class="material-symbols-outlined text-[28px]" data-icon="close">close</span>
                 </button>
             </div>
+            <!-- Links -->
+            <nav class="flex flex-col gap-8 font-display-lg text-headline-lg">Negi Associates</nav>
         </div>
-    </header>
-
-    <!-- Mobile Drawer Navigation -->
-    <div id="mobile-drawer" class="fixed inset-0 z-40 bg-onyx-black/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden" aria-hidden="true">
-        <div id="drawer-content" class="absolute right-0 top-0 bottom-0 w-80 bg-onyx-black text-white p-8 flex flex-col justify-between translate-x-full transition-transform duration-500 ease-drawer">
-            <div>
-                <div class="flex justify-between items-center mb-12">
-                    <span class="text-heritage-gold font-serif text-lg tracking-wider italic">Negi Associates</span>
-                    <button id="close-drawer-btn" class="text-white hover:text-heritage-gold transition-colors p-1" aria-label="Close Menu">
-                        <span class="material-symbols-outlined text-2xl">close</span>
-                    </button>
-                </div>
-                <nav class="flex flex-col gap-6" aria-label="Mobile Navigation">
-                    <a class="text-sm uppercase tracking-widest text-white/90 hover:text-heritage-gold transition-colors duration-300 font-semibold" href="#">Properties</a>
-                    <a class="text-sm uppercase tracking-widest text-white/90 hover:text-heritage-gold transition-colors duration-300 font-semibold" href="#">Sell</a>
-                    <a class="text-sm uppercase tracking-widest text-white/90 hover:text-heritage-gold transition-colors duration-300 font-semibold" href="#">Buy</a>
-                    <a class="text-sm uppercase tracking-widest text-white/90 hover:text-heritage-gold transition-colors duration-300 font-semibold" href="#">Why Us</a>
-                    <a class="text-sm uppercase tracking-widest text-white/90 hover:text-heritage-gold transition-colors duration-300 font-semibold" href="#">Careers</a>
-                    <a class="text-sm uppercase tracking-widest text-white/90 hover:text-heritage-gold transition-colors duration-300 font-semibold" href="#">Shop</a>
-                    <a class="text-sm uppercase tracking-widest text-white/90 hover:text-heritage-gold transition-colors duration-300 font-semibold" href="#">Contact</a>
-                </nav>
-            </div>
-            
-            <div class="border-t border-white/10 pt-6">
-                <p class="text-xs text-white/40 tracking-wider">© 2026 Negi Associates.</p>
-            </div>
+        <!-- Footer in mobile menu -->
+        <div class="opacity-0 translate-y-4 transition-all duration-500 mobile-nav-footer" style="transition-delay: 500ms;">
+            <a class="w-full inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-6 py-3.5 rounded-full hover:bg-apricot-glaze transition-colors duration-300 mb-6" href="#">
+                Sign In
+            </a>
+            <p class="font-body-md text-label-sm text-on-surface-variant opacity-60">© 2026 Negi Associates</p>
         </div>
     </div>
+</div>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-20">
+<!-- Hero Section: Asymmetric Minimalist Layout -->
+<section class="relative w-full overflow-hidden bg-surface-bright py-20 md:py-32 px-margin-mobile md:px-margin-desktop min-h-[85vh] flex items-center">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter items-center w-full">
+<!-- Typography Content -->
+<div class="md:col-span-5 flex flex-col items-start z-10 space-y-8">
 
-    <!-- Hero Section -->
-    <section class="relative w-full min-h-[95vh] flex flex-col justify-end pb-16 px-6 md:px-12 pt-32 overflow-hidden bg-onyx-black">
-        <!-- Hero Background Images (Slideshow simulation) -->
-        <div class="absolute inset-0 z-0">
-            <!-- Slide 1 -->
-            <div class="hero-slide active absolute inset-0 bg-cover bg-center scale-[1.05] transition-all duration-[6000ms] ease-out-slow" style="background-image: url('assets/curated/01_luxury_villa_exterior.jpg')"></div>
-            <!-- Slide 2 -->
-            <div class="hero-slide absolute inset-0 bg-cover bg-center transition-all duration-[6000ms] ease-out-slow" style="background-image: url('assets/curated/04_penthouse_terrace.jpg')"></div>
-            <!-- Gradient Overlay for visual hierarchy & text contrast -->
-            <div class="absolute inset-0 bg-gradient-to-t from-onyx-black via-onyx-black/40 to-onyx-black/35 z-10"></div>
-        </div>
+<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Trusted Professional Services in Chandigarh</h1>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Negi Associates offers dependable professional services from its ground‑floor office in Sector 35, Chandigarh. Our team focuses on delivering clear, practical solutions for local businesses and individuals.</p>
+<div class="reveal delay-300 pt-4 flex flex-wrap gap-4">
+<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#seasonal">
+    Explore Services
+    <span class="material-symbols-outlined ml-2 group-hover:translate-x-1.5 transition-transform duration-300" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Imagery Container -->
+<div class="reveal delay-400 md:col-span-7 mt-12 md:mt-0 relative aspect-[4/3] md:aspect-square w-full rounded-2xl overflow-hidden shadow-sm group">
+<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Modern professional workspace" src="assets/curated/01_modern_workspace.jpg">
+</div>
+</div>
 
-        <div class="relative z-10 max-w-container-max mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
-            <!-- Hero Text -->
-            <div class="lg:col-span-7 xl:col-span-8 text-white mb-8 lg:mb-0 space-y-6">
-                <span class="inline-block px-3 py-1 bg-white/10 backdrop-blur-md rounded-full text-xs font-semibold tracking-widest text-heritage-gold uppercase anim-fade-in-up">Luxury Brokerage</span>
-                <h1 class="font-serif text-5xl md:text-6xl xl:text-7xl leading-tight tracking-tight text-balance anim-fade-in-up anim-delay-100">Find Your Ideal Property Quickly</h1>
-                <p class="text-white/80 text-base md:text-lg max-w-xl leading-relaxed text-pretty anim-fade-in-up anim-delay-200">Negi Associates offers professional real estate consulting, buying, selling, and rental services in Chandigarh. Our team assists clients throughout every step, ensuring smooth transactions.</p>
+<!-- Floating Scroll Down Indicator -->
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer z-10 transition-opacity duration-300 hover:opacity-80" onclick="document.getElementById('seasonal').scrollIntoView({ behavior: 'smooth' })">
+    <span class="font-label-sm text-[10px] text-on-surface-variant/50 uppercase tracking-[0.2em] font-semibold">Scroll</span>
+    <div class="w-[20px] h-[34px] rounded-full border border-on-surface-variant/30 flex justify-center p-1">
+        <div class="w-[2px] h-[6px] bg-apricot-glaze rounded-full animate-bounce"></div>
+    </div>
+</div>
+</section>
+
+<!-- Featured Services: Bento Grid Section -->
+
+<!-- Minimalist Divider/Philosophy Section -->
+<section class="py-24 bg-surface px-margin-mobile md:px-margin-desktop border-t border-outline-variant/10">
+<div class="max-w-3xl mx-auto text-center">
+<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="handshake">handshake</span>
+<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Commitment to Excellence</h2>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+    We believe in honest craftsmanship, transparent pricing, and dependable service. Every project and repair is carried out with meticulous attention to detail and unwavering respect for your time and property.
+</p>
+</div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="py-24 bg-surface-container-low px-margin-mobile md:px-margin-desktop border-t border-outline-variant/10">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="reveal font-headline-lg text-headline-lg text-deep-espresso mb-4">Client Testimonials</h2>
+<p class="reveal delay-100 font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Read genuine feedback from our clients.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Testimonial Card -->
+<div class="reveal delay-200 bg-surface-container-lowest p-8 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col h-full">
+<div class="flex items-center gap-1 mb-6 text-apricot-glaze">
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"The team handled my paperwork quickly and professionally"</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">A</div>
+<div>
+    <h4 class="font-label-lg text-label-lg text-deep-espresso">Amit K.</h4>
+    <span class="font-label-sm text-label-sm text-on-surface-variant">Verified Client</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="bg-surface-container w-full py-12 border-t border-surface-container-high/40">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Brand & Copyright Column -->
+<div class="reveal flex flex-col gap-4 md:col-span-2">
+<span class="font-display-lg text-headline-md text-deep-espresso dark:text-inverse-primary">Negi Associates</span>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Negi Associates offers dependable professional services from its ground‑floor office in Sector 35, Chandigarh. Our team focuses on delivering clear, p...</p>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant mt-6 opacity-80">
+                    © 2026 Negi Associates. Sourced with passion.
+                </p>
+</div>
+<!-- Links Column -->
+<div class="reveal delay-100 flex flex-col gap-4">
+              <h4 class="font-label-lg text-label-lg mb-6 text-on-surface font-bold uppercase tracking-wider">Contact Us</h4>
+              <ul class="space-y-4 font-body-md text-body-md text-on-surface-variant" style="list-style: none; padding: 0;">
+                <li>📍 ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India</li>
+                <li>📞 +91 98779 82678</li>
+                <li>🕒 Open Daily</li>
+              </ul>
             </div>
+<!-- Company Column -->
+<div class="reveal delay-200 flex flex-col gap-4">
+<h4 class="font-label-lg text-label-lg text-deep-espresso dark:text-on-surface font-bold uppercase tracking-wider mb-2">Company</h4>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Careers</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Sustainability</a>
+</div>
+</div>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // --- 1. Sticky Header Animation ---
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                header.classList.add('bg-surface/95', 'backdrop-blur-md', 'shadow-sm', 'py-0.5');
+                header.classList.remove('bg-surface/90', 'py-2');
+            } else {
+                header.classList.add('bg-surface/90', 'py-2');
+                header.classList.remove('bg-surface/95', 'backdrop-blur-md', 'shadow-sm', 'py-0.5');
+            }
+        });
+
+        // --- 2. Scroll Reveal Animation System ---
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -40px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // --- 3. Mobile Menu Drawer Animation ---
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenuCloseBtn = document.getElementById('mobile-menu-close');
+        const mobileMenuDrawer = document.getElementById('mobile-menu-drawer');
+        const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        const mobileNavFooter = document.querySelector('.mobile-nav-footer');
+
+        function openMenu() {
+            mobileMenuDrawer.classList.remove('translate-x-full');
+            mobileMenuDrawer.classList.add('pointer-events-auto');
+            mobileMenuOverlay.classList.remove('opacity-0');
+            mobileMenuOverlay.classList.add('opacity-100');
             
-            <!-- Quick Search Card Widget -->
-            <div class="lg:col-span-5 xl:col-span-4 bg-alabaster-silk p-8 md:p-10 shadow-premium border border-border-gold anim-fade-in-up anim-delay-300 relative z-20">
-                <!-- Search Type Tabs -->
-                <div class="relative flex border-b border-ink/10 pb-3 mb-8" id="search-tabs">
-                    <button class="search-tab active relative flex-1 text-center font-semibold text-xs tracking-widest uppercase text-ink hover:text-heritage-gold transition-colors duration-300 pb-2 focus:outline-none" data-tab="buy">Buy</button>
-                    <button class="search-tab relative flex-1 text-center font-semibold text-xs tracking-widest uppercase text-ink/50 hover:text-heritage-gold transition-colors duration-300 pb-2 focus:outline-none" data-tab="rent">Rent</button>
-                    <button class="search-tab relative flex-1 text-center font-semibold text-xs tracking-widest uppercase text-ink/50 hover:text-heritage-gold transition-colors duration-300 pb-2 focus:outline-none" data-tab="sell">Sell</button>
-                    <!-- Sliding Underline Indicator -->
-                    <span id="tab-underline" class="absolute bottom-0 left-0 w-1/3 h-[2px] bg-heritage-gold transition-all duration-300 ease-out"></span>
-                </div>
-                
-                <form class="flex flex-col gap-6" id="search-form">
-                    <div class="relative group">
-                        <label class="text-[10px] font-bold tracking-widest uppercase text-heritage-gold absolute -top-3 left-0">Location</label>
-                        <input class="w-full bg-transparent border-0 border-b border-ink focus:ring-0 focus:border-heritage-gold px-0 py-2 text-sm text-ink placeholder:text-ink/30 transition-colors" placeholder="City, Zip, or Neighborhood" type="text" required="">
-                    </div>
-                    <div class="grid grid-cols-2 gap-6">
-                        <div class="relative">
-                            <label class="text-[10px] font-bold tracking-widest uppercase text-heritage-gold absolute -top-3 left-0">Min Price</label>
-                            <select class="w-full bg-transparent border-0 border-b border-ink focus:ring-0 focus:border-heritage-gold px-0 py-2 text-sm text-ink appearance-none cursor-pointer">
-                                <option>Any</option>
-                                <option>₹50 Lakhs</option>
-                                <option>₹1 Crore</option>
-                                <option>₹2 Crores</option>
-                            </select>
-                        </div>
-                        <div class="relative">
-                            <label class="text-[10px] font-bold tracking-widest uppercase text-heritage-gold absolute -top-3 left-0">Max Price</label>
-                            <select class="w-full bg-transparent border-0 border-b border-ink focus:ring-0 focus:border-heritage-gold px-0 py-2 text-sm text-ink appearance-none cursor-pointer">
-                                <option>Any</option>
-                                <option>₹1 Crore</option>
-                                <option>₹2 Crores</option>
-                                <option>₹5 Crores+</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-2 gap-6">
-                        <div class="relative">
-                            <label class="text-[10px] font-bold tracking-widest uppercase text-heritage-gold absolute -top-3 left-0">Beds</label>
-                            <select class="w-full bg-transparent border-0 border-b border-ink focus:ring-0 focus:border-heritage-gold px-0 py-2 text-sm text-ink appearance-none cursor-pointer">
-                                <option>Any</option>
-                                <option>2+</option>
-                                <option>3+</option>
-                                <option>4+</option>
-                            </select>
-                        </div>
-                        <div class="relative">
-                            <label class="text-[10px] font-bold tracking-widest uppercase text-heritage-gold absolute -top-3 left-0">Baths</label>
-                            <select class="w-full bg-transparent border-0 border-b border-ink focus:ring-0 focus:border-heritage-gold px-0 py-2 text-sm text-ink appearance-none cursor-pointer">
-                                <option>Any</option>
-                                <option>2+</option>
-                                <option>3+</option>
-                                <option>4+</option>
-                            </select>
-                        </div>
-                    </div>
-                    <button class="mt-4 bg-onyx-black text-white text-xs font-bold tracking-widest uppercase py-4 px-8 hover:bg-heritage-gold hover:text-onyx-black transition-all duration-300 w-full flex justify-between items-center group btn-press" type="submit">
-                        <span>SEARCH PROPERTIES</span>
-                        <span class="material-symbols-outlined transform group-hover:translate-x-2 transition-transform duration-300">arrow_forward</span>
-                    </button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Editorial Statement -->
-    <section class="py-24 px-6 md:px-12 bg-white relative overflow-hidden border-b border-ink/5">
-        <div class="max-w-4xl mx-auto text-center space-y-8 scroll-reveal">
-            <span class="text-[10px] font-bold tracking-widest uppercase text-heritage-gold">Our Philosophy</span>
-            <h2 class="font-serif text-3xl md:text-4xl xl:text-5xl text-ink leading-tight text-balance">
-                Extending Far Beyond a <br><span class="italic font-light">Conventional Brokerage Firm</span>
-            </h2>
-            <div class="w-16 h-[2px] bg-heritage-gold mx-auto my-6"></div>
-            <p class="text-base md:text-lg text-graphite leading-relaxed text-pretty font-light">Negi Associates offers professional real estate consulting, buying, selling, and rental services in Chandigarh. Our team assists clients throughout every step, ensuring smooth transactions.</p>
-            <p class="text-sm md:text-base text-graphite/80 leading-relaxed max-w-2xl mx-auto font-light">
-                Negi Associates is an award-winning boutique brokerage specializing in Luxury Real Estate in 160022. Our team of highly skilled professionals have the knowledge and know-how of representing a broad spectrum of classes, including residential real estate, new development, and investment properties.
-            </p>
-        </div>
-    </section>
-
-    <!-- Featured Properties Bento Section -->
-    <section class="py-24 px-6 md:px-12 bg-alabaster-silk">
-        <div class="max-w-container-max mx-auto">
-            <div class="flex justify-between items-end mb-16 scroll-reveal">
-                <div class="space-y-3">
-                    <span class="text-[10px] font-bold tracking-widest uppercase text-heritage-gold">Curated Collection</span>
-                    <h2 class="font-serif text-3xl md:text-4xl xl:text-5xl text-ink">Featured Properties</h2>
-                </div>
-                <a class="text-xs font-bold tracking-widest uppercase text-ink border-b-2 border-heritage-gold pb-2 hover:text-heritage-gold hover:border-ink transition-all duration-300 flex items-center gap-2 group focus-visible:outline-gold" href="#">
-                    <span>VIEW ALL PROPERTIES</span> 
-                    <span class="material-symbols-outlined text-sm transform group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                </a>
-            </div>
+            // Staggered links animation
+            mobileNavLinks.forEach(link => {
+                link.classList.remove('opacity-0', 'translate-x-4');
+                link.classList.add('opacity-100', 'translate-x-0');
+            });
             
-            <!-- Bento Asymmetric Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10">
-                <!-- Large Feature Card -->
-                <div class="md:col-span-8 group cursor-pointer relative flex flex-col justify-between scroll-reveal shadow-premium bg-white p-4 border border-ink/5">
-                    <div class="relative w-full aspect-[4/3] bg-soft-gray overflow-hidden">
-                        <!-- Image with zoom-on-hover effect -->
-                        <img alt="Luxury designer living room" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" src="assets/curated/01_luxury_villa_exterior.jpg">
-                        <div class="absolute top-4 left-4 bg-onyx-black text-white text-[9px] font-bold tracking-widest uppercase px-3 py-1.5 rounded-none border border-border-gold">JUST LISTED</div>
-                    </div>
-                    <div class="pt-6 pb-2 flex flex-col justify-between flex-grow px-2">
-                        <div class="flex justify-between items-start">
-                            <div>
-                                <h3 class="font-serif text-2xl md:text-3xl text-ink font-semibold group-hover:text-heritage-gold transition-colors duration-300">₹2,15,00,000</h3>
-                                <p class="text-sm text-graphite mt-1">Featured property listing in 160022</p>
-                            </div>
-                            <span class="material-symbols-outlined text-ink/30 group-hover:text-heritage-gold group-hover:translate-x-1 transition-all duration-300">arrow_forward</span>
-                        </div>
-                        <div class="mt-6 pt-4 border-t border-ink/5 flex gap-6 text-[10px] font-bold tracking-widest text-heritage-gold uppercase">
-                            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">bed</span> 5 BEDS</span>
-                            <span>•</span>
-                            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">bathtub</span> 5 BATHS</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Secondary Narrow Feature Card -->
-                <div class="md:col-span-4 group cursor-pointer flex flex-col justify-between scroll-reveal shadow-premium bg-white p-4 border border-ink/5 anim-delay-100">
-                    <div class="relative w-full aspect-[3/4] bg-soft-gray overflow-hidden">
-                        <!-- Image with zoom-on-hover effect -->
-                        <img alt="Modern gourmet island kitchen" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" src="assets/curated/02_designer_living_room.jpg">
-                        <div class="absolute top-4 left-4 bg-heritage-gold text-onyx-black text-[9px] font-bold tracking-widest uppercase px-3 py-1.5 rounded-none">EXCLUSIVE</div>
-                    </div>
-                    <div class="pt-6 pb-2 flex flex-col justify-between flex-grow px-2">
-                        <div class="flex justify-between items-start">
-                            <div>
-                                <h3 class="font-serif text-2xl md:text-3xl text-ink font-semibold group-hover:text-heritage-gold transition-colors duration-300">₹2,39,99,999</h3>
-                                <p class="text-sm text-graphite mt-1">Featured property listing in 160022</p>
-                            </div>
-                            <span class="material-symbols-outlined text-ink/30 group-hover:text-heritage-gold group-hover:translate-x-1 transition-all duration-300">arrow_forward</span>
-                        </div>
-                        <div class="mt-6 pt-4 border-t border-ink/5 flex gap-6 text-[10px] font-bold tracking-widest text-heritage-gold uppercase">
-                            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">bed</span> 6 BEDS</span>
-                            <span>•</span>
-                            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">bathtub</span> 6 BATHS</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+            mobileNavFooter.classList.remove('opacity-0', 'translate-y-4');
+            mobileNavFooter.classList.add('opacity-100', 'translate-y-0');
+        }
 
-    <!-- Services / Value Proposition Section -->
-    <section class="py-24 px-6 md:px-12 bg-onyx-black text-white relative">
-        <div class="max-w-container-max mx-auto space-y-16">
-            <div class="max-w-2xl space-y-4 scroll-reveal">
-                <span class="text-[10px] font-bold tracking-widest uppercase text-heritage-gold">The Signature Advantage</span>
-                <h2 class="font-serif text-3xl md:text-4xl xl:text-5xl text-white">Why Select Negi Associates</h2>
-                <p class="text-white/60 text-sm md:text-base leading-relaxed">We leverage state-of-the-art marketing, an unparalleled broker network, and extensive local experience to yield elite results.</p>
-            </div>
+        function closeMenu() {
+            mobileMenuDrawer.classList.add('translate-x-full');
+            mobileMenuDrawer.classList.remove('pointer-events-auto');
+            mobileMenuOverlay.classList.remove('opacity-100');
+            mobileMenuOverlay.classList.add('opacity-0');
             
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
-                <!-- Value 1 -->
-                <div class="space-y-6 p-8 border border-white/10 hover:border-heritage-gold/50 transition-colors duration-500 bg-white/[0.02] scroll-reveal">
-                    <div class="w-12 h-12 rounded-full border border-heritage-gold/30 flex items-center justify-center text-heritage-gold">
-                        <span class="material-symbols-outlined text-2xl">handshake</span>
-                    </div>
-                    <h3 class="font-serif text-xl text-white">Property Buying Assistance</h3>
-                    <p class="text-white/60 text-sm leading-relaxed font-light font-light">Guidance from search to closing, handling paperwork and negotiations for buyers</p>
-                </div>
-                <!-- Value 2 -->
-                <div class="space-y-6 p-8 border border-white/10 hover:border-heritage-gold/50 transition-colors duration-500 bg-white/[0.02] scroll-reveal anim-delay-100">
-                    <div class="w-12 h-12 rounded-full border border-heritage-gold/30 flex items-center justify-center text-heritage-gold">
-                        <span class="material-symbols-outlined text-2xl">analytics</span>
-                    </div>
-                    <h3 class="font-serif text-xl text-white">Property Selling Support</h3>
-                    <p class="text-white/60 text-sm leading-relaxed font-light">Market analysis, listing, and promotion to achieve optimal sale price</p>
-                </div>
-                <!-- Value 3 -->
-                <div class="space-y-6 p-8 border border-white/10 hover:border-heritage-gold/50 transition-colors duration-500 bg-white/[0.02] scroll-reveal anim-delay-200">
-                    <div class="w-12 h-12 rounded-full border border-heritage-gold/30 flex items-center justify-center text-heritage-gold">
-                        <span class="material-symbols-outlined text-2xl">workspace_premium</span>
-                    </div>
-                    <h3 class="font-serif text-xl text-white">Rental Management</h3>
-                    <p class="text-white/60 text-sm leading-relaxed font-light">Find tenants, manage leases, and handle rent collection for property owners</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Client Testimonials -->
-    <section class="py-24 px-6 md:px-12 bg-white relative overflow-hidden border-b border-ink/5">
-        <div class="max-w-container-max mx-auto">
-            <div class="text-center mb-16 scroll-reveal">
-                <span class="text-[10px] font-bold tracking-widest uppercase text-heritage-gold">Client Feedback</span>
-                <h2 class="font-serif text-3xl md:text-4xl xl:text-5xl text-ink mt-2">What Our Clients Say</h2>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Testimonial Card -->
-                <div class="p-8 border border-ink/5 bg-soft-gray/30 hover:border-heritage-gold/50 transition-colors duration-500 scroll-reveal flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center gap-1 mb-6 text-heritage-gold">
-                            <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
-                            <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
-                            <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
-                            <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
-                            <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
-                        </div>
-                        <p class="text-graphite text-sm leading-relaxed mb-8 italic">"Excellent service, helped me find a perfect rental quickly"</p>
-                    </div>
-                    <div>
-                        <p class="font-serif text-ink text-lg font-semibold">Amit K.</p>
-                        <p class="text-xs text-graphite/60 uppercase tracking-widest mt-1">Verified Client</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Marketing Banner CTA Section -->
-    <section class="py-24 px-6 md:px-12 bg-white border-b border-ink/5">
-        <div class="max-w-container-max mx-auto text-center space-y-8 scroll-reveal">
-            <span class="text-[10px] font-bold tracking-widest uppercase text-heritage-gold">Partner With Us</span>
-            <h2 class="font-serif text-3xl md:text-5xl text-ink max-w-3xl mx-auto leading-tight text-balance">
-                Ready to List Your Home or Start Your Search?
-            </h2>
-            <p class="text-base text-graphite max-w-xl mx-auto leading-relaxed">
-                Connect with one of our specialized boutique real estate consultants today for a private, confidential consultation.
-            </p>
-            <div class="flex flex-col sm:flex-row justify-center gap-4 pt-4">
-                <button class="bg-onyx-black text-white text-xs font-bold tracking-widest uppercase py-4 px-8 hover:bg-heritage-gold hover:text-onyx-black transition-all duration-300 btn-press">
-                    TALK TO AN AGENT
-                </button>
-                <button class="bg-transparent border border-onyx-black text-ink text-xs font-bold tracking-widest uppercase py-4 px-8 hover:bg-onyx-black hover:text-white transition-all duration-300 btn-press">
-                    REQUEST VALUATION
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Location & Map Section -->
-    <section id="location" class="py-24 px-6 md:px-12 bg-alabaster-silk border-b border-ink/5">
-        <div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <!-- Map Embed -->
-            <div class="scroll-reveal lg:col-span-7 w-full h-[350px] md:h-[450px] rounded-lg overflow-hidden border border-ink/10 shadow-sm">
-                <iframe id="map-embed-iframe" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" src="https://maps.google.com/maps?q=Negi%20Associates%20ground%20floor%2C%20Quit%20office%2012%2C%20Sector%2035%20Market%20Rd%2C%2035A%2C%20Sector%2035%2C%20Chandigarh%2C%20160022%2C%20India&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed">
-                </iframe>
-            </div>
+            // Reset staggered links
+            mobileNavLinks.forEach(link => {
+                link.classList.remove('opacity-100', 'translate-x-0');
+                link.classList.add('opacity-0', 'translate-x-4');
+            });
             
-            <!-- Hours & Location Info -->
-            <div class="scroll-reveal anim-delay-100 lg:col-span-5 space-y-8">
-                <div>
-                    <span class="text-[10px] font-bold tracking-widest uppercase text-heritage-gold">Our Office</span>
-                    <h2 class="font-serif text-3xl md:text-4xl text-ink mt-2 mb-4">Location &amp; Hours</h2>
-                    
-                    <!-- Address -->
-                    <div class="flex items-start gap-4">
-                        <div class="text-heritage-gold mt-1">
-                            <span class="material-symbols-outlined text-2xl">location_on</span>
-                        </div>
-                        <div>
-                            <h4 class="font-serif text-lg text-ink font-semibold">HQ Address</h4>
-                            <p id="location-address-text" class="text-sm text-graphite leading-relaxed mt-1">ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India</p>
-                            <p id="locality-serving-text" class="text-xs text-heritage-gold font-bold tracking-wide uppercase mt-2">Serving 160022 and neighboring areas</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Hours Table -->
-                <div class="flex items-start gap-4">
-                    <div class="text-heritage-gold mt-1">
-                        <span class="material-symbols-outlined text-2xl">schedule</span>
-                    </div>
-                    <div class="w-full">
-                        <h4 class="font-serif text-lg text-ink font-semibold mb-3">Opening Hours</h4>
-                        <div id="hours-table-container" class="border border-ink/10 rounded-lg overflow-hidden bg-white">
-                            <table class="w-full text-left text-xs text-graphite">
-                                <tbody><tr class="border-b border-ink/5"><td class="p-3 font-semibold text-ink">tuesday</td><td class="p-3 text-right">9 AM–8 PM</td></tr><tr class="border-b border-ink/5"><td class="p-3 font-semibold text-ink">wednesday</td><td class="p-3 text-right">9 AM–8 PM</td></tr><tr class="border-b border-ink/5"><td class="p-3 font-semibold text-ink">thursday</td><td class="p-3 text-right">9 AM–8 PM</td></tr><tr class="border-b border-ink/5"><td class="p-3 font-semibold text-ink">friday</td><td class="p-3 text-right">9 AM–8 PM</td></tr><tr class="border-b border-ink/5"><td class="p-3 font-semibold text-ink">saturday</td><td class="p-3 text-right">9 AM–8 PM</td></tr><tr class="border-b border-ink/5"><td class="p-3 font-semibold text-ink">sunday</td><td class="p-3 text-right">9 AM–8 PM</td></tr><tr class="border-b border-ink/5"><td class="p-3 font-semibold text-ink">monday</td><td class="p-3 text-right">9 AM–8 PM</td></tr></tbody>
-                            </table>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+            mobileNavFooter.classList.remove('opacity-100', 'translate-y-0');
+            mobileNavFooter.classList.add('opacity-0', 'translate-y-4');
+        }
 
-    <!-- Footer -->
-    <footer class="bg-onyx-black text-white py-20 px-6 md:px-12 border-t border-white/5">
-        <div class="max-w-container-max mx-auto flex flex-col items-center gap-12 text-center">
-            <!-- Brand Mark -->
-            <div class="font-serif text-2xl md:text-3xl text-white tracking-widest uppercase">Negi Associates</div>
-            
-            <!-- Navigation links -->
-            <nav class="flex flex-wrap justify-center gap-x-8 gap-y-4" aria-label="Footer Navigation">
-                <a class="text-xs uppercase tracking-widest text-white/50 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Properties</a>
-                <a class="text-xs uppercase tracking-widest text-white/50 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Communities</a>
-                <a class="text-xs uppercase tracking-widest text-white/50 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Buy A Home</a>
-                <a class="text-xs uppercase tracking-widest text-white/50 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Sell My Home</a>
-                <a class="text-xs uppercase tracking-widest text-white/50 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Why Signature</a>
-                <a class="text-xs uppercase tracking-widest text-white/50 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Careers</a>
-                <a class="text-xs uppercase tracking-widest text-white/50 hover:text-heritage-gold transition-colors duration-300 font-semibold focus-visible:outline-gold" href="#">Contact</a>
-            </nav>
-               <div class="flex flex-col items-center gap-2 mt-8 text-center">
-                 <h4 class="text-heritage-gold font-bold uppercase tracking-widest text-xs mb-2">Office &amp; Contact</h4>
-                 <p class="text-white/70 text-sm max-w-md">📍 ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India</p>
-                 <p class="text-white/70 text-sm">📞 +91 98779 82678</p>
-                 <p class="text-white/70 text-sm">🕒 Daily: 9 AM–8 PM</p>
-               </div>
-             
-            
-            <!-- Divider -->
-            
-            
-            <!-- Details -->
-            
-        </div>
-    </footer>
-
-    <!-- Main JavaScript Logic -->
-    <script src="main.js"></script>
-
-
+        if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', openMenu);
+        if (mobileMenuCloseBtn) mobileMenuCloseBtn.addEventListener('click', closeMenu);
+        if (mobileMenuOverlay) mobileMenuOverlay.addEventListener('click', closeMenu);
+    });
+</script>
 
       <!-- AI Host Chatbot Style -->
       <style>
@@ -714,8 +668,8 @@
           const sendBtn = document.getElementById('host-send-btn');
           const suggestions = document.getElementById('host-suggestions');
 
-          const faqs = [{"q":"What are your operating hours?","a":"We are open daily from 9 AM to 8 PM"},{"q":"Where is Negi Associates located?","a":"Ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh 160022, India"},{"q":"How can I schedule a consultation?","a":"Call us at our listed phone number or visit during office hours to book an appointment"},{"q":"What services do you provide?","a":"We offer buying assistance, selling support, and rental management for residential properties"},{"q":"Do you handle commercial properties?","a":"We primarily focus on residential real estate; please contact us for specific inquiries"},{"q":"What are your fees?","a":"Our fees are competitive and discussed during the initial consultation; please call for details"},{"q":"How do you assist rental seekers?","a":"We match clients with available rentals, arrange viewings, and help with lease paperwork"},{"q":"Can you help me sell my house?","a":"Yes, we provide market analysis, listing, and promotion to attract buyers"},{"q":"What areas do you serve?","a":"We serve Chandigarh and surrounding regions, focusing on Sector 35 and nearby neighborhoods"},{"q":"Do you offer virtual tours?","a":"We can arrange video tours for properties; please request during your appointment"}];
-          const facts = {"name":"Negi Associates","category":["Real estate consultant","Real estate agent","Real estate rental agency"],"description":"","address":"ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India","phone":"+91 98779 82678","hours":"tuesday: 9 AM–8 PM, wednesday: 9 AM–8 PM, thursday: 9 AM–8 PM, friday: 9 AM–8 PM, saturday: 9 AM–8 PM, sunday: 9 AM–8 PM, monday: 9 AM–8 PM","services":[{"name":"Property Buying Assistance","description":"Guidance from search to closing, handling paperwork and negotiations for buyers"},{"name":"Property Selling Support","description":"Market analysis, listing, and promotion to achieve optimal sale price"},{"name":"Rental Management","description":"Find tenants, manage leases, and handle rent collection for property owners"}]};
+          const faqs = [{"q":"What are your operating hours?","a":"Our regular hours are not listed; please call to confirm"},{"q":"Where is Negi Associates located?","a":"We are on the ground floor, Quit office 12, Sector 35 Market Rd, Chandigarh 160022"},{"q":"How can I contact Negi Associates?","a":"Please call the number provided on our website or visit during office hours"},{"q":"What services does Negi Associates provide?","a":"We offer professional advisory and consulting services tailored to individuals and businesses"},{"q":"What is the price range for your services?","a":"Pricing varies by need; please contact us for a detailed quote"},{"q":"How do I book an appointment?","a":"Appointments can be scheduled by phone or through our online booking form"},{"q":"Do you serve clients outside Chandigarh?","a":"We primarily serve clients in Chandigarh, but can consult remotely when needed"},{"q":"What qualifications does your team have?","a":"Our consultants hold relevant professional qualifications and extensive experience in their fields"},{"q":"Is parking available near your office?","a":"Street parking is available near Sector 35 Market Road"},{"q":"What should I bring for my first consultation?","a":"Bring any relevant documents and a list of questions to discuss your needs"}];
+          const facts = {"name":"Negi Associates","category":"Professional Services","description":"Negi Associates is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.","address":"ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India","phone":"+91 98779 82678","hours":"","services":[]};
           const conversation = [];
           let customQueryCount = 0;
 
