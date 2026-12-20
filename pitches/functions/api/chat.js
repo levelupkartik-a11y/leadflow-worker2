@@ -76,28 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Mohit Sareen 43",
+  "name": "Negi Associates",
   "category": "Professional Services",
-  "description": "Advocate Mohit Sareen 43 is a trusted Professional Services located at Chamber No 144 First Floor, Chandigarh 160043, India.",
-  "address": "Chamber No 144 First Floor, Chandigarh 160043, India",
-  "phone": "+91 98156 24937",
+  "description": "Negi Associates is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
+  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98779 82678",
   "hours": "",
   "services": [
     {
-      "name": "Civil Litigation",
-      "description": "Representing clients in civil disputes, including contract and tort cases."
-    },
-    {
-      "name": "Criminal Defense",
-      "description": "Defending individuals facing criminal charges, ensuring fair legal representation."
-    },
-    {
-      "name": "Corporate Legal Advice",
-      "description": "Assisting businesses with contracts, compliance, and regulatory matters."
-    },
-    {
-      "name": "Family Law",
-      "description": "Handling divorce, child custody, and marital property matters."
+      "name": "Professional Consultation",
+      "description": "We provide professional services tailored to your needs."
     }
   ]
 };
