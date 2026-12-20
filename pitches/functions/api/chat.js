@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ciao Bella",
+  "name": "Prince Unisex Salon",
   "category": "Beauty & Personal Care",
-  "description": "Ciao Bella is a trusted Beauty & Personal Care located at Sco 496, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Sco 496, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98889 55800",
+  "description": "Prince Unisex Salon is a trusted Beauty & Personal Care located at 4, 43B, Sector 43, Chandigarh, 160043, India.",
+  "address": "4, 43B, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 98157 90276",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Unisex Hair Care",
+      "description": "Professional grooming services for both men and women."
+    },
+    {
+      "name": "Personal Styling",
+      "description": "Expert styling solutions tailored to your personal preferences."
+    }
+  ]
 };
     
     const systemPrompt = {
