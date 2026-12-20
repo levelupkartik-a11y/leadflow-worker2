@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Verma Electronics and car accessories",
+  "name": "Kuldeep Emporium",
   "category": "Retail",
-  "description": "Verma Electronics and car accessories is a trusted Retail located at Shop No.233, Market Road, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "Shop No.233, Market Road, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 78378 14110",
+  "description": "Kuldeep Emporium is a trusted Retail located at SCO-85, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "SCO-85, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 99922 41356",
   "hours": "",
   "services": [
     {
-      "name": "Electronics",
-      "description": "Wide selection of phones, laptops, and accessories."
-    },
-    {
-      "name": "Car Accessories",
-      "description": "High quality car audio, GPS, and seat covers for all vehicle models."
+      "name": "Retail Sales",
+      "description": "Purchase everyday items from a trusted local store"
     }
   ]
 };
