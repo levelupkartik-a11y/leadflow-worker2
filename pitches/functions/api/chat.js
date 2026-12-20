@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "RadeOnn",
+  "name": "Brij Property Sandeep Walia",
   "category": "Professional Services",
-  "description": "RadeOnn is a trusted Professional Services located at RadeOnn SCO No. 50,51 TF Sector 34 A Chandigarh Mob, Sector 34B, Chandigarh, 160022, India.",
-  "address": "RadeOnn SCO No. 50,51 TF Sector 34 A Chandigarh Mob, Sector 34B, Chandigarh, 160022, India",
-  "phone": "+91 75270 11121",
+  "description": "Brij Property Sandeep Walia is a trusted Professional Services located at 1st Floor, S.C.O, 144-145, Dakshin Marg, Sector 34A, Chandigarh, 160022, India.",
+  "address": "1st Floor, S.C.O, 144-145, Dakshin Marg, Sector 34A, Chandigarh, 160022, India",
+  "phone": "+91 90562 22111",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Property Buying Assistance",
+      "description": "We help you find and purchase the right property with expert guidance."
+    },
+    {
+      "name": "Property Selling Assistance",
+      "description": "We market and negotiate the sale of your property for optimal results."
+    },
+    {
+      "name": "Rental Management",
+      "description": "We manage rental listings and tenant relations for hassle‑free leasing."
+    }
+  ]
 };
     
     const systemPrompt = {
