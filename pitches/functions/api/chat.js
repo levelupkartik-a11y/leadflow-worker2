@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Mandeep Singh Saini Mani",
+  "name": "Kirpa Immigration Private Limited",
   "category": "Professional Services",
-  "description": "Advocate Mandeep Singh Saini Mani is a trusted Professional Services located at 1736, 34D, Sector 34, Chandigarh, 160022, India.",
-  "address": "1736, 34D, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98885 62029",
+  "description": "Kirpa Immigration Private Limited is a trusted Professional Services located at Office 303, 3rd Floor, SCO 142-143, Sector 34A, Sector 34, Chandigarh, 160022, India.",
+  "address": "Office 303, 3rd Floor, SCO 142-143, Sector 34A, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 95920 20304",
   "hours": "",
-  "services": [
-    {
-      "name": "Legal Consultation",
-      "description": "One‑hour session covering case evaluation and next steps."
-    },
-    {
-      "name": "Court Representation",
-      "description": "Attend hearings and advocate for your rights in civil and criminal matters."
-    },
-    {
-      "name": "Document Drafting",
-      "description": "Prepare contracts, wills, and legal notices with precision."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
