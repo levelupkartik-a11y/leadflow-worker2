@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chandigarh electrician",
+  "name": "R.K Electrician Raushan",
   "category": "Home Services",
-  "description": "Chandigarh electrician is a trusted Home Services located at Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 70099 27322",
+  "description": "R.K Electrician Raushan is a trusted Home Services located at Dev samaj college, kumhar maholl, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India.",
+  "address": "Dev samaj college, kumhar maholl, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 92625 31055",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Repairs",
-      "description": "Reliable repair services for your home."
+      "name": "Home Electrical Repair",
+      "description": "We fix common household electrical issues efficiently."
     },
     {
-      "name": "Home Electrification",
-      "description": "Professional installation and maintenance."
+      "name": "General Electrician Services",
+      "description": "Comprehensive electrical support for residential properties."
     }
   ]
 };
