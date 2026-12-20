@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "A To Z Keys",
+  "name": "THE KEY ZONE",
   "category": "Other",
-  "description": "A To Z Keys is a trusted Other located at Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 83603 76236",
+  "description": "THE KEY ZONE is a trusted Other located at Booths, Bijwara Market, 140, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booths, Bijwara Market, 140, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 83600 05048",
   "hours": "",
   "services": [
     {
-      "name": "Key Services",
-      "description": "General key solutions and services."
+      "name": "General Services",
+      "description": "Access our local services at our market location."
     }
   ]
 };
