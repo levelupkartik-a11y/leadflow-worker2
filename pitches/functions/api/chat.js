@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Choppers Unisex Salon",
-  "category": "Beauty & Personal Care",
-  "description": "Choppers Unisex Salon is a trusted Beauty & Personal Care located at 44C, 2, 45D, Sector 44, Chandigarh, 160043, India.",
-  "address": "44C, 2, 45D, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 78892 40769",
+  "name": "GG WELLNESS CLUB",
+  "category": "Health & Wellness",
+  "description": "GG WELLNESS CLUB is a trusted Health & Wellness located at 1450, Sector 42 B, 42B, Sector 42, Chandigarh, 160036, India.",
+  "address": "1450, Sector 42 B, 42B, Sector 42, Chandigarh, 160036, India",
+  "phone": "+91 98883 10444",
   "hours": "",
   "services": [
     {
-      "name": "Hair Care",
-      "description": "Professional haircuts, styling, and treatments tailored to your personal look."
-    },
-    {
-      "name": "Personal Care",
-      "description": "Essential beauty and grooming services in a comfortable environment."
+      "name": "Wellness Services",
+      "description": "General health and wellness support located in Chandigarh."
     }
   ]
 };
