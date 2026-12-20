@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "LIQUOR AND WINE SHOP",
+  "name": "Sunder Emporium",
   "category": "Retail",
-  "description": "LIQUOR AND WINE SHOP is a trusted Retail located at Shop no 154, Attawa Chowk, near kaul farm, Village Atawa, Sector 42, Chandigarh, 160036, India.",
-  "address": "Shop no 154, Attawa Chowk, near kaul farm, Village Atawa, Sector 42, Chandigarh, 160036, India",
-  "phone": "+91 88720 98826",
+  "description": "Sunder Emporium is a trusted Retail located at Inner Market, S.C.O. 94, near Congress Bhawan, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "Inner Market, S.C.O. 94, near Congress Bhawan, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 70877 83535",
   "hours": "",
   "services": [
     {
-      "name": "Wine Selection",
-      "description": "A range of Indian and imported wines for every palate"
+      "name": "General Retail",
+      "description": "Visit our store in Sector 35 to browse our available selection."
     },
     {
-      "name": "Spirits & Liqueurs",
-      "description": "Premium whiskies, vodkas, rums and liqueurs"
-    },
-    {
-      "name": "Beer & Craft Brews",
-      "description": "Popular lagers and craft beers from local and national breweries"
+      "name": "In-Store Service",
+      "description": "Receive direct service at our Inner Market location."
     }
   ]
 };
