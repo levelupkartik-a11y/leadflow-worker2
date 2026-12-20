@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rahul Key Maker",
-  "category": "Home Services",
-  "description": "Rahul Key Maker is a trusted Home Services located at Sector 26 Chandigarh.",
-  "address": "Sector 26 Chandigarh",
-  "phone": "+91 85916 22282",
+  "name": "A To Z Keys",
+  "category": "Other",
+  "description": "A To Z Keys is a trusted Other located at Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 83603 76236",
   "hours": "",
   "services": []
 };
