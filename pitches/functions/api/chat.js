@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bhardwaj Clinic",
-  "category": "Health & Wellness",
-  "description": "Bhardwaj Clinic is a trusted Health & Wellness located at Flat number 57, Sector 44 A, Sector 44, Chandigarh, 160043, India.",
-  "address": "Flat number 57, Sector 44 A, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 98728 74439",
+  "name": "DR TARANDEEP SINGH",
+  "category": "Other",
+  "description": "DR TARANDEEP SINGH is a trusted Other located at House no- 784, Ground floor, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
+  "address": "House no- 784, Ground floor, Sector 43-A, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 97797 77502",
   "hours": "",
   "services": [
     {
-      "name": "Wellness Care",
-      "description": "Comprehensive health and wellness services available at our clinic."
+      "name": "General Consultation",
+      "description": "Professional consultation and healthcare services tailored to your needs."
+    },
+    {
+      "name": "Patient Care",
+      "description": "Dedicated and reliable support for individuals seeking medical attention."
     }
   ]
 };
