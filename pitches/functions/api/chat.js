@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gulati's Furniture House",
+  "name": "Joshi Furnishers",
   "category": "Retail",
-  "description": "Gulati's Furniture House is a trusted Retail located at Shop No. 227, 261, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop No. 227, 261, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98105 58000",
+  "description": "Joshi Furnishers is a trusted Retail located at 34, Shop No. 186, Sector 34-C Sector 34 c, near gurdwara, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "34, Shop No. 186, Sector 34-C Sector 34 c, near gurdwara, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98761 06325",
   "hours": "",
   "services": [
     {
-      "name": "Furniture Sales",
-      "description": "Wide range of sofas, tables, and bedroom sets for home interiors."
+      "name": "Home Furniture",
+      "description": "Wide range of living room, bedroom, and dining sets."
     },
     {
-      "name": "In-Store Consultation",
-      "description": "Expert advice on space planning and material selection."
+      "name": "Office Furniture",
+      "description": "Ergonomic desks, chairs, and storage solutions for businesses."
     },
     {
-      "name": "Home Delivery",
-      "description": "Secure delivery service to your residence within Chandigarh."
+      "name": "Custom Furniture Solutions",
+      "description": "Tailored designs to fit unique spaces and preferences."
     }
   ]
 };
