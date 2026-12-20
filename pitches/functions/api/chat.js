@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Saini Autos",
-  "category": "Home Services",
-  "description": "Saini Autos is a trusted Home Services located at Booth No 68, Sector 43-B, (Near Petrol Pump), Scooter Market, Chandigarh, 160043, India.",
-  "address": "Booth No 68, Sector 43-B, (Near Petrol Pump), Scooter Market, Chandigarh, 160043, India",
-  "phone": "+91 94173 97423",
+  "name": "Billu Auto Repair",
+  "category": "Retail",
+  "description": "Billu Auto Repair is a trusted Retail located at Shop No. 2028, Sector 45-A, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
+  "address": "Shop No. 2028, Sector 45-A, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 98721 52111",
   "hours": "",
   "services": [
     {
-      "name": "General Home Services",
-      "description": "Professional home services provided at our Chandigarh location."
+      "name": "General Auto Repair",
+      "description": "Professional retail auto repair services for your vehicle needs."
     }
   ]
 };
