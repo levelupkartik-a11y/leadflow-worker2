@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "KIYAN ELECTRICIAN ELECTRICALS",
+  "name": "Aggarwal Electricals",
   "category": "Home Services",
-  "description": "KIYAN ELECTRICIAN ELECTRICALS is a trusted Home Services located at 577, 25D, Slum, Sector 25, Chandigarh, 160014, India.",
-  "address": "577, 25D, Slum, Sector 25, Chandigarh, 160014, India",
-  "phone": "+91 79864 99485",
+  "description": "Aggarwal Electricals is a trusted Home Services located at Shop No. 131, Sub. City Center, Sector 34C, Chandigarh, 160022, India.",
+  "address": "Shop No. 131, Sub. City Center, Sector 34C, Chandigarh, 160022, India",
+  "phone": "+91 98761 13131",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Repairs",
-      "description": "Fast, reliable repair of switches, outlets, and circuit issues for homes."
-    },
-    {
-      "name": "Wiring Installation",
-      "description": "Professional new wiring and rewiring to meet safety standards."
-    },
-    {
-      "name": "Lighting Solutions",
-      "description": "Installation and upgrade of indoor and outdoor lighting fixtures."
+      "name": "Home Services",
+      "description": "General electrical services for residential clients in the Chandigarh area."
     }
   ]
 };
