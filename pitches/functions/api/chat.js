@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "PAB REMEDIES CHEMIST",
+  "name": "NANDANI KUMARI STORE",
   "category": "Health & Wellness",
-  "description": "PAB REMEDIES CHEMIST is a trusted Health & Wellness located at BOTH NO 426, Sector 44D, Sector 44, Chandigarh, 160043, India.",
-  "address": "BOTH NO 426, Sector 44D, Sector 44, Chandigarh, 160043, India",
-  "phone": "+91 99882 87080",
+  "description": "NANDANI KUMARI STORE is a trusted Health & Wellness located at Booth No 26, Food Market, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Booth No 26, Food Market, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 96316 82001",
   "hours": "",
   "services": [
     {
-      "name": "Pharmaceutical Products",
-      "description": "Access to necessary health and wellness items."
-    },
-    {
-      "name": "Health Advice",
-      "description": "Guidance available for customers visiting the store."
+      "name": "Health & Wellness Products",
+      "description": "A range of natural supplements, herbal remedies, and wellness items for daily health."
     }
   ]
 };
