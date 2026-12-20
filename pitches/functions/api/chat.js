@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Kaptain's Retreat",
-  "category": "Other",
-  "description": "The Kaptain's Retreat is a trusted Other located at 303-304, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India.",
-  "address": "303-304, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 90411 10246",
+  "name": "Brewloft Coffee & Co.",
+  "category": "Food & Beverage",
+  "description": "Brewloft Coffee & Co. is a trusted Food & Beverage located at Sco - 3, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Sco - 3, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 97799 80009",
   "hours": "",
   "services": [
     {
-      "name": "General Services",
-      "description": "We provide our core services with a focus on quality and reliability."
+      "name": "Coffee Drinks",
+      "description": "Enjoy a hot cup of fresh coffee."
     },
     {
-      "name": "Customer Support",
-      "description": "Our staff is ready to assist you with any questions you may have."
+      "name": "Beverages",
+      "description": "Choose from various refreshing drink options."
     }
   ]
 };
