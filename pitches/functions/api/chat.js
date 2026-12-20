@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pahwa Medicos",
+  "name": "Swami Medical Store",
   "category": "Health & Wellness",
-  "description": "Pahwa Medicos is a trusted Health & Wellness located at 4-5, Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India.",
-  "address": "4-5, Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India",
-  "phone": "+91 98144 68682",
+  "description": "Swami Medical Store is a trusted Health & Wellness located at Shop No Hop No 345, Sector 44, Chandigarh, 160043, India.",
+  "address": "Shop No Hop No 345, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 84271 88374",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Medical Retail",
+      "description": "We sell essential medical supplies and wellness products."
+    },
+    {
+      "name": "Local Health Access",
+      "description": "Conveniently located in Sector 44 for quick visits."
+    }
+  ]
 };
     
     const systemPrompt = {
