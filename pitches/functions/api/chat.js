@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sourabh Electrician",
+  "name": "Anand Electricals & Electronics",
   "category": "Retail",
-  "description": "Sourabh Electrician is a trusted Retail located at Sector 34 Chandigarh.",
-  "address": "Sector 34 Chandigarh",
-  "phone": "+91 78884 74685",
+  "description": "Anand Electricals & Electronics is a trusted Retail located at Booth No. 142, Sub. City Center, Sector 34C, Chandigarh, 160022, India.",
+  "address": "Booth No. 142, Sub. City Center, Sector 34C, Chandigarh, 160022, India",
+  "phone": "+91 98885 13605",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Repairs",
-      "description": "We fix common electrical issues quickly and safely."
+      "name": "Electrical Retail",
+      "description": "Browse a selection of electrical products for daily use."
     },
     {
-      "name": "Installation Services",
-      "description": "Professional installation of electrical fixtures and appliances."
+      "name": "Electronics Retail",
+      "description": "Shop for various electronic items at our Chandigarh location."
     }
   ]
 };
