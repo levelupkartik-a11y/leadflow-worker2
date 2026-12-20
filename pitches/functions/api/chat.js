@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Meharsons Electronics Pvt Ltd",
+  "name": "Verma Electronics and car accessories",
   "category": "Retail",
-  "description": "Meharsons Electronics Pvt Ltd is a trusted Retail located at SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98884 36699",
+  "description": "Verma Electronics and car accessories is a trusted Retail located at Shop No.233, Market Road, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "Shop No.233, Market Road, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 78378 14110",
   "hours": "",
   "services": [
     {
-      "name": "Electronics Sales",
-      "description": "Wide range of TVs, phones, appliances, and accessories."
+      "name": "Electronic Products",
+      "description": "Browse our selection of consumer electronics at our retail shop."
     },
     {
-      "name": "Customer Support",
-      "description": "Assistance with product selection, warranties, and after‑sale service."
+      "name": "Car Accessories",
+      "description": "Find essential car accessories to enhance your vehicle and driving experience."
     }
   ]
 };
