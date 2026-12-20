@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shri Ram Auto repair",
-  "category": "Home Services",
-  "description": "Shri Ram Auto repair is a trusted Home Services located at PP6V+J99, Kajheri Village, Sector 52, Chandigarh, 160036, India.",
-  "address": "PP6V+J99, Kajheri Village, Sector 52, Chandigarh, 160036, India",
-  "phone": "+91 89681 51548",
+  "name": "Ravi bajaj auto",
+  "category": "Automotive",
+  "description": "Ravi bajaj auto is a trusted Automotive located at Shop no. 24, moto Market, Sector 52B, Sector 52, Chandigarh, 160062, India.",
+  "address": "Shop no. 24, moto Market, Sector 52B, Sector 52, Chandigarh, 160062, India",
+  "phone": "+91 94658 78263",
   "hours": "",
   "services": [
     {
-      "name": "General Auto Repair",
-      "description": "Reliable mechanical repairs and maintenance services for your vehicle."
-    },
-    {
-      "name": "Vehicle Diagnostics",
-      "description": "Accurate troubleshooting and problem identification for your car."
+      "name": "Automotive Services",
+      "description": "Professional automotive care and support at our Chandigarh location."
     }
   ]
 };
