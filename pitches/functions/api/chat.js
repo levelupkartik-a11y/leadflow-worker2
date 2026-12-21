@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Electrical Works || Electrician in Chandigarh || HOME SERVICES",
+  "name": "Mukesh kumar electrician",
   "category": "Home Services",
-  "description": "Electrical Works || Electrician in Chandigarh || HOME SERVICES is a trusted Home Services located at 3000, 23C, Sector 23, Chandigarh, 160023, India.",
-  "address": "3000, 23C, Sector 23, Chandigarh, 160023, India",
-  "phone": "+91 79730 60764",
+  "description": "Mukesh kumar electrician is a trusted Home Services located at near Old PNB, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
+  "address": "near Old PNB, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 79866 76294",
   "hours": "",
-  "services": [
-    {
-      "name": "Electrical Wiring & Rewiring",
-      "description": "Install new wiring or replace old circuits to meet safety standards."
-    },
-    {
-      "name": "Lighting Installation",
-      "description": "Set up ceiling lights, LEDs, and outdoor fixtures for bright, energy‑saving illumination."
-    },
-    {
-      "name": "Fan & Appliance Repair",
-      "description": "Diagnose and fix ceiling fans, exhaust fans, and electrical appliances promptly."
-    },
-    {
-      "name": "Emergency Electrical Service",
-      "description": "Available 24/7 for urgent power outages and safety hazards."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
