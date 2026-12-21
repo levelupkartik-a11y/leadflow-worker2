@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "DUSHYANT KARYANA STORE",
+  "name": "Mittal Karyana Store",
   "category": "Retail",
-  "description": "DUSHYANT KARYANA STORE is a trusted Retail located at 388/1, Daria, Chandigarh, 160101, India.",
-  "address": "388/1, Daria, Chandigarh, 160101, India",
-  "phone": "+91 76578 25929",
+  "description": "Mittal Karyana Store is a trusted Retail located at no, Shopping plaza, 603, Hallo Majra Main Market Rd, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "no, Shopping plaza, 603, Hallo Majra Main Market Rd, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 86995 26733",
   "hours": "",
   "services": [
     {
-      "name": "Retail Goods",
-      "description": "Quality retail products available locally at our Chandigarh store."
+      "name": "Retail Shopping",
+      "description": "Visit our store for your daily shopping needs in Hallo Majra."
     }
   ]
 };
