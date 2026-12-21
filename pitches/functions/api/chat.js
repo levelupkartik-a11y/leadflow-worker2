@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Badri Plumber & Contractor",
+  "name": "Sarfraz Plumber",
   "category": "Home Services",
-  "description": "Badri Plumber & Contractor is a trusted Home Services located at House No.843, near Old PNB Bank, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
-  "address": "House No.843, near Old PNB Bank, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 98762 38791",
+  "description": "Sarfraz Plumber is a trusted Home Services located at No 1788, near YOUNG DWELLERS COMPLEX, Sector-49A, Chandigarh, 160047, India.",
+  "address": "No 1788, near YOUNG DWELLERS COMPLEX, Sector-49A, Chandigarh, 160047, India",
+  "phone": "+91 83600 86283",
   "hours": "",
   "services": []
 };
