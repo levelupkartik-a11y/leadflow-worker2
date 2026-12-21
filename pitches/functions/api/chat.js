@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Braham dev yadav Coffee machine on hire yadav ji bistar bhandar Tan and catering services",
+  "name": "Cyber Cafe & Document Centre",
   "category": "Food & Beverage",
-  "description": "Braham dev yadav Coffee machine on hire yadav ji bistar bhandar Tan and catering services is a trusted Food & Beverage located at Shastri nagar, near by fish market, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shastri nagar, near by fish market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 90562 62179",
+  "description": "Cyber Cafe & Document Centre is a trusted Food & Beverage located at 1607, Ishanagar, New Indira Colony, Sector 13, Chandigarh, 160101, India.",
+  "address": "1607, Ishanagar, New Indira Colony, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 95308 54595",
   "hours": "",
-  "services": [
-    {
-      "name": "Coffee Machine Hire",
-      "description": "Rent professional coffee machines for your events."
-    },
-    {
-      "name": "Catering Services",
-      "description": "Food preparation and service for gatherings."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
