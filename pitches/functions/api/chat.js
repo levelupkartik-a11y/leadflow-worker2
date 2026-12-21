@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "My Pets Mart",
-  "category": "Health & Wellness",
-  "description": "My Pets Mart is a trusted Health & Wellness located at PQFH+V62, Bayshop, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India.",
-  "address": "PQFH+V62, Bayshop, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India",
-  "phone": "+91 95010 10960",
+  "name": "Sheena Kennel",
+  "category": "Retail",
+  "description": "Sheena Kennel is a trusted Retail located at Booth no. 337, Azad Market, Sector 20D, Sector 20, Chandigarh, 160020, India.",
+  "address": "Booth no. 337, Azad Market, Sector 20D, Sector 20, Chandigarh, 160020, India",
+  "phone": "+91 98153 71968",
   "hours": "",
   "services": []
 };
