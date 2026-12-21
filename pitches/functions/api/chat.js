@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ashoka Tailors Behlana Chandigarh",
-  "category": "Retail",
-  "description": "Ashoka Tailors Behlana Chandigarh is a trusted Retail located at Shop no 241, Back side of gurudwara sahib, Behlana, Chandigarh, 160003, India.",
-  "address": "Shop no 241, Back side of gurudwara sahib, Behlana, Chandigarh, 160003, India",
-  "phone": "+91 95928 14885",
+  "name": "Diamond Tailors",
+  "category": "Other",
+  "description": "Diamond Tailors is a trusted Other located at SCO No 36, Top Floor Chandi Path Tribune Colony, Sector 29D, Chandigarh, 160030, India.",
+  "address": "SCO No 36, Top Floor Chandi Path Tribune Colony, Sector 29D, Chandigarh, 160030, India",
+  "phone": "+91 98783 30788",
   "hours": "",
   "services": [
     {
-      "name": "Retail Services",
-      "description": "Visit our retail shop located at Shop no 241, Back side of gurudwara sahib, Behlana, Chandigarh."
+      "name": "Custom Tailoring",
+      "description": "Expert tailoring services tailored to your exact measurements and style preferences."
+    },
+    {
+      "name": "Alterations",
+      "description": "Professional fitting and alteration services for your garments."
     }
   ]
 };
