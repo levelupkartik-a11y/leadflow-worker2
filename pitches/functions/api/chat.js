@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ammy Hair Studio",
-  "category": "Beauty & Personal Care",
-  "description": "Ammy Hair Studio is a trusted Beauty & Personal Care located at MAULI JAGRAN, 2368, Vikas Nagar, Chandigarh, 160102, India.",
-  "address": "MAULI JAGRAN, 2368, Vikas Nagar, Chandigarh, 160102, India",
-  "phone": "+91 97801 39845",
+  "name": "Sonu Hair Dresser",
+  "category": "Food & Beverage",
+  "description": "Sonu Hair Dresser is a trusted Food & Beverage located at Shop No 367, phase-1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
+  "address": "Shop No 367, phase-1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 99883 25384",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Food and Beverage Service",
+      "description": "Providing food and drink options in a local shop setting."
+    }
+  ]
 };
     
     const systemPrompt = {
