@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vicky electrician",
-  "category": "Home Services",
-  "description": "Vicky electrician is a trusted Home Services located at Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India.",
-  "address": "Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India",
-  "phone": "+91 91156 92837",
+  "name": "SS Electrical & Trader",
+  "category": "Other",
+  "description": "SS Electrical & Trader is a trusted Other located at SHOP NO 101, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India.",
+  "address": "SHOP NO 101, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 90411 19768",
   "hours": "",
   "services": [
     {
-      "name": "Home Electrical Services",
-      "description": "Professional electrical work for your home."
+      "name": "General Services",
+      "description": "We offer trusted local services to our community in Chandigarh."
     }
   ]
 };
