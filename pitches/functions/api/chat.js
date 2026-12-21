@@ -76,20 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Refix Home Services",
+  "name": "Akram plumber",
   "category": "Home Services",
-  "description": "Refix Home Services is a trusted Home Services located at House No 352, Samadhi Gate, Sector 13, Chandigarh, 160101, India.",
-  "address": "House No 352, Samadhi Gate, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 99888 33444",
+  "description": "Akram plumber is a trusted Home Services located at BLOCK-22, SHIV SHAKTI ENCLAVE, 2562, Sector 49C, Sector 49, Chandigarh, 160047, India.",
+  "address": "BLOCK-22, SHIV SHAKTI ENCLAVE, 2562, Sector 49C, Sector 49, Chandigarh, 160047, India",
+  "phone": "+91 94175 54110",
   "hours": "",
   "services": [
     {
-      "name": "General Home Maintenance",
-      "description": "Assistance with routine upkeep tasks for your residence."
+      "name": "Leak Repair",
+      "description": "Fixing plumbing leaks quickly to prevent water damage."
     },
     {
-      "name": "On-Side Support",
-      "description": "Local service available at our Sector 13 address."
+      "name": "Pipe Installation",
+      "description": "Installing new pipes for homes and businesses."
+    },
+    {
+      "name": "Drain Cleaning",
+      "description": "Clearing clogged drains for smooth water flow."
+    },
+    {
+      "name": "Emergency Service",
+      "description": "24/7 emergency repairs for urgent plumbing issues."
     }
   ]
 };
