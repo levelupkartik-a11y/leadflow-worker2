@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "All In One Key Maker",
+  "name": "Jasbir Locks",
   "category": "Other",
-  "description": "All In One Key Maker is a trusted Other located at Shop No: 259, 13, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No: 259, 13, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 81466 17501",
+  "description": "Jasbir Locks is a trusted Other located at Booth No.24, Local Bus Stand, Near Indian Place New Motor Market, Sector 13, Panchkula, Chandigarh 160101, India.",
+  "address": "Booth No.24, Local Bus Stand, Near Indian Place New Motor Market, Sector 13, Panchkula, Chandigarh 160101, India",
+  "phone": "+91 84378 45905",
   "hours": "",
   "services": [
     {
-      "name": "Key Cutting",
-      "description": "Craft duplicate keys for your home, car, or office. We use precise methods to ensure accuracy and reliability."
-    },
-    {
-      "name": "Key Copying",
-      "description": "Get exact replicas of your existing keys. Our team handles standard and specialized key types efficiently."
-    },
-    {
-      "name": "Lock Solutions",
-      "description": "Assistance with lock-related needs is available. Please inquire at our shop for specific support options."
+      "name": "General Lock Services",
+      "description": "We provide professional lock-related services at our local booth."
     }
   ]
 };
