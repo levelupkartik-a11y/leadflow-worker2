@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chandigarh electrician",
-  "category": "Home Services",
-  "description": "Chandigarh electrician is a trusted Home Services located at Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 70099 27322",
+  "name": "Aggarwal Electricals",
+  "category": "Retail",
+  "description": "Aggarwal Electricals is a trusted Retail located at Shop No. 1543/5, Meri Gate, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No. 1543/5, Meri Gate, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98789 81868",
   "hours": "",
   "services": [
     {
-      "name": "Home Electrical Repairs",
-      "description": "We fix common household electrical issues."
+      "name": "Electrical Retail",
+      "description": "We sell a range of electrical supplies for home and general use."
     },
     {
-      "name": "Commercial Electrical Support",
-      "description": "We assist with commercial electrical needs."
+      "name": "Local Customer Service",
+      "description": "We offer support and assistance to customers in Sector 13, Chandigarh."
     }
   ]
 };
