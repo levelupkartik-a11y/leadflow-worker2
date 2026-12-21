@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "JP PAINTER & DESIGNERS - BEST PAINTER IN ZIRAKPUR , MOHALI , PANCHKULA - CHANDIGARH",
+  "name": "Narayan house painting in Chandigarh",
   "category": "Home Services",
-  "description": "JP PAINTER & DESIGNERS - BEST PAINTER IN ZIRAKPUR , MOHALI , PANCHKULA - CHANDIGARH is a trusted Home Services located at Manimajra Chandigarh.",
-  "address": "Manimajra Chandigarh",
-  "phone": "+91 62802 83694",
+  "description": "Narayan house painting in Chandigarh is a trusted Home Services located at 1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
+  "address": "1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
+  "phone": "+91 91157 03851",
   "hours": "",
   "services": [
     {
-      "name": "Professional Painting",
-      "description": "Expert color application for homes."
+      "name": "House Painting",
+      "description": "Professional painting services for homes in Chandigarh."
     },
     {
-      "name": "Interior Design",
-      "description": "Creative design solutions for spaces."
+      "name": "General Home Services",
+      "description": "Trusted local assistance for your residential needs."
     }
   ]
 };
