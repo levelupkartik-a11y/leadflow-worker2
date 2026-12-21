@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Haridwar 2 Travels",
-  "category": "Other",
-  "description": "Haridwar 2 Travels is a trusted Other located at SCF. 124/2, Main Road, Near Chandigarh Railway Station Village, Daria, Chandigarh, 160101, India.",
-  "address": "SCF. 124/2, Main Road, Near Chandigarh Railway Station Village, Daria, Chandigarh, 160101, India",
-  "phone": "+91 98882 94466",
+  "name": "The Skylight Garden",
+  "category": "Food & Beverage",
+  "description": "The Skylight Garden is a trusted Food & Beverage located at 2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 92165 85140",
   "hours": "",
   "services": [
     {
-      "name": "Travel Services",
-      "description": "General travel assistance and solutions available at our Chandigarh office."
+      "name": "Dining",
+      "description": "Enjoy meals prepared in a dedicated food and beverage setting."
+    },
+    {
+      "name": "Beverages",
+      "description": "Sip on a variety of drinks to complement your meal."
     }
   ]
 };
