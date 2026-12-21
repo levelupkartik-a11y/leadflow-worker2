@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Timeline Realty by Sameer Dhawan",
+  "name": "Ashoka Associates",
   "category": "Professional Services",
-  "description": "Timeline Realty by Sameer Dhawan is a trusted Professional Services located at 1083, First Floor, Ordnance Cable Factory Colony, Sector 29 B, Chandigarh, 160030, India.",
-  "address": "1083, First Floor, Ordnance Cable Factory Colony, Sector 29 B, Chandigarh, 160030, India",
-  "phone": "+91 97113 01083",
+  "description": "Ashoka Associates is a trusted Professional Services located at Plot no 800, Industrial Area, Ram Darbar, Chandigarh 160002, India.",
+  "address": "Plot no 800, Industrial Area, Ram Darbar, Chandigarh 160002, India",
+  "phone": "+91 98156 78441",
   "hours": "",
   "services": [
     {
-      "name": "Real Estate Consultancy",
-      "description": "Professional advice for buying or selling property."
-    },
-    {
-      "name": "Property Management",
-      "description": "Assistance with managing real estate assets."
+      "name": "General Professional Services",
+      "description": "Comprehensive professional support delivered with reliability and care."
     }
   ]
 };
