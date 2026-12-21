@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Lucky Service Point",
+  "name": "Kamal dry cleaners",
   "category": "Home Services",
-  "description": "Lucky Service Point is a trusted Home Services located at 162/5, Old Ropar Rd, Main Bazar, Sector 13, Chandigarh, 160101, India.",
-  "address": "162/5, Old Ropar Rd, Main Bazar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 73472 46097",
+  "description": "Kamal dry cleaners is a trusted Home Services located at shop no 63 mhc, Modern Housing Complex, Sector 13, Panchkula, Chandigarh, 160101, India.",
+  "address": "shop no 63 mhc, Modern Housing Complex, Sector 13, Panchkula, Chandigarh, 160101, India",
+  "phone": "+91 98883 17790",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dry Cleaning Services",
+      "description": "Professional cleaning services for your garments at shop no 63 mhc, Modern Housing Complex."
+    }
+  ]
 };
     
     const systemPrompt = {
