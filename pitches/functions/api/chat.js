@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "New Polka Pastry Shop",
+  "name": "Bansal Store",
   "category": "Food & Beverage",
-  "description": "New Polka Pastry Shop is a trusted Food & Beverage located at Booth Number, 33, Chandi Path, Block B, CSIO Colony, Sector 30-C, Sector 30, Chandigarh, 160030, India.",
-  "address": "Booth Number, 33, Chandi Path, Block B, CSIO Colony, Sector 30-C, Sector 30, Chandigarh, 160030, India",
-  "phone": "+91 98884 17675",
+  "description": "Bansal Store is a trusted Food & Beverage located at Booth No. 6, M.W.Market, MW Area, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Booth No. 6, M.W.Market, MW Area, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 95306 06500",
   "hours": "",
   "services": [
     {
-      "name": "Pastry Selection",
-      "description": "We offer a range of baked goods. Items are prepared with care for your daily needs."
+      "name": "Food & Beverage Sales",
+      "description": "Offering food and beverage items to local customers."
     },
     {
-      "name": "Food & Beverage",
-      "description": "Enjoy our selection of food and drink items. Perfect for a quick stop or treat."
+      "name": "Retail Services",
+      "description": "Providing a reliable shopping experience in Industrial Area Phase I."
     }
   ]
 };
