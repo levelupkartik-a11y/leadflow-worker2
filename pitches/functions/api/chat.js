@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vijay Luxmi Travels",
+  "name": "Haridwar 2 Travels",
   "category": "Other",
-  "description": "Vijay Luxmi Travels is a trusted Other located at house no 1379, NAC Manimajra, Sector 13, Chandigarh, 160101, India.",
-  "address": "house no 1379, NAC Manimajra, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98776 60112",
+  "description": "Haridwar 2 Travels is a trusted Other located at SCF. 124/2, Main Road, Near Chandigarh Railway Station Village, Daria, Chandigarh, 160101, India.",
+  "address": "SCF. 124/2, Main Road, Near Chandigarh Railway Station Village, Daria, Chandigarh, 160101, India",
+  "phone": "+91 98882 94466",
   "hours": "",
   "services": [
     {
-      "name": "Travel Assistance",
-      "description": "Local travel support and coordination services."
-    },
-    {
-      "name": "Customer Support",
-      "description": "Assistance with travel inquiries and planning."
+      "name": "Travel Services",
+      "description": "General travel assistance and solutions available at our Chandigarh office."
     }
   ]
 };
