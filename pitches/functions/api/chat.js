@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr.Deepshikha Goel, Fetal Medicine, Radiologist, Chandigarh",
-  "category": "Other",
-  "description": "Dr.Deepshikha Goel, Fetal Medicine, Radiologist, Chandigarh is a trusted Other located at Cloud9 Hospital Plot no.48, adjacent Passport Office, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Cloud9 Hospital Plot no.48, adjacent Passport Office, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98240 38130",
+  "name": "Pardeep hardware store",
+  "category": "Retail",
+  "description": "Pardeep hardware store is a trusted Retail located at 320, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "320, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98148 24341",
   "hours": "",
   "services": [
     {
-      "name": "Fetal Ultrasound Scan",
-      "description": "High‑resolution imaging to assess fetal growth and anatomy."
+      "name": "Hardware Retail",
+      "description": "We offer a range of hardware products for daily use."
     },
     {
-      "name": "Anomaly Screening",
-      "description": "Early detection of structural abnormalities for informed care decisions."
-    },
-    {
-      "name": "Prenatal Counseling",
-      "description": "Personalized guidance based on scan results and maternal health."
+      "name": "Supply Services",
+      "description": "Access to essential supplies for home and industry."
     }
   ]
 };
