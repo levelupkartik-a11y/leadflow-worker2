@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Me Lords The Ladies Tailors",
-  "category": "Other",
-  "description": "Me Lords The Ladies Tailors is a trusted Other located at SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 1138-39, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98881 29855",
+  "name": "King's Tailors",
+  "category": "Retail",
+  "description": "King's Tailors is a trusted Retail located at 31D, Sector 31, Chandigarh, 160030, India.",
+  "address": "31D, Sector 31, Chandigarh, 160030, India",
+  "phone": "+91 88472 07903",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Clothing and Accessories",
+      "description": "A curated selection of quality garments and accessories for everyday wear."
+    }
+  ]
 };
     
     const systemPrompt = {
