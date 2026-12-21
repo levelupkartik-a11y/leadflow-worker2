@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Tricity Kennels",
-  "category": "Health & Wellness",
-  "description": "Tricity Kennels is a trusted Health & Wellness located at H.B. NO 375, Kochar Farms, Shastri Nagar Rajiv Gandhi Technology Park, Chandigarh 160101, India.",
-  "address": "H.B. NO 375, Kochar Farms, Shastri Nagar Rajiv Gandhi Technology Park, Chandigarh 160101, India",
-  "phone": "+91 98555 01155",
+  "name": "Markan Pet Mall",
+  "category": "Retail",
+  "description": "Markan Pet Mall is a trusted Retail located at Shop no. 74, 75, Main Market Rd, Sector 6, Panchkula, Haryana 134109, India.",
+  "address": "Shop no. 74, 75, Main Market Rd, Sector 6, Panchkula, Haryana 134109, India",
+  "phone": "+91 92175 93654",
   "hours": "",
-  "services": [
-    {
-      "name": "Kennel Accommodation",
-      "description": "Safe and supervised boarding for your pets while you are away."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
