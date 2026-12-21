@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Negi Associates",
-  "category": "Professional Services",
-  "description": "Negi Associates is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
-  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98779 82678",
+  "name": "Nav Bal Niketan School",
+  "category": "Education",
+  "description": "Nav Bal Niketan School is a trusted Education located at 1666/1, Sai Baba Rd, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India.",
+  "address": "1666/1, Sai Baba Rd, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India",
+  "phone": "+91 99886 66663",
   "hours": "",
   "services": [
     {
-      "name": "Business Consulting",
-      "description": "Strategic advice tailored to your goals."
-    },
-    {
-      "name": "Administrative Support",
-      "description": "Efficient handling of daily operational tasks."
+      "name": "School Education",
+      "description": "General educational services for students in Chandigarh."
     }
   ]
 };
