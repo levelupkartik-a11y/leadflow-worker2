@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bewakoof Clothing Store - Nexus Elante Mall, Chandigarh",
+  "name": "New Sai Jewellers",
   "category": "Retail",
-  "description": "Bewakoof Clothing Store - Nexus Elante Mall, Chandigarh is a trusted Retail located at Unit No. 119, First Floor, Elante Mall, Plot No. 178-178A, Purv Marg, near Industrial and Business Park, Industrial Area Phase I, Chandigarh, Punjab 160002, India.",
-  "address": "Unit No. 119, First Floor, Elante Mall, Plot No. 178-178A, Purv Marg, near Industrial and Business Park, Industrial Area Phase I, Chandigarh, Punjab 160002, India",
-  "phone": "+91 89562 09704",
+  "description": "New Sai Jewellers is a trusted Retail located at Booth Number- 34, Sector 29-C, 29C, Sector 29, Chandigarh, 160030, India.",
+  "address": "Booth Number- 34, Sector 29-C, 29C, Sector 29, Chandigarh, 160030, India",
+  "phone": "+91 90564 04013",
   "hours": "",
   "services": [
     {
-      "name": "Clothing Retail",
-      "description": "Explore our wide collection of apparel at our Elante Mall store in Chandigarh."
+      "name": "Retail Jewellery",
+      "description": "Explore our curated retail selections located conveniently in Chandigarh."
     }
   ]
 };
