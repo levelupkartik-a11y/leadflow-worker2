@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "MD MOMIN plumber",
-  "category": "Home Services",
-  "description": "MD MOMIN plumber is a trusted Home Services located at Small Flats, 1078 /A, Dhanas, Chandigarh, 160025, India.",
-  "address": "Small Flats, 1078 /A, Dhanas, Chandigarh, 160025, India",
-  "phone": "+91 98783 90480",
+  "name": "Sumeer Sanitary & Hardware Store",
+  "category": "Retail",
+  "description": "Sumeer Sanitary & Hardware Store is a trusted Retail located at 233, Old Ropar Rd, opposite Barma Dental Clinic, Main Bazar, Sector 13, Chandigarh, 160101, India.",
+  "address": "233, Old Ropar Rd, opposite Barma Dental Clinic, Main Bazar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98157 49950",
   "hours": "",
   "services": [
     {
-      "name": "Plumbing Repairs",
-      "description": "Professional fixes for household plumbing issues."
+      "name": "Sanitary Goods",
+      "description": "Wide selection of soaps, tissues, and cleaning supplies."
     },
     {
-      "name": "Home Services",
-      "description": "General maintenance and repair support for your home."
+      "name": "Hardware Supplies",
+      "description": "Tools, fittings, fasteners, and related hardware items."
     }
   ]
 };
