@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Meen Star Jewellers",
+  "name": "Ttabal",
   "category": "Retail",
-  "description": "Meen Star Jewellers is a trusted Retail located at Booth no 32, Phase 1, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "Booth no 32, Phase 1, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 98767 09219",
+  "description": "Ttabal is a trusted Retail located at 2nd floor, Elante Mall, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "2nd floor, Elante Mall, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98768 83213",
   "hours": "",
   "services": [
     {
-      "name": "Retail Jewellery",
-      "description": "Explore our curated retail selection available directly at our Chandigarh location."
+      "name": "Retail Shopping",
+      "description": "Explore our retail offerings located conveniently inside Elante Mall."
     }
   ]
 };
