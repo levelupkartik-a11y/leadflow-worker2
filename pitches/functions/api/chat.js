@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ttabal",
+  "name": "P.B Jewellers",
   "category": "Retail",
-  "description": "Ttabal is a trusted Retail located at 2nd floor, Elante Mall, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "2nd floor, Elante Mall, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98768 83213",
+  "description": "P.B Jewellers is a trusted Retail located at Shop No.649 Phase, 1, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "Shop No.649 Phase, 1, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "+91 98721 07798",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Explore our retail offerings located conveniently inside Elante Mall."
+      "name": "Retail Jewellery",
+      "description": "Explore our selection of fine retail jewellery items."
     }
   ]
 };
