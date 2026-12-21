@@ -76,20 +76,32 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Narayan house painting in Chandigarh",
+  "name": "CHANDIGARH PAINTER SERVICE",
   "category": "Home Services",
-  "description": "Narayan house painting in Chandigarh is a trusted Home Services located at 1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
-  "address": "1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
-  "phone": "+91 91157 03851",
+  "description": "CHANDIGARH PAINTER SERVICE is a trusted Home Services located at Sector 11-A, Sector 11, Chandigarh, 160011, India.",
+  "address": "Sector 11-A, Sector 11, Chandigarh, 160011, India",
+  "phone": "+91 94631 88018",
   "hours": "",
   "services": [
     {
-      "name": "House Painting",
-      "description": "Professional painting services for homes in Chandigarh."
+      "name": "Interior Painting",
+      "description": "Expert interior painting covering walls, ceilings, and trim with high-quality finishes."
     },
     {
-      "name": "General Home Services",
-      "description": "Trusted local assistance for your residential needs."
+      "name": "Exterior Painting",
+      "description": "Durable exterior painting protecting your home’s façade with weather-resistant coatings."
+    },
+    {
+      "name": "Surface Preparation",
+      "description": "Comprehensive surface prep including sanding, patching, and priming for flawless results."
+    },
+    {
+      "name": "Color Consultation",
+      "description": "Professional color consultations to help you choose the perfect palette."
+    },
+    {
+      "name": "Paint Removal",
+      "description": "Safe paint removal and wallpaper removal services for renovation projects."
     }
   ]
 };
