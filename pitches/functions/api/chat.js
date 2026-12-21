@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Nav Bal Niketan School",
+  "name": "St Francis Sai’s School",
   "category": "Education",
-  "description": "Nav Bal Niketan School is a trusted Education located at 1666/1, Sai Baba Rd, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India.",
-  "address": "1666/1, Sai Baba Rd, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India",
-  "phone": "+91 99886 66663",
+  "description": "St Francis Sai’s School is a trusted Education located at 2, Phase 1, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "2, Phase 1, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "+91 93177 24882",
   "hours": "",
   "services": [
     {
-      "name": "School Education",
-      "description": "General educational services for students in Chandigarh."
+      "name": "General Education",
+      "description": "Comprehensive academic programs for students in Chandigarh."
     }
   ]
 };
