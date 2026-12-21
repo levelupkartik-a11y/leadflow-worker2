@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bhasin medicos",
-  "category": "Health & Wellness",
-  "description": "Bhasin medicos is a trusted Health & Wellness located at Shop no 1,phase 2, bapu dham sector 26, Chandigarh, 160019, India.",
-  "address": "Shop no 1,phase 2, bapu dham sector 26, Chandigarh, 160019, India",
-  "phone": "+91 90413 30113",
+  "name": "PARKASH ELECTRIC HOUSE",
+  "category": "Retail",
+  "description": "PARKASH ELECTRIC HOUSE is a trusted Retail located at Plot no. 16 (10 Mrla, 2, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Plot no. 16 (10 Mrla, 2, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98154 05290",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Retail Shopping",
+      "description": "Visit our trusted retail location for your needs in Chandigarh."
+    }
+  ]
 };
     
     const systemPrompt = {
