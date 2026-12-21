@@ -76,24 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Regal Aquarium & Fish Wholesale Pet World",
+  "name": "SheenaPackers and Moⱱers Chandigarh",
   "category": "Retail",
-  "description": "Regal Aquarium & Fish Wholesale Pet World is a trusted Retail located at SCO 72, near Japanese Garden, Sector 31-C, Sector 31, Chandigarh, 160030, India.",
-  "address": "SCO 72, near Japanese Garden, Sector 31-C, Sector 31, Chandigarh, 160030, India",
-  "phone": "+91 98889 99418",
+  "description": "SheenaPackers and Moⱱers Chandigarh is a trusted Retail located at 3103, Sarovar Path, Sector 20D, Sector 20, Chandigarh, 160020, India.",
+  "address": "3103, Sarovar Path, Sector 20D, Sector 20, Chandigarh, 160020, India",
+  "phone": "+91 98153 71968",
   "hours": "",
   "services": [
     {
-      "name": "Aquarium Sales",
-      "description": "Variety of glass and acrylic tanks suitable for home or commercial setups."
+      "name": "Packing Services",
+      "description": "Careful packing of household and office items using quality materials."
     },
     {
-      "name": "Live Fish Supply",
-      "description": "Freshwater and ornamental fish sourced from reputable breeders, available in multiple sizes."
+      "name": "Moving Services",
+      "description": "Secure transportation of goods to your new location."
     },
     {
-      "name": "Wholesale Bulk Orders",
-      "description": "Discounted pricing for large quantity purchases, with delivery options across Chandigarh."
+      "name": "Storage Solutions",
+      "description": "Short‑term and long‑term storage in safe facilities."
+    },
+    {
+      "name": "Vehicle Transportation",
+      "description": "Safe transport of cars and motorcycles."
     }
   ]
 };
