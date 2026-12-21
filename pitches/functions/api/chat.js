@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chandigarh electrician",
-  "category": "Home Services",
-  "description": "Chandigarh electrician is a trusted Home Services located at Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 70099 27322",
+  "name": "Parfect electrical cummication",
+  "category": "Other",
+  "description": "Parfect electrical cummication is a trusted Other located at Shop no. 242/2, gali no 3, Sector 45D, Burail Village, Burail, Chandigarh, 160047, India.",
+  "address": "Shop no. 242/2, gali no 3, Sector 45D, Burail Village, Burail, Chandigarh, 160047, India",
+  "phone": "+91 95171 54717",
   "hours": "",
-  "services": [
-    {
-      "name": "Electrical Repairs",
-      "description": "Fixes faulty wiring, switches, and outlets quickly and safely"
-    },
-    {
-      "name": "Wiring Installation",
-      "description": "Installs new wiring for renovations and new constructions with precision"
-    },
-    {
-      "name": "Lighting Installation",
-      "description": "Sets up indoor and outdoor lighting to improve safety and ambiance"
-    },
-    {
-      "name": "Electrical Safety Inspection",
-      "description": "Conducts thorough checks to ensure your home meets safety standards"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
