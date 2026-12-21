@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Modern Pet Shop ( a unit of Modern Store)",
-  "category": "Retail",
-  "description": "Modern Pet Shop ( a unit of Modern Store) is a trusted Retail located at SCF No. 19, Sector 7C, Opposite e-Sampark Centre, Chandigarh, 160019, India.",
-  "address": "SCF No. 19, Sector 7C, Opposite e-Sampark Centre, Chandigarh, 160019, India",
-  "phone": "+91 97797 01337",
+  "name": "Badri Plumber & Contractor",
+  "category": "Home Services",
+  "description": "Badri Plumber & Contractor is a trusted Home Services located at House No.843, near Old PNB Bank, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
+  "address": "House No.843, near Old PNB Bank, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 98762 38791",
   "hours": "",
   "services": []
 };
