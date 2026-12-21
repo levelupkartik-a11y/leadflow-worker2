@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cafe La Brioche",
+  "name": "M D BAKERS",
   "category": "Food & Beverage",
-  "description": "Cafe La Brioche is a trusted Food & Beverage located at plot no. 600, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "plot no. 600, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 78887 40600",
+  "description": "M D BAKERS is a trusted Food & Beverage located at Plot Number 182, Plot 26/3, 26, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Plot Number 182, Plot 26/3, 26, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 94173 47916",
   "hours": "",
   "services": [
     {
-      "name": "Café Dining",
-      "description": "Enjoy food and beverage services at our Chandigarh location."
+      "name": "Baked Goods",
+      "description": "We provide freshly prepared food and beverage items. Visit us for quality products."
     }
   ]
 };
