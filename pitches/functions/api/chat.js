@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Defence General Store",
+  "name": "Puri Store",
   "category": "Retail",
-  "description": "Defence General Store is a trusted Retail located at SCF No.35, Sector 28 C, Sector 28, Chandigarh, 160002, India.",
-  "address": "SCF No.35, Sector 28 C, Sector 28, Chandigarh, 160002, India",
-  "phone": "+91 99882 92946",
+  "description": "Puri Store is a trusted Retail located at S C F 37, Sector 28-c, Chandigarh, 160002, India.",
+  "address": "S C F 37, Sector 28-c, Chandigarh, 160002, India",
+  "phone": "+91 98721 24560",
   "hours": "",
   "services": [
     {
-      "name": "Convenient Shopping",
-      "description": "Shop anytime for household, groceries, and everyday essentials all under one roof."
-    },
-    {
-      "name": "Product Variety",
-      "description": "We stock a broad range of goods from fresh produce to household staples."
-    },
-    {
-      "name": "Customer Assistance",
-      "description": "Friendly staff ready to help you find what you need quickly."
+      "name": "Retail Shopping",
+      "description": "Browse our selection of retail goods at our Chandigarh location."
     }
   ]
 };
