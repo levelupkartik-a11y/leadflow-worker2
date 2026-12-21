@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kasim plumber",
+  "name": "𝗣𝗹𝘂𝗺𝗯𝗲𝗿 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 Parmod",
   "category": "Home Services",
-  "description": "Kasim plumber is a trusted Home Services located at 2556, Sector 49C, Sector 49, Chandigarh, 160047, India.",
-  "address": "2556, Sector 49C, Sector 49, Chandigarh, 160047, India",
-  "phone": "+91 97800 63149",
+  "description": "𝗣𝗹𝘂𝗺𝗯𝗲𝗿 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 Parmod is a trusted Home Services located at 52, Kajheri, Kajheri 52, Sector 52, Chandigarh, 160036, India.",
+  "address": "52, Kajheri, Kajheri 52, Sector 52, Chandigarh, 160036, India",
+  "phone": "+91 99884 47149",
   "hours": "",
-  "services": [
-    {
-      "name": "Leak Repair",
-      "description": "Locate and fix water leaks efficiently to prevent damage"
-    },
-    {
-      "name": "Pipe Installation",
-      "description": "Install new piping for kitchens, bathrooms, and outdoor fixtures"
-    },
-    {
-      "name": "Drain Cleaning",
-      "description": "Clear clogged drains using modern tools for smooth flow"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
