@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Glossique nails studio and academy",
+  "name": "Sonu hair art unisex salon",
   "category": "Beauty & Personal Care",
-  "description": "Glossique nails studio and academy is a trusted Beauty & Personal Care located at 100 phase, 1, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "100 phase, 1, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 6284 916 981",
+  "description": "Sonu hair art unisex salon is a trusted Beauty & Personal Care located at 1436/16, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India.",
+  "address": "1436/16, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India",
+  "phone": "+91 86997 28684",
   "hours": "",
   "services": []
 };
