@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Skylight Garden",
+  "name": "Brooklyn Central",
   "category": "Food & Beverage",
-  "description": "The Skylight Garden is a trusted Food & Beverage located at 2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 92165 85140",
+  "description": "Brooklyn Central is a trusted Food & Beverage located at 3rd. Floor, Elante Mall, 309A-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "3rd. Floor, Elante Mall, 309A-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 81466 56571",
   "hours": "",
-  "services": [
-    {
-      "name": "Dining",
-      "description": "Enjoy meals prepared in a dedicated food and beverage setting."
-    },
-    {
-      "name": "Beverages",
-      "description": "Sip on a variety of drinks to complement your meal."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
