@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Balbir Singh Cloth Alteration Work",
+  "name": "Yaqub Sons Tailor & Cloth House",
   "category": "Other",
-  "description": "Balbir Singh Cloth Alteration Work is a trusted Other located at Chandigarh Housing Board Flats, 159-C, Sector 51A, Sector 51, Chandigarh, 160043, India.",
-  "address": "Chandigarh Housing Board Flats, 159-C, Sector 51A, Sector 51, Chandigarh, 160043, India",
-  "phone": "+91 96460 32730",
+  "description": "Yaqub Sons Tailor & Cloth House is a trusted Other located at Shop No. 115, Main Market, Sector 41D, Badheri, Sector 41, Chandigarh, 160036, India.",
+  "address": "Shop No. 115, Main Market, Sector 41D, Badheri, Sector 41, Chandigarh, 160036, India",
+  "phone": "+91 98723 54332",
   "hours": "",
   "services": [
     {
-      "name": "Cloth Alteration",
-      "description": "Expert stitching, hemming and resizing for all types of garments."
+      "name": "Custom Tailoring",
+      "description": "Made‑to‑measure garments crafted to your exact measurements."
+    },
+    {
+      "name": "Alterations",
+      "description": "Quick repairs and adjustments for all types of clothing."
+    },
+    {
+      "name": "Ready‑Made Clothing",
+      "description": "A selection of fabrics and finished garments available for purchase."
     }
   ]
 };
