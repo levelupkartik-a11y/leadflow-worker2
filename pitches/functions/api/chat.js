@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Lucky Painter",
+  "name": "JP PAINTER & DESIGNERS - BEST PAINTER IN ZIRAKPUR , MOHALI , PANCHKULA - CHANDIGARH",
   "category": "Home Services",
-  "description": "Lucky Painter is a trusted Home Services located at Shop No 783/5 Govind Pura Manimajra, near HDFC Bank, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No 783/5 Govind Pura Manimajra, near HDFC Bank, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 99156 20178",
+  "description": "JP PAINTER & DESIGNERS - BEST PAINTER IN ZIRAKPUR , MOHALI , PANCHKULA - CHANDIGARH is a trusted Home Services located at Manimajra Chandigarh.",
+  "address": "Manimajra Chandigarh",
+  "phone": "+91 62802 83694",
   "hours": "",
   "services": [
     {
-      "name": "Home Painting",
-      "description": "Professional painting services for residential properties in Sector 13."
+      "name": "Professional Painting",
+      "description": "Expert color application for homes."
     },
     {
-      "name": "Interior Finishing",
-      "description": "Quality interior treatment for a fresh and attractive look."
+      "name": "Interior Design",
+      "description": "Creative design solutions for spaces."
     }
   ]
 };
