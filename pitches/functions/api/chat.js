@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sunil Properties",
+  "name": "RD Infra - Planners & Developers",
   "category": "Professional Services",
-  "description": "Sunil Properties is a trusted Professional Services located at Plot no. 73, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Plot no. 73, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 94172 00897",
+  "description": "RD Infra - Planners & Developers is a trusted Professional Services located at Second Floor, Elante Mall Office Complex, Unit 206, Unit 206, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Second Floor, Elante Mall Office Complex, Unit 206, Unit 206, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98880 52870",
   "hours": "",
-  "services": [
-    {
-      "name": "Professional Property Services",
-      "description": "Trusted assistance for property transactions and management."
-    },
-    {
-      "name": "Local Consultation",
-      "description": "Guidance based on our presence in Chandigarh's Industrial Area."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
