@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kamal dry cleaners",
+  "name": "Friends Dry Cleaners",
   "category": "Home Services",
-  "description": "Kamal dry cleaners is a trusted Home Services located at shop no 63 mhc, Modern Housing Complex, Sector 13, Panchkula, Chandigarh, 160101, India.",
-  "address": "shop no 63 mhc, Modern Housing Complex, Sector 13, Panchkula, Chandigarh, 160101, India",
-  "phone": "+91 98883 17790",
+  "description": "Friends Dry Cleaners is a trusted Home Services located at Shop No 256, Old Ropar Rd, opposite Manav Dairy, near Happy Family Hospital, Samadhi Gate, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No 256, Old Ropar Rd, opposite Manav Dairy, near Happy Family Hospital, Samadhi Gate, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98722 23114",
   "hours": "",
   "services": [
     {
-      "name": "Dry Cleaning Services",
-      "description": "Professional cleaning services for your garments at shop no 63 mhc, Modern Housing Complex."
+      "name": "Dry Cleaning",
+      "description": "Professional cleaning of garments and delicate fabrics using environmentally friendly detergents"
+    },
+    {
+      "name": "Laundry",
+      "description": "Standard washing and folding services for everyday clothes"
+    },
+    {
+      "name": "Stain Removal",
+      "description": "Targeted treatment for tough stains on a variety of materials"
     }
   ]
 };
