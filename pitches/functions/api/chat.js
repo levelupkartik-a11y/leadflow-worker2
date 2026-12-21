@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bada Saab Tailors",
+  "name": "Kings Tailors",
   "category": "Other",
-  "description": "Bada Saab Tailors is a trusted Other located at SCO 93, 1st Floor, Sector 40C Rd, Sector 40C, Sector 40D, Chandigarh, 160036, India.",
-  "address": "SCO 93, 1st Floor, Sector 40C Rd, Sector 40C, Sector 40D, Chandigarh, 160036, India",
-  "phone": "+91 98768 25524",
+  "description": "Kings Tailors is a trusted Other located at Shop No. 18, Main Market, Burail,, Sector 45, Chandigarh, 160047, India.",
+  "address": "Shop No. 18, Main Market, Burail,, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 99156 46705",
   "hours": "",
   "services": [
     {
-      "name": "Custom Tailoring",
-      "description": "Made-to-measure garments crafted to your exact specifications."
+      "name": "Custom Suits",
+      "description": "Made-to-measure suits crafted from quality fabrics for a flawless fit."
     },
     {
       "name": "Alterations",
-      "description": "Adjustments for a perfect fit on any clothing item."
+      "description": "Adjustments to any garment to ensure comfort and perfect sizing."
+    },
+    {
+      "name": "Repair & Restyling",
+      "description": "Fixes tears, replaces buttons, and updates old clothing to look fresh."
     }
   ]
 };
