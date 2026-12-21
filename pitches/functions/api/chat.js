@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ravi Dry Cleaning & Laundary",
-  "category": "Other",
-  "description": "Ravi Dry Cleaning & Laundary is a trusted Other located at Buterla, Buterla Village, Sector 41, Chandigarh, 160036, India.",
-  "address": "Buterla, Buterla Village, Sector 41, Chandigarh, 160036, India",
-  "phone": "+91 98774 58047",
+  "name": "DOG PETS BY",
+  "category": "Retail",
+  "description": "DOG PETS BY is a trusted Retail located at near kk residency, Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India.",
+  "address": "near kk residency, Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India",
+  "phone": "+91 81465 59743",
   "hours": "",
-  "services": [
-    {
-      "name": "Dry Cleaning",
-      "description": "Professional dry cleaning removes stains while preserving fabric quality, suitable for suits, dresses, and delicate items."
-    },
-    {
-      "name": "Laundry",
-      "description": "Full‑cycle laundry includes washing, drying, and folding to keep everyday clothing fresh and ready."
-    },
-    {
-      "name": "Ironing",
-      "description": "Precise ironing delivers crisp, wrinkle‑free results for shirts, trousers, and other garments."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
