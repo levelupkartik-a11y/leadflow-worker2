@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Queen's: A Family Salon",
+  "name": "Royal Beauty unisex salon",
   "category": "Beauty & Personal Care",
-  "description": "The Queen's: A Family Salon is a trusted Beauty & Personal Care located at SCO-154, 2nd Floor, A Family Salon, The Queen, near Pal Dhaba, Sector 28 D, Sector 28, Chandigarh, 160002, India.",
-  "address": "SCO-154, 2nd Floor, A Family Salon, The Queen, near Pal Dhaba, Sector 28 D, Sector 28, Chandigarh, 160002, India",
-  "phone": "+91 98885 47548",
+  "description": "Royal Beauty unisex salon is a trusted Beauty & Personal Care located at Shop no. 5, anganwadi centre, near e sampark centre, Behlana, Chandigarh, 160003, India.",
+  "address": "Shop no. 5, anganwadi centre, near e sampark centre, Behlana, Chandigarh, 160003, India",
+  "phone": "+91 88378 59137",
   "hours": "",
   "services": [
     {
-      "name": "Family Hair Care",
-      "description": "Grooming options designed for every member of your household. Suitable for both adults and children."
+      "name": "Unisex Hair Care",
+      "description": "Professional hair styling and grooming for all genders."
     },
     {
-      "name": "Personal Care Services",
-      "description": "General beauty treatments that maintain your personal grooming standards. Focused on hygiene and style."
+      "name": "Personal Care",
+      "description": "Comprehensive beauty treatments for a polished look."
     }
   ]
 };
