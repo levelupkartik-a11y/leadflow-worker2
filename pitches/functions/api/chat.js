@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NEETU'S BEAUTY PARLOUR",
+  "name": "Glossique nails studio and academy",
   "category": "Beauty & Personal Care",
-  "description": "NEETU'S BEAUTY PARLOUR is a trusted Beauty & Personal Care located at H.No, 1112, Ordnance Cable Factory Colony, Sector 29 B, Chandigarh, 160030, India.",
-  "address": "H.No, 1112, Ordnance Cable Factory Colony, Sector 29 B, Chandigarh, 160030, India",
-  "phone": "+91 95306 65552",
+  "description": "Glossique nails studio and academy is a trusted Beauty & Personal Care located at 100 phase, 1, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "100 phase, 1, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "+91 6284 916 981",
   "hours": "",
-  "services": [
-    {
-      "name": "Personal Care",
-      "description": "Comprehensive beauty and personal care services at our parlour. We prioritize your comfort and satisfaction."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
