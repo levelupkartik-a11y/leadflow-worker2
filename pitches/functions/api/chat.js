@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dalbir Plumber",
+  "name": "MD MOMIN plumber",
   "category": "Home Services",
-  "description": "Dalbir Plumber is a trusted Home Services located at Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India.",
-  "address": "Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India",
-  "phone": "+91 98880 56235",
+  "description": "MD MOMIN plumber is a trusted Home Services located at Small Flats, 1078 /A, Dhanas, Chandigarh, 160025, India.",
+  "address": "Small Flats, 1078 /A, Dhanas, Chandigarh, 160025, India",
+  "phone": "+91 98783 90480",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Plumbing Repairs",
+      "description": "Professional fixes for household plumbing issues."
+    },
+    {
+      "name": "Home Services",
+      "description": "General maintenance and repair support for your home."
+    }
+  ]
 };
     
     const systemPrompt = {
