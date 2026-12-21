@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brooklyn Central",
+  "name": "Punjabi Rasoi ਪੰਜਾਬੀ ਰਸੋਈ",
   "category": "Food & Beverage",
-  "description": "Brooklyn Central is a trusted Food & Beverage located at 3rd. Floor, Elante Mall, 309A-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "3rd. Floor, Elante Mall, 309A-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 81466 56571",
+  "description": "Punjabi Rasoi ਪੰਜਾਬੀ ਰਸੋਈ is a trusted Food & Beverage located at Punjabi Rasoi,Plot No 109,phase 1, near Dharam Chand Aggarwal, Chandigarh, 160002, India.",
+  "address": "Punjabi Rasoi,Plot No 109,phase 1, near Dharam Chand Aggarwal, Chandigarh, 160002, India",
+  "phone": "+91 99887 74333",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dining",
+      "description": "Enjoy a variety of Punjabi dishes served in a welcoming environment"
+    }
+  ]
 };
     
     const systemPrompt = {
