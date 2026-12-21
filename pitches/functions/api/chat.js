@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "P.B Jewellers",
+  "name": "Goyala Industries",
   "category": "Retail",
-  "description": "P.B Jewellers is a trusted Retail located at Shop No.649 Phase, 1, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "Shop No.649 Phase, 1, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 98721 07798",
+  "description": "Goyala Industries is a trusted Retail located at Plot no.680, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot no.680, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 79734 44855",
   "hours": "",
   "services": [
     {
-      "name": "Retail Jewellery",
-      "description": "Explore our selection of fine retail jewellery items."
+      "name": "Retail Product Availability",
+      "description": "Browse a selection of products available at our facility."
     }
   ]
 };
