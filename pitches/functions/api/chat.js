@@ -76,20 +76,32 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sam electrician",
+  "name": "Rakesh Electrician",
   "category": "Home Services",
-  "description": "Sam electrician is a trusted Home Services located at Indira Colony Rd, New Indira Colony, Sector 13, Chandigarh, 160101, India.",
-  "address": "Indira Colony Rd, New Indira Colony, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98771 89758",
+  "description": "Rakesh Electrician is a trusted Home Services located at 3254, Mauli Jagran, Budanpur, Chandigarh, 160102, India.",
+  "address": "3254, Mauli Jagran, Budanpur, Chandigarh, 160102, India",
+  "phone": "+91 96466 77332",
   "hours": "",
   "services": [
     {
-      "name": "Home Electrical Services",
-      "description": "Comprehensive electrical maintenance and support for residential properties."
+      "name": "Residential Wiring",
+      "description": "Safe and efficient electrical wiring for homes."
     },
     {
-      "name": "Local Electrical Support",
-      "description": "Providing electrical solutions to the New Indira Colony community."
+      "name": "Lighting Installation",
+      "description": "Design and install indoor and outdoor lighting solutions."
+    },
+    {
+      "name": "Appliance Repair",
+      "description": "Fix faulty appliances quickly and reliably."
+    },
+    {
+      "name": "Circuit Breaker Service",
+      "description": "Repair and replace circuit breakers to ensure safety."
+    },
+    {
+      "name": "Electrical Safety Inspection",
+      "description": "Comprehensive checks to keep your home safe."
     }
   ]
 };
