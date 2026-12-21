@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Luxmi Furniture",
+  "name": "Gulati's Furniture House",
   "category": "Retail",
-  "description": "Luxmi Furniture is a trusted Retail located at Shop No 248-249, 256-257, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop No 248-249, 256-257, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98038 87777",
+  "description": "Gulati's Furniture House is a trusted Retail located at Shop No. 227, 261, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop No. 227, 261, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98105 58000",
   "hours": "",
   "services": [
     {
-      "name": "Living Room Furniture",
-      "description": "Sofas, coffee tables, and entertainment units for comfortable spaces."
-    },
-    {
-      "name": "Bedroom Collections",
-      "description": "Beds, wardrobes, and nightstands crafted for restful interiors."
-    },
-    {
-      "name": "Dining Sets",
-      "description": "Tables and chairs designed for family meals and gatherings."
+      "name": "Furniture Sales",
+      "description": "A broad selection of home and office furniture to suit various styles and budgets."
     }
   ]
 };
