@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Animal Kingdom The Pet Store",
+  "name": "Vivek gautam pets shop",
   "category": "Retail",
-  "description": "Animal Kingdom The Pet Store is a trusted Retail located at 2212/1, near Sector 13, opposite neelkanth pharmacy, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "2212/1, near Sector 13, opposite neelkanth pharmacy, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 70091 15303",
+  "description": "Vivek gautam pets shop is a trusted Retail located at Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 97002 98008",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Pet Retail",
+      "description": "Browse a variety of essential pet products in our store."
+    },
+    {
+      "name": "Local Store Pickup",
+      "description": "Pick up your orders directly from our Sector 13 location."
+    }
+  ]
 };
     
     const systemPrompt = {
