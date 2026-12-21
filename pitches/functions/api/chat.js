@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Karan Foods",
+  "name": "Bansal Traders",
   "category": "Food & Beverage",
-  "description": "Karan Foods is a trusted Food & Beverage located at Plot no. 26, 5, opp. Pearl hotel, Industrial Area Phase 2, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Plot no. 26, 5, opp. Pearl hotel, Industrial Area Phase 2, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 99885 20205",
+  "description": "Bansal Traders is a trusted Food & Beverage located at Ground Floor, grain market, SCF 91, near Satsang Bhawan, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
+  "address": "Ground Floor, grain market, SCF 91, near Satsang Bhawan, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 77173 50391",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "We serve quality meals for you."
+      "name": "Everyday Essentials",
+      "description": "Offers a range of staple foods, grains, and cooking ingredients for daily use."
     },
     {
-      "name": "Beverage Service",
-      "description": "Enjoy drinks with your food visit."
+      "name": "Fresh Beverages",
+      "description": "Provides a selection of juices, sodas, and traditional Indian drinks."
     }
   ]
 };
