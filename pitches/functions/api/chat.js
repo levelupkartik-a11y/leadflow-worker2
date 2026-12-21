@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "𝗣𝗹𝘂𝗺𝗯𝗲𝗿 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 Parmod",
+  "name": "Anwar Plumber",
   "category": "Home Services",
-  "description": "𝗣𝗹𝘂𝗺𝗯𝗲𝗿 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 Parmod is a trusted Home Services located at 52, Kajheri, Kajheri 52, Sector 52, Chandigarh, 160036, India.",
-  "address": "52, Kajheri, Kajheri 52, Sector 52, Chandigarh, 160036, India",
-  "phone": "+91 99884 47149",
+  "description": "Anwar Plumber is a trusted Home Services located at 2534/1, near Velly of animals park, Sector 49C, Sector 49, Chandigarh, 160047, India.",
+  "address": "2534/1, near Velly of animals park, Sector 49C, Sector 49, Chandigarh, 160047, India",
+  "phone": "+91 78887 02496",
   "hours": "",
   "services": []
 };
