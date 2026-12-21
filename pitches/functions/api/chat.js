@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "New Aarogya Pharmacy",
+  "name": "Life Care Pharmacy",
   "category": "Health & Wellness",
-  "description": "New Aarogya Pharmacy is a trusted Health & Wellness located at Shop No #2 IN house No 226, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "Shop No #2 IN house No 226, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 98152 84816",
+  "description": "Life Care Pharmacy is a trusted Health & Wellness located at Booth No 15, 31C, Sector, Sector 31, Chandigarh, 160030, India.",
+  "address": "Booth No 15, 31C, Sector, Sector 31, Chandigarh, 160030, India",
+  "phone": "+91 75084 63160",
   "hours": "",
   "services": [
     {
       "name": "Pharmacy Services",
-      "description": "Access to essential health and wellness products."
-    },
-    {
-      "name": "Local Wellness Care",
-      "description": "Community-focused health support in Chandigarh."
+      "description": "Essential health and wellness products available at our convenient Chandigarh location."
     }
   ]
 };
