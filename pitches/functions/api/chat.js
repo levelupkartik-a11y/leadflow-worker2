@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Narayan house painting in Chandigarh",
-  "category": "Home Services",
-  "description": "Narayan house painting in Chandigarh is a trusted Home Services located at 1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
-  "address": "1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
-  "phone": "+91 91157 03851",
+  "name": "Amara Hotel",
+  "category": "Food & Beverage",
+  "description": "Amara Hotel is a trusted Food & Beverage located at SCO 135-137, 43B, Sector 43, Chandigarh, 160022, India.",
+  "address": "SCO 135-137, 43B, Sector 43, Chandigarh, 160022, India",
+  "phone": "+91 88725 00334",
   "hours": "",
   "services": [
     {
-      "name": "Interior Painting",
-      "description": "Precise wall prep and smooth finish for every room"
+      "name": "Restaurant",
+      "description": "Serve a range of meals for breakfast, lunch and dinner in a relaxed setting."
     },
     {
-      "name": "Exterior Painting",
-      "description": "Durable coating to protect your home against weather"
+      "name": "Bar",
+      "description": "Offer a selection of beverages, including teas, coffees and soft drinks."
     },
     {
-      "name": "Surface Preparation",
-      "description": "Cleaning, sanding, and priming for long‑lasting paint adhesion"
+      "name": "Room Service",
+      "description": "Deliver meals and drinks directly to guest rooms upon request."
     }
   ]
 };
