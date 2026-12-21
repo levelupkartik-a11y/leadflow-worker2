@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kings Tailors",
-  "category": "Other",
-  "description": "Kings Tailors is a trusted Other located at Shop No. 18, Main Market, Burail,, Sector 45, Chandigarh, 160047, India.",
-  "address": "Shop No. 18, Main Market, Burail,, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 99156 46705",
+  "name": "Rama Dry Cleaners",
+  "category": "Home Services",
+  "description": "Rama Dry Cleaners is a trusted Home Services located at Booth no 14, public school, 6, near SHISHU NIKETAN PUBLIC SCHOOL, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
+  "address": "Booth no 14, public school, 6, near SHISHU NIKETAN PUBLIC SCHOOL, Sector 43-A, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 98781 80810",
   "hours": "",
-  "services": [
-    {
-      "name": "Custom Suits",
-      "description": "Made-to-measure suits crafted from quality fabrics for a flawless fit."
-    },
-    {
-      "name": "Alterations",
-      "description": "Adjustments to any garment to ensure comfort and perfect sizing."
-    },
-    {
-      "name": "Repair & Restyling",
-      "description": "Fixes tears, replaces buttons, and updates old clothing to look fresh."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
