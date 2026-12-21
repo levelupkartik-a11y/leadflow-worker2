@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "UCO Bank ,Branch Manimajra",
-  "category": "Professional Services",
-  "description": "UCO Bank ,Branch Manimajra is a trusted Professional Services located at 2014, Mani Majra Rd, Pipliwala Town, Adarsh Nagar, Sector 13, Panchkula, Chandigarh 160101, India.",
-  "address": "2014, Mani Majra Rd, Pipliwala Town, Adarsh Nagar, Sector 13, Panchkula, Chandigarh 160101, India",
-  "phone": "+91 98141 33166",
+  "name": "United India Insurance Company Limited",
+  "category": "Health & Wellness",
+  "description": "United India Insurance Company Limited is a trusted Health & Wellness located at SCO- 855, NAC, Kalka Road, NAC Manimajra, Sector 13, Chandigarh, 160101, India.",
+  "address": "SCO- 855, NAC, Kalka Road, NAC Manimajra, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98880 88145",
   "hours": "",
-  "services": [
-    {
-      "name": "General Banking",
-      "description": "Core banking services for personal accounts."
-    },
-    {
-      "name": "Account Management",
-      "description": "Assistance with maintaining and managing your account."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
