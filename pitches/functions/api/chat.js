@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brand Mandi Chandigarh",
+  "name": "Bewakoof Clothing Store - Nexus Elante Mall, Chandigarh",
   "category": "Retail",
-  "description": "Brand Mandi Chandigarh is a trusted Retail located at Plot no, 27, Ginger Hotel Rd, adjoining HDFC Bank, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Plot no, 27, Ginger Hotel Rd, adjoining HDFC Bank, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98144 00050",
+  "description": "Bewakoof Clothing Store - Nexus Elante Mall, Chandigarh is a trusted Retail located at Unit No. 119, First Floor, Elante Mall, Plot No. 178-178A, Purv Marg, near Industrial and Business Park, Industrial Area Phase I, Chandigarh, Punjab 160002, India.",
+  "address": "Unit No. 119, First Floor, Elante Mall, Plot No. 178-178A, Purv Marg, near Industrial and Business Park, Industrial Area Phase I, Chandigarh, Punjab 160002, India",
+  "phone": "+91 89562 09704",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Browse our selection of quality retail goods in a convenient location."
+      "name": "Clothing Retail",
+      "description": "Explore our wide collection of apparel at our Elante Mall store in Chandigarh."
     }
   ]
 };
