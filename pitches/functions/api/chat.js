@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Reya's Elite Pet Arcade",
-  "category": "Retail",
-  "description": "Reya's Elite Pet Arcade is a trusted Retail located at City Center, Quiet Office-7, opposite Khukhrain Bhawan, Sector 35A, Sector 35, Chandigarh, 160022, India.",
-  "address": "City Center, Quiet Office-7, opposite Khukhrain Bhawan, Sector 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 94780 89295",
+  "name": "My Pets Mart",
+  "category": "Health & Wellness",
+  "description": "My Pets Mart is a trusted Health & Wellness located at PQFH+V62, Bayshop, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India.",
+  "address": "PQFH+V62, Bayshop, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India",
+  "phone": "+91 95010 10960",
   "hours": "",
   "services": []
 };
