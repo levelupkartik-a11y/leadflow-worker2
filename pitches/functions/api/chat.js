@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "White box dry cleaner",
-  "category": "Home Services",
-  "description": "White box dry cleaner is a trusted Home Services located at 309D, Gali No. 7, near Aman karyana store, Daria, Chandigarh, 160101, India.",
-  "address": "309D, Gali No. 7, near Aman karyana store, Daria, Chandigarh, 160101, India",
-  "phone": "+91 86999 97613",
+  "name": "Animal Kingdom The Pet Store",
+  "category": "Retail",
+  "description": "Animal Kingdom The Pet Store is a trusted Retail located at 2212/1, near Sector 13, opposite neelkanth pharmacy, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "2212/1, near Sector 13, opposite neelkanth pharmacy, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 70091 15303",
   "hours": "",
-  "services": [
-    {
-      "name": "Dry Cleaning",
-      "description": "Professional garment cleaning using safe solvents and gentle processes."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
