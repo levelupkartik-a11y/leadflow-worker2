@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Law Offices of Arora and Narang",
-  "category": "Other",
-  "description": "Law Offices of Arora and Narang is a trusted Other located at PLOT NO. 387, Industrial Area Phase II, Chandigarh, 160030, India.",
-  "address": "PLOT NO. 387, Industrial Area Phase II, Chandigarh, 160030, India",
-  "phone": "+91 85448 84422",
+  "name": "Cheema Real Estate",
+  "category": "Professional Services",
+  "description": "Cheema Real Estate is a trusted Professional Services located at 337, Dakshin Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "337, Dakshin Marg, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 97880 00093",
   "hours": "",
   "services": [
     {
-      "name": "Legal Consultation",
-      "description": "Professional advice on your specific legal matters and options."
-    },
-    {
-      "name": "Legal Representation",
-      "description": "Dedicated representation in legal proceedings and disputes."
-    },
-    {
-      "name": "Document Assistance",
-      "description": "Help with legal documentation and administrative requirements."
+      "name": "Professional Real Estate Services",
+      "description": "We provide trusted professional services within the Chandigarh region."
     }
   ]
 };
