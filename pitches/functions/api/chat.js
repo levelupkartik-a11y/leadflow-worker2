@@ -76,16 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sunny key makers",
-  "category": "Other",
-  "description": "Sunny key makers is a trusted Other located at Both no 721, near fr cinema, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "Both no 721, near fr cinema, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 70097 07835",
+  "name": "Imran Painter Contractor",
+  "category": "Home Services",
+  "description": "Imran Painter Contractor is a trusted Home Services located at Shop No-28, NAC Rd, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No-28, NAC Rd, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98155 14457",
   "hours": "",
   "services": [
     {
-      "name": "Key Making",
-      "description": "Professional key cutting and duplication services."
+      "name": "Interior Painting",
+      "description": "Fresh paint and trim for living spaces."
+    },
+    {
+      "name": "Exterior Painting",
+      "description": "Weather‑resistant coatings for home exteriors."
+    },
+    {
+      "name": "Wall Preparation",
+      "description": "Cleaning, sanding, and patching before paint."
+    },
+    {
+      "name": "Color Consultation",
+      "description": "Expert advice on color selection and matching."
     }
   ]
 };
