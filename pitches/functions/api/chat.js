@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sonu Hair Dresser",
+  "name": "Khan hair dresser unisex salon",
   "category": "Food & Beverage",
-  "description": "Sonu Hair Dresser is a trusted Food & Beverage located at Shop No 367, phase-1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
-  "address": "Shop No 367, phase-1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 99883 25384",
+  "description": "Khan hair dresser unisex salon is a trusted Food & Beverage located at Gali no 1 Near Railway station, Chd, Daria, Chandigarh, 160101, India.",
+  "address": "Gali no 1 Near Railway station, Chd, Daria, Chandigarh, 160101, India",
+  "phone": "+91 75050 74550",
   "hours": "",
   "services": [
     {
-      "name": "Food and Beverage Service",
-      "description": "Providing food and drink options in a local shop setting."
+      "name": "Unisex Hair Services",
+      "description": "Professional hair care and styling for all genders."
+    },
+    {
+      "name": "Grooming",
+      "description": "Reliable personal grooming services in a local setting."
     }
   ]
 };
