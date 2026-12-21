@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kia car Service - Joshi Kia, Chandigarh",
-  "category": "Home Services",
-  "description": "Kia car Service - Joshi Kia, Chandigarh is a trusted Home Services located at Plot number 182/1, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Plot number 182/1, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 82880 13209",
+  "name": "The Queen's: A Family Salon",
+  "category": "Beauty & Personal Care",
+  "description": "The Queen's: A Family Salon is a trusted Beauty & Personal Care located at SCO-154, 2nd Floor, A Family Salon, The Queen, near Pal Dhaba, Sector 28 D, Sector 28, Chandigarh, 160002, India.",
+  "address": "SCO-154, 2nd Floor, A Family Salon, The Queen, near Pal Dhaba, Sector 28 D, Sector 28, Chandigarh, 160002, India",
+  "phone": "+91 98885 47548",
   "hours": "",
   "services": [
     {
-      "name": "General Car Service",
-      "description": "Routine maintenance and health checks for your vehicle."
+      "name": "Family Hair Care",
+      "description": "Grooming options designed for every member of your household. Suitable for both adults and children."
     },
     {
-      "name": "Kia Specialized Repair",
-      "description": "Expert services tailored specifically for Kia models."
+      "name": "Personal Care Services",
+      "description": "General beauty treatments that maintain your personal grooming standards. Focused on hygiene and style."
     }
   ]
 };
