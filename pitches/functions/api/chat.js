@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bharat Electricals",
-  "category": "Retail",
-  "description": "Bharat Electricals is a trusted Retail located at 2241/10, Mariwala Town, M Majra, Manimajra, Manimajra, Chandigarh, 160101, India.",
-  "address": "2241/10, Mariwala Town, M Majra, Manimajra, Manimajra, Chandigarh, 160101, India",
-  "phone": "+91 92175 17333",
+  "name": "MANPREET SINGH ELECTRICAL WORKS",
+  "category": "Home Services",
+  "description": "MANPREET SINGH ELECTRICAL WORKS is a trusted Home Services located at Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India.",
+  "address": "Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India",
+  "phone": "+91 95011 63733",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Electrical Work",
+      "description": "Professional electrical services for residential properties in Panchkula."
+    },
+    {
+      "name": "Local Home Support",
+      "description": "Convenient assistance for homeowners in the Mansa Devi Complex area."
+    }
+  ]
 };
     
     const systemPrompt = {
