@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Insurance wala",
+  "name": "Bisht Insurance & Services",
   "category": "Professional Services",
-  "description": "Insurance wala is a trusted Professional Services located at Kajheri, Kajheri Village, Sector 43, Chandigarh, 160036, India.",
-  "address": "Kajheri, Kajheri Village, Sector 43, Chandigarh, 160036, India",
-  "phone": "+91 99883 21369",
+  "description": "Bisht Insurance & Services is a trusted Professional Services located at Booth No. 17, Motor Market, Sector 43-B, Chandigarh, 160043, India.",
+  "address": "Booth No. 17, Motor Market, Sector 43-B, Chandigarh, 160043, India",
+  "phone": "+91 81948 00545",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Insurance and Services",
+      "description": "Providing comprehensive insurance and financial advisory tailored to individuals and businesses in Chandigarh."
+    }
+  ]
 };
     
     const systemPrompt = {
