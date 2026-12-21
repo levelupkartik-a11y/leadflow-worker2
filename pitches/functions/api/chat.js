@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chandigarh furniture mall",
+  "name": "Unique Furniture",
   "category": "Retail",
-  "description": "Chandigarh furniture mall is a trusted Retail located at Plot no 598, near bestech mall, Parkview Residence Colony, Industrial Area Mohali Phase 9, Sahibzada Ajit Singh Nagar, Punjab 160062, India.",
-  "address": "Plot no 598, near bestech mall, Parkview Residence Colony, Industrial Area Mohali Phase 9, Sahibzada Ajit Singh Nagar, Punjab 160062, India",
-  "phone": "+91 98092 69292",
+  "description": "Unique Furniture is a trusted Retail located at Shop no. 221, near post office, Furniture Market, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop no. 221, near post office, Furniture Market, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98154 20942",
   "hours": "",
   "services": [
     {
-      "name": "Living Room Furniture",
-      "description": "Sofas, coffee tables and lounge sets to suit modern homes."
+      "name": "Living Room Sets",
+      "description": "Sofas, coffee tables and media units crafted for comfort and style."
     },
     {
-      "name": "Bedroom Sets",
-      "description": "Beds, wardrobes and nightstands crafted for comfort and storage."
+      "name": "Bedroom Furniture",
+      "description": "Beds, wardrobes and nightstands designed for restful spaces."
     },
     {
-      "name": "Dining Collections",
-      "description": "Dining tables and chairs designed for family gatherings."
+      "name": "Office Furniture",
+      "description": "Desks, chairs and storage solutions for productive work areas."
     }
   ]
 };
