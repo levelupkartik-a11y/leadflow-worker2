@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chandigarh Air Ticketing Solutions - Flight Ticket Booking Agency",
-  "category": "Retail",
-  "description": "Chandigarh Air Ticketing Solutions - Flight Ticket Booking Agency is a trusted Retail located at Shop No 643, Sector 45, Chandigarh, 160043, India.",
-  "address": "Shop No 643, Sector 45, Chandigarh, 160043, India",
-  "phone": "+91 98781 29860",
+  "name": "Mahadev Tours And Travels",
+  "category": "Other",
+  "description": "Mahadev Tours And Travels is a trusted Other located at Sector 43, Chandigarh, 160043, India.",
+  "address": "Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 96253 95273",
   "hours": "",
   "services": [
     {
-      "name": "Flight Ticket Booking",
-      "description": "Reserve domestic and international flights through our agency."
+      "name": "Travel Planning",
+      "description": "We design personalized itineraries to match your interests and budget."
+    },
+    {
+      "name": "Local Tour Packages",
+      "description": "Explore Chandigarh’s heritage, culture, and cuisine with guided tours."
+    },
+    {
+      "name": "International Travel Arrangements",
+      "description": "Secure visas, flights, and accommodation for worldwide destinations."
     }
   ]
 };
