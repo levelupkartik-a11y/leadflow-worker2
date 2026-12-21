@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bakefood bakery",
+  "name": "DG Artisanal Bakes",
   "category": "Food & Beverage",
-  "description": "Bakefood bakery is a trusted Food & Beverage located at 182/71, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "182/71, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 99156 33463",
+  "description": "DG Artisanal Bakes is a trusted Food & Beverage located at Kitchen Number 14, Plot No 361, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Kitchen Number 14, Plot No 361, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 70873 64868",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Artisanal Baked Goods",
+      "description": "We offer a range of artisanal baked items. Specific menu details should be confirmed upon contact."
+    },
+    {
+      "name": "Location Services",
+      "description": "Find us at Kitchen Number 14, Plot No 361. We are located in Industrial Area Phase I."
+    }
+  ]
 };
     
     const systemPrompt = {
