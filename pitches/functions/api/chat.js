@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pet's Mart Multi-Speciality Pet Hospital,Vet Lab and PET ICU-Panchkula",
+  "name": "Tricity Kennels",
   "category": "Health & Wellness",
-  "description": "Pet's Mart Multi-Speciality Pet Hospital,Vet Lab and PET ICU-Panchkula is a trusted Health & Wellness located at H.B. NO 375, Shastri Nagar Rajiv Gandhi Technology Park,I.T Park Road, Chandigarh, 160101, Kishangarh, Chandigarh, 160101, India.",
-  "address": "H.B. NO 375, Shastri Nagar Rajiv Gandhi Technology Park,I.T Park Road, Chandigarh, 160101, Kishangarh, Chandigarh, 160101, India",
-  "phone": "+91 99151 10604",
+  "description": "Tricity Kennels is a trusted Health & Wellness located at H.B. NO 375, Kochar Farms, Shastri Nagar Rajiv Gandhi Technology Park, Chandigarh 160101, India.",
+  "address": "H.B. NO 375, Kochar Farms, Shastri Nagar Rajiv Gandhi Technology Park, Chandigarh 160101, India",
+  "phone": "+91 98555 01155",
   "hours": "",
   "services": [
     {
-      "name": "General Veterinary Care",
-      "description": "Routine checkups, vaccinations, and preventive health monitoring for dogs and cats."
+      "name": "Kennel Accommodation",
+      "description": "Safe and supervised boarding for your pets while you are away."
     }
   ]
 };
