@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "PARKASH ELECTRIC HOUSE",
+  "name": "Brand Mandi Chandigarh",
   "category": "Retail",
-  "description": "PARKASH ELECTRIC HOUSE is a trusted Retail located at Plot no. 16 (10 Mrla, 2, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Plot no. 16 (10 Mrla, 2, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98154 05290",
+  "description": "Brand Mandi Chandigarh is a trusted Retail located at Plot no, 27, Ginger Hotel Rd, adjoining HDFC Bank, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Plot no, 27, Ginger Hotel Rd, adjoining HDFC Bank, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98144 00050",
   "hours": "",
   "services": [
     {
       "name": "Retail Shopping",
-      "description": "Visit our trusted retail location for your needs in Chandigarh."
+      "description": "Browse our selection of quality retail goods in a convenient location."
     }
   ]
 };
