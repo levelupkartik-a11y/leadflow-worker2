@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sonu locksmith",
-  "category": "Home Services",
-  "description": "Sonu locksmith is a trusted Home Services located at Block C, Sector 27, Chandigarh, 160019, India.",
-  "address": "Block C, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 97809 88372",
+  "name": "Sunny key makers",
+  "category": "Other",
+  "description": "Sunny key makers is a trusted Other located at Both no 721, near fr cinema, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Both no 721, near fr cinema, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 70097 07835",
   "hours": "",
   "services": [
     {
-      "name": "Lock Repair",
-      "description": "Fix broken or jammed locks to restore security and functionality."
-    },
-    {
-      "name": "Key Duplication",
-      "description": "Create accurate copies of keys for homes, offices, and vehicles."
-    },
-    {
-      "name": "Emergency Lockout Assistance",
-      "description": "Rapid response to help you regain entry during lockouts."
+      "name": "Key Making",
+      "description": "Professional key cutting and duplication services."
     }
   ]
 };
