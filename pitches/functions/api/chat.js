@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jyoti Clinic",
-  "category": "Health & Wellness",
-  "description": "Jyoti Clinic is a trusted Health & Wellness located at ward number 23, near kali mata mandir, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "ward number 23, near kali mata mandir, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 62809 42160",
+  "name": "Dr.Deepshikha Goel, Fetal Medicine, Radiologist, Chandigarh",
+  "category": "Other",
+  "description": "Dr.Deepshikha Goel, Fetal Medicine, Radiologist, Chandigarh is a trusted Other located at Cloud9 Hospital Plot no.48, adjacent Passport Office, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Cloud9 Hospital Plot no.48, adjacent Passport Office, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98240 38130",
   "hours": "",
   "services": [
     {
-      "name": "Health Consultations",
-      "description": "Support for your general health and wellness needs."
+      "name": "Fetal Ultrasound Scan",
+      "description": "High‑resolution imaging to assess fetal growth and anatomy."
     },
     {
-      "name": "Wellness Services",
-      "description": "Holistic care options available at our Chandigarh clinic."
+      "name": "Anomaly Screening",
+      "description": "Early detection of structural abnormalities for informed care decisions."
+    },
+    {
+      "name": "Prenatal Counseling",
+      "description": "Personalized guidance based on scan results and maternal health."
     }
   ]
 };
