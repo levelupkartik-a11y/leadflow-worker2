@@ -76,13 +76,30 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mukesh kumar electrician",
+  "name": "Chandigarh electrician",
   "category": "Home Services",
-  "description": "Mukesh kumar electrician is a trusted Home Services located at near Old PNB, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
-  "address": "near Old PNB, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 79866 76294",
+  "description": "Chandigarh electrician is a trusted Home Services located at Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 70099 27322",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Electrical Repairs",
+      "description": "Fixes faulty wiring, switches, and outlets quickly and safely"
+    },
+    {
+      "name": "Wiring Installation",
+      "description": "Installs new wiring for renovations and new constructions with precision"
+    },
+    {
+      "name": "Lighting Installation",
+      "description": "Sets up indoor and outdoor lighting to improve safety and ambiance"
+    },
+    {
+      "name": "Electrical Safety Inspection",
+      "description": "Conducts thorough checks to ensure your home meets safety standards"
+    }
+  ]
 };
     
     const systemPrompt = {
