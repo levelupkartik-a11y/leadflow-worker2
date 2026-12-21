@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bansal Clinic",
+  "name": "Sethi Clinic",
   "category": "Health & Wellness",
-  "description": "Bansal Clinic is a trusted Health & Wellness located at 446, Phase-2, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "446, Phase-2, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 97794 02004",
+  "description": "Sethi Clinic is a trusted Health & Wellness located at shop no, 591, Saini Electrical Rd, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "shop no, 591, Saini Electrical Rd, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 98729 48440",
   "hours": "",
   "services": [
     {
-      "name": "General Health Consultations",
-      "description": "Comprehensive health assessments and advice."
-    },
-    {
-      "name": "Wellness Support",
-      "description": "Guidance on maintaining overall well-being."
+      "name": "General Wellness",
+      "description": "Comprehensive health and wellness services for the community."
     }
   ]
 };
