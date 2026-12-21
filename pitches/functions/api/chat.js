@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Royal Painter - Painter Services in Chandigarh | Mohali | Panchkula | Zirakpur | Kharar",
+  "name": "Yogesh painter textures dico",
   "category": "Home Services",
-  "description": "Royal Painter - Painter Services in Chandigarh | Mohali | Panchkula | Zirakpur | Kharar is a trusted Home Services located at Shop no 2546 B, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop no 2546 B, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 78892 39904",
+  "description": "Yogesh painter textures dico is a trusted Home Services located at 255, Phase - II, Kishangarh, Chandigarh, 160101, India.",
+  "address": "255, Phase - II, Kishangarh, Chandigarh, 160101, India",
+  "phone": "+91 82186 14377",
   "hours": "",
   "services": [
     {
-      "name": "Painting Services",
-      "description": "Professional interior and exterior painting for homes and offices, using quality paints and skilled workmanship"
+      "name": "Textured Painting",
+      "description": "Professional application of textured finishes for interiors and exteriors."
+    },
+    {
+      "name": "Home Painting",
+      "description": "High-quality painting services for residential properties."
     }
   ]
 };
