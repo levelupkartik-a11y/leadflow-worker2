@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Elante",
+  "name": "A 2 Z Packing Solutions",
   "category": "Retail",
-  "description": "Elante is a trusted Retail located at PR42+623, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "PR42+623, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 78372 54133",
+  "description": "A 2 Z Packing Solutions is a trusted Retail located at Plot no.39 Press Site Industrial Area Phase -1, Chandigarh, 160002, India.",
+  "address": "Plot no.39 Press Site Industrial Area Phase -1, Chandigarh, 160002, India",
+  "phone": "+91 99154 81690",
   "hours": "",
   "services": [
     {
-      "name": "General Retail Shopping",
-      "description": "Browse our product selection at our Industrial Area Phase I location."
+      "name": "Packing Products",
+      "description": "We provide retail packing solutions for businesses and individuals."
+    },
+    {
+      "name": "In-Store Supply",
+      "description": "Pick up your required packing items directly at our facility."
     }
   ]
 };
