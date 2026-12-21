@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "DALBET PHARMACY",
+  "name": "GARDENIA HEALTH SOLUTIONS",
   "category": "Health & Wellness",
-  "description": "DALBET PHARMACY is a trusted Health & Wellness located at B No. 136, 140/3, Industrial Area, Near Bhushan Phase 1, Chandigarh, 160002, India.",
-  "address": "B No. 136, 140/3, Industrial Area, Near Bhushan Phase 1, Chandigarh, 160002, India",
-  "phone": "+91 80 3726 6784",
+  "description": "GARDENIA HEALTH SOLUTIONS is a trusted Health & Wellness located at Plot No. 691, Industrial Area Phase-1, Chandigarh-160002, Chandigarh, 160002, India.",
+  "address": "Plot No. 691, Industrial Area Phase-1, Chandigarh-160002, Chandigarh, 160002, India",
+  "phone": "+91 83569 30077",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness Products",
-      "description": "Essential items and products to support your daily health and wellness needs."
+      "name": "Health Consultation",
+      "description": "Professional guidance and support for your personal health and wellness needs."
     },
     {
-      "name": "Pharmacy Services",
-      "description": "Trusted pharmaceutical care and guidance for you and your family."
+      "name": "Wellness Programs",
+      "description": "Structured wellness solutions designed to help you maintain a healthy lifestyle."
     }
   ]
 };
