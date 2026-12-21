@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "S.A. Medical Store",
+  "name": "Bhasin medicos",
   "category": "Health & Wellness",
-  "description": "S.A. Medical Store is a trusted Health & Wellness located at Booth No. 32, Sector 29C, Chandigarh, 160030, India.",
-  "address": "Booth No. 32, Sector 29C, Chandigarh, 160030, India",
-  "phone": "+91 62835 74997",
+  "description": "Bhasin medicos is a trusted Health & Wellness located at Shop no 1,phase 2, bapu dham sector 26, Chandigarh, 160019, India.",
+  "address": "Shop no 1,phase 2, bapu dham sector 26, Chandigarh, 160019, India",
+  "phone": "+91 90413 30113",
   "hours": "",
-  "services": [
-    {
-      "name": "Health Products",
-      "description": "Essential health and wellness items available at our store."
-    },
-    {
-      "name": "Wellness Supplies",
-      "description": "Quality wellness supplies to support your daily health needs."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
