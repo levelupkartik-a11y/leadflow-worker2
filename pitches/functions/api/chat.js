@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hotel The Tulip ,Chandigarh",
+  "name": "Hotel Sunrise",
   "category": "Other",
-  "description": "Hotel The Tulip ,Chandigarh is a trusted Other located at Hotel The Tulip, Himalaya Marg, 43B, Sector 43, Chandigarh, 160043, India.",
-  "address": "Hotel The Tulip, Himalaya Marg, 43B, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 86991 60500",
+  "description": "Hotel Sunrise is a trusted Other located at Bus Stand, 124, opposite to ISBT Road, Kajheri, Sector 52, Sector 43, Chandigarh, 160036, India.",
+  "address": "Bus Stand, 124, opposite to ISBT Road, Kajheri, Sector 52, Sector 43, Chandigarh, 160036, India",
+  "phone": "+91 96464 69305",
   "hours": "",
   "services": [
     {
-      "name": "Room Accommodation",
-      "description": "Comfortable rooms with essential amenities for a restful stay"
+      "name": "Accommodation",
+      "description": "Well‑appointed rooms with essential amenities for a restful stay."
     },
     {
-      "name": "Free Wi‑Fi",
-      "description": "High‑speed internet available throughout the hotel"
+      "name": "Dining",
+      "description": "On‑site dining offers simple meals and refreshments."
     },
     {
-      "name": "24‑Hour Reception",
-      "description": "Round‑the‑clock front desk assistance for guests"
+      "name": "Connectivity",
+      "description": "Free high‑speed Wi‑Fi is available throughout the hotel."
     }
   ]
 };
