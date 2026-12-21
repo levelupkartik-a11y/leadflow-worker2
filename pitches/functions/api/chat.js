@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bansal Store",
+  "name": "Karan Foods",
   "category": "Food & Beverage",
-  "description": "Bansal Store is a trusted Food & Beverage located at Booth No. 6, M.W.Market, MW Area, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Booth No. 6, M.W.Market, MW Area, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 95306 06500",
+  "description": "Karan Foods is a trusted Food & Beverage located at Plot no. 26, 5, opp. Pearl hotel, Industrial Area Phase 2, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Plot no. 26, 5, opp. Pearl hotel, Industrial Area Phase 2, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 99885 20205",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Sales",
-      "description": "Offering food and beverage items to local customers."
+      "name": "Food Service",
+      "description": "We serve quality meals for you."
     },
     {
-      "name": "Retail Services",
-      "description": "Providing a reliable shopping experience in Industrial Area Phase I."
+      "name": "Beverage Service",
+      "description": "Enjoy drinks with your food visit."
     }
   ]
 };
