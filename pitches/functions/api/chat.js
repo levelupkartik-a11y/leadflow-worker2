@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Prime Law Office",
-  "category": "Other",
-  "description": "Prime Law Office is a trusted Other located at 2nd Floor, Plot no. 25, Ginger Hotel Rd, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "2nd Floor, Plot no. 25, Ginger Hotel Rd, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98960 98959",
+  "name": "Advocate Sahil Dawar",
+  "category": "Professional Services",
+  "description": "Advocate Sahil Dawar is a trusted Professional Services located at 800, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "800, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 98882 90542",
   "hours": "",
-  "services": [
-    {
-      "name": "Legal Consultation",
-      "description": "Professional guidance for your legal matters."
-    },
-    {
-      "name": "Case Representation",
-      "description": "Dedicated support for your legal proceedings."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
