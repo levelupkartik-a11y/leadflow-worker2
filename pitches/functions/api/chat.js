@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sukh seerat boutique and tailor material",
+  "name": "Asha Boutique. The ladies' hub",
   "category": "Retail",
-  "description": "Sukh seerat boutique and tailor material is a trusted Retail located at 102, Sector 41D, Badheri, Sector 41, Chandigarh, 160036, India.",
-  "address": "102, Sector 41D, Badheri, Sector 41, Chandigarh, 160036, India",
-  "phone": "+91 99885 02102",
+  "description": "Asha Boutique. The ladies' hub is a trusted Retail located at H. No. - 1204, At Ground, SECTOR-46B, near St. Marry's School, 46B, Sector 46, Chandigarh, 160047, India.",
+  "address": "H. No. - 1204, At Ground, SECTOR-46B, near St. Marry's School, 46B, Sector 46, Chandigarh, 160047, India",
+  "phone": "+91 88821 91552",
   "hours": "",
   "services": [
     {
-      "name": "Boutique Clothing",
-      "description": "Curated apparel for men and women, ready to wear"
+      "name": "Women’s Clothing",
+      "description": "A range of stylish dresses, tops, and ethnic wear for everyday and special occasions."
     },
     {
-      "name": "Tailoring Materials",
-      "description": "Fabric, thread, and accessories for custom tailoring projects"
+      "name": "Accessories",
+      "description": "Hand‑picked jewelry, bags, and scarves to complement any outfit."
+    },
+    {
+      "name": "Personal Styling",
+      "description": "Expert advice to help you choose the perfect look for any event."
     }
   ]
 };
