@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Little Heart School",
-  "category": "Education",
-  "description": "Little Heart School is a trusted Education located at H.no 127, 128, Phase 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
-  "address": "H.no 127, 128, Phase 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98766 70925",
+  "name": "Hitek Automobiles",
+  "category": "Professional Services",
+  "description": "Hitek Automobiles is a trusted Professional Services located at Plot no. 131, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Plot no. 131, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98725 67868",
   "hours": "",
-  "services": [
-    {
-      "name": "School Education",
-      "description": "Provide trusted academic instruction in Sector 26."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
