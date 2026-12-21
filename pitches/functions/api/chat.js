@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "A 2 Z Packing Solutions",
-  "category": "Retail",
-  "description": "A 2 Z Packing Solutions is a trusted Retail located at Plot no.39 Press Site Industrial Area Phase -1, Chandigarh, 160002, India.",
-  "address": "Plot no.39 Press Site Industrial Area Phase -1, Chandigarh, 160002, India",
-  "phone": "+91 99154 81690",
+  "name": "Dr. Sharma's Clinic",
+  "category": "Health & Wellness",
+  "description": "Dr. Sharma's Clinic is a trusted Health & Wellness located at NEAR, Shop/Plot no.438/3, Railway Station Rd, Daria, Chandigarh, 160101, India.",
+  "address": "NEAR, Shop/Plot no.438/3, Railway Station Rd, Daria, Chandigarh, 160101, India",
+  "phone": "+91 95699 11234",
   "hours": "",
   "services": [
     {
-      "name": "Packing Products",
-      "description": "We provide retail packing solutions for businesses and individuals."
+      "name": "General Health Consultations",
+      "description": "Comprehensive care for everyday health needs."
     },
     {
-      "name": "In-Store Supply",
-      "description": "Pick up your required packing items directly at our facility."
+      "name": "Wellness Support",
+      "description": "Guidance for maintaining overall well-being."
     }
   ]
 };
