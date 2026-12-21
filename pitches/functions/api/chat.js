@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "TruInsured Bima - Insurance Company in Chandigarh",
-  "category": "Health & Wellness",
-  "description": "TruInsured Bima - Insurance Company in Chandigarh is a trusted Health & Wellness located at Sector 46D, Sector 46, Chandigarh, 160047, India.",
-  "address": "Sector 46D, Sector 46, Chandigarh, 160047, India",
-  "phone": "+91 94175 02386",
+  "name": "Chandigarh Air Ticketing Solutions - Flight Ticket Booking Agency",
+  "category": "Retail",
+  "description": "Chandigarh Air Ticketing Solutions - Flight Ticket Booking Agency is a trusted Retail located at Shop No 643, Sector 45, Chandigarh, 160043, India.",
+  "address": "Shop No 643, Sector 45, Chandigarh, 160043, India",
+  "phone": "+91 98781 29860",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Flight Ticket Booking",
+      "description": "Reserve domestic and international flights through our agency."
+    }
+  ]
 };
     
     const systemPrompt = {
