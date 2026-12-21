@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Car World by KL Automobiles",
+  "name": "Car Service Centre In Chandigarh",
   "category": "Home Services",
-  "description": "Car World by KL Automobiles is a trusted Home Services located at Ground Floor, Plot No. 45, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Ground Floor, Plot No. 45, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98884 09260",
+  "description": "Car Service Centre In Chandigarh is a trusted Home Services located at 355, Industrial Area Phase 2, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "355, Industrial Area Phase 2, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 83989 70970",
   "hours": "",
   "services": [
     {
-      "name": "General Carservices",
-      "description": "We provide trusted automotive services for vehicles in Chandigarh."
+      "name": "General Car Service",
+      "description": "Comprehensive maintenance for your vehicle."
     },
     {
-      "name": "Home Services",
-      "description": "We operate as a trusted provider in the home services category."
+      "name": "Home Service",
+      "description": "Convenient service options under the home services category."
     }
   ]
 };
