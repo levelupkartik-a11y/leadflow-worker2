@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Sahil Dawar",
+  "name": "Advocate Sarabpreet Singh Sandhu",
   "category": "Professional Services",
-  "description": "Advocate Sahil Dawar is a trusted Professional Services located at 800, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "800, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 98882 90542",
+  "description": "Advocate Sarabpreet Singh Sandhu is a trusted Professional Services located at plot no.74, Industrial Area Phase I, Chandigarh, 160001, India.",
+  "address": "plot no.74, Industrial Area Phase I, Chandigarh, 160001, India",
+  "phone": "+91 95012 10050",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Legal Advocacy",
+      "description": "Professional representation in legal proceedings."
+    },
+    {
+      "name": "Legal Consultation",
+      "description": "Guidance on your specific legal issues and options."
+    }
+  ]
 };
     
     const systemPrompt = {
