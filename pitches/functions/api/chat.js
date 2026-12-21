@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Revive Spa",
-  "category": "Beauty & Personal Care",
-  "description": "Revive Spa is a trusted Beauty & Personal Care located at Plot No 181/45, near Tribune chowk, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Plot No 181/45, near Tribune chowk, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 82888 07066",
+  "name": "Tritam luxury Spa and Beauty",
+  "category": "Health & Wellness",
+  "description": "Tritam luxury Spa and Beauty is a trusted Health & Wellness located at SCO 1096-97 First Floor 22 B Near to Croma Central In Market Landmark Hotel Picadaily Line Central In Market, Chandigarh, 160022, India.",
+  "address": "SCO 1096-97 First Floor 22 B Near to Croma Central In Market Landmark Hotel Picadaily Line Central In Market, Chandigarh, 160022, India",
+  "phone": "+91 98785 29429",
   "hours": "",
-  "services": [
-    {
-      "name": "Personal Care",
-      "description": "Professional services for hair and skin care."
-    },
-    {
-      "name": "Beauty Treatments",
-      "description": "Relaxing treatments designed for your well-being."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
