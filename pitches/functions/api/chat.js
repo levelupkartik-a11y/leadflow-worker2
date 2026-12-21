@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hotel Sunrise",
+  "name": "Hotel Victoria",
   "category": "Other",
-  "description": "Hotel Sunrise is a trusted Other located at Bus Stand, 124, opposite to ISBT Road, Kajheri, Sector 52, Sector 43, Chandigarh, 160036, India.",
-  "address": "Bus Stand, 124, opposite to ISBT Road, Kajheri, Sector 52, Sector 43, Chandigarh, 160036, India",
-  "phone": "+91 96464 69305",
+  "description": "Hotel Victoria is a trusted Other located at Plot 188, Sector 42 B, Village Atawa, Sector 42, Chandigarh, 160036, India.",
+  "address": "Plot 188, Sector 42 B, Village Atawa, Sector 42, Chandigarh, 160036, India",
+  "phone": "+91 95019 38783",
   "hours": "",
   "services": [
     {
       "name": "Accommodation",
-      "description": "Well‑appointed rooms with essential amenities for a restful stay."
-    },
-    {
-      "name": "Dining",
-      "description": "On‑site dining offers simple meals and refreshments."
-    },
-    {
-      "name": "Connectivity",
-      "description": "Free high‑speed Wi‑Fi is available throughout the hotel."
+      "description": "Well‑appointed rooms available for short‑term stays"
     }
   ]
 };
