@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Late Night Cafe",
+  "name": "GUJJAR CAFE",
   "category": "Food & Beverage",
-  "description": "Late Night Cafe is a trusted Food & Beverage located at Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
-  "address": "Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 87086 80493",
+  "description": "GUJJAR CAFE is a trusted Food & Beverage located at Shop 787/7, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop 787/7, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 90343 40086",
   "hours": "",
   "services": [
     {
-      "name": "Food and Beverage Services",
-      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
+      "name": "Food & Beverages",
+      "description": "We offer a curated selection of food and drinks. Visit us in Sector 13 for a great meal."
     }
   ]
 };
