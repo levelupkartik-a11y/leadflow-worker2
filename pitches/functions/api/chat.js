@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "CUT N CARE",
+  "name": "Revive Spa",
   "category": "Beauty & Personal Care",
-  "description": "CUT N CARE is a trusted Beauty & Personal Care located at 1394, Phase-2, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "1394, Phase-2, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 98883 48067",
+  "description": "Revive Spa is a trusted Beauty & Personal Care located at Plot No 181/45, near Tribune chowk, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Plot No 181/45, near Tribune chowk, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 82888 07066",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Personal Care",
+      "description": "Professional services for hair and skin care."
+    },
+    {
+      "name": "Beauty Treatments",
+      "description": "Relaxing treatments designed for your well-being."
+    }
+  ]
 };
     
     const systemPrompt = {
