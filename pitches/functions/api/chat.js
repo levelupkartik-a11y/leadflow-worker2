@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SheenaPackers and Moⱱers Chandigarh",
+  "name": "Modern Pet Shop ( a unit of Modern Store)",
   "category": "Retail",
-  "description": "SheenaPackers and Moⱱers Chandigarh is a trusted Retail located at 3103, Sarovar Path, Sector 20D, Sector 20, Chandigarh, 160020, India.",
-  "address": "3103, Sarovar Path, Sector 20D, Sector 20, Chandigarh, 160020, India",
-  "phone": "+91 98153 71968",
+  "description": "Modern Pet Shop ( a unit of Modern Store) is a trusted Retail located at SCF No. 19, Sector 7C, Opposite e-Sampark Centre, Chandigarh, 160019, India.",
+  "address": "SCF No. 19, Sector 7C, Opposite e-Sampark Centre, Chandigarh, 160019, India",
+  "phone": "+91 97797 01337",
   "hours": "",
-  "services": [
-    {
-      "name": "Packing Services",
-      "description": "Careful packing of household and office items using quality materials."
-    },
-    {
-      "name": "Moving Services",
-      "description": "Secure transportation of goods to your new location."
-    },
-    {
-      "name": "Storage Solutions",
-      "description": "Short‑term and long‑term storage in safe facilities."
-    },
-    {
-      "name": "Vehicle Transportation",
-      "description": "Safe transport of cars and motorcycles."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
