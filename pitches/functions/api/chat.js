@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sai Sanjivani Clinic",
+  "name": "Kumar Clinic",
   "category": "Health & Wellness",
-  "description": "Sai Sanjivani Clinic is a trusted Health & Wellness located at 64 Phase, 2, near Joggi medical store, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "64 Phase, 2, near Joggi medical store, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 94187 27846",
+  "description": "Kumar Clinic is a trusted Health & Wellness located at Shop No.-573, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "Shop No.-573, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 89685 08448",
   "hours": "",
   "services": [
     {
-      "name": "General Wellness",
-      "description": "Comprehensive health and wellness support for residents."
+      "name": "General Consultation",
+      "description": "Comprehensive health assessments for patients."
+    },
+    {
+      "name": "Wellness Management",
+      "description": "Support for maintaining overall physical health."
     }
   ]
 };
