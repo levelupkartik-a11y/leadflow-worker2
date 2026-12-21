@@ -76,13 +76,34 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mohd Electrician",
+  "name": "Electrician all work",
   "category": "Home Services",
-  "description": "Mohd Electrician is a trusted Home Services located at Subhash Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Subhash Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 80772 27006",
+  "description": "Electrician all work is a trusted Home Services located at Home to work, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Home to work, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98160 66866",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Electrical Wiring",
+      "description": "Professional installation and maintenance of residential and commercial wiring systems."
+    },
+    {
+      "name": "Lighting Installation",
+      "description": "Expert setup of indoor and outdoor lighting fixtures for safety and ambiance."
+    },
+    {
+      "name": "Electrical Repairs",
+      "description": "Prompt diagnosis and fixing of faulty electrical components and circuits."
+    },
+    {
+      "name": "Safety Inspections",
+      "description": "Comprehensive checks to ensure compliance with local safety standards."
+    },
+    {
+      "name": "Backup Power Solutions",
+      "description": "Installation of backup generators and UPS systems to keep power on during outages."
+    }
+  ]
 };
     
     const systemPrompt = {
