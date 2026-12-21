@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gulati's Furniture House",
-  "category": "Retail",
-  "description": "Gulati's Furniture House is a trusted Retail located at Shop No. 227, 261, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop No. 227, 261, Sub. City Center, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98105 58000",
+  "name": "Balbir Singh Cloth Alteration Work",
+  "category": "Other",
+  "description": "Balbir Singh Cloth Alteration Work is a trusted Other located at Chandigarh Housing Board Flats, 159-C, Sector 51A, Sector 51, Chandigarh, 160043, India.",
+  "address": "Chandigarh Housing Board Flats, 159-C, Sector 51A, Sector 51, Chandigarh, 160043, India",
+  "phone": "+91 96460 32730",
   "hours": "",
   "services": [
     {
-      "name": "Furniture Sales",
-      "description": "A broad selection of home and office furniture to suit various styles and budgets."
+      "name": "Cloth Alteration",
+      "description": "Expert stitching, hemming and resizing for all types of garments."
     }
   ]
 };
