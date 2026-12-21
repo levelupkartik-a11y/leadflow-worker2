@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Healthcare Medicos l Chemist Near Chandigarh Railway Station l Daria",
+  "name": "Curesy Remedies",
   "category": "Health & Wellness",
-  "description": "Healthcare Medicos l Chemist Near Chandigarh Railway Station l Daria is a trusted Health & Wellness located at SHOP NO - 07 A, 126/3, Daria, Chandigarh, 160002, India.",
-  "address": "SHOP NO - 07 A, 126/3, Daria, Chandigarh, 160002, India",
-  "phone": "+91 78886 77173",
+  "description": "Curesy Remedies is a trusted Health & Wellness located at Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 99068 89997",
   "hours": "",
-  "services": [
-    {
-      "name": "Chemist Services",
-      "description": "Essential health and wellness products available locally."
-    },
-    {
-      "name": "Health & Wellness Products",
-      "description": "Various wellness supplies to support your daily health needs."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
