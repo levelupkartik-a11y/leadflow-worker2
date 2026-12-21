@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Happy Autos chandigarh",
+  "name": "Next Gen Auto Solutions",
   "category": "Home Services",
-  "description": "Happy Autos chandigarh is a trusted Home Services located at plot no 30, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "plot no 30, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98882 22587",
+  "description": "Next Gen Auto Solutions is a trusted Home Services located at Plot No 255, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Plot No 255, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 79864 43187",
   "hours": "",
   "services": [
     {
-      "name": "Auto Rickshaw Rides",
-      "description": "Convenient transportation for trips across Chandigarh."
+      "name": "General Home Services",
+      "description": "We provide reliable assistance for various household needs in Chandigarh."
     }
   ]
 };
