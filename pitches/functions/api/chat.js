@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Panesar Furniture Works",
+  "name": "Luxmi Furniture",
   "category": "Retail",
-  "description": "Panesar Furniture Works is a trusted Retail located at C 47, Phase 3, Industrial Area, Sector 58, Sahibjada, Sahibzada Ajit Singh Nagar, Punjab 160055, India.",
-  "address": "C 47, Phase 3, Industrial Area, Sector 58, Sahibjada, Sahibzada Ajit Singh Nagar, Punjab 160055, India",
-  "phone": "+91 99155 78420",
+  "description": "Luxmi Furniture is a trusted Retail located at Shop No 248-249, 256-257, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop No 248-249, 256-257, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98038 87777",
   "hours": "",
   "services": [
     {
-      "name": "Home Furniture",
-      "description": "Sofas, beds, dining sets and more for comfortable living spaces."
+      "name": "Living Room Furniture",
+      "description": "Sofas, coffee tables, and entertainment units for comfortable spaces."
     },
     {
-      "name": "Office Furniture",
-      "description": "Desks, chairs, storage solutions designed for productivity and durability."
+      "name": "Bedroom Collections",
+      "description": "Beds, wardrobes, and nightstands crafted for restful interiors."
+    },
+    {
+      "name": "Dining Sets",
+      "description": "Tables and chairs designed for family meals and gatherings."
     }
   ]
 };
