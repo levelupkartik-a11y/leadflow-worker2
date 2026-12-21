@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Raman Travels",
+  "name": "Jayswal Tours And Travels",
   "category": "Other",
-  "description": "Raman Travels is a trusted Other located at Shop No 988, Sector 43, Chandigarh, 160043, India.",
-  "address": "Shop No 988, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 93485 71779",
+  "description": "Jayswal Tours And Travels is a trusted Other located at Shop No 69, Sector 43, Chandigarh, 160043, India.",
+  "address": "Shop No 69, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 85589 19141",
   "hours": "",
-  "services": [
-    {
-      "name": "Travel Booking",
-      "description": "We handle flight, train, and bus bookings to meet your schedule."
-    },
-    {
-      "name": "Itinerary Planning",
-      "description": "Customized day plans and route suggestions for a hassle‑free experience."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
