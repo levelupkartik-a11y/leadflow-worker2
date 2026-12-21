@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kotkhai Cafe",
+  "name": "Chai Churi NAC Manimajra",
   "category": "Food & Beverage",
-  "description": "Kotkhai Cafe is a trusted Food & Beverage located at 2254/4C, near Kisan Dairy, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "2254/4C, near Kisan Dairy, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 94593 70090",
+  "description": "Chai Churi NAC Manimajra is a trusted Food & Beverage located at DSS 830D GF, NAC Manimajra, Chandigarh, 160101, India.",
+  "address": "DSS 830D GF, NAC Manimajra, Chandigarh, 160101, India",
+  "phone": "+91 95076 94076",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "Quality meals prepared with care."
-    },
-    {
-      "name": "Beverage Service",
-      "description": "Refreshing drinks to accompany your meal."
+      "name": "Beverages and Light Snacks",
+      "description": "Provides a range of teas and quick bites for customers."
     }
   ]
 };
