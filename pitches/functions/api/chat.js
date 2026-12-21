@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bansal Traders",
-  "category": "Food & Beverage",
-  "description": "Bansal Traders is a trusted Food & Beverage located at Ground Floor, grain market, SCF 91, near Satsang Bhawan, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
-  "address": "Ground Floor, grain market, SCF 91, near Satsang Bhawan, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 77173 50391",
+  "name": "Delhi Karyana Store",
+  "category": "Retail",
+  "description": "Delhi Karyana Store is a trusted Retail located at MQRV+XH8, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "MQRV+XH8, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "+91 98880 81129",
   "hours": "",
   "services": [
     {
-      "name": "Everyday Essentials",
-      "description": "Offers a range of staple foods, grains, and cooking ingredients for daily use."
-    },
-    {
-      "name": "Fresh Beverages",
-      "description": "Provides a selection of juices, sodas, and traditional Indian drinks."
+      "name": "General Retail",
+      "description": "Buy your daily essentials at our Chandigarh store."
     }
   ]
 };
