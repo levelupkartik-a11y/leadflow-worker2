@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Aggarwal Electricals",
-  "category": "Retail",
-  "description": "Aggarwal Electricals is a trusted Retail located at Shop No. 1543/5, Meri Gate, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No. 1543/5, Meri Gate, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98789 81868",
+  "name": "Vicky electrician",
+  "category": "Home Services",
+  "description": "Vicky electrician is a trusted Home Services located at Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India.",
+  "address": "Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India",
+  "phone": "+91 91156 92837",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Retail",
-      "description": "We sell a range of electrical supplies for home and general use."
-    },
-    {
-      "name": "Local Customer Service",
-      "description": "We offer support and assistance to customers in Sector 13, Chandigarh."
+      "name": "Home Electrical Services",
+      "description": "Professional electrical work for your home."
     }
   ]
 };
