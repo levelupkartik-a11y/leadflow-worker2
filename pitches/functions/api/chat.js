@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Balwinder singh plumber",
+  "name": "Vedika electrician and ddh dish",
   "category": "Home Services",
-  "description": "Balwinder singh plumber is a trusted Home Services located at Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India.",
-  "address": "Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India",
-  "phone": "+91 90981 50002",
+  "description": "Vedika electrician and ddh dish is a trusted Home Services located at Shop No 2158, Main Bazar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No 2158, Main Bazar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 78888 60410",
   "hours": "",
   "services": [
     {
-      "name": "Plumbing Services",
-      "description": "Professional plumbing solutions for residential needs."
+      "name": "Electrical Repairs",
+      "description": "We fix faulty wiring, outlets, and switches to keep your home safe."
     },
     {
-      "name": "Home Maintenance",
-      "description": "General home service support for your property."
+      "name": "Lighting Installation",
+      "description": "Install or upgrade LED, recessed, or landscape lighting for energy efficiency."
+    },
+    {
+      "name": "Electrical Safety Inspection",
+      "description": "Comprehensive checks to ensure compliance with local safety codes."
     }
   ]
 };
