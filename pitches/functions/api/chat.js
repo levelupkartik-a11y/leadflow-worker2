@@ -76,24 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Lilly White Dyers & Dry Cleaners",
+  "name": "Swift Dyers & Dry Cleaners",
   "category": "Home Services",
-  "description": "Lilly White Dyers & Dry Cleaners is a trusted Home Services located at Shop No. 20, Stadium Rd, 42B, Attawa, Chandigarh, 160036, India.",
-  "address": "Shop No. 20, Stadium Rd, 42B, Attawa, Chandigarh, 160036, India",
-  "phone": "+91 98728 21929",
+  "description": "Swift Dyers & Dry Cleaners is a trusted Home Services located at Bay Shop, 8, Vidya Path, Scooter Market, Sector 40C, Sector 40B, Chandigarh, 160036, India.",
+  "address": "Bay Shop, 8, Vidya Path, Scooter Market, Sector 40C, Sector 40B, Chandigarh, 160036, India",
+  "phone": "+91 96532 57522",
   "hours": "",
   "services": [
     {
       "name": "Dry Cleaning",
-      "description": "Professional dry‑cleaning for all garments, preserving shape and color."
+      "description": "Professional dry cleaning removes stains and preserves fabric quality"
     },
     {
-      "name": "Clothing Dyeing",
-      "description": "Custom dyeing to refresh or change the color of your clothes."
+      "name": "Laundry & Wash",
+      "description": "Gentle washing cycles for everyday clothes with fresh scent"
     },
     {
-      "name": "Stain Removal",
-      "description": "Effective stain treatment using gentle, fabric‑friendly methods."
+      "name": "Ironing",
+      "description": "Crisp ironing for a polished look on shirts and trousers"
+    },
+    {
+      "name": "Garment Dyeing",
+      "description": "Custom colour changes to refresh or update your wardrobe"
     }
   ]
 };
