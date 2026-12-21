@@ -76,13 +76,30 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "ASH SOLUTIONS",
+  "name": "Star Health Insurance provider Chandigarh, Panchkula, Mohali",
   "category": "Health & Wellness",
-  "description": "ASH SOLUTIONS is a trusted Health & Wellness located at 1015, New Indira Colony, Sector 13, Panchkula, Sukteri, Chandigarh 160101, India.",
-  "address": "1015, New Indira Colony, Sector 13, Panchkula, Sukteri, Chandigarh 160101, India",
-  "phone": "+91 99991 09731",
+  "description": "Star Health Insurance provider Chandigarh, Panchkula, Mohali is a trusted Health & Wellness located at 136, Sector 18, Panchkula, Haryana 134109, India.",
+  "address": "136, Sector 18, Panchkula, Haryana 134109, India",
+  "phone": "+91 98557 22777",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Health Insurance Plans",
+      "description": "Comprehensive coverage for individuals, families, and businesses."
+    },
+    {
+      "name": "Claim Assistance",
+      "description": "Guidance and support during the claim process."
+    },
+    {
+      "name": "Policy Renewal",
+      "description": "Easy renewal options to keep coverage continuous."
+    },
+    {
+      "name": "Risk Assessment",
+      "description": "Professional assessment to tailor policies to your needs."
+    }
+  ]
 };
     
     const systemPrompt = {
