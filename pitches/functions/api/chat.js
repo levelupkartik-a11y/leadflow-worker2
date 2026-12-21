@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vivek gautam pets shop",
-  "category": "Retail",
-  "description": "Vivek gautam pets shop is a trusted Retail located at Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 97002 98008",
+  "name": "Pet's Mart Multi-Speciality Pet Hospital,Vet Lab and PET ICU-Panchkula",
+  "category": "Health & Wellness",
+  "description": "Pet's Mart Multi-Speciality Pet Hospital,Vet Lab and PET ICU-Panchkula is a trusted Health & Wellness located at H.B. NO 375, Shastri Nagar Rajiv Gandhi Technology Park,I.T Park Road, Chandigarh, 160101, Kishangarh, Chandigarh, 160101, India.",
+  "address": "H.B. NO 375, Shastri Nagar Rajiv Gandhi Technology Park,I.T Park Road, Chandigarh, 160101, Kishangarh, Chandigarh, 160101, India",
+  "phone": "+91 99151 10604",
   "hours": "",
   "services": [
     {
-      "name": "Pet Retail",
-      "description": "Browse a variety of essential pet products in our store."
-    },
-    {
-      "name": "Local Store Pickup",
-      "description": "Pick up your orders directly from our Sector 13 location."
+      "name": "General Veterinary Care",
+      "description": "Routine checkups, vaccinations, and preventive health monitoring for dogs and cats."
     }
   ]
 };
