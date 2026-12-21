@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jibachh housh penter Chandigarh in Mohali",
+  "name": "Suraj painter contractor",
   "category": "Home Services",
-  "description": "Jibachh housh penter Chandigarh in Mohali is a trusted Home Services located at 45b, khera mandir, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
-  "address": "45b, khera mandir, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 88378 81676",
+  "description": "Suraj painter contractor is a trusted Home Services located at Raghuvanshi complex, 820, Burail, Burail Village, Sector 45A, Chandigarh, 160047, India.",
+  "address": "Raghuvanshi complex, 820, Burail, Burail Village, Sector 45A, Chandigarh, 160047, India",
+  "phone": "+91 90410 57199",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Interior Painting",
+      "description": "Fresh, even coats for walls, ceilings, and trim using quality paints."
+    },
+    {
+      "name": "Exterior Painting",
+      "description": "Durable finishes for house exteriors, protecting against weather and enhancing curb appeal."
+    },
+    {
+      "name": "Wall Preparation & Repair",
+      "description": "Surface cleaning, crack filling, and priming for smooth, long‑lasting paint results."
+    }
+  ]
 };
     
     const systemPrompt = {
