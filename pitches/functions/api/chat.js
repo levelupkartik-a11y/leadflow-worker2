@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Venus Hair Dresser & Beauty Parlour",
+  "name": "CUT N CARE",
   "category": "Beauty & Personal Care",
-  "description": "Venus Hair Dresser & Beauty Parlour is a trusted Beauty & Personal Care located at Booth No. 191, Chandi Path, Sector 28 D, Sector 27, Chandigarh, 160019, India.",
-  "address": "Booth No. 191, Chandi Path, Sector 28 D, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 98882 71851",
+  "description": "CUT N CARE is a trusted Beauty & Personal Care located at 1394, Phase-2, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "1394, Phase-2, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "+91 98883 48067",
   "hours": "",
-  "services": [
-    {
-      "name": "Hair Styling",
-      "description": "Professional hair dresser services tailored to your style."
-    },
-    {
-      "name": "Beauty Treatments",
-      "description": "Essential beauty parlour care for personal grooming needs."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
