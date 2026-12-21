@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Tritam luxury Spa and Beauty",
-  "category": "Health & Wellness",
-  "description": "Tritam luxury Spa and Beauty is a trusted Health & Wellness located at SCO 1096-97 First Floor 22 B Near to Croma Central In Market Landmark Hotel Picadaily Line Central In Market, Chandigarh, 160022, India.",
-  "address": "SCO 1096-97 First Floor 22 B Near to Croma Central In Market Landmark Hotel Picadaily Line Central In Market, Chandigarh, 160022, India",
-  "phone": "+91 98785 29429",
+  "name": "King Luxury Spa",
+  "category": "Beauty & Personal Care",
+  "description": "King Luxury Spa is a trusted Beauty & Personal Care located at 1st floor, SCO 25, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
+  "address": "1st floor, SCO 25, Madhya Marg, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 90565 21239",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Personal Care",
+      "description": "Comprehensive personal care services for your well-being."
+    },
+    {
+      "name": "Beauty Treatments",
+      "description": "Professional beauty services for a refreshed look."
+    }
+  ]
 };
     
     const systemPrompt = {
