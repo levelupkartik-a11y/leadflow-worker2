@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sheena Kennel",
+  "name": "Ramal's Pet Mall",
   "category": "Retail",
-  "description": "Sheena Kennel is a trusted Retail located at Booth no. 337, Azad Market, Sector 20D, Sector 20, Chandigarh, 160020, India.",
-  "address": "Booth no. 337, Azad Market, Sector 20D, Sector 20, Chandigarh, 160020, India",
-  "phone": "+91 98153 71968",
+  "description": "Ramal's Pet Mall is a trusted Retail located at PQW5+QJV, Sector 24D, S.C.O. 202, Sector 24 Market Rd, Sector 24D, Sector 24, Chandigarh, 160023, India.",
+  "address": "PQW5+QJV, Sector 24D, S.C.O. 202, Sector 24 Market Rd, Sector 24D, Sector 24, Chandigarh, 160023, India",
+  "phone": "+91 82880 04545",
   "hours": "",
   "services": []
 };
