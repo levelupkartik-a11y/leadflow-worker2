@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "King's Tailors",
-  "category": "Retail",
-  "description": "King's Tailors is a trusted Retail located at 31D, Sector 31, Chandigarh, 160030, India.",
-  "address": "31D, Sector 31, Chandigarh, 160030, India",
-  "phone": "+91 88472 07903",
+  "name": "Ladies tailor and Crochet Tutor",
+  "category": "Other",
+  "description": "Ladies tailor and Crochet Tutor is a trusted Other located at Sector 42 B, 42B, Sector 42, Chandigarh, 160036, India.",
+  "address": "Sector 42 B, 42B, Sector 42, Chandigarh, 160036, India",
+  "phone": "+91 98783 33929",
   "hours": "",
   "services": [
     {
-      "name": "Clothing and Accessories",
-      "description": "A curated selection of quality garments and accessories for everyday wear."
+      "name": "Ladies Custom Tailoring",
+      "description": "Measurements, fittings, and alterations for dresses, suits, and casual wear."
+    },
+    {
+      "name": "Crochet Tutoring",
+      "description": "One‑on‑one lessons teaching stitches, patterns, and project completion for beginners to advanced learners."
     }
   ]
 };
