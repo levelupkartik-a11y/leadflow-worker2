@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Car Service Centre In Chandigarh",
+  "name": "Kia car Service - Joshi Kia, Chandigarh",
   "category": "Home Services",
-  "description": "Car Service Centre In Chandigarh is a trusted Home Services located at 355, Industrial Area Phase 2, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "355, Industrial Area Phase 2, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 83989 70970",
+  "description": "Kia car Service - Joshi Kia, Chandigarh is a trusted Home Services located at Plot number 182/1, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Plot number 182/1, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 82880 13209",
   "hours": "",
   "services": [
     {
       "name": "General Car Service",
-      "description": "Comprehensive maintenance for your vehicle."
+      "description": "Routine maintenance and health checks for your vehicle."
     },
     {
-      "name": "Home Service",
-      "description": "Convenient service options under the home services category."
+      "name": "Kia Specialized Repair",
+      "description": "Expert services tailored specifically for Kia models."
     }
   ]
 };
