@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mittal Karyana Store",
-  "category": "Retail",
-  "description": "Mittal Karyana Store is a trusted Retail located at no, Shopping plaza, 603, Hallo Majra Main Market Rd, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "no, Shopping plaza, 603, Hallo Majra Main Market Rd, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 86995 26733",
+  "name": "Healthcare Medicos l Chemist Near Chandigarh Railway Station l Daria",
+  "category": "Health & Wellness",
+  "description": "Healthcare Medicos l Chemist Near Chandigarh Railway Station l Daria is a trusted Health & Wellness located at SHOP NO - 07 A, 126/3, Daria, Chandigarh, 160002, India.",
+  "address": "SHOP NO - 07 A, 126/3, Daria, Chandigarh, 160002, India",
+  "phone": "+91 78886 77173",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Visit our store for your daily shopping needs in Hallo Majra."
+      "name": "Chemist Services",
+      "description": "Essential health and wellness products available locally."
+    },
+    {
+      "name": "Health & Wellness Products",
+      "description": "Various wellness supplies to support your daily health needs."
     }
   ]
 };
