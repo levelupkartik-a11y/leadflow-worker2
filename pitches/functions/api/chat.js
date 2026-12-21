@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "GOLDEN FRESH",
+  "name": "SAHIL ALI STORE",
   "category": "Retail",
-  "description": "GOLDEN FRESH is a trusted Retail located at plot no 96, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "plot no 96, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 82838 30392",
+  "description": "SAHIL ALI STORE is a trusted Retail located at Ground Floor, Elante Mall, PLOT 116, Road Main Market, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Ground Floor, Elante Mall, PLOT 116, Road Main Market, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 91870 46265",
   "hours": "",
   "services": [
     {
-      "name": "General Retail",
-      "description": "We offer a range of retail products for daily use."
+      "name": "Retail Shopping",
+      "description": "Browse our selection of products at our store."
     }
   ]
 };
