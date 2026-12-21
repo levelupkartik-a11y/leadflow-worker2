@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Abid Hair Master - Unisex Salon",
+  "name": "TAMMANNA HAIR SALON",
   "category": "Beauty & Personal Care",
-  "description": "Abid Hair Master - Unisex Salon is a trusted Beauty & Personal Care located at SCO 41 D 1st floor Sector 31 160031, Sector 31, Chandigarh, 160030, India.",
-  "address": "SCO 41 D 1st floor Sector 31 160031, Sector 31, Chandigarh, 160030, India",
-  "phone": "+91 94183 29786",
+  "description": "TAMMANNA HAIR SALON is a trusted Beauty & Personal Care located at Booth no-19, Sector 29D, 29D, Sector 29, Chandigarh, 160030, India.",
+  "address": "Booth no-19, Sector 29D, 29D, Sector 29, Chandigarh, 160030, India",
+  "phone": "+91 77078 66786",
   "hours": "",
   "services": []
 };
