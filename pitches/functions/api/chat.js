@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "TAMMANNA HAIR SALON",
+  "name": "Crystal salon and spa",
   "category": "Beauty & Personal Care",
-  "description": "TAMMANNA HAIR SALON is a trusted Beauty & Personal Care located at Booth no-19, Sector 29D, 29D, Sector 29, Chandigarh, 160030, India.",
-  "address": "Booth no-19, Sector 29D, 29D, Sector 29, Chandigarh, 160030, India",
-  "phone": "+91 77078 66786",
+  "description": "Crystal salon and spa is a trusted Beauty & Personal Care located at Showroom no. 14 2nd floor pvr, Centra Mall, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Showroom no. 14 2nd floor pvr, Centra Mall, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98555 69789",
   "hours": "",
   "services": []
 };
