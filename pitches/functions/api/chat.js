@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Markan Pet Mall",
-  "category": "Retail",
-  "description": "Markan Pet Mall is a trusted Retail located at Shop no. 74, 75, Main Market Rd, Sector 6, Panchkula, Haryana 134109, India.",
-  "address": "Shop no. 74, 75, Main Market Rd, Sector 6, Panchkula, Haryana 134109, India",
-  "phone": "+91 92175 93654",
+  "name": "Dalbir Plumber",
+  "category": "Home Services",
+  "description": "Dalbir Plumber is a trusted Home Services located at Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India.",
+  "address": "Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India",
+  "phone": "+91 98880 56235",
   "hours": "",
   "services": []
 };
