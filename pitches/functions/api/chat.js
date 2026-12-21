@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chai Churi NAC Manimajra",
+  "name": "Braham dev yadav Coffee machine on hire yadav ji bistar bhandar Tan and catering services",
   "category": "Food & Beverage",
-  "description": "Chai Churi NAC Manimajra is a trusted Food & Beverage located at DSS 830D GF, NAC Manimajra, Chandigarh, 160101, India.",
-  "address": "DSS 830D GF, NAC Manimajra, Chandigarh, 160101, India",
-  "phone": "+91 95076 94076",
+  "description": "Braham dev yadav Coffee machine on hire yadav ji bistar bhandar Tan and catering services is a trusted Food & Beverage located at Shastri nagar, near by fish market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shastri nagar, near by fish market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 90562 62179",
   "hours": "",
   "services": [
     {
-      "name": "Beverages and Light Snacks",
-      "description": "Provides a range of teas and quick bites for customers."
+      "name": "Coffee Machine Hire",
+      "description": "Rent professional coffee machines for your events."
+    },
+    {
+      "name": "Catering Services",
+      "description": "Food preparation and service for gatherings."
     }
   ]
 };
