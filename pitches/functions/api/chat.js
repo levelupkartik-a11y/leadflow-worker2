@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "MANPREET SINGH ELECTRICAL WORKS",
-  "category": "Home Services",
-  "description": "MANPREET SINGH ELECTRICAL WORKS is a trusted Home Services located at Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India.",
-  "address": "Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India",
-  "phone": "+91 95011 63733",
+  "name": "N.K. Electrical Works",
+  "category": "Retail",
+  "description": "N.K. Electrical Works is a trusted Retail located at Shop No, 2198, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No, 2198, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98155 67923",
   "hours": "",
-  "services": [
-    {
-      "name": "General Electrical Work",
-      "description": "Professional electrical services for residential properties in Panchkula."
-    },
-    {
-      "name": "Local Home Support",
-      "description": "Convenient assistance for homeowners in the Mansa Devi Complex area."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
