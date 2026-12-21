@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Scissors N Razors",
+  "name": "MAKEOVER LADIES AND GENTS SALON",
   "category": "Beauty & Personal Care",
-  "description": "Scissors N Razors is a trusted Beauty & Personal Care located at Shop no 1655, Deep Complex, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "Shop no 1655, Deep Complex, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 90238 16791",
+  "description": "MAKEOVER LADIES AND GENTS SALON is a trusted Beauty & Personal Care located at HOUSE NO 553 PHASE, 2, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "HOUSE NO 553 PHASE, 2, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "+91 6284 713 155",
   "hours": "",
-  "services": [
-    {
-      "name": "Hair Grooming",
-      "description": "Professional hair care services at our Chandigarh location. Contact us for specific service details."
-    },
-    {
-      "name": "Personal Care",
-      "description": "Trusted personal care solutions. Reach out to confirm available treatments and options."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
