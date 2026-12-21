@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "King Luxury Spa",
+  "name": "Casa 7 Luxury Family Spa",
   "category": "Beauty & Personal Care",
-  "description": "King Luxury Spa is a trusted Beauty & Personal Care located at 1st floor, SCO 25, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
-  "address": "1st floor, SCO 25, Madhya Marg, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 90565 21239",
+  "description": "Casa 7 Luxury Family Spa is a trusted Beauty & Personal Care located at 1st Floor, Centra Mall, Shop number-2, Chandigarh, 160101, India.",
+  "address": "1st Floor, Centra Mall, Shop number-2, Chandigarh, 160101, India",
+  "phone": "+91 79730 74937",
   "hours": "",
   "services": [
     {
-      "name": "Personal Care",
-      "description": "Comprehensive personal care services for your well-being."
+      "name": "Beauty Treatments",
+      "description": "Personalized beauty care within a trusted spa environment."
     },
     {
-      "name": "Beauty Treatments",
-      "description": "Professional beauty services for a refreshed look."
+      "name": "Personal Care",
+      "description": "Professional services focused on holistic well-being."
+    },
+    {
+      "name": "Family Spa Services",
+      "description": "Designed to suit the needs of the whole family."
     }
   ]
 };
