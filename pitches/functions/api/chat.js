@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Royal Beauty unisex salon",
+  "name": "Venus Hair Dresser & Beauty Parlour",
   "category": "Beauty & Personal Care",
-  "description": "Royal Beauty unisex salon is a trusted Beauty & Personal Care located at Shop no. 5, anganwadi centre, near e sampark centre, Behlana, Chandigarh, 160003, India.",
-  "address": "Shop no. 5, anganwadi centre, near e sampark centre, Behlana, Chandigarh, 160003, India",
-  "phone": "+91 88378 59137",
+  "description": "Venus Hair Dresser & Beauty Parlour is a trusted Beauty & Personal Care located at Booth No. 191, Chandi Path, Sector 28 D, Sector 27, Chandigarh, 160019, India.",
+  "address": "Booth No. 191, Chandi Path, Sector 28 D, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 98882 71851",
   "hours": "",
   "services": [
     {
-      "name": "Unisex Hair Care",
-      "description": "Professional hair styling and grooming for all genders."
+      "name": "Hair Styling",
+      "description": "Professional hair dresser services tailored to your style."
     },
     {
-      "name": "Personal Care",
-      "description": "Comprehensive beauty treatments for a polished look."
+      "name": "Beauty Treatments",
+      "description": "Essential beauty parlour care for personal grooming needs."
     }
   ]
 };
