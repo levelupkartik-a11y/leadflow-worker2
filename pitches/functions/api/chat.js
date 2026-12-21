@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Pelican",
-  "category": "Other",
-  "description": "The Pelican is a trusted Other located at Industrial Cum Business Park, 25/8, Dakshin Marg, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Industrial Cum Business Park, 25/8, Dakshin Marg, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 98783 25256",
+  "name": "THE CORNER CAFE",
+  "category": "Food & Beverage",
+  "description": "THE CORNER CAFE is a trusted Food & Beverage located at Shop No 1220/3, B Morigate, Mani Majra Rd, Main Bazar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No 1220/3, B Morigate, Mani Majra Rd, Main Bazar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98880 49831",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Food & Beverages",
+      "description": "Enjoy a variety of food items and refreshing beverages at our location."
+    }
+  ]
 };
     
     const systemPrompt = {
