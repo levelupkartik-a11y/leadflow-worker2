@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shive Cafe",
+  "name": "Kotkhai Cafe",
   "category": "Food & Beverage",
-  "description": "Shive Cafe is a trusted Food & Beverage located at 164, GF, Old Ropar Rd, Sector 13, Chandigarh, 160101, India.",
-  "address": "164, GF, Old Ropar Rd, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 70090 40046",
+  "description": "Kotkhai Cafe is a trusted Food & Beverage located at 2254/4C, near Kisan Dairy, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "2254/4C, near Kisan Dairy, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 94593 70090",
   "hours": "",
   "services": [
     {
-      "name": "Cafe Dining",
-      "description": "Enjoy a variety of food and drink options in a comfortable environment. We focus on consistent quality and friendly service for every guest."
+      "name": "Food Service",
+      "description": "Quality meals prepared with care."
+    },
+    {
+      "name": "Beverage Service",
+      "description": "Refreshing drinks to accompany your meal."
     }
   ]
 };
