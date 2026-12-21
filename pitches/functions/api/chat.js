@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Saggu Electricals",
-  "category": "Other",
-  "description": "Saggu Electricals is a trusted Other located at Corner Booth Number 633, New Motor Market, opposite Manasa Devi Road, Sector 13, Panchkula, Chandigarh 160101, India.",
-  "address": "Corner Booth Number 633, New Motor Market, opposite Manasa Devi Road, Sector 13, Panchkula, Chandigarh 160101, India",
-  "phone": "+91 93161 38922",
+  "name": "Mohd Electrician",
+  "category": "Home Services",
+  "description": "Mohd Electrician is a trusted Home Services located at Subhash Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Subhash Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 80772 27006",
   "hours": "",
-  "services": [
-    {
-      "name": "Electrical Supply",
-      "description": "Locally sourced electrical goods available at our Sector 13 booth."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
