@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shine & Glow Beauty Salon",
-  "category": "Beauty & Personal Care",
-  "description": "Shine & Glow Beauty Salon is a trusted Beauty & Personal Care located at Booth no. 8, Shine & Glow beauty saloon, Sector 27D, Sector 27, Chandigarh, 160019, India.",
-  "address": "Booth no. 8, Shine & Glow beauty saloon, Sector 27D, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 70876 25673",
+  "name": "Sai Sanjivani Clinic",
+  "category": "Health & Wellness",
+  "description": "Sai Sanjivani Clinic is a trusted Health & Wellness located at 64 Phase, 2, near Joggi medical store, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "64 Phase, 2, near Joggi medical store, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "+91 94187 27846",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Wellness",
+      "description": "Comprehensive health and wellness support for residents."
+    }
+  ]
 };
     
     const systemPrompt = {
