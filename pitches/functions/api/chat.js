@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Punjabi Rasoi ਪੰਜਾਬੀ ਰਸੋਈ",
-  "category": "Food & Beverage",
-  "description": "Punjabi Rasoi ਪੰਜਾਬੀ ਰਸੋਈ is a trusted Food & Beverage located at Punjabi Rasoi,Plot No 109,phase 1, near Dharam Chand Aggarwal, Chandigarh, 160002, India.",
-  "address": "Punjabi Rasoi,Plot No 109,phase 1, near Dharam Chand Aggarwal, Chandigarh, 160002, India",
-  "phone": "+91 99887 74333",
+  "name": "Facelift India",
+  "category": "Beauty & Personal Care",
+  "description": "Facelift India is a trusted Beauty & Personal Care located at SCO 16, Phase - II, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "SCO 16, Phase - II, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 91159 99527",
   "hours": "",
-  "services": [
-    {
-      "name": "Dining",
-      "description": "Enjoy a variety of Punjabi dishes served in a welcoming environment"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
