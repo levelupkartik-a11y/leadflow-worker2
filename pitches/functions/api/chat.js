@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "JAGMINDER TRAVELS",
+  "name": "Manu Travels",
   "category": "Other",
-  "description": "JAGMINDER TRAVELS is a trusted Other located at 427, Sector 13, Chandigarh, 160101, India.",
-  "address": "427, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 82888 88811",
+  "description": "Manu Travels is a trusted Other located at Shop No. 2366, Mani Majra Rd, Mariana Town, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No. 2366, Mani Majra Rd, Mariana Town, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 90239 50707",
   "hours": "",
   "services": []
 };
