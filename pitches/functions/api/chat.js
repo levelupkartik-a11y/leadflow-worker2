@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Singla Furniture Mall",
-  "category": "Retail",
-  "description": "Singla Furniture Mall is a trusted Retail located at Plot No 702, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Plot No 702, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 78371 17051",
+  "name": "M.A uniform",
+  "category": "Other",
+  "description": "M.A uniform is a trusted Other located at home no, 1738, Deep Complex, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "home no, 1738, Deep Complex, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 84300 73371",
   "hours": "",
-  "services": [
-    {
-      "name": "Retail Furniture",
-      "description": "Explore our wide selection of retail furniture for your home and office needs."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
