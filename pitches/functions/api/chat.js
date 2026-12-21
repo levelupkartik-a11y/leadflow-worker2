@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. Sharma's Clinic",
+  "name": "Dr Priyanka Sharma, Cocoon hospital",
   "category": "Health & Wellness",
-  "description": "Dr. Sharma's Clinic is a trusted Health & Wellness located at NEAR, Shop/Plot no.438/3, Railway Station Rd, Daria, Chandigarh, 160101, India.",
-  "address": "NEAR, Shop/Plot no.438/3, Railway Station Rd, Daria, Chandigarh, 160101, India",
-  "phone": "+91 95699 11234",
+  "description": "Dr Priyanka Sharma, Cocoon hospital is a trusted Health & Wellness located at Cocoon hospital, Plot no 128/1, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Cocoon hospital, Plot no 128/1, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 99101 48422",
   "hours": "",
   "services": [
     {
-      "name": "General Health Consultations",
-      "description": "Comprehensive care for everyday health needs."
-    },
-    {
-      "name": "Wellness Support",
-      "description": "Guidance for maintaining overall well-being."
+      "name": "General Health & Wellness",
+      "description": "Comprehensive healthcare services tailored to your individual needs."
     }
   ]
 };
