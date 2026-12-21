@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kasim plumber",
+  "name": "Golu Plumber",
   "category": "Home Services",
-  "description": "Kasim plumber is a trusted Home Services located at 2556, Sector 49C, Sector 49, Chandigarh, 160047, India.",
-  "address": "2556, Sector 49C, Sector 49, Chandigarh, 160047, India",
-  "phone": "+91 97800 63149",
+  "description": "Golu Plumber is a trusted Home Services located at House no 2621, Sector 49C, Sector 49, Chandigarh, 160047, India.",
+  "address": "House no 2621, Sector 49C, Sector 49, Chandigarh, 160047, India",
+  "phone": "+91 70610 89847",
   "hours": "",
   "services": [
     {
-      "name": "Leak Repair",
-      "description": "Quick detection and fixing of water leaks in homes."
+      "name": "Residential Plumbing",
+      "description": "Professional plumbing repairs and maintenance for homes in Chandigarh."
     },
     {
-      "name": "Pipe Installation",
-      "description": "Professional installation of new water supply and drainage pipes."
-    },
-    {
-      "name": "Drain Cleaning",
-      "description": "Clear clogged drains to restore proper flow."
+      "name": "Emergency Leak Repair",
+      "description": "Prompt assistance for urgent plumbing issues and water leaks."
     }
   ]
 };
