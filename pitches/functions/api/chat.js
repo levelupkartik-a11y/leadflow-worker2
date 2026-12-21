@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bhupinder plumber- deals in tricity",
+  "name": "Balwinder singh plumber",
   "category": "Home Services",
-  "description": "Bhupinder plumber- deals in tricity is a trusted Home Services located at PO, Dhakoli, Nagla, Zirakpur, Punjab 160104, India.",
-  "address": "PO, Dhakoli, Nagla, Zirakpur, Punjab 160104, India",
-  "phone": "+91 97806 22688",
+  "description": "Balwinder singh plumber is a trusted Home Services located at Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India.",
+  "address": "Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India",
+  "phone": "+91 90981 50002",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Plumbing Services",
+      "description": "Professional plumbing solutions for residential needs."
+    },
+    {
+      "name": "Home Maintenance",
+      "description": "General home service support for your property."
+    }
+  ]
 };
     
     const systemPrompt = {
