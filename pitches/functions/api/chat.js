@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Friends Dry Cleaners",
+  "name": "White box dry cleaner",
   "category": "Home Services",
-  "description": "Friends Dry Cleaners is a trusted Home Services located at Shop No 256, Old Ropar Rd, opposite Manav Dairy, near Happy Family Hospital, Samadhi Gate, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No 256, Old Ropar Rd, opposite Manav Dairy, near Happy Family Hospital, Samadhi Gate, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98722 23114",
+  "description": "White box dry cleaner is a trusted Home Services located at 309D, Gali No. 7, near Aman karyana store, Daria, Chandigarh, 160101, India.",
+  "address": "309D, Gali No. 7, near Aman karyana store, Daria, Chandigarh, 160101, India",
+  "phone": "+91 86999 97613",
   "hours": "",
   "services": [
     {
       "name": "Dry Cleaning",
-      "description": "Professional cleaning of garments and delicate fabrics using environmentally friendly detergents"
-    },
-    {
-      "name": "Laundry",
-      "description": "Standard washing and folding services for everyday clothes"
-    },
-    {
-      "name": "Stain Removal",
-      "description": "Targeted treatment for tough stains on a variety of materials"
+      "description": "Professional garment cleaning using safe solvents and gentle processes."
     }
   ]
 };
