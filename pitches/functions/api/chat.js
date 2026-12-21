@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "MAKEOVER LADIES AND GENTS SALON",
+  "name": "Cut crafters ladies and gents salon",
   "category": "Beauty & Personal Care",
-  "description": "MAKEOVER LADIES AND GENTS SALON is a trusted Beauty & Personal Care located at HOUSE NO 553 PHASE, 2, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "HOUSE NO 553 PHASE, 2, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 6284 713 155",
+  "description": "Cut crafters ladies and gents salon is a trusted Beauty & Personal Care located at 2742, Vikas Nagar, Chandigarh, 160102, India.",
+  "address": "2742, Vikas Nagar, Chandigarh, 160102, India",
+  "phone": "+91 82619 09747",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Haircuts",
+      "description": "Professional haircuts for all hair types and styles."
+    },
+    {
+      "name": "Grooming",
+      "description": "Complete personal care services for both men and women."
+    }
+  ]
 };
     
     const systemPrompt = {
