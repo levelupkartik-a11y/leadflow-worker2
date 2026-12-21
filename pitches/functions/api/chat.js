@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Monu Electrician",
-  "category": "Home Services",
-  "description": "Monu Electrician is a trusted Home Services located at Shop No- 12,A, LIG Housing Board, Sector 52, Chandigarh, 160036, India.",
-  "address": "Shop No- 12,A, LIG Housing Board, Sector 52, Chandigarh, 160036, India",
-  "phone": "+91 88473 67155",
+  "name": "JAIN ELECTRICAL",
+  "category": "Retail",
+  "description": "JAIN ELECTRICAL is a trusted Retail located at 31, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
+  "address": "31, Sector 43-A, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 98767 89595",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Wiring",
-      "description": "Install new wiring or replace old circuits safely and efficiently"
+      "name": "Electrical Wiring Materials",
+      "description": "Cables, switches, and connectors for safe and reliable installations."
     },
     {
-      "name": "Lighting Installation",
-      "description": "Fit indoor and outdoor lighting fixtures to brighten your spaces"
+      "name": "Lighting Solutions",
+      "description": "LED bulbs, fixtures, and fans to brighten any space efficiently."
     },
     {
-      "name": "Fault Diagnosis & Repair",
-      "description": "Locate electrical faults quickly and restore power safely"
+      "name": "Power Tools",
+      "description": "Drills, testers, and accessories for professional and DIY projects."
     }
   ]
 };
