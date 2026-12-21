@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "DOG PETS BY",
+  "name": "Reya's Elite Pet Arcade",
   "category": "Retail",
-  "description": "DOG PETS BY is a trusted Retail located at near kk residency, Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India.",
-  "address": "near kk residency, Kajheri, Kajheri Village, Sector 52, Chandigarh, 160036, India",
-  "phone": "+91 81465 59743",
+  "description": "Reya's Elite Pet Arcade is a trusted Retail located at City Center, Quiet Office-7, opposite Khukhrain Bhawan, Sector 35A, Sector 35, Chandigarh, 160022, India.",
+  "address": "City Center, Quiet Office-7, opposite Khukhrain Bhawan, Sector 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 94780 89295",
   "hours": "",
   "services": []
 };
