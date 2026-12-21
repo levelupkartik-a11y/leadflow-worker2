@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ramal's Pet Mall",
+  "name": "Regal Aquarium & Fish Wholesale Pet World",
   "category": "Retail",
-  "description": "Ramal's Pet Mall is a trusted Retail located at PQW5+QJV, Sector 24D, S.C.O. 202, Sector 24 Market Rd, Sector 24D, Sector 24, Chandigarh, 160023, India.",
-  "address": "PQW5+QJV, Sector 24D, S.C.O. 202, Sector 24 Market Rd, Sector 24D, Sector 24, Chandigarh, 160023, India",
-  "phone": "+91 82880 04545",
+  "description": "Regal Aquarium & Fish Wholesale Pet World is a trusted Retail located at SCO 72, near Japanese Garden, Sector 31-C, Sector 31, Chandigarh, 160030, India.",
+  "address": "SCO 72, near Japanese Garden, Sector 31-C, Sector 31, Chandigarh, 160030, India",
+  "phone": "+91 98889 99418",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Aquarium Sales",
+      "description": "Variety of glass and acrylic tanks suitable for home or commercial setups."
+    },
+    {
+      "name": "Live Fish Supply",
+      "description": "Freshwater and ornamental fish sourced from reputable breeders, available in multiple sizes."
+    },
+    {
+      "name": "Wholesale Bulk Orders",
+      "description": "Discounted pricing for large quantity purchases, with delivery options across Chandigarh."
+    }
+  ]
 };
     
     const systemPrompt = {
