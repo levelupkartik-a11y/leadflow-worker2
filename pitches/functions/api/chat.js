@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Guddu plumber",
+  "name": "Bhupinder plumber- deals in tricity",
   "category": "Home Services",
-  "description": "Guddu plumber is a trusted Home Services located at Ravinder Singh Sohi Marg, Zirakpur, Punjab 140603, India.",
-  "address": "Ravinder Singh Sohi Marg, Zirakpur, Punjab 140603, India",
-  "phone": "+91 62807 54337",
+  "description": "Bhupinder plumber- deals in tricity is a trusted Home Services located at PO, Dhakoli, Nagla, Zirakpur, Punjab 160104, India.",
+  "address": "PO, Dhakoli, Nagla, Zirakpur, Punjab 160104, India",
+  "phone": "+91 97806 22688",
   "hours": "",
   "services": []
 };
