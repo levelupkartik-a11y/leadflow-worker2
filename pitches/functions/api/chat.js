@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Sarabpreet Singh Sandhu",
-  "category": "Professional Services",
-  "description": "Advocate Sarabpreet Singh Sandhu is a trusted Professional Services located at plot no.74, Industrial Area Phase I, Chandigarh, 160001, India.",
-  "address": "plot no.74, Industrial Area Phase I, Chandigarh, 160001, India",
-  "phone": "+91 95012 10050",
+  "name": "Law Offices of Arora and Narang",
+  "category": "Other",
+  "description": "Law Offices of Arora and Narang is a trusted Other located at PLOT NO. 387, Industrial Area Phase II, Chandigarh, 160030, India.",
+  "address": "PLOT NO. 387, Industrial Area Phase II, Chandigarh, 160030, India",
+  "phone": "+91 85448 84422",
   "hours": "",
   "services": [
     {
-      "name": "Legal Advocacy",
-      "description": "Professional representation in legal proceedings."
+      "name": "Legal Consultation",
+      "description": "Professional advice on your specific legal matters and options."
     },
     {
-      "name": "Legal Consultation",
-      "description": "Guidance on your specific legal issues and options."
+      "name": "Legal Representation",
+      "description": "Dedicated representation in legal proceedings and disputes."
+    },
+    {
+      "name": "Document Assistance",
+      "description": "Help with legal documentation and administrative requirements."
     }
   ]
 };
