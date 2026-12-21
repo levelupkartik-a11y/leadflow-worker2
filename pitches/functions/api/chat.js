@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "M D BAKERS",
+  "name": "New Polka Pastry Shop",
   "category": "Food & Beverage",
-  "description": "M D BAKERS is a trusted Food & Beverage located at Plot Number 182, Plot 26/3, 26, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Plot Number 182, Plot 26/3, 26, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 94173 47916",
+  "description": "New Polka Pastry Shop is a trusted Food & Beverage located at Booth Number, 33, Chandi Path, Block B, CSIO Colony, Sector 30-C, Sector 30, Chandigarh, 160030, India.",
+  "address": "Booth Number, 33, Chandi Path, Block B, CSIO Colony, Sector 30-C, Sector 30, Chandigarh, 160030, India",
+  "phone": "+91 98884 17675",
   "hours": "",
   "services": [
     {
-      "name": "Baked Goods",
-      "description": "We provide freshly prepared food and beverage items. Visit us for quality products."
+      "name": "Pastry Selection",
+      "description": "We offer a range of baked goods. Items are prepared with care for your daily needs."
+    },
+    {
+      "name": "Food & Beverage",
+      "description": "Enjoy our selection of food and drink items. Perfect for a quick stop or treat."
     }
   ]
 };
