@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "King's Tailors",
-  "category": "Retail",
-  "description": "King's Tailors is a trusted Retail located at 31D, Sector 31, Chandigarh, 160030, India.",
-  "address": "31D, Sector 31, Chandigarh, 160030, India",
-  "phone": "+91 88472 07903",
+  "name": "Rajesh Tailors",
+  "category": "Other",
+  "description": "Rajesh Tailors is a trusted Other located at Booth No. 132, Near Azad Market, Government High Secondary School, Ram Darbar, Industrial Area Phase 2, Chandigarh, 160002, India.",
+  "address": "Booth No. 132, Near Azad Market, Government High Secondary School, Ram Darbar, Industrial Area Phase 2, Chandigarh, 160002, India",
+  "phone": "+91 81463 73374",
   "hours": "",
   "services": [
     {
-      "name": "Retail Services",
-      "description": "Visit our trusted location in Chandigarh for quality service."
+      "name": "Custom Tailoring",
+      "description": "Expert tailoring services located near Azad Market in Chandigarh."
     }
   ]
 };
