@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hair Art",
+  "name": "The Barber King",
   "category": "Food & Beverage",
-  "description": "Hair Art is a trusted Food & Beverage located at Shop No 437, near Ravidas Mandir, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "Shop No 437, near Ravidas Mandir, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 99889 01550",
+  "description": "The Barber King is a trusted Food & Beverage located at Shop no 540, Phase, 1, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "Shop no 540, Phase, 1, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "+91 80548 08681",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "We serve meals in Chandigarh. Please contact us for the full menu."
+      "name": "Dine‑in",
+      "description": "Enjoy your meal in our comfortable seating area."
     },
     {
-      "name": "Beverage Service",
-      "description": "Fresh drinks are available. Enjoy your favorite beverage with us."
+      "name": "Takeaway",
+      "description": "Order and pick up food to enjoy at home or office."
     }
   ]
 };
