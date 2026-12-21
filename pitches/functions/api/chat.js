@@ -76,28 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Swift Dyers & Dry Cleaners",
-  "category": "Home Services",
-  "description": "Swift Dyers & Dry Cleaners is a trusted Home Services located at Bay Shop, 8, Vidya Path, Scooter Market, Sector 40C, Sector 40B, Chandigarh, 160036, India.",
-  "address": "Bay Shop, 8, Vidya Path, Scooter Market, Sector 40C, Sector 40B, Chandigarh, 160036, India",
-  "phone": "+91 96532 57522",
+  "name": "Ravi Dry Cleaning & Laundary",
+  "category": "Other",
+  "description": "Ravi Dry Cleaning & Laundary is a trusted Other located at Buterla, Buterla Village, Sector 41, Chandigarh, 160036, India.",
+  "address": "Buterla, Buterla Village, Sector 41, Chandigarh, 160036, India",
+  "phone": "+91 98774 58047",
   "hours": "",
   "services": [
     {
       "name": "Dry Cleaning",
-      "description": "Professional dry cleaning removes stains and preserves fabric quality"
+      "description": "Professional dry cleaning removes stains while preserving fabric quality, suitable for suits, dresses, and delicate items."
     },
     {
-      "name": "Laundry & Wash",
-      "description": "Gentle washing cycles for everyday clothes with fresh scent"
+      "name": "Laundry",
+      "description": "Full‑cycle laundry includes washing, drying, and folding to keep everyday clothing fresh and ready."
     },
     {
       "name": "Ironing",
-      "description": "Crisp ironing for a polished look on shirts and trousers"
-    },
-    {
-      "name": "Garment Dyeing",
-      "description": "Custom colour changes to refresh or update your wardrobe"
+      "description": "Precise ironing delivers crisp, wrinkle‑free results for shirts, trousers, and other garments."
     }
   ]
 };
