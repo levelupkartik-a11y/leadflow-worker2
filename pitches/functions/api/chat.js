@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Yogesh painter textures dico",
+  "name": "Lucky Painter",
   "category": "Home Services",
-  "description": "Yogesh painter textures dico is a trusted Home Services located at 255, Phase - II, Kishangarh, Chandigarh, 160101, India.",
-  "address": "255, Phase - II, Kishangarh, Chandigarh, 160101, India",
-  "phone": "+91 82186 14377",
+  "description": "Lucky Painter is a trusted Home Services located at Shop No 783/5 Govind Pura Manimajra, near HDFC Bank, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No 783/5 Govind Pura Manimajra, near HDFC Bank, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 99156 20178",
   "hours": "",
   "services": [
     {
-      "name": "Textured Painting",
-      "description": "Professional application of textured finishes for interiors and exteriors."
+      "name": "Home Painting",
+      "description": "Professional painting services for residential properties in Sector 13."
     },
     {
-      "name": "Home Painting",
-      "description": "High-quality painting services for residential properties."
+      "name": "Interior Finishing",
+      "description": "Quality interior treatment for a fresh and attractive look."
     }
   ]
 };
