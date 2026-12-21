@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "R2G Hospitality Solutions",
-  "category": "Food & Beverage",
-  "description": "R2G Hospitality Solutions is a trusted Food & Beverage located at PLOT NO-182, 79, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "PLOT NO-182, 79, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 82880 20505",
+  "name": "Discount Super Market",
+  "category": "Retail",
+  "description": "Discount Super Market is a trusted Retail located at S.C.F. 12, Sukhna Path, 20C, Chandigarh, 160020, India.",
+  "address": "S.C.F. 12, Sukhna Path, 20C, Chandigarh, 160020, India",
+  "phone": "+91 98143 76376",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Services",
-      "description": "Quality food and beverage offerings tailored to meet your hospitality needs."
+      "name": "Retail Shopping",
+      "description": "Browse a wide selection of everyday goods at our convenient Chandigarh location."
     }
   ]
 };
