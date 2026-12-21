@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ansari Ayurvedic and Unani Clinic",
+  "name": "Jyoti Clinic",
   "category": "Health & Wellness",
-  "description": "Ansari Ayurvedic and Unani Clinic is a trusted Health & Wellness located at 135, Phase, 1, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "135, Phase, 1, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 92563 34006",
+  "description": "Jyoti Clinic is a trusted Health & Wellness located at ward number 23, near kali mata mandir, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "ward number 23, near kali mata mandir, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "+91 62809 42160",
   "hours": "",
   "services": [
     {
-      "name": "Ayurvedic Treatment",
-      "description": "Traditional herbal therapies based on ancient lifestyle principles."
+      "name": "Health Consultations",
+      "description": "Support for your general health and wellness needs."
     },
     {
-      "name": "Unani Medicine",
-      "description": "Complementary alternative medicine focusing on natural balance."
+      "name": "Wellness Services",
+      "description": "Holistic care options available at our Chandigarh clinic."
     }
   ]
 };
