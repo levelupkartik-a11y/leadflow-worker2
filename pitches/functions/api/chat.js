@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "RD Infra - Planners & Developers",
+  "name": "Negi Associates",
   "category": "Professional Services",
-  "description": "RD Infra - Planners & Developers is a trusted Professional Services located at Second Floor, Elante Mall Office Complex, Unit 206, Unit 206, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Second Floor, Elante Mall Office Complex, Unit 206, Unit 206, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98880 52870",
+  "description": "Negi Associates is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
+  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98779 82678",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Business Consulting",
+      "description": "Strategic advice tailored to your goals."
+    },
+    {
+      "name": "Administrative Support",
+      "description": "Efficient handling of daily operational tasks."
+    }
+  ]
 };
     
     const systemPrompt = {
