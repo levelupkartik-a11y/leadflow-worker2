@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SS Electrical & Trader",
+  "name": "All In One Key Maker",
   "category": "Other",
-  "description": "SS Electrical & Trader is a trusted Other located at SHOP NO 101, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India.",
-  "address": "SHOP NO 101, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 90411 19768",
+  "description": "All In One Key Maker is a trusted Other located at Shop No: 259, 13, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No: 259, 13, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 81466 17501",
   "hours": "",
   "services": [
     {
-      "name": "General Services",
-      "description": "We offer trusted local services to our community in Chandigarh."
+      "name": "Key Cutting",
+      "description": "Craft duplicate keys for your home, car, or office. We use precise methods to ensure accuracy and reliability."
+    },
+    {
+      "name": "Key Copying",
+      "description": "Get exact replicas of your existing keys. Our team handles standard and specialized key types efficiently."
+    },
+    {
+      "name": "Lock Solutions",
+      "description": "Assistance with lock-related needs is available. Please inquire at our shop for specific support options."
     }
   ]
 };
