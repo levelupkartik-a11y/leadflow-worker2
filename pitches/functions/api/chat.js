@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Discount Super Market",
+  "name": "DUSHYANT KARYANA STORE",
   "category": "Retail",
-  "description": "Discount Super Market is a trusted Retail located at S.C.F. 12, Sukhna Path, 20C, Chandigarh, 160020, India.",
-  "address": "S.C.F. 12, Sukhna Path, 20C, Chandigarh, 160020, India",
-  "phone": "+91 98143 76376",
+  "description": "DUSHYANT KARYANA STORE is a trusted Retail located at 388/1, Daria, Chandigarh, 160101, India.",
+  "address": "388/1, Daria, Chandigarh, 160101, India",
+  "phone": "+91 76578 25929",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Browse a wide selection of everyday goods at our convenient Chandigarh location."
+      "name": "Retail Goods",
+      "description": "Quality retail products available locally at our Chandigarh store."
     }
   ]
 };
