@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Asha Boutique. The ladies' hub",
-  "category": "Retail",
-  "description": "Asha Boutique. The ladies' hub is a trusted Retail located at H. No. - 1204, At Ground, SECTOR-46B, near St. Marry's School, 46B, Sector 46, Chandigarh, 160047, India.",
-  "address": "H. No. - 1204, At Ground, SECTOR-46B, near St. Marry's School, 46B, Sector 46, Chandigarh, 160047, India",
-  "phone": "+91 88821 91552",
+  "name": "J. S. Rishi Tailors",
+  "category": "Other",
+  "description": "J. S. Rishi Tailors is a trusted Other located at S c o no 292 / 1, City Center, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "S c o no 292 / 1, City Center, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98882 10574",
   "hours": "",
   "services": [
     {
-      "name": "Women’s Clothing",
-      "description": "A range of stylish dresses, tops, and ethnic wear for everyday and special occasions."
+      "name": "Custom Tailoring",
+      "description": "Made-to-measure garments crafted to your measurements and style preferences."
     },
     {
-      "name": "Accessories",
-      "description": "Hand‑picked jewelry, bags, and scarves to complement any outfit."
-    },
-    {
-      "name": "Personal Styling",
-      "description": "Expert advice to help you choose the perfect look for any event."
+      "name": "Alterations",
+      "description": "Quick adjustments to existing clothing for a flawless fit."
     }
   ]
 };
