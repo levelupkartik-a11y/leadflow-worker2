@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Royal Glow Salon",
+  "name": "iStyle Lounge",
   "category": "Beauty & Personal Care",
-  "description": "Royal Glow Salon is a trusted Beauty & Personal Care located at Shop no. 1769, near pnb atm, Deep Complex, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "Shop no. 1769, near pnb atm, Deep Complex, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 79736 62576",
+  "description": "iStyle Lounge is a trusted Beauty & Personal Care located at SCO 56, 1st Floor, Sector 29D, 29D, Sector 29, Chandigarh, 160030, India.",
+  "address": "SCO 56, 1st Floor, Sector 29D, 29D, Sector 29, Chandigarh, 160030, India",
+  "phone": "+91 97797 79894",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Personal Care",
+      "description": "Comprehensive grooming solutions for daily needs."
+    },
+    {
+      "name": "Beauty Services",
+      "description": "General treatments to enhance your appearance."
+    }
+  ]
 };
     
     const systemPrompt = {
