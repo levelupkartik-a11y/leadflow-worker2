@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Noshad Barber Studio",
-  "category": "Food & Beverage",
-  "description": "Noshad Barber Studio is a trusted Food & Beverage located at Shop No 3, near Post Office, Behlana, Chandigarh, 160003, India.",
-  "address": "Shop No 3, near Post Office, Behlana, Chandigarh, 160003, India",
-  "phone": "+91 98886 48682",
+  "name": "Ammy Hair Studio",
+  "category": "Beauty & Personal Care",
+  "description": "Ammy Hair Studio is a trusted Beauty & Personal Care located at MAULI JAGRAN, 2368, Vikas Nagar, Chandigarh, 160102, India.",
+  "address": "MAULI JAGRAN, 2368, Vikas Nagar, Chandigarh, 160102, India",
+  "phone": "+91 97801 39845",
   "hours": "",
-  "services": [
-    {
-      "name": "Dining",
-      "description": "Enjoy meals at our local Chandigarh establishment."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
