@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mohd israful plumber",
+  "name": "Near By Electrician",
   "category": "Home Services",
-  "description": "Mohd israful plumber is a trusted Home Services located at Sector 49C, Sector 49, Chandigarh, 160047, India.",
-  "address": "Sector 49C, Sector 49, Chandigarh, 160047, India",
-  "phone": "+91 95921 96319",
+  "description": "Near By Electrician is a trusted Home Services located at Sector 43-A, Sector 43, Chandigarh, 160022, India.",
+  "address": "Sector 43-A, Sector 43, Chandigarh, 160022, India",
+  "phone": "+91 90233 23344",
   "hours": "",
-  "services": [
-    {
-      "name": "Leak Repair",
-      "description": "Identify and fix water leaks quickly to prevent damage."
-    },
-    {
-      "name": "Pipe Installation",
-      "description": "Install new supply and drainage pipes with precision and safety."
-    },
-    {
-      "name": "Drain Cleaning",
-      "description": "Clear clogged drains using professional equipment for smooth flow."
-    },
-    {
-      "name": "Bathroom Fitting",
-      "description": "Fit toilets, sinks, and showers efficiently and reliably."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
