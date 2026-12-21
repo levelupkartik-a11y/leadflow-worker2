@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "ISBT Sector 43",
+  "name": "Raman Travels",
   "category": "Other",
-  "description": "ISBT Sector 43 is a trusted Other located at PP8V+R8H, 43 ISBT Rd, Sector 43, Chandigarh, 160043, India.",
-  "address": "PP8V+R8H, 43 ISBT Rd, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 98174 20324",
+  "description": "Raman Travels is a trusted Other located at Shop No 988, Sector 43, Chandigarh, 160043, India.",
+  "address": "Shop No 988, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 93485 71779",
   "hours": "",
   "services": [
     {
-      "name": "Bus Connectivity",
-      "description": "Provide access to regional and intercity bus routes."
+      "name": "Travel Booking",
+      "description": "We handle flight, train, and bus bookings to meet your schedule."
     },
     {
-      "name": "Travel Information",
-      "description": "Offer guidance on schedules and travel options."
+      "name": "Itinerary Planning",
+      "description": "Customized day plans and route suggestions for a hassle‑free experience."
     }
   ]
 };
