@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Priyanka Sharma, Cocoon hospital",
-  "category": "Health & Wellness",
-  "description": "Dr Priyanka Sharma, Cocoon hospital is a trusted Health & Wellness located at Cocoon hospital, Plot no 128/1, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Cocoon hospital, Plot no 128/1, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 99101 48422",
+  "name": "Advocate Bintu Malik",
+  "category": "Professional Services",
+  "description": "Advocate Bintu Malik is a trusted Professional Services located at 1st Floor, 182/80, Chd, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "1st Floor, 182/80, Chd, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 83770 03300",
   "hours": "",
   "services": [
     {
-      "name": "General Health & Wellness",
-      "description": "Comprehensive healthcare services tailored to your individual needs."
+      "name": "Legal Advocacy",
+      "description": "Professional legal representation and advocacy services."
     }
   ]
 };
