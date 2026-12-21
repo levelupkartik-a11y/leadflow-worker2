@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Near By Electrician",
+  "name": "Monu Electrician",
   "category": "Home Services",
-  "description": "Near By Electrician is a trusted Home Services located at Sector 43-A, Sector 43, Chandigarh, 160022, India.",
-  "address": "Sector 43-A, Sector 43, Chandigarh, 160022, India",
-  "phone": "+91 90233 23344",
+  "description": "Monu Electrician is a trusted Home Services located at Shop No- 12,A, LIG Housing Board, Sector 52, Chandigarh, 160036, India.",
+  "address": "Shop No- 12,A, LIG Housing Board, Sector 52, Chandigarh, 160036, India",
+  "phone": "+91 88473 67155",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Electrical Wiring",
+      "description": "Install new wiring or replace old circuits safely and efficiently"
+    },
+    {
+      "name": "Lighting Installation",
+      "description": "Fit indoor and outdoor lighting fixtures to brighten your spaces"
+    },
+    {
+      "name": "Fault Diagnosis & Repair",
+      "description": "Locate electrical faults quickly and restore power safely"
+    }
+  ]
 };
     
     const systemPrompt = {
