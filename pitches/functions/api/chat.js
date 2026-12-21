@@ -76,24 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "JAIN ELECTRICAL",
-  "category": "Retail",
-  "description": "JAIN ELECTRICAL is a trusted Retail located at 31, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
-  "address": "31, Sector 43-A, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 98767 89595",
+  "name": "Electrical Works || Electrician in Chandigarh || HOME SERVICES",
+  "category": "Home Services",
+  "description": "Electrical Works || Electrician in Chandigarh || HOME SERVICES is a trusted Home Services located at 3000, 23C, Sector 23, Chandigarh, 160023, India.",
+  "address": "3000, 23C, Sector 23, Chandigarh, 160023, India",
+  "phone": "+91 79730 60764",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Wiring Materials",
-      "description": "Cables, switches, and connectors for safe and reliable installations."
+      "name": "Electrical Wiring & Rewiring",
+      "description": "Install new wiring or replace old circuits to meet safety standards."
     },
     {
-      "name": "Lighting Solutions",
-      "description": "LED bulbs, fixtures, and fans to brighten any space efficiently."
+      "name": "Lighting Installation",
+      "description": "Set up ceiling lights, LEDs, and outdoor fixtures for bright, energy‑saving illumination."
     },
     {
-      "name": "Power Tools",
-      "description": "Drills, testers, and accessories for professional and DIY projects."
+      "name": "Fan & Appliance Repair",
+      "description": "Diagnose and fix ceiling fans, exhaust fans, and electrical appliances promptly."
+    },
+    {
+      "name": "Emergency Electrical Service",
+      "description": "Available 24/7 for urgent power outages and safety hazards."
     }
   ]
 };
