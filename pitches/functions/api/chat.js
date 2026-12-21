@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kumar Clinic",
+  "name": "Health Clinic",
   "category": "Health & Wellness",
-  "description": "Kumar Clinic is a trusted Health & Wellness located at Shop No.-573, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "Shop No.-573, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 89685 08448",
+  "description": "Health Clinic is a trusted Health & Wellness located at Shop No. 1, Near Samadhi Wala Mandir, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "Shop No. 1, Near Samadhi Wala Mandir, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 98780 39834",
   "hours": "",
   "services": [
     {
-      "name": "General Consultation",
-      "description": "Comprehensive health assessments for patients."
-    },
-    {
-      "name": "Wellness Management",
-      "description": "Support for maintaining overall physical health."
+      "name": "Health & Wellness Services",
+      "description": "General health and wellness care for the local community."
     }
   ]
 };
