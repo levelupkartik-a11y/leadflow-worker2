@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Manu Travels",
+  "name": "Vijay Luxmi Travels",
   "category": "Other",
-  "description": "Manu Travels is a trusted Other located at Shop No. 2366, Mani Majra Rd, Mariana Town, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No. 2366, Mani Majra Rd, Mariana Town, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 90239 50707",
+  "description": "Vijay Luxmi Travels is a trusted Other located at house no 1379, NAC Manimajra, Sector 13, Chandigarh, 160101, India.",
+  "address": "house no 1379, NAC Manimajra, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98776 60112",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Travel Assistance",
+      "description": "Local travel support and coordination services."
+    },
+    {
+      "name": "Customer Support",
+      "description": "Assistance with travel inquiries and planning."
+    }
+  ]
 };
     
     const systemPrompt = {
