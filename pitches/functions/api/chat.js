@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Khan hair dresser unisex salon",
-  "category": "Food & Beverage",
-  "description": "Khan hair dresser unisex salon is a trusted Food & Beverage located at Gali no 1 Near Railway station, Chd, Daria, Chandigarh, 160101, India.",
-  "address": "Gali no 1 Near Railway station, Chd, Daria, Chandigarh, 160101, India",
-  "phone": "+91 75050 74550",
+  "name": "Scissors N Razors",
+  "category": "Beauty & Personal Care",
+  "description": "Scissors N Razors is a trusted Beauty & Personal Care located at Shop no 1655, Deep Complex, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "Shop no 1655, Deep Complex, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 90238 16791",
   "hours": "",
   "services": [
     {
-      "name": "Unisex Hair Services",
-      "description": "Professional hair care and styling for all genders."
+      "name": "Hair Grooming",
+      "description": "Professional hair care services at our Chandigarh location. Contact us for specific service details."
     },
     {
-      "name": "Grooming",
-      "description": "Reliable personal grooming services in a local setting."
+      "name": "Personal Care",
+      "description": "Trusted personal care solutions. Reach out to confirm available treatments and options."
     }
   ]
 };
