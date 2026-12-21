@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hotel Victoria",
-  "category": "Other",
-  "description": "Hotel Victoria is a trusted Other located at Plot 188, Sector 42 B, Village Atawa, Sector 42, Chandigarh, 160036, India.",
-  "address": "Plot 188, Sector 42 B, Village Atawa, Sector 42, Chandigarh, 160036, India",
-  "phone": "+91 95019 38783",
+  "name": "Chai sutta bar Chandigarh sec 34c",
+  "category": "Food & Beverage",
+  "description": "Chai sutta bar Chandigarh sec 34c is a trusted Food & Beverage located at Booth no 26, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Booth no 26, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 90500 93707",
   "hours": "",
   "services": [
     {
-      "name": "Accommodation",
-      "description": "Well‑appointed rooms available for short‑term stays"
+      "name": "Chai",
+      "description": "Classic Indian tea brewed fresh throughout the day."
+    },
+    {
+      "name": "Beverages",
+      "description": "A range of hot and cold drinks to complement your chai."
     }
   ]
 };
