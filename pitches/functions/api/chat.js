@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mahadev Tours And Travels",
+  "name": "ISBT Sector 43",
   "category": "Other",
-  "description": "Mahadev Tours And Travels is a trusted Other located at Sector 43, Chandigarh, 160043, India.",
-  "address": "Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 96253 95273",
+  "description": "ISBT Sector 43 is a trusted Other located at PP8V+R8H, 43 ISBT Rd, Sector 43, Chandigarh, 160043, India.",
+  "address": "PP8V+R8H, 43 ISBT Rd, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 98174 20324",
   "hours": "",
   "services": [
     {
-      "name": "Travel Planning",
-      "description": "We design personalized itineraries to match your interests and budget."
+      "name": "Bus Connectivity",
+      "description": "Provide access to regional and intercity bus routes."
     },
     {
-      "name": "Local Tour Packages",
-      "description": "Explore Chandigarh’s heritage, culture, and cuisine with guided tours."
-    },
-    {
-      "name": "International Travel Arrangements",
-      "description": "Secure visas, flights, and accommodation for worldwide destinations."
+      "name": "Travel Information",
+      "description": "Offer guidance on schedules and travel options."
     }
   ]
 };
