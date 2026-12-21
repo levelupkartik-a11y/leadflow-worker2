@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jayswal Tours And Travels",
+  "name": "Star Travel",
   "category": "Other",
-  "description": "Jayswal Tours And Travels is a trusted Other located at Shop No 69, Sector 43, Chandigarh, 160043, India.",
-  "address": "Shop No 69, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 85589 19141",
+  "description": "Star Travel is a trusted Other located at Shop No. 35/1, First Floor, Inside ISBT, Sector 43, Chandigarh, 160043, India.",
+  "address": "Shop No. 35/1, First Floor, Inside ISBT, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 76819 33315",
   "hours": "",
   "services": []
 };
