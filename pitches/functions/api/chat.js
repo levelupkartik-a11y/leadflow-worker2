@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kamal Furniture | Bamboo Store In Chandigarh",
+  "name": "Chandigarh furniture mall",
   "category": "Retail",
-  "description": "Kamal Furniture | Bamboo Store In Chandigarh is a trusted Retail located at Shop. No 25, main road, Attawa Chowk, Sector 42 B, Village Atawa, Sector 42, Chandigarh, 160036, India.",
-  "address": "Shop. No 25, main road, Attawa Chowk, Sector 42 B, Village Atawa, Sector 42, Chandigarh, 160036, India",
-  "phone": "+91 98887 72317",
+  "description": "Chandigarh furniture mall is a trusted Retail located at Plot no 598, near bestech mall, Parkview Residence Colony, Industrial Area Mohali Phase 9, Sahibzada Ajit Singh Nagar, Punjab 160062, India.",
+  "address": "Plot no 598, near bestech mall, Parkview Residence Colony, Industrial Area Mohali Phase 9, Sahibzada Ajit Singh Nagar, Punjab 160062, India",
+  "phone": "+91 98092 69292",
   "hours": "",
   "services": [
     {
-      "name": "Bamboo Seating",
-      "description": "Durable bamboo chairs and stools for indoor and outdoor use."
+      "name": "Living Room Furniture",
+      "description": "Sofas, coffee tables and lounge sets to suit modern homes."
     },
     {
-      "name": "Bamboo Tables",
-      "description": "Stylish bamboo dining and coffee tables crafted for everyday use."
+      "name": "Bedroom Sets",
+      "description": "Beds, wardrobes and nightstands crafted for comfort and storage."
     },
     {
-      "name": "Custom Bamboo Designs",
-      "description": "Tailored bamboo furniture solutions built to your specifications."
+      "name": "Dining Collections",
+      "description": "Dining tables and chairs designed for family gatherings."
     }
   ]
 };
