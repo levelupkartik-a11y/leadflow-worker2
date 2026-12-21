@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Star Health Insurance provider Chandigarh, Panchkula, Mohali",
-  "category": "Health & Wellness",
-  "description": "Star Health Insurance provider Chandigarh, Panchkula, Mohali is a trusted Health & Wellness located at 136, Sector 18, Panchkula, Haryana 134109, India.",
-  "address": "136, Sector 18, Panchkula, Haryana 134109, India",
-  "phone": "+91 98557 22777",
+  "name": "JAGMINDER TRAVELS",
+  "category": "Other",
+  "description": "JAGMINDER TRAVELS is a trusted Other located at 427, Sector 13, Chandigarh, 160101, India.",
+  "address": "427, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 82888 88811",
   "hours": "",
-  "services": [
-    {
-      "name": "Health Insurance Plans",
-      "description": "Comprehensive coverage for individuals, families, and businesses."
-    },
-    {
-      "name": "Claim Assistance",
-      "description": "Guidance and support during the claim process."
-    },
-    {
-      "name": "Policy Renewal",
-      "description": "Easy renewal options to keep coverage continuous."
-    },
-    {
-      "name": "Risk Assessment",
-      "description": "Professional assessment to tailor policies to your needs."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
