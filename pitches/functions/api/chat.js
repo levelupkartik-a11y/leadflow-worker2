@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Devanshi Ladies Alteration",
-  "category": "Other",
-  "description": "Devanshi Ladies Alteration is a trusted Other located at House No 201, opp. SK Education, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "House No 201, opp. SK Education, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 90844 28755",
+  "name": "Ashoka Tailors Behlana Chandigarh",
+  "category": "Retail",
+  "description": "Ashoka Tailors Behlana Chandigarh is a trusted Retail located at Shop no 241, Back side of gurudwara sahib, Behlana, Chandigarh, 160003, India.",
+  "address": "Shop no 241, Back side of gurudwara sahib, Behlana, Chandigarh, 160003, India",
+  "phone": "+91 95928 14885",
   "hours": "",
   "services": [
     {
-      "name": "Ladies Garment Alterations",
-      "description": "Professional fitting and resizing services for all types of women's clothing."
-    },
-    {
-      "name": "Custom Tailoring Adjustments",
-      "description": "Precise length adjustments, taking in, and letting out garments for the perfect fit."
+      "name": "Retail Services",
+      "description": "Visit our retail shop located at Shop no 241, Back side of gurudwara sahib, Behlana, Chandigarh."
     }
   ]
 };
