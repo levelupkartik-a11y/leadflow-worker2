@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sai Furniture",
+  "name": "Kamal Furniture | Bamboo Store In Chandigarh",
   "category": "Retail",
-  "description": "Sai Furniture is a trusted Retail located at Shop No 116, Top Floor Sector 41 D, Village Badheri, Chandigarh, 160036, India.",
-  "address": "Shop No 116, Top Floor Sector 41 D, Village Badheri, Chandigarh, 160036, India",
-  "phone": "+91 79732 43769",
+  "description": "Kamal Furniture | Bamboo Store In Chandigarh is a trusted Retail located at Shop. No 25, main road, Attawa Chowk, Sector 42 B, Village Atawa, Sector 42, Chandigarh, 160036, India.",
+  "address": "Shop. No 25, main road, Attawa Chowk, Sector 42 B, Village Atawa, Sector 42, Chandigarh, 160036, India",
+  "phone": "+91 98887 72317",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Bamboo Seating",
+      "description": "Durable bamboo chairs and stools for indoor and outdoor use."
+    },
+    {
+      "name": "Bamboo Tables",
+      "description": "Stylish bamboo dining and coffee tables crafted for everyday use."
+    },
+    {
+      "name": "Custom Bamboo Designs",
+      "description": "Tailored bamboo furniture solutions built to your specifications."
+    }
+  ]
 };
     
     const systemPrompt = {
