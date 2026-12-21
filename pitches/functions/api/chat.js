@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Life Care Pharmacy",
+  "name": "S.A. Medical Store",
   "category": "Health & Wellness",
-  "description": "Life Care Pharmacy is a trusted Health & Wellness located at Booth No 15, 31C, Sector, Sector 31, Chandigarh, 160030, India.",
-  "address": "Booth No 15, 31C, Sector, Sector 31, Chandigarh, 160030, India",
-  "phone": "+91 75084 63160",
+  "description": "S.A. Medical Store is a trusted Health & Wellness located at Booth No. 32, Sector 29C, Chandigarh, 160030, India.",
+  "address": "Booth No. 32, Sector 29C, Chandigarh, 160030, India",
+  "phone": "+91 62835 74997",
   "hours": "",
   "services": [
     {
-      "name": "Pharmacy Services",
-      "description": "Essential health and wellness products available at our convenient Chandigarh location."
+      "name": "Health Products",
+      "description": "Essential health and wellness items available at our store."
+    },
+    {
+      "name": "Wellness Supplies",
+      "description": "Quality wellness supplies to support your daily health needs."
     }
   ]
 };
