@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ashoka Associates",
+  "name": "Sunil Properties",
   "category": "Professional Services",
-  "description": "Ashoka Associates is a trusted Professional Services located at Plot no 800, Industrial Area, Ram Darbar, Chandigarh 160002, India.",
-  "address": "Plot no 800, Industrial Area, Ram Darbar, Chandigarh 160002, India",
-  "phone": "+91 98156 78441",
+  "description": "Sunil Properties is a trusted Professional Services located at Plot no. 73, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot no. 73, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 94172 00897",
   "hours": "",
   "services": [
     {
-      "name": "General Professional Services",
-      "description": "Comprehensive professional support delivered with reliability and care."
+      "name": "Professional Property Services",
+      "description": "Trusted assistance for property transactions and management."
+    },
+    {
+      "name": "Local Consultation",
+      "description": "Guidance based on our presence in Chandigarh's Industrial Area."
     }
   ]
 };
