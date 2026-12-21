@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "iStyle Lounge",
-  "category": "Beauty & Personal Care",
-  "description": "iStyle Lounge is a trusted Beauty & Personal Care located at SCO 56, 1st Floor, Sector 29D, 29D, Sector 29, Chandigarh, 160030, India.",
-  "address": "SCO 56, 1st Floor, Sector 29D, 29D, Sector 29, Chandigarh, 160030, India",
-  "phone": "+91 97797 79894",
+  "name": "Dripp Tip - Nail Bar",
+  "category": "Food & Beverage",
+  "description": "Dripp Tip - Nail Bar is a trusted Food & Beverage located at First floor, Plot no. 48, opposite to union bank, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "First floor, Plot no. 48, opposite to union bank, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 73408 83220",
   "hours": "",
   "services": [
     {
-      "name": "Personal Care",
-      "description": "Comprehensive grooming solutions for daily needs."
+      "name": "Nail Care",
+      "description": "Professional nail treatments at our dedicated bar."
     },
     {
-      "name": "Beauty Services",
-      "description": "General treatments to enhance your appearance."
+      "name": "Beverages",
+      "description": "Enjoy a wide range of drinks and refreshments."
     }
   ]
 };
