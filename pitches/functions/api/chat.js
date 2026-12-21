@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cyber Cafe & Document Centre",
+  "name": "Late Night Cafe",
   "category": "Food & Beverage",
-  "description": "Cyber Cafe & Document Centre is a trusted Food & Beverage located at 1607, Ishanagar, New Indira Colony, Sector 13, Chandigarh, 160101, India.",
-  "address": "1607, Ishanagar, New Indira Colony, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 95308 54595",
+  "description": "Late Night Cafe is a trusted Food & Beverage located at Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
+  "address": "Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 87086 80493",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Food and Beverage Services",
+      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
+    }
+  ]
 };
     
     const systemPrompt = {
