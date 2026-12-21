@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hitek Automobiles",
-  "category": "Professional Services",
-  "description": "Hitek Automobiles is a trusted Professional Services located at Plot no. 131, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Plot no. 131, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98725 67868",
+  "name": "Motor Master",
+  "category": "Home Services",
+  "description": "Motor Master is a trusted Home Services located at 221, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "221, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 99154 99975",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Home Maintenance",
+      "description": "Comprehensive support for your home's upkeep."
+    },
+    {
+      "name": "Local Service Support",
+      "description": "Direct assistance from our Chandigarh-based team."
+    }
+  ]
 };
     
     const systemPrompt = {
