@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Bintu Malik",
+  "name": "APS Legal, Advocates & Solicitors",
   "category": "Professional Services",
-  "description": "Advocate Bintu Malik is a trusted Professional Services located at 1st Floor, 182/80, Chd, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "1st Floor, 182/80, Chd, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 83770 03300",
+  "description": "APS Legal, Advocates & Solicitors is a trusted Professional Services located at APS LEGAL, 2nd & 4th Floor WL2, Godrej Eternia, Wing A, Plot. 70, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "APS LEGAL, 2nd & 4th Floor WL2, Godrej Eternia, Wing A, Plot. 70, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98713 15073",
   "hours": "",
   "services": [
     {
       "name": "Legal Advocacy",
-      "description": "Professional legal representation and advocacy services."
+      "description": "Professional representation and legal counsel services provided by our advocates."
+    },
+    {
+      "name": "Solicitation Services",
+      "description": "Comprehensive legal advice and documentation support handled by our solicitors."
     }
   ]
 };
