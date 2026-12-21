@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "THE CORNER CAFE",
+  "name": "Hazel’s Chai Adda",
   "category": "Food & Beverage",
-  "description": "THE CORNER CAFE is a trusted Food & Beverage located at Shop No 1220/3, B Morigate, Mani Majra Rd, Main Bazar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No 1220/3, B Morigate, Mani Majra Rd, Main Bazar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98880 49831",
+  "description": "Hazel’s Chai Adda is a trusted Food & Beverage located at near HDFC bank, Mohalla Jattan Wala, Sector 13, Chandigarh, 160101, India.",
+  "address": "near HDFC bank, Mohalla Jattan Wala, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 99883 33538",
   "hours": "",
-  "services": [
-    {
-      "name": "Food & Beverages",
-      "description": "Enjoy a variety of food items and refreshing beverages at our location."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
