@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BHIM LOCK AND KEYS",
+  "name": "Singh Keys",
   "category": "Other",
-  "description": "BHIM LOCK AND KEYS is a trusted Other located at SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98155 43888",
+  "description": "Singh Keys is a trusted Other located at Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India.",
+  "address": "Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India",
+  "phone": "+91 98882 81520",
   "hours": "",
-  "services": [
-    {
-      "name": "Lock Installation",
-      "description": "Professional installation of residential and commercial locks for security and peace of mind"
-    },
-    {
-      "name": "Key Cutting",
-      "description": "Accurate duplication of all key types, including cylinder and high‑security keys"
-    },
-    {
-      "name": "Lock Repair",
-      "description": "Fast repair of damaged locks to restore functionality without replacing the whole unit"
-    },
-    {
-      "name": "Emergency Lockout Service",
-      "description": "24/7 rapid response to help you regain entry when locked out"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
