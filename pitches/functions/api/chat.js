@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sumeer Sanitary & Hardware Store",
-  "category": "Retail",
-  "description": "Sumeer Sanitary & Hardware Store is a trusted Retail located at 233, Old Ropar Rd, opposite Barma Dental Clinic, Main Bazar, Sector 13, Chandigarh, 160101, India.",
-  "address": "233, Old Ropar Rd, opposite Barma Dental Clinic, Main Bazar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98157 49950",
+  "name": "Refix Home Services",
+  "category": "Home Services",
+  "description": "Refix Home Services is a trusted Home Services located at House No 352, Samadhi Gate, Sector 13, Chandigarh, 160101, India.",
+  "address": "House No 352, Samadhi Gate, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 99888 33444",
   "hours": "",
   "services": [
     {
-      "name": "Sanitary Goods",
-      "description": "Wide selection of soaps, tissues, and cleaning supplies."
+      "name": "General Home Maintenance",
+      "description": "Assistance with routine upkeep tasks for your residence."
     },
     {
-      "name": "Hardware Supplies",
-      "description": "Tools, fittings, fasteners, and related hardware items."
+      "name": "On-Side Support",
+      "description": "Local service available at our Sector 13 address."
     }
   ]
 };
