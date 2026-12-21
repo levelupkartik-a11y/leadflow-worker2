@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Nikka Mal Babu Ram Ludhianawale Jewellers (P) ltd.",
+  "name": "Sai Furniture",
   "category": "Retail",
-  "description": "Nikka Mal Babu Ram Ludhianawale Jewellers (P) ltd. is a trusted Retail located at SCO-96, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "SCO-96, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98141 61511",
+  "description": "Sai Furniture is a trusted Retail located at Shop No 116, Top Floor Sector 41 D, Village Badheri, Chandigarh, 160036, India.",
+  "address": "Shop No 116, Top Floor Sector 41 D, Village Badheri, Chandigarh, 160036, India",
+  "phone": "+91 79732 43769",
   "hours": "",
   "services": []
 };
