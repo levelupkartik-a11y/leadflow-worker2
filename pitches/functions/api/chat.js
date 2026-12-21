@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "LIC of India - Insurance Advisor (Sheshmani)",
-  "category": "Professional Services",
-  "description": "LIC of India - Insurance Advisor (Sheshmani) is a trusted Professional Services located at Sector 41A, Sector 41, Chandigarh, 160036, India.",
-  "address": "Sector 41A, Sector 41, Chandigarh, 160036, India",
-  "phone": "+91 95690 99278",
+  "name": "TruInsured Bima - Insurance Company in Chandigarh",
+  "category": "Health & Wellness",
+  "description": "TruInsured Bima - Insurance Company in Chandigarh is a trusted Health & Wellness located at Sector 46D, Sector 46, Chandigarh, 160047, India.",
+  "address": "Sector 46D, Sector 46, Chandigarh, 160047, India",
+  "phone": "+91 94175 02386",
   "hours": "",
-  "services": [
-    {
-      "name": "Insurance Consultation",
-      "description": "Professional assistance with LIC of India insurance policies."
-    },
-    {
-      "name": "Policy Guidance",
-      "description": "Support for navigating insurance options and requirements."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
