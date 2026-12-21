@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Angel Smart school",
+  "name": "Little Heart School",
   "category": "Education",
-  "description": "Angel Smart school is a trusted Education located at Daria, Chandigarh, 160101, India.",
-  "address": "Daria, Chandigarh, 160101, India",
-  "phone": "+91 98729 17936",
+  "description": "Little Heart School is a trusted Education located at H.no 127, 128, Phase 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
+  "address": "H.no 127, 128, Phase 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98766 70925",
   "hours": "",
   "services": [
     {
-      "name": "General Education",
-      "description": "We provide core educational services for students in the Chandigarh area."
+      "name": "School Education",
+      "description": "Provide trusted academic instruction in Sector 26."
     }
   ]
 };
