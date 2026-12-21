@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "DG Artisanal Bakes",
+  "name": "Cafe La Brioche",
   "category": "Food & Beverage",
-  "description": "DG Artisanal Bakes is a trusted Food & Beverage located at Kitchen Number 14, Plot No 361, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Kitchen Number 14, Plot No 361, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 70873 64868",
+  "description": "Cafe La Brioche is a trusted Food & Beverage located at plot no. 600, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "plot no. 600, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 78887 40600",
   "hours": "",
   "services": [
     {
-      "name": "Artisanal Baked Goods",
-      "description": "We offer a range of artisanal baked items. Specific menu details should be confirmed upon contact."
-    },
-    {
-      "name": "Location Services",
-      "description": "Find us at Kitchen Number 14, Plot No 361. We are located in Industrial Area Phase I."
+      "name": "Café Dining",
+      "description": "Enjoy food and beverage services at our Chandigarh location."
     }
   ]
 };
