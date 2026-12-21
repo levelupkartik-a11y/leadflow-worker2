@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sethi Clinic",
+  "name": "Ansari Ayurvedic and Unani Clinic",
   "category": "Health & Wellness",
-  "description": "Sethi Clinic is a trusted Health & Wellness located at shop no, 591, Saini Electrical Rd, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "shop no, 591, Saini Electrical Rd, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 98729 48440",
+  "description": "Ansari Ayurvedic and Unani Clinic is a trusted Health & Wellness located at 135, Phase, 1, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "135, Phase, 1, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "+91 92563 34006",
   "hours": "",
   "services": [
     {
-      "name": "General Wellness",
-      "description": "Comprehensive health and wellness services for the community."
+      "name": "Ayurvedic Treatment",
+      "description": "Traditional herbal therapies based on ancient lifestyle principles."
+    },
+    {
+      "name": "Unani Medicine",
+      "description": "Complementary alternative medicine focusing on natural balance."
     }
   ]
 };
