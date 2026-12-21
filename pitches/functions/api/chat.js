@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Canteeni Mandeer Cafe",
+  "name": "Shive Cafe",
   "category": "Food & Beverage",
-  "description": "Canteeni Mandeer Cafe is a trusted Food & Beverage located at Shop no 10, Old Ropar Rd, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop no 10, Old Ropar Rd, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 89689 93416",
+  "description": "Shive Cafe is a trusted Food & Beverage located at 164, GF, Old Ropar Rd, Sector 13, Chandigarh, 160101, India.",
+  "address": "164, GF, Old Ropar Rd, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 70090 40046",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Cafe Dining",
+      "description": "Enjoy a variety of food and drink options in a comfortable environment. We focus on consistent quality and friendly service for every guest."
+    }
+  ]
 };
     
     const systemPrompt = {
