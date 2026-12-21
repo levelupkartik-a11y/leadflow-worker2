@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Crystal salon and spa",
+  "name": "Royal Glow Salon",
   "category": "Beauty & Personal Care",
-  "description": "Crystal salon and spa is a trusted Beauty & Personal Care located at Showroom no. 14 2nd floor pvr, Centra Mall, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Showroom no. 14 2nd floor pvr, Centra Mall, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98555 69789",
+  "description": "Royal Glow Salon is a trusted Beauty & Personal Care located at Shop no. 1769, near pnb atm, Deep Complex, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "Shop no. 1769, near pnb atm, Deep Complex, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 79736 62576",
   "hours": "",
   "services": []
 };
