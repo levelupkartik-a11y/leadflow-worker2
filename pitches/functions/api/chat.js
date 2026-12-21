@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Unique Furniture",
+  "name": "Panesar Furniture Works",
   "category": "Retail",
-  "description": "Unique Furniture is a trusted Retail located at Shop no. 221, near post office, Furniture Market, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop no. 221, near post office, Furniture Market, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98154 20942",
+  "description": "Panesar Furniture Works is a trusted Retail located at C 47, Phase 3, Industrial Area, Sector 58, Sahibjada, Sahibzada Ajit Singh Nagar, Punjab 160055, India.",
+  "address": "C 47, Phase 3, Industrial Area, Sector 58, Sahibjada, Sahibzada Ajit Singh Nagar, Punjab 160055, India",
+  "phone": "+91 99155 78420",
   "hours": "",
   "services": [
     {
-      "name": "Living Room Sets",
-      "description": "Sofas, coffee tables and media units crafted for comfort and style."
-    },
-    {
-      "name": "Bedroom Furniture",
-      "description": "Beds, wardrobes and nightstands designed for restful spaces."
+      "name": "Home Furniture",
+      "description": "Sofas, beds, dining sets and more for comfortable living spaces."
     },
     {
       "name": "Office Furniture",
-      "description": "Desks, chairs and storage solutions for productive work areas."
+      "description": "Desks, chairs, storage solutions designed for productivity and durability."
     }
   ]
 };
