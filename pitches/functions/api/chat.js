@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "St Francis Sai’s School",
+  "name": "Angel Smart school",
   "category": "Education",
-  "description": "St Francis Sai’s School is a trusted Education located at 2, Phase 1, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "2, Phase 1, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 93177 24882",
+  "description": "Angel Smart school is a trusted Education located at Daria, Chandigarh, 160101, India.",
+  "address": "Daria, Chandigarh, 160101, India",
+  "phone": "+91 98729 17936",
   "hours": "",
   "services": [
     {
       "name": "General Education",
-      "description": "Comprehensive academic programs for students in Chandigarh."
+      "description": "We provide core educational services for students in the Chandigarh area."
     }
   ]
 };
