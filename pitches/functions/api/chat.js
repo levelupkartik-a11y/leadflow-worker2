@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sonu hair art unisex salon",
+  "name": "Shine & Glow Beauty Salon",
   "category": "Beauty & Personal Care",
-  "description": "Sonu hair art unisex salon is a trusted Beauty & Personal Care located at 1436/16, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India.",
-  "address": "1436/16, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India",
-  "phone": "+91 86997 28684",
+  "description": "Shine & Glow Beauty Salon is a trusted Beauty & Personal Care located at Booth no. 8, Shine & Glow beauty saloon, Sector 27D, Sector 27, Chandigarh, 160019, India.",
+  "address": "Booth no. 8, Shine & Glow beauty saloon, Sector 27D, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 70876 25673",
   "hours": "",
   "services": []
 };
