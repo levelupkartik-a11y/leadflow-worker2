@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sarfraz Plumber",
+  "name": "Arman plumber",
   "category": "Home Services",
-  "description": "Sarfraz Plumber is a trusted Home Services located at No 1788, near YOUNG DWELLERS COMPLEX, Sector-49A, Chandigarh, 160047, India.",
-  "address": "No 1788, near YOUNG DWELLERS COMPLEX, Sector-49A, Chandigarh, 160047, India",
-  "phone": "+91 83600 86283",
+  "description": "Arman plumber is a trusted Home Services located at House no 2621, Block A, Sector 49, Chandigarh, 160047, India.",
+  "address": "House no 2621, Block A, Sector 49, Chandigarh, 160047, India",
+  "phone": "+91 62831 02989",
   "hours": "",
   "services": []
 };
