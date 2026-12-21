@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Harihar hair salon",
+  "name": "NEETU'S BEAUTY PARLOUR",
   "category": "Beauty & Personal Care",
-  "description": "Harihar hair salon is a trusted Beauty & Personal Care located at no, Phase 2, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "no, Phase 2, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 98558 28243",
+  "description": "NEETU'S BEAUTY PARLOUR is a trusted Beauty & Personal Care located at H.No, 1112, Ordnance Cable Factory Colony, Sector 29 B, Chandigarh, 160030, India.",
+  "address": "H.No, 1112, Ordnance Cable Factory Colony, Sector 29 B, Chandigarh, 160030, India",
+  "phone": "+91 95306 65552",
   "hours": "",
   "services": [
     {
-      "name": "General Grooming",
-      "description": "Reliable personal care services for a polished look."
+      "name": "Personal Care",
+      "description": "Comprehensive beauty and personal care services at our parlour. We prioritize your comfort and satisfaction."
     }
   ]
 };
