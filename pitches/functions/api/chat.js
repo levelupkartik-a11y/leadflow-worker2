@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Puri Store",
-  "category": "Retail",
-  "description": "Puri Store is a trusted Retail located at S C F 37, Sector 28-c, Chandigarh, 160002, India.",
-  "address": "S C F 37, Sector 28-c, Chandigarh, 160002, India",
-  "phone": "+91 98721 24560",
+  "name": "R2G Hospitality Solutions",
+  "category": "Food & Beverage",
+  "description": "R2G Hospitality Solutions is a trusted Food & Beverage located at PLOT NO-182, 79, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "PLOT NO-182, 79, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 82880 20505",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Browse our selection of retail goods at our Chandigarh location."
+      "name": "Food & Beverage Services",
+      "description": "Quality food and beverage offerings tailored to meet your hospitality needs."
     }
   ]
 };
