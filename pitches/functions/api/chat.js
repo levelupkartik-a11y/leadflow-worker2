@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Motor Master",
+  "name": "Happy Autos chandigarh",
   "category": "Home Services",
-  "description": "Motor Master is a trusted Home Services located at 221, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "221, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 99154 99975",
+  "description": "Happy Autos chandigarh is a trusted Home Services located at plot no 30, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "plot no 30, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98882 22587",
   "hours": "",
   "services": [
     {
-      "name": "General Home Maintenance",
-      "description": "Comprehensive support for your home's upkeep."
-    },
-    {
-      "name": "Local Service Support",
-      "description": "Direct assistance from our Chandigarh-based team."
+      "name": "Auto Rickshaw Rides",
+      "description": "Convenient transportation for trips across Chandigarh."
     }
   ]
 };
