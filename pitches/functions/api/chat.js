@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Delhi Karyana Store",
+  "name": "GOLDEN FRESH",
   "category": "Retail",
-  "description": "Delhi Karyana Store is a trusted Retail located at MQRV+XH8, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "MQRV+XH8, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 98880 81129",
+  "description": "GOLDEN FRESH is a trusted Retail located at plot no 96, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "plot no 96, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 82838 30392",
   "hours": "",
   "services": [
     {
       "name": "General Retail",
-      "description": "Buy your daily essentials at our Chandigarh store."
+      "description": "We offer a range of retail products for daily use."
     }
   ]
 };
