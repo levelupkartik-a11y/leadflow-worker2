@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Facelift India",
+  "name": "Abid Hair Master - Unisex Salon",
   "category": "Beauty & Personal Care",
-  "description": "Facelift India is a trusted Beauty & Personal Care located at SCO 16, Phase - II, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "SCO 16, Phase - II, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 91159 99527",
+  "description": "Abid Hair Master - Unisex Salon is a trusted Beauty & Personal Care located at SCO 41 D 1st floor Sector 31 160031, Sector 31, Chandigarh, 160030, India.",
+  "address": "SCO 41 D 1st floor Sector 31 160031, Sector 31, Chandigarh, 160030, India",
+  "phone": "+91 94183 29786",
   "hours": "",
   "services": []
 };
