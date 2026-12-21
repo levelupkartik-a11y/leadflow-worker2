@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "New Sai Jewellers",
+  "name": "Meen Star Jewellers",
   "category": "Retail",
-  "description": "New Sai Jewellers is a trusted Retail located at Booth Number- 34, Sector 29-C, 29C, Sector 29, Chandigarh, 160030, India.",
-  "address": "Booth Number- 34, Sector 29-C, 29C, Sector 29, Chandigarh, 160030, India",
-  "phone": "+91 90564 04013",
+  "description": "Meen Star Jewellers is a trusted Retail located at Booth no 32, Phase 1, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "Booth no 32, Phase 1, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "+91 98767 09219",
   "hours": "",
   "services": [
     {
       "name": "Retail Jewellery",
-      "description": "Explore our curated retail selections located conveniently in Chandigarh."
+      "description": "Explore our curated retail selection available directly at our Chandigarh location."
     }
   ]
 };
