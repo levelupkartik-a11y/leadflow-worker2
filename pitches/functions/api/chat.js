@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bisht Insurance & Services",
+  "name": "LIC of India - Insurance Advisor (Sheshmani)",
   "category": "Professional Services",
-  "description": "Bisht Insurance & Services is a trusted Professional Services located at Booth No. 17, Motor Market, Sector 43-B, Chandigarh, 160043, India.",
-  "address": "Booth No. 17, Motor Market, Sector 43-B, Chandigarh, 160043, India",
-  "phone": "+91 81948 00545",
+  "description": "LIC of India - Insurance Advisor (Sheshmani) is a trusted Professional Services located at Sector 41A, Sector 41, Chandigarh, 160036, India.",
+  "address": "Sector 41A, Sector 41, Chandigarh, 160036, India",
+  "phone": "+91 95690 99278",
   "hours": "",
   "services": [
     {
-      "name": "Insurance and Services",
-      "description": "Providing comprehensive insurance and financial advisory tailored to individuals and businesses in Chandigarh."
+      "name": "Insurance Consultation",
+      "description": "Professional assistance with LIC of India insurance policies."
+    },
+    {
+      "name": "Policy Guidance",
+      "description": "Support for navigating insurance options and requirements."
     }
   ]
 };
