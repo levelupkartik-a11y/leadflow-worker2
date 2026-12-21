@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Barber King",
+  "name": "Noshad Barber Studio",
   "category": "Food & Beverage",
-  "description": "The Barber King is a trusted Food & Beverage located at Shop no 540, Phase, 1, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "Shop no 540, Phase, 1, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "+91 80548 08681",
+  "description": "Noshad Barber Studio is a trusted Food & Beverage located at Shop No 3, near Post Office, Behlana, Chandigarh, 160003, India.",
+  "address": "Shop No 3, near Post Office, Behlana, Chandigarh, 160003, India",
+  "phone": "+91 98886 48682",
   "hours": "",
   "services": [
     {
-      "name": "Dine‑in",
-      "description": "Enjoy your meal in our comfortable seating area."
-    },
-    {
-      "name": "Takeaway",
-      "description": "Order and pick up food to enjoy at home or office."
+      "name": "Dining",
+      "description": "Enjoy meals at our local Chandigarh establishment."
     }
   ]
 };
