@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rama Dry Cleaners",
+  "name": "RAJ & CO.",
   "category": "Home Services",
-  "description": "Rama Dry Cleaners is a trusted Home Services located at Booth no 14, public school, 6, near SHISHU NIKETAN PUBLIC SCHOOL, Sector 43-A, Sector 43, Chandigarh, 160043, India.",
-  "address": "Booth no 14, public school, 6, near SHISHU NIKETAN PUBLIC SCHOOL, Sector 43-A, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 98781 80810",
+  "description": "RAJ & CO. is a trusted Home Services located at # 1739, Ground Floor,, Himalaya Marg, 43B, Sector 43, Chandigarh, 160043, India.",
+  "address": "# 1739, Ground Floor,, Himalaya Marg, 43B, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 76963 62107",
   "hours": "",
   "services": []
 };
