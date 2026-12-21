@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Casa 7 Luxury Family Spa",
-  "category": "Beauty & Personal Care",
-  "description": "Casa 7 Luxury Family Spa is a trusted Beauty & Personal Care located at 1st Floor, Centra Mall, Shop number-2, Chandigarh, 160101, India.",
-  "address": "1st Floor, Centra Mall, Shop number-2, Chandigarh, 160101, India",
-  "phone": "+91 79730 74937",
+  "name": "Hair Art",
+  "category": "Food & Beverage",
+  "description": "Hair Art is a trusted Food & Beverage located at Shop No 437, near Ravidas Mandir, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "Shop No 437, near Ravidas Mandir, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 99889 01550",
   "hours": "",
   "services": [
     {
-      "name": "Beauty Treatments",
-      "description": "Personalized beauty care within a trusted spa environment."
+      "name": "Food Service",
+      "description": "We serve meals in Chandigarh. Please contact us for the full menu."
     },
     {
-      "name": "Personal Care",
-      "description": "Professional services focused on holistic well-being."
-    },
-    {
-      "name": "Family Spa Services",
-      "description": "Designed to suit the needs of the whole family."
+      "name": "Beverage Service",
+      "description": "Fresh drinks are available. Enjoy your favorite beverage with us."
     }
   ]
 };
