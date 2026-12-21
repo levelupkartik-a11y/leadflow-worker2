@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rajesh Tailors",
+  "name": "Devanshi Ladies Alteration",
   "category": "Other",
-  "description": "Rajesh Tailors is a trusted Other located at Booth No. 132, Near Azad Market, Government High Secondary School, Ram Darbar, Industrial Area Phase 2, Chandigarh, 160002, India.",
-  "address": "Booth No. 132, Near Azad Market, Government High Secondary School, Ram Darbar, Industrial Area Phase 2, Chandigarh, 160002, India",
-  "phone": "+91 81463 73374",
+  "description": "Devanshi Ladies Alteration is a trusted Other located at House No 201, opp. SK Education, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "House No 201, opp. SK Education, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 90844 28755",
   "hours": "",
   "services": [
     {
-      "name": "Custom Tailoring",
-      "description": "Expert tailoring services located near Azad Market in Chandigarh."
+      "name": "Ladies Garment Alterations",
+      "description": "Professional fitting and resizing services for all types of women's clothing."
+    },
+    {
+      "name": "Custom Tailoring Adjustments",
+      "description": "Precise length adjustments, taking in, and letting out garments for the perfect fit."
     }
   ]
 };
