@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Singh Keys",
+  "name": "Avtar Singh Key Maker | Zirakpur Key Maker",
   "category": "Other",
-  "description": "Singh Keys is a trusted Other located at Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India.",
-  "address": "Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India",
-  "phone": "+91 98882 81520",
+  "description": "Avtar Singh Key Maker | Zirakpur Key Maker is a trusted Other located at Sector 43 Chandigarh.",
+  "address": "Sector 43 Chandigarh",
+  "phone": "+91 98781 43038",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Key Cutting",
+      "description": "Precise duplicate keys made on the spot for residential, commercial and automotive needs."
+    }
+  ]
 };
     
     const systemPrompt = {
