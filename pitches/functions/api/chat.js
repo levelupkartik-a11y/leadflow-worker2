@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "APS Legal, Advocates & Solicitors",
-  "category": "Professional Services",
-  "description": "APS Legal, Advocates & Solicitors is a trusted Professional Services located at APS LEGAL, 2nd & 4th Floor WL2, Godrej Eternia, Wing A, Plot. 70, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "APS LEGAL, 2nd & 4th Floor WL2, Godrej Eternia, Wing A, Plot. 70, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98713 15073",
+  "name": "Prime Law Office",
+  "category": "Other",
+  "description": "Prime Law Office is a trusted Other located at 2nd Floor, Plot no. 25, Ginger Hotel Rd, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "2nd Floor, Plot no. 25, Ginger Hotel Rd, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98960 98959",
   "hours": "",
   "services": [
     {
-      "name": "Legal Advocacy",
-      "description": "Professional representation and legal counsel services provided by our advocates."
+      "name": "Legal Consultation",
+      "description": "Professional guidance for your legal matters."
     },
     {
-      "name": "Solicitation Services",
-      "description": "Comprehensive legal advice and documentation support handled by our solicitors."
+      "name": "Case Representation",
+      "description": "Dedicated support for your legal proceedings."
     }
   ]
 };
