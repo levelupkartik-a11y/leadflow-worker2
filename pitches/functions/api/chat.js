@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Parfect electrical cummication",
+  "name": "A To Z Keys",
   "category": "Other",
-  "description": "Parfect electrical cummication is a trusted Other located at Shop no. 242/2, gali no 3, Sector 45D, Burail Village, Burail, Chandigarh, 160047, India.",
-  "address": "Shop no. 242/2, gali no 3, Sector 45D, Burail Village, Burail, Chandigarh, 160047, India",
-  "phone": "+91 95171 54717",
+  "description": "A To Z Keys is a trusted Other located at Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 83603 76236",
   "hours": "",
   "services": []
 };
