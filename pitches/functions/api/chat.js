@@ -76,24 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vedika electrician and ddh dish",
+  "name": "Sunny electricals & Electrician' service",
   "category": "Home Services",
-  "description": "Vedika electrician and ddh dish is a trusted Home Services located at Shop No 2158, Main Bazar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No 2158, Main Bazar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 78888 60410",
+  "description": "Sunny electricals & Electrician' service is a trusted Home Services located at Rehri market, near Gauri Shankar mandir, Sector 17, Panchkula, Haryana 134109, India.",
+  "address": "Rehri market, near Gauri Shankar mandir, Sector 17, Panchkula, Haryana 134109, India",
+  "phone": "+91 73553 98047",
   "hours": "",
   "services": [
     {
       "name": "Electrical Repairs",
-      "description": "We fix faulty wiring, outlets, and switches to keep your home safe."
+      "description": "Fix faulty wiring, outlets, and circuit breakers."
     },
     {
-      "name": "Lighting Installation",
-      "description": "Install or upgrade LED, recessed, or landscape lighting for energy efficiency."
+      "name": "Electrical Installations",
+      "description": "Install new circuits, lighting, and home appliances."
     },
     {
-      "name": "Electrical Safety Inspection",
-      "description": "Comprehensive checks to ensure compliance with local safety codes."
+      "name": "Electrical Safety Inspections",
+      "description": "Check systems for hazards and compliance."
+    },
+    {
+      "name": "Emergency Electrical Services",
+      "description": "Fast response for urgent electrical problems."
     }
   ]
 };
