@@ -76,34 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "CHANDIGARH PAINTER SERVICE",
-  "category": "Home Services",
-  "description": "CHANDIGARH PAINTER SERVICE is a trusted Home Services located at Sector 11-A, Sector 11, Chandigarh, 160011, India.",
-  "address": "Sector 11-A, Sector 11, Chandigarh, 160011, India",
-  "phone": "+91 94631 88018",
+  "name": "The Pelican",
+  "category": "Other",
+  "description": "The Pelican is a trusted Other located at Industrial Cum Business Park, 25/8, Dakshin Marg, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Industrial Cum Business Park, 25/8, Dakshin Marg, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 98783 25256",
   "hours": "",
-  "services": [
-    {
-      "name": "Interior Painting",
-      "description": "Expert interior painting covering walls, ceilings, and trim with high-quality finishes."
-    },
-    {
-      "name": "Exterior Painting",
-      "description": "Durable exterior painting protecting your home’s façade with weather-resistant coatings."
-    },
-    {
-      "name": "Surface Preparation",
-      "description": "Comprehensive surface prep including sanding, patching, and priming for flawless results."
-    },
-    {
-      "name": "Color Consultation",
-      "description": "Professional color consultations to help you choose the perfect palette."
-    },
-    {
-      "name": "Paint Removal",
-      "description": "Safe paint removal and wallpaper removal services for renovation projects."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
