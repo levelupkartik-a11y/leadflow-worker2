@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "PAINTER JOGINDER",
+  "name": "Jibachh housh penter Chandigarh in Mohali",
   "category": "Home Services",
-  "description": "PAINTER JOGINDER is a trusted Home Services located at HOUSE NO, SECTOR-45, 1811, Burail, Chandigarh, 160047, India.",
-  "address": "HOUSE NO, SECTOR-45, 1811, Burail, Chandigarh, 160047, India",
-  "phone": "+91 77399 29241",
+  "description": "Jibachh housh penter Chandigarh in Mohali is a trusted Home Services located at 45b, khera mandir, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
+  "address": "45b, khera mandir, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 88378 81676",
   "hours": "",
-  "services": [
-    {
-      "name": "Painting",
-      "description": "Professional interior and exterior painting for homes"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
