@@ -76,28 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Imran Painter Contractor",
+  "name": "Royal Painter - Painter Services in Chandigarh | Mohali | Panchkula | Zirakpur | Kharar",
   "category": "Home Services",
-  "description": "Imran Painter Contractor is a trusted Home Services located at Shop No-28, NAC Rd, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No-28, NAC Rd, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98155 14457",
+  "description": "Royal Painter - Painter Services in Chandigarh | Mohali | Panchkula | Zirakpur | Kharar is a trusted Home Services located at Shop no 2546 B, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop no 2546 B, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 78892 39904",
   "hours": "",
   "services": [
     {
-      "name": "Interior Painting",
-      "description": "Fresh paint and trim for living spaces."
-    },
-    {
-      "name": "Exterior Painting",
-      "description": "Weather‑resistant coatings for home exteriors."
-    },
-    {
-      "name": "Wall Preparation",
-      "description": "Cleaning, sanding, and patching before paint."
-    },
-    {
-      "name": "Color Consultation",
-      "description": "Expert advice on color selection and matching."
+      "name": "Painting Services",
+      "description": "Professional interior and exterior painting for homes and offices, using quality paints and skilled workmanship"
     }
   ]
 };
