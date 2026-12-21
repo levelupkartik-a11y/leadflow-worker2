@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dripp Tip - Nail Bar",
-  "category": "Food & Beverage",
-  "description": "Dripp Tip - Nail Bar is a trusted Food & Beverage located at First floor, Plot no. 48, opposite to union bank, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "First floor, Plot no. 48, opposite to union bank, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 73408 83220",
+  "name": "Harihar hair salon",
+  "category": "Beauty & Personal Care",
+  "description": "Harihar hair salon is a trusted Beauty & Personal Care located at no, Phase 2, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "no, Phase 2, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 98558 28243",
   "hours": "",
   "services": [
     {
-      "name": "Nail Care",
-      "description": "Professional nail treatments at our dedicated bar."
-    },
-    {
-      "name": "Beverages",
-      "description": "Enjoy a wide range of drinks and refreshments."
+      "name": "General Grooming",
+      "description": "Reliable personal care services for a polished look."
     }
   ]
 };
