@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "United India Insurance Company Limited",
+  "name": "ASH SOLUTIONS",
   "category": "Health & Wellness",
-  "description": "United India Insurance Company Limited is a trusted Health & Wellness located at SCO- 855, NAC, Kalka Road, NAC Manimajra, Sector 13, Chandigarh, 160101, India.",
-  "address": "SCO- 855, NAC, Kalka Road, NAC Manimajra, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98880 88145",
+  "description": "ASH SOLUTIONS is a trusted Health & Wellness located at 1015, New Indira Colony, Sector 13, Panchkula, Sukteri, Chandigarh 160101, India.",
+  "address": "1015, New Indira Colony, Sector 13, Panchkula, Sukteri, Chandigarh 160101, India",
+  "phone": "+91 99991 09731",
   "hours": "",
   "services": []
 };
