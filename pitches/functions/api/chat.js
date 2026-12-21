@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SAHIL ALI STORE",
+  "name": "Defence General Store",
   "category": "Retail",
-  "description": "SAHIL ALI STORE is a trusted Retail located at Ground Floor, Elante Mall, PLOT 116, Road Main Market, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Ground Floor, Elante Mall, PLOT 116, Road Main Market, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 91870 46265",
+  "description": "Defence General Store is a trusted Retail located at SCF No.35, Sector 28 C, Sector 28, Chandigarh, 160002, India.",
+  "address": "SCF No.35, Sector 28 C, Sector 28, Chandigarh, 160002, India",
+  "phone": "+91 99882 92946",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Browse our selection of products at our store."
+      "name": "Convenient Shopping",
+      "description": "Shop anytime for household, groceries, and everyday essentials all under one roof."
+    },
+    {
+      "name": "Product Variety",
+      "description": "We stock a broad range of goods from fresh produce to household staples."
+    },
+    {
+      "name": "Customer Assistance",
+      "description": "Friendly staff ready to help you find what you need quickly."
     }
   ]
 };
