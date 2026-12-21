@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Star Travel",
+  "name": "Anmol Tour &Travels",
   "category": "Other",
-  "description": "Star Travel is a trusted Other located at Shop No. 35/1, First Floor, Inside ISBT, Sector 43, Chandigarh, 160043, India.",
-  "address": "Shop No. 35/1, First Floor, Inside ISBT, Sector 43, Chandigarh, 160043, India",
-  "phone": "+91 76819 33315",
+  "description": "Anmol Tour &Travels is a trusted Other located at Bus stop, Sector 43, Chandigarh, 160043, India.",
+  "address": "Bus stop, Sector 43, Chandigarh, 160043, India",
+  "phone": "+91 73408 91789",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Custom Travel Planning",
+      "description": "We design personalized itineraries tailored to your preferences and budget."
+    },
+    {
+      "name": "Local Sightseeing Tours",
+      "description": "Guided tours covering Chandigarh's key attractions and hidden gems."
+    }
+  ]
 };
     
     const systemPrompt = {
