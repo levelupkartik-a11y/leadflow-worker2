@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Avtar Singh Key Maker | Zirakpur Key Maker",
-  "category": "Other",
-  "description": "Avtar Singh Key Maker | Zirakpur Key Maker is a trusted Other located at Sector 43 Chandigarh.",
-  "address": "Sector 43 Chandigarh",
-  "phone": "+91 98781 43038",
+  "name": "PAINTER JOGINDER",
+  "category": "Home Services",
+  "description": "PAINTER JOGINDER is a trusted Home Services located at HOUSE NO, SECTOR-45, 1811, Burail, Chandigarh, 160047, India.",
+  "address": "HOUSE NO, SECTOR-45, 1811, Burail, Chandigarh, 160047, India",
+  "phone": "+91 77399 29241",
   "hours": "",
   "services": [
     {
-      "name": "Key Cutting",
-      "description": "Precise duplicate keys made on the spot for residential, commercial and automotive needs."
+      "name": "Painting",
+      "description": "Professional interior and exterior painting for homes"
     }
   ]
 };
