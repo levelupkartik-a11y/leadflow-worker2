@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hazel’s Chai Adda",
+  "name": "Canteeni Mandeer Cafe",
   "category": "Food & Beverage",
-  "description": "Hazel’s Chai Adda is a trusted Food & Beverage located at near HDFC bank, Mohalla Jattan Wala, Sector 13, Chandigarh, 160101, India.",
-  "address": "near HDFC bank, Mohalla Jattan Wala, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 99883 33538",
+  "description": "Canteeni Mandeer Cafe is a trusted Food & Beverage located at Shop no 10, Old Ropar Rd, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop no 10, Old Ropar Rd, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 89689 93416",
   "hours": "",
   "services": []
 };
