@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "GARDENIA HEALTH SOLUTIONS",
+  "name": "New Aarogya Pharmacy",
   "category": "Health & Wellness",
-  "description": "GARDENIA HEALTH SOLUTIONS is a trusted Health & Wellness located at Plot No. 691, Industrial Area Phase-1, Chandigarh-160002, Chandigarh, 160002, India.",
-  "address": "Plot No. 691, Industrial Area Phase-1, Chandigarh-160002, Chandigarh, 160002, India",
-  "phone": "+91 83569 30077",
+  "description": "New Aarogya Pharmacy is a trusted Health & Wellness located at Shop No #2 IN house No 226, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "Shop No #2 IN house No 226, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 98152 84816",
   "hours": "",
   "services": [
     {
-      "name": "Health Consultation",
-      "description": "Professional guidance and support for your personal health and wellness needs."
+      "name": "Pharmacy Services",
+      "description": "Access to essential health and wellness products."
     },
     {
-      "name": "Wellness Programs",
-      "description": "Structured wellness solutions designed to help you maintain a healthy lifestyle."
+      "name": "Local Wellness Care",
+      "description": "Community-focused health support in Chandigarh."
     }
   ]
 };
