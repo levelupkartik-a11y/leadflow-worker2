@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Goyala Industries",
+  "name": "Singla Furniture Mall",
   "category": "Retail",
-  "description": "Goyala Industries is a trusted Retail located at Plot no.680, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Plot no.680, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 79734 44855",
+  "description": "Singla Furniture Mall is a trusted Retail located at Plot No 702, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot No 702, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 78371 17051",
   "hours": "",
   "services": [
     {
-      "name": "Retail Product Availability",
-      "description": "Browse a selection of products available at our facility."
+      "name": "Retail Furniture",
+      "description": "Explore our wide selection of retail furniture for your home and office needs."
     }
   ]
 };
