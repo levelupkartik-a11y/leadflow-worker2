@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "J. S. Rishi Tailors",
+  "name": "Bada Saab Tailors",
   "category": "Other",
-  "description": "J. S. Rishi Tailors is a trusted Other located at S c o no 292 / 1, City Center, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "S c o no 292 / 1, City Center, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98882 10574",
+  "description": "Bada Saab Tailors is a trusted Other located at SCO 93, 1st Floor, Sector 40C Rd, Sector 40C, Sector 40D, Chandigarh, 160036, India.",
+  "address": "SCO 93, 1st Floor, Sector 40C Rd, Sector 40C, Sector 40D, Chandigarh, 160036, India",
+  "phone": "+91 98768 25524",
   "hours": "",
   "services": [
     {
       "name": "Custom Tailoring",
-      "description": "Made-to-measure garments crafted to your measurements and style preferences."
+      "description": "Made-to-measure garments crafted to your exact specifications."
     },
     {
       "name": "Alterations",
-      "description": "Quick adjustments to existing clothing for a flawless fit."
+      "description": "Adjustments for a perfect fit on any clothing item."
     }
   ]
 };
