@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cheema Real Estate",
+  "name": "Timeline Realty by Sameer Dhawan",
   "category": "Professional Services",
-  "description": "Cheema Real Estate is a trusted Professional Services located at 337, Dakshin Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "337, Dakshin Marg, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 97880 00093",
+  "description": "Timeline Realty by Sameer Dhawan is a trusted Professional Services located at 1083, First Floor, Ordnance Cable Factory Colony, Sector 29 B, Chandigarh, 160030, India.",
+  "address": "1083, First Floor, Ordnance Cable Factory Colony, Sector 29 B, Chandigarh, 160030, India",
+  "phone": "+91 97113 01083",
   "hours": "",
   "services": [
     {
-      "name": "Professional Real Estate Services",
-      "description": "We provide trusted professional services within the Chandigarh region."
+      "name": "Real Estate Consultancy",
+      "description": "Professional advice for buying or selling property."
+    },
+    {
+      "name": "Property Management",
+      "description": "Assistance with managing real estate assets."
     }
   ]
 };
