@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Curesy Remedies",
+  "name": "DALBET PHARMACY",
   "category": "Health & Wellness",
-  "description": "Curesy Remedies is a trusted Health & Wellness located at Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 99068 89997",
+  "description": "DALBET PHARMACY is a trusted Health & Wellness located at B No. 136, 140/3, Industrial Area, Near Bhushan Phase 1, Chandigarh, 160002, India.",
+  "address": "B No. 136, 140/3, Industrial Area, Near Bhushan Phase 1, Chandigarh, 160002, India",
+  "phone": "+91 80 3726 6784",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Health & Wellness Products",
+      "description": "Essential items and products to support your daily health and wellness needs."
+    },
+    {
+      "name": "Pharmacy Services",
+      "description": "Trusted pharmaceutical care and guidance for you and your family."
+    }
+  ]
 };
     
     const systemPrompt = {
