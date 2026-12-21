@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pardeep hardware store",
+  "name": "Elante",
   "category": "Retail",
-  "description": "Pardeep hardware store is a trusted Retail located at 320, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "320, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98148 24341",
+  "description": "Elante is a trusted Retail located at PR42+623, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "PR42+623, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 78372 54133",
   "hours": "",
   "services": [
     {
-      "name": "Hardware Retail",
-      "description": "We offer a range of hardware products for daily use."
-    },
-    {
-      "name": "Supply Services",
-      "description": "Access to essential supplies for home and industry."
+      "name": "General Retail Shopping",
+      "description": "Browse our product selection at our Industrial Area Phase I location."
     }
   ]
 };
