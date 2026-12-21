@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "GUJJAR CAFE",
-  "category": "Food & Beverage",
-  "description": "GUJJAR CAFE is a trusted Food & Beverage located at Shop 787/7, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop 787/7, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 90343 40086",
+  "name": "UCO Bank ,Branch Manimajra",
+  "category": "Professional Services",
+  "description": "UCO Bank ,Branch Manimajra is a trusted Professional Services located at 2014, Mani Majra Rd, Pipliwala Town, Adarsh Nagar, Sector 13, Panchkula, Chandigarh 160101, India.",
+  "address": "2014, Mani Majra Rd, Pipliwala Town, Adarsh Nagar, Sector 13, Panchkula, Chandigarh 160101, India",
+  "phone": "+91 98141 33166",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverages",
-      "description": "We offer a curated selection of food and drinks. Visit us in Sector 13 for a great meal."
+      "name": "General Banking",
+      "description": "Core banking services for personal accounts."
+    },
+    {
+      "name": "Account Management",
+      "description": "Assistance with maintaining and managing your account."
     }
   ]
 };
