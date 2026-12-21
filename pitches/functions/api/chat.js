@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "N.K. Electrical Works",
-  "category": "Retail",
-  "description": "N.K. Electrical Works is a trusted Retail located at Shop No, 2198, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No, 2198, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98155 67923",
+  "name": "Chandigarh electrician",
+  "category": "Home Services",
+  "description": "Chandigarh electrician is a trusted Home Services located at Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 70099 27322",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Home Electrical Repairs",
+      "description": "We fix common household electrical issues."
+    },
+    {
+      "name": "Commercial Electrical Support",
+      "description": "We assist with commercial electrical needs."
+    }
+  ]
 };
     
     const systemPrompt = {
