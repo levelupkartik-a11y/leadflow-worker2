@@ -76,12 +76,12 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sawhney Electrical Works - RR Signature",
-  "category": "store",
+  "name": "Aggarwal Electrical Industries ( DECORKART CHANDIGARH )",
+  "category": "home improvement store",
   "description": "",
-  "address": "Plot no 371, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "096467 61335",
-  "hours": "Monday: 11:00 AM – 8:00 PM, Tuesday: 11:00 AM – 8:00 PM, Wednesday: 11:00 AM – 8:00 PM, Thursday: 11:00 AM – 8:00 PM, Friday: 11:00 AM – 8:00 PM, Saturday: 11:00 AM – 8:00 PM, Sunday: 11:00 AM – 8:00 PM",
+  "address": "Plot no 450, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "097800 00540",
+  "hours": "Monday: 10:30 AM – 7:30 PM, Tuesday: 10:30 AM – 7:30 PM, Wednesday: 10:30 AM – 7:30 PM, Thursday: 10:30 AM – 7:30 PM, Friday: 10:30 AM – 7:30 PM, Saturday: 10:30 AM – 7:30 PM, Sunday: 10:30 AM – 4:30 PM",
   "services": []
 };
     
