@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "S. Ghai & Associates",
-  "category": "Professional Services",
-  "description": "S. Ghai & Associates is a trusted Professional Services located at HOUSE NO.2187 F. FLOOR LANE 3B Near Congress Bhawan, 35C, Chandigarh, 160022, India.",
-  "address": "HOUSE NO.2187 F. FLOOR LANE 3B Near Congress Bhawan, 35C, Chandigarh, 160022, India",
-  "phone": "+91 98141 96596",
+  "name": "Adv Dr Deepak Jindal",
+  "category": "Other",
+  "description": "Adv Dr Deepak Jindal is a trusted Other located at 3598, Sector 35 Market Rd, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "3598, Sector 35 Market Rd, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 94172 93545",
   "hours": "",
   "services": [
     {
       "name": "Professional Consultation",
-      "description": "Expert advisory and professional services tailored to your needs."
+      "description": "Expert guidance and professional services tailored to your needs."
     }
   ]
 };
