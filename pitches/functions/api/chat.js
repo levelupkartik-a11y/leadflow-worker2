@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shimla Dyers & Dry Cleaner",
-  "category": "Home Services",
-  "description": "Shimla Dyers & Dry Cleaner is a trusted Home Services located at S C O 140, Sector 24D, Sector 24, Chandigarh, 160023, India.",
-  "address": "S C O 140, Sector 24D, Sector 24, Chandigarh, 160023, India",
-  "phone": "+91 98886 32354",
+  "name": "Sagar's Panchhi House",
+  "category": "Retail",
+  "description": "Sagar's Panchhi House is a trusted Retail located at Booth No - 4287, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booth No - 4287, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 99885 83504",
   "hours": "",
   "services": [
     {
-      "name": "Dry Cleaning",
-      "description": "Professional cleaning services for delicate and everyday garments."
-    },
-    {
-      "name": "Dyeing",
-      "description": "Color restoration and dyeing services for your clothing items."
+      "name": "Retail Shopping",
+      "description": "Visit our store for all your retail shopping needs in Sector 22."
     }
   ]
 };
