@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hans Collection |best ladies designer suits in Chandigarh",
+  "name": "Bittu Bangle & Art Jewellery",
   "category": "Retail",
-  "description": "Hans Collection |best ladies designer suits in Chandigarh is a trusted Retail located at Garrage no 3, Sector 22D, Chandigarh, 160022, India.",
-  "address": "Garrage no 3, Sector 22D, Chandigarh, 160022, India",
-  "phone": "+91 95924 31513",
+  "description": "Bittu Bangle & Art Jewellery is a trusted Retail located at S.C.O, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "S.C.O, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 84276 67777",
   "hours": "",
   "services": [
     {
-      "name": "Ladies Designer Suits",
-      "description": "Browse a curated selection of designer suits for women. Ideal for festive and formal occasions."
+      "name": "Bangles",
+      "description": "Shop our selection of bangles available at our shop."
+    },
+    {
+      "name": "Art Jewellery",
+      "description": "Browse unique art jewellery pieces for sale."
     }
   ]
 };
