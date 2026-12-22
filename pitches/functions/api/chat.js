@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Skin Care Clinic",
+  "name": "Sadbhawna Homoeo Clinic",
   "category": "Healthcare",
-  "description": "Skin Care Clinic is a trusted Healthcare located at First Floor, 22, opposite Patel Market, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
-  "address": "First Floor, 22, opposite Patel Market, Sector 15-A, Sector 15, Chandigarh, 160015, India",
-  "phone": "098724 22215",
+  "description": "Sadbhawna Homoeo Clinic is a trusted Healthcare located at 3464, 15D, Sector 15, Chandigarh, 160015, India.",
+  "address": "3464, 15D, Sector 15, Chandigarh, 160015, India",
+  "phone": "094174 49994",
   "hours": "",
-  "services": [
-    {
-      "name": "Skin Care Consultation",
-      "description": "Personalized skin analysis and treatment planning based on individual skin type and concerns."
-    },
-    {
-      "name": "Medical Skin Treatments",
-      "description": "Evidence based treatments for acne, pigmentation, aging and other dermatological conditions."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
