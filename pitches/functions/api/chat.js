@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Eating House sec 22 D chandigarh",
+  "name": "Mom's Kitchen",
   "category": "Food & Beverage",
-  "description": "Eating House sec 22 D chandigarh is a trusted Food & Beverage located at Shop Number 50, Jan Marg, 17G, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Shop Number 50, Jan Marg, 17G, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98140 86153",
+  "description": "Mom's Kitchen is a trusted Food & Beverage located at Booth Number, 1129 B, Himalaya Marg, Sector 22B, Chandigarh, 160022, India.",
+  "address": "Booth Number, 1129 B, Himalaya Marg, Sector 22B, Chandigarh, 160022, India",
+  "phone": "+91 99155 41563",
   "hours": "",
   "services": [
     {
-      "name": "Dining Services",
-      "description": "We provide food and beverages at our Chandigarh location."
+      "name": "Food & Beverage Services",
+      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
     }
   ]
 };
