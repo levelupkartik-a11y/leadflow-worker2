@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Red Bakery by Megha",
-  "category": "Food & Beverage",
-  "description": "Red Bakery by Megha is a trusted Food & Beverage located at 8, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "8, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 99887 05662",
+  "name": "Best Grocery Mart",
+  "category": "Retail",
+  "description": "Best Grocery Mart is a trusted Retail located at Sco - 816, Sector 22A, Sector 22, Chandigarh, 160022, India.",
+  "address": "Sco - 816, Sector 22A, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 70874 00708",
   "hours": "",
   "services": [
     {
-      "name": "Baked Goods",
-      "description": "Enjoy a selection of fresh bakery items."
+      "name": "Daily Groceries",
+      "description": "Shop for essential daily needs."
     },
     {
-      "name": "Food and Beverage Service",
-      "description": "We serve various food and drink options."
+      "name": "Local Convenience",
+      "description": "Accessible shopping in Sector 22A."
     }
   ]
 };
