@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Narayan house painting in Chandigarh",
+  "name": "Imran Painter Contractor",
   "category": "Home Services",
-  "description": "Narayan house painting in Chandigarh is a trusted Home Services located at 1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
-  "address": "1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
-  "phone": "+91 91157 03851",
+  "description": "Imran Painter Contractor is a trusted Home Services located at Shop No-28, NAC Rd, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No-28, NAC Rd, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98155 14457",
   "hours": "",
-  "services": [
-    {
-      "name": "Interior Painting",
-      "description": "We paint interior walls with precision, using premium paints for lasting color."
-    },
-    {
-      "name": "Exterior Painting",
-      "description": "We apply exterior paint to protect and beautify your home against weather."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
