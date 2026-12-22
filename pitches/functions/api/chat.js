@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chand hairdresser",
-  "category": "Beauty & Personal Care",
-  "description": "Chand hairdresser is a trusted Beauty & Personal Care located at Booth No.16,Bijwada Market, Sector 22-D, Chandigarh, 160022, India.",
-  "address": "Booth No.16,Bijwada Market, Sector 22-D, Chandigarh, 160022, India",
-  "phone": "+91 99880 77210",
+  "name": "Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer",
+  "category": "Health & Wellness",
+  "description": "Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer is a trusted Health & Wellness located at Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India.",
+  "address": "Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India",
+  "phone": "+91 81949 67484",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Personal Training",
+      "description": "One-on-one coaching to guide your workout routine. Specific programs are tailored to your fitness level."
+    },
+    {
+      "name": "General Gym Access",
+      "description": "Full access to our fitness center facilities. Train in a dedicated space in Sector 22C."
+    }
+  ]
 };
     
     const systemPrompt = {
