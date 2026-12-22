@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "A One Keys",
-  "category": "Other",
-  "description": "A One Keys is a trusted Other located at Khuda Ali, Sher Road, adjoining Kashmiri Halal Dhaba, Banihal wale, Ab Satar, Nayagaon, Chandigarh 160103, India.",
-  "address": "Khuda Ali, Sher Road, adjoining Kashmiri Halal Dhaba, Banihal wale, Ab Satar, Nayagaon, Chandigarh 160103, India",
-  "phone": "+91 70096 33636",
+  "name": "Narayan house painting in Chandigarh",
+  "category": "Home Services",
+  "description": "Narayan house painting in Chandigarh is a trusted Home Services located at 1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
+  "address": "1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
+  "phone": "+91 91157 03851",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Interior Painting",
+      "description": "We paint interior walls with precision, using premium paints for lasting color."
+    },
+    {
+      "name": "Exterior Painting",
+      "description": "We apply exterior paint to protect and beautify your home against weather."
+    }
+  ]
 };
     
     const systemPrompt = {
