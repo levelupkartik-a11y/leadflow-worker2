@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "All In One Key Maker",
+  "name": "A To Z Keys",
   "category": "Other",
-  "description": "All In One Key Maker is a trusted Other located at Shop No: 259, 13, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No: 259, 13, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 81466 17501",
+  "description": "A To Z Keys is a trusted Other located at Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 83603 76236",
   "hours": "",
-  "services": [
-    {
-      "name": "Key Cutting",
-      "description": "Precision cutting for all standard key types"
-    },
-    {
-      "name": "Key Duplication",
-      "description": "Exact copies of your existing keys quickly"
-    },
-    {
-      "name": "Lock Repair",
-      "description": "Repair and maintenance for residential and commercial locks"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
