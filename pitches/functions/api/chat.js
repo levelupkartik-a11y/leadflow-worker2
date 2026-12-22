@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Raj Shyama Ji Travel Insurance",
-  "category": "Professional Services",
-  "description": "Raj Shyama Ji Travel Insurance is a trusted Professional Services located at 372 2nd Floor, SCO 371, Himalaya Marg, above HDFC Bank, 35B, Sector 35, Chandigarh, 160022, India.",
-  "address": "372 2nd Floor, SCO 371, Himalaya Marg, above HDFC Bank, 35B, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 80576 83209",
+  "name": "Midnight Chef",
+  "category": "Food & Beverage",
+  "description": "Midnight Chef is a trusted Food & Beverage located at SCO 329 332, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India.",
+  "address": "SCO 329 332, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 86990 53909",
   "hours": "",
   "services": [
     {
-      "name": "Travel Insurance Consultation",
-      "description": "Professional guidance and insurance plans for your upcoming trips."
+      "name": "Food & Beverage Services",
+      "description": "Enjoy a variety of quality food and beverage options at our Chandigarh location."
     }
   ]
 };
