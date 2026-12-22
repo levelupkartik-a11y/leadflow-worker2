@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Best Grocery Mart",
+  "name": "POLUPUREDDI RAMANA STORE",
   "category": "Retail",
-  "description": "Best Grocery Mart is a trusted Retail located at Sco - 816, Sector 22A, Sector 22, Chandigarh, 160022, India.",
-  "address": "Sco - 816, Sector 22A, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 70874 00708",
+  "description": "POLUPUREDDI RAMANA STORE is a trusted Retail located at FIRST FLOOR, Mobile Phone Market, SCO 141, Sector 22 Market Rd, Sector 22A, Sector 22, Chandigarh, 160022, India.",
+  "address": "FIRST FLOOR, Mobile Phone Market, SCO 141, Sector 22 Market Rd, Sector 22A, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 77027 86570",
   "hours": "",
   "services": [
     {
-      "name": "Daily Groceries",
-      "description": "Shop for essential daily needs."
-    },
-    {
-      "name": "Local Convenience",
-      "description": "Accessible shopping in Sector 22A."
+      "name": "Retail Services",
+      "description": "General retail operations located in the Mobile Phone Market."
     }
   ]
 };
