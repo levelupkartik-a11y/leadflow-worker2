@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Veekay Property Dealers (Regd.)",
+  "name": "World Property Centre",
   "category": "Professional Services",
-  "description": "Veekay Property Dealers (Regd.) is a trusted Professional Services located at SCO 1116-1117, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 1116-1117, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98144 66788",
+  "description": "World Property Centre is a trusted Professional Services located at SCO 2413-14, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 2413-14, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98153 56555",
   "hours": "",
   "services": [
     {
-      "name": "Property Buying Assistance",
-      "description": "We help you locate and purchase residential or commercial properties that fit your budget and preferences."
+      "name": "Property Consultation",
+      "description": "Get professional advice on buying, selling, or renting property."
     },
     {
-      "name": "Property Selling Assistance",
-      "description": "We market your property, negotiate offers, and handle paperwork to ensure a smooth sale."
-    },
-    {
-      "name": "Rental Management",
-      "description": "We manage tenant placement, rent collection, and maintenance for landlords seeking hassle‑free rentals."
+      "name": "Local Market Expertise",
+      "description": "Access insights on the Chandigarh real estate sector trends."
     }
   ]
 };
