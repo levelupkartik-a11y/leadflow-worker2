@@ -76,28 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "MD MOMIN plumber",
+  "name": "Bhupinder plumber- deals in tricity",
   "category": "plumber",
   "description": "",
-  "address": "1078 /A, Small Flats, Dhanas, Chandigarh, 160025, India",
-  "phone": "098783 90480",
-  "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours",
+  "address": "PO, Dhakoli, Nagla, Zirakpur, Punjab 160104, India",
+  "phone": "097806 22688",
+  "hours": "Monday: 8:00 AM – 9:00 PM, Tuesday: 8:00 AM – 9:00 PM, Wednesday: 8:00 AM – 9:00 PM, Thursday: 8:00 AM – 9:00 PM, Friday: 8:00 AM – 9:00 PM, Saturday: 8:00 AM – 9:00 PM, Sunday: 8:00 AM – 9:00 PM",
   "services": [
     {
-      "name": "Leak Repair",
-      "description": "Identify and fix residential or commercial leaks quickly to prevent water damage."
+      "name": "Leak Detection and Repair",
+      "description": "Identify and fix leaks quickly to prevent water damage."
     },
     {
       "name": "Pipe Installation",
-      "description": "Install new water supply or drainage pipes using quality materials for lasting performance."
+      "description": "Install new piping for residential or commercial projects."
     },
     {
       "name": "Drain Cleaning",
-      "description": "Clear clogged drains with professional tools to restore normal flow."
+      "description": "Clear clogged drains using professional equipment."
     },
     {
-      "name": "Emergency Services",
-      "description": "Rapid response for urgent plumbing issues any time, day or night."
+      "name": "Water Heater Installation",
+      "description": "Fit and service water heaters for consistent hot water supply."
     }
   ]
 };
