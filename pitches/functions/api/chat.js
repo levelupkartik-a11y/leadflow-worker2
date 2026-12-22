@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hungroo",
+  "name": "Gopal sweets",
   "category": "Food & Beverage",
-  "description": "Hungroo is a trusted Food & Beverage located at QQ3C+2G3, Patel Market, 15D, Sector 15, Chandigarh, 160015, India.",
-  "address": "QQ3C+2G3, Patel Market, 15D, Sector 15, Chandigarh, 160015, India",
-  "phone": "087259 35201",
+  "description": "Gopal sweets is a trusted Food & Beverage located at QQ3C+J5C, 15D, Sector 15, Chandigarh, 160015, India.",
+  "address": "QQ3C+J5C, 15D, Sector 15, Chandigarh, 160015, India",
+  "phone": "097813 00687",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage",
-      "description": "Fresh meals and drinks"
+      "name": "Sweet Treats",
+      "description": "Variety of traditional sweets made with authentic recipes."
     }
   ]
 };
