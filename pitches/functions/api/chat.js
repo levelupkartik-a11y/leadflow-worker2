@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Salman's makeover",
-  "category": "Beauty & Personal Care",
-  "description": "Salman's makeover is a trusted Beauty & Personal Care located at Sco 266, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "Sco 266, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 77107 86444",
+  "name": "Dr. Vipin Sachdeva - Shiv Homeo Hall",
+  "category": "Health & Wellness",
+  "description": "Dr. Vipin Sachdeva - Shiv Homeo Hall is a trusted Health & Wellness located at House no. 3223, City Center, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "House no. 3223, City Center, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98722 17248",
   "hours": "",
   "services": [
     {
-      "name": "Beauty & Personal Care",
-      "description": "Professional beauty and personal care services tailored to your needs."
+      "name": "Health & Wellness Services",
+      "description": "Professional health and wellness care tailored to your needs."
     }
   ]
 };
