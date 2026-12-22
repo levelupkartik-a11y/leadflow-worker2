@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "B.S Tailors",
+  "name": "The Shopgram",
   "category": "Local Business",
-  "description": "B.S Tailors is a trusted Local Business located at booth no. 147, Patel Market, 15D, Sector 15, Chandigarh, 160015, India.",
-  "address": "booth no. 147, Patel Market, 15D, Sector 15, Chandigarh, 160015, India",
-  "phone": "098141 54870",
+  "description": "The Shopgram is a trusted Local Business located at SHOP NO, Main market, 174 & 110, near Dominos, Patel Market, 15D, Sector 15, Chandigarh, 160015, India.",
+  "address": "SHOP NO, Main market, 174 & 110, near Dominos, Patel Market, 15D, Sector 15, Chandigarh, 160015, India",
+  "phone": "079732 26158",
   "hours": "",
-  "services": [
-    {
-      "name": "Clothing Alterations",
-      "description": "Professional stitching and resizing services for your garments."
-    },
-    {
-      "name": "Garment Fitting",
-      "description": "Custom adjustments to ensure the perfect fit for your clothes."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
