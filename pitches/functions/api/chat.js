@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "OM Sai Properties",
+  "name": "YAVA DESIGNS",
   "category": "Local Business",
-  "description": "OM Sai Properties is a trusted Local Business located at House No 14, near gopal sweet pincode 160015, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
-  "address": "House No 14, near gopal sweet pincode 160015, Sector 15-A, Sector 15, Chandigarh, 160015, India",
-  "phone": "079861 21185",
+  "description": "YAVA DESIGNS is a trusted Local Business located at 2838, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "2838, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "078377 77758",
   "hours": "",
   "services": [
     {
-      "name": "Local Services",
-      "description": "We operate as a trusted local business entity serving the Chandigarh community."
+      "name": "Design Consulting",
+      "description": "Professional guidance for your specific design needs."
+    },
+    {
+      "name": "Project Execution",
+      "description": "Local support for completing your design projects."
     }
   ]
 };
