@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "R.K Associates Properties",
+  "name": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh",
   "category": "Professional Services",
-  "description": "R.K Associates Properties is a trusted Professional Services located at 1st Floor, Entry, SCF 27-28, Backside, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "1st Floor, Entry, SCF 27-28, Backside, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98144 44110",
+  "description": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
+  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98779 82678",
   "hours": "",
   "services": [
     {
       "name": "Property Consultation",
-      "description": "Professional advice for property matters. Based in Sector 22, Chandigarh."
+      "description": "Personalized advice on buying, selling and renting properties."
+    },
+    {
+      "name": "Rental Listings",
+      "description": "Curated selection of homes and flats for rent across Chandigarh."
+    },
+    {
+      "name": "Property Dealership",
+      "description": "Assisting clients in purchasing properties with market‑wise pricing."
     }
   ]
 };
