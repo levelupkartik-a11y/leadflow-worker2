@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hollywood salon in sector 22 b",
+  "name": "Glam house Salon - Best Beauty Salon in Chandigarh",
   "category": "Beauty & Personal Care",
-  "description": "Hollywood salon in sector 22 b is a trusted Beauty & Personal Care located at moblie market, sco 1003, near bus stand, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "moblie market, sco 1003, near bus stand, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 86996 87687",
+  "description": "Glam house Salon - Best Beauty Salon in Chandigarh is a trusted Beauty & Personal Care located at Shop no.138, bajwara market, opposite Kisan Bhawan Chowk, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Shop no.138, bajwara market, opposite Kisan Bhawan Chowk, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 75089 91983",
   "hours": "",
   "services": [
     {
-      "name": "Hair Care",
-      "description": "Professional hair styling and grooming services for men and women."
-    },
-    {
-      "name": "Personal Grooming",
-      "description": "Comprehensive personal care treatments to enhance your appearance."
+      "name": "Personal Care",
+      "description": "Professional personal grooming focused on your specific beauty needs."
     }
   ]
 };
