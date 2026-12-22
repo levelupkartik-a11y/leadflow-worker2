@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BAGGA JEWELLERS",
+  "name": "The Silver Shop by Jaipur Jewellers | Silver Shop in Chandigarh | Pure Silver Coin and items in Chanidgarh",
   "category": "Retail",
-  "description": "BAGGA JEWELLERS is a trusted Retail located at S C O 292, Market, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "S C O 292, Market, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 77104 32020",
+  "description": "The Silver Shop by Jaipur Jewellers | Silver Shop in Chandigarh | Pure Silver Coin and items in Chanidgarh is a trusted Retail located at SCO 105, behind Jaipur Jewellers, 35C, Sector 35, Chandigarh, 160035, India.",
+  "address": "SCO 105, behind Jaipur Jewellers, 35C, Sector 35, Chandigarh, 160035, India",
+  "phone": "+91 62395 79831",
   "hours": "",
   "services": [
     {
-      "name": "Jewelry Sales",
-      "description": "Retail of gold, silver, and diamond pieces."
+      "name": "Pure Silver Coins",
+      "description": "High quality pure silver coins available at our Chandigarh location."
+    },
+    {
+      "name": "Silver Items",
+      "description": "Explore our collection of pure silver items at SCO 105 in Sector 35."
     }
   ]
 };
