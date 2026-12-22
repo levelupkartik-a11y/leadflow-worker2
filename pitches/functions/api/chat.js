@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Smt. Prem Lata Memorial Hospital - Medicine Doctor in Chandigarh | Pediatrician in Chandigarh",
-  "category": "Health & Wellness",
-  "description": "Smt. Prem Lata Memorial Hospital - Medicine Doctor in Chandigarh | Pediatrician in Chandigarh is a trusted Health & Wellness located at 3234, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "3234, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 95015 11605",
+  "name": "Mi Store / Mi Studio / Xiaomi Chandigarh",
+  "category": "Retail",
+  "description": "Mi Store / Mi Studio / Xiaomi Chandigarh is a trusted Retail located at sco 323, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India.",
+  "address": "sco 323, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 90411 18889",
   "hours": "",
-  "services": [
-    {
-      "name": "General Medicine",
-      "description": "Comprehensive medical consultations and health services for patients."
-    },
-    {
-      "name": "Pediatric Care",
-      "description": "Specialized health and wellness care for infants, children, and adolescents."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
