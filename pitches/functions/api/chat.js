@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sadbhawna Homoeo Clinic",
+  "name": "Dr Neha Singh",
   "category": "Healthcare",
-  "description": "Sadbhawna Homoeo Clinic is a trusted Healthcare located at 3464, 15D, Sector 15, Chandigarh, 160015, India.",
-  "address": "3464, 15D, Sector 15, Chandigarh, 160015, India",
-  "phone": "094174 49994",
+  "description": "Dr Neha Singh is a trusted Healthcare located at House no 7, opposite Gopal sweets, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
+  "address": "House no 7, opposite Gopal sweets, Sector 15-A, Sector 15, Chandigarh, 160015, India",
+  "phone": "084375 10088",
   "hours": "",
   "services": []
 };
