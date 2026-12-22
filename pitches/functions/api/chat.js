@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Goldi Shah Insurance and Investment Services",
-  "category": "Professional Services",
-  "description": "Goldi Shah Insurance and Investment Services is a trusted Professional Services located at Booths, 156, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booths, 156, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 97811 66786",
+  "name": "Whispering Holidays",
+  "category": "Other",
+  "description": "Whispering Holidays is a trusted Other located at SCO:1068-69, Level-1, Sector-22, Chandigarh, 160022, India.",
+  "address": "SCO:1068-69, Level-1, Sector-22, Chandigarh, 160022, India",
+  "phone": "+91 84275 95244",
   "hours": "",
   "services": [
     {
-      "name": "Insurance Services",
-      "description": "Comprehensive insurance solutions tailored to protect what matters most to you."
+      "name": "Holiday Planning",
+      "description": "Customized holiday planning and travel arrangements tailored to your needs."
     },
     {
-      "name": "Investment Services",
-      "description": "Professional investment guidance to help you grow and secure your financial future."
+      "name": "Tour Packages",
+      "description": "Exciting tour packages designed for unforgettable vacation experiences."
+    },
+    {
+      "name": "Travel Consultation",
+      "description": "Expert guidance and consultation for all your travel requirements."
     }
   ]
 };
