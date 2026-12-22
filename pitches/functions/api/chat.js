@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Navdeep Homoeo Pharmacy",
+  "name": "Vee Kay Homoeo Pharma",
   "category": "Health & Wellness",
-  "description": "Navdeep Homoeo Pharmacy is a trusted Health & Wellness located at S.C.O - 1064-1065, Cabin, No. 2, Himalaya Marg, Sector 22B, Chandigarh, 160022, India.",
-  "address": "S.C.O - 1064-1065, Cabin, No. 2, Himalaya Marg, Sector 22B, Chandigarh, 160022, India",
-  "phone": "+91 98881 12964",
+  "description": "Vee Kay Homoeo Pharma is a trusted Health & Wellness located at SCO 2462 First Floor cabin no.-2, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 2462 First Floor cabin no.-2, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 99882 69963",
   "hours": "",
   "services": [
     {
-      "name": "Homeopathic Medicines",
-      "description": "A wide selection of certified homeopathic medicines for common ailments."
+      "name": "Homeopathic Pharmacy",
+      "description": "We specialize in homeopathic health products in Chandigarh."
     },
     {
-      "name": "Personalized Consultation",
-      "description": "One‑on‑one guidance to choose the right remedy for your health needs."
+      "name": "Wellness Support",
+      "description": "Trusted support for your general health needs."
     }
   ]
 };
