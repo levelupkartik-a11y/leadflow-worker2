@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shebella Beauty Parlour",
+  "name": "Devisha Makeup Salon",
   "category": "Beauty & Wellness",
-  "description": "Shebella Beauty Parlour is a trusted Beauty & Wellness located at 3553, behind Bk 37 bakery, 15D, Sector 15, Chandigarh, 160015, India.",
-  "address": "3553, behind Bk 37 bakery, 15D, Sector 15, Chandigarh, 160015, India",
-  "phone": "098784 36954",
+  "description": "Devisha Makeup Salon is a trusted Beauty & Wellness located at Sector 15-A, Sector 15, Chandigarh, 160015, India.",
+  "address": "Sector 15-A, Sector 15, Chandigarh, 160015, India",
+  "phone": "088476 98260",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Professional Makeup",
+      "description": "Skilled makeup application for your special events."
+    },
+    {
+      "name": "Wellness Services",
+      "description": "Holistic beauty treatments designed for relaxation and care."
+    }
+  ]
 };
     
     const systemPrompt = {
