@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Silver Shop by Jaipur Jewellers | Silver Shop in Chandigarh | Pure Silver Coin and items in Chanidgarh",
+  "name": "Swarn Ganga Jewellers",
   "category": "Retail",
-  "description": "The Silver Shop by Jaipur Jewellers | Silver Shop in Chandigarh | Pure Silver Coin and items in Chanidgarh is a trusted Retail located at SCO 105, behind Jaipur Jewellers, 35C, Sector 35, Chandigarh, 160035, India.",
-  "address": "SCO 105, behind Jaipur Jewellers, 35C, Sector 35, Chandigarh, 160035, India",
-  "phone": "+91 62395 79831",
+  "description": "Swarn Ganga Jewellers is a trusted Retail located at Sco 103, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "Sco 103, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 93161 16078",
   "hours": "",
   "services": [
     {
-      "name": "Pure Silver Coins",
-      "description": "High quality pure silver coins available at our Chandigarh location."
+      "name": "Jewelry Retail",
+      "description": "Browse and purchase jewelry items at our store."
     },
     {
-      "name": "Silver Items",
-      "description": "Explore our collection of pure silver items at SCO 105 in Sector 35."
+      "name": "In-Store Consultation",
+      "description": "Visit the shop to view inventory and ask questions."
     }
   ]
 };
