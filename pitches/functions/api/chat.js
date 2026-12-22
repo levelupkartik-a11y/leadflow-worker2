@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bobba Bobba and Hungroo Cafe",
+  "name": "Hungroo",
   "category": "Food & Beverage",
-  "description": "Bobba Bobba and Hungroo Cafe is a trusted Food & Beverage located at Bay Shop 42, 15D, Sector 15, Chandigarh, 160015, India.",
-  "address": "Bay Shop 42, 15D, Sector 15, Chandigarh, 160015, India",
-  "phone": "073378 95786",
+  "description": "Hungroo is a trusted Food & Beverage located at QQ3C+2G3, Patel Market, 15D, Sector 15, Chandigarh, 160015, India.",
+  "address": "QQ3C+2G3, Patel Market, 15D, Sector 15, Chandigarh, 160015, India",
+  "phone": "087259 35201",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Food & Beverage",
+      "description": "Fresh meals and drinks"
+    }
+  ]
 };
     
     const systemPrompt = {
