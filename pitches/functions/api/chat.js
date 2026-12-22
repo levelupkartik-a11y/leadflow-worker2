@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Real Bakery",
+  "name": "AM Bakers Chandigarh",
   "category": "Food & Beverage",
-  "description": "Real Bakery is a trusted Food & Beverage located at S.C.F 18, Sector 15C, 15C, Sector 15, Chandigarh, 160015, India.",
-  "address": "S.C.F 18, Sector 15C, 15C, Sector 15, Chandigarh, 160015, India",
-  "phone": "098889 94483",
+  "description": "AM Bakers Chandigarh is a trusted Food & Beverage located at House no. 306, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
+  "address": "House no. 306, Sector 15-A, Sector 15, Chandigarh, 160015, India",
+  "phone": "098141 96127",
   "hours": "",
-  "services": [
-    {
-      "name": "Bread",
-      "description": "Artisan loaves baked fresh daily."
-    },
-    {
-      "name": "Pastry",
-      "description": "Sweet and savory pastries served hot."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
