@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Imran Painter Contractor",
+  "name": "Vinod Rathour painter mistre Chandigarh in mohali",
   "category": "Home Services",
-  "description": "Imran Painter Contractor is a trusted Home Services located at Shop No-28, NAC Rd, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No-28, NAC Rd, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98155 14457",
+  "description": "Vinod Rathour painter mistre Chandigarh in mohali is a trusted Home Services located at Sector 48A, Sector 48, Chandigarh, 160047, India.",
+  "address": "Sector 48A, Sector 48, Chandigarh, 160047, India",
+  "phone": "+91 98765 32057",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Interior Painting",
+      "description": "Refresh rooms with smooth, even coats using high‑quality paints."
+    },
+    {
+      "name": "Exterior Painting",
+      "description": "Protect your home’s façade with durable weather‑resistant paint."
+    },
+    {
+      "name": "Wall Finishing",
+      "description": "Smooth imperfections and prime walls for a flawless paint job."
+    }
+  ]
 };
     
     const systemPrompt = {
