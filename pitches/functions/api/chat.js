@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Holiday Nation",
+  "name": "Munna Tour & Travel - One Way & Round Trip Travel Agency in Chandigarh",
   "category": "Other",
-  "description": "Holiday Nation is a trusted Other located at First Floor, Plot No. 25, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "First Floor, Plot No. 25, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 83604 84751",
+  "description": "Munna Tour & Travel - One Way & Round Trip Travel Agency in Chandigarh is a trusted Other located at Shop no -477, Bank Wali Gali, near Railway Station Road, Daria, Chandigarh, 160101, India.",
+  "address": "Shop no -477, Bank Wali Gali, near Railway Station Road, Daria, Chandigarh, 160101, India",
+  "phone": "+91 98783 53645",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "One‑Way Ticket Booking",
+      "description": "We book one‑way travel tickets for buses, trains, and flights based on your needs."
+    },
+    {
+      "name": "Round‑Trip Ticket Booking",
+      "description": "We handle round‑trip bookings, ensuring convenient travel plans for your return journey."
+    },
+    {
+      "name": "Custom Travel Planning",
+      "description": "We provide customized itineraries to fit your schedule and budget."
+    }
+  ]
 };
     
     const systemPrompt = {
