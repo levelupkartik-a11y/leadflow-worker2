@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Royal Aquarium & Fish Wholesale World",
-  "category": "aquarium",
+  "name": "My Pets Mart",
+  "category": "pet store",
   "description": "",
-  "address": "Plot number -982, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "075390 75391",
-  "hours": "Monday: 10:00 AM – 9:00 PM, Tuesday: Closed, Wednesday: 10:00 AM – 9:00 PM, Thursday: 10:00 AM – 9:00 PM, Friday: 10:00 AM – 9:00 PM, Saturday: 10:00 AM – 9:00 PM, Sunday: 12:00 – 8:00 PM",
-  "services": [
-    {
-      "name": "Live Fish Wholesale",
-      "description": "Supply of healthy freshwater and marine fish for retailers and enthusiasts."
-    },
-    {
-      "name": "Aquarium Equipment",
-      "description": "Provide tanks, filters, lighting, and décor from reputable brands."
-    },
-    {
-      "name": "Setup Consultation",
-      "description": "Advice on tank design, stocking, and maintenance for optimal fish health."
-    }
-  ]
+  "address": "Bayshop, PQFH+V62, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India",
+  "phone": "095010 10960",
+  "hours": "Monday: 9:30 AM – 8:30 PM, Tuesday: 9:30 AM – 8:30 PM, Wednesday: 9:30 AM – 8:30 PM, Thursday: 9:30 AM – 8:30 PM, Friday: 9:30 AM – 8:30 PM, Saturday: 9:30 AM – 8:30 PM, Sunday: 9:30 AM – 8:30 PM",
+  "services": []
 };
     
     const systemPrompt = {
