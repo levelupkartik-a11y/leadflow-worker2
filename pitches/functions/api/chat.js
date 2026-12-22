@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Regal Aquarium & Fish Wholesale Pet World",
+  "name": "Azad Aquariums and Fortune fish",
   "category": "pet store",
   "description": "",
-  "address": "SCO 72, near Japanese Garden, Sector 31-C, Sector 31, Chandigarh, 160030, India",
-  "phone": "098889 99418",
-  "hours": "Monday: 10:00 AM – 10:00 PM, Tuesday: 10:00 AM – 10:00 PM, Wednesday: 10:00 AM – 10:00 PM, Thursday: 10:00 AM – 10:00 PM, Friday: 10:00 AM – 10:00 PM, Saturday: 10:00 AM – 10:00 PM, Sunday: 10:00 AM – 10:00 PM",
-  "services": [
-    {
-      "name": "Live Fish Wholesale",
-      "description": "Bulk fresh fish for home and commercial aquariums."
-    },
-    {
-      "name": "Aquarium Equipment",
-      "description": "Filters, heaters, lighting, and décor for healthy tanks."
-    },
-    {
-      "name": "Pet Supplies",
-      "description": "Food, vitamins, and care products for fish and other pets."
-    }
-  ]
+  "address": "Azad Printers Building, 144, press site, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "098140 11543",
+  "hours": "Monday: 10:00 AM – 7:00 PM, Tuesday: 10:00 AM – 7:00 PM, Wednesday: 10:00 AM – 7:00 PM, Thursday: 10:00 AM – 7:00 PM, Friday: 10:00 AM – 7:00 PM, Saturday: 10:00 AM – 7:00 PM, Sunday: 10:00 AM – 7:00 PM",
+  "services": []
 };
     
     const systemPrompt = {
