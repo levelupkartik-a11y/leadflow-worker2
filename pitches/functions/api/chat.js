@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kurl-on Mattresses and Handloom Items - Kartar Chand Dua & Sons",
+  "name": "Vardhman furnishing",
   "category": "Retail",
-  "description": "Kurl-on Mattresses and Handloom Items - Kartar Chand Dua & Sons is a trusted Retail located at SCO 3031, opp. Kisan Bhawan Chowk, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 3031, opp. Kisan Bhawan Chowk, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 97797 66032",
+  "description": "Vardhman furnishing is a trusted Retail located at Sco 3037, 3038, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Sco 3037, 3038, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98883 42003",
   "hours": "",
   "services": [
     {
-      "name": "Kurl-on Mattresses",
-      "description": "Quality mattresses designed for comfortable and durable sleep."
-    },
-    {
-      "name": "Handloom Items",
-      "description": "Curated collection of traditional handloom textiles and fabrics."
+      "name": "Retail Furnishing",
+      "description": "Explore products at our trusted retail location in Sector 22D."
     }
   ]
 };
