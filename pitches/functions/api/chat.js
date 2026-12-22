@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Manyya Antiques and Home Decor",
+  "name": "Shree Handloom",
   "category": "Retail",
-  "description": "Manyya Antiques and Home Decor is a trusted Retail located at SCO 1113, 1st floor, next to Rama Store, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 1113, 1st floor, next to Rama Store, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 70180 85593",
+  "description": "Shree Handloom is a trusted Retail located at SCO-3024, Shop No.- 3024-B, SCO-3024, Dakshin Marg, opp. Kisan Bhawan, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO-3024, Shop No.- 3024-B, SCO-3024, Dakshin Marg, opp. Kisan Bhawan, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 99155 04618",
   "hours": "",
   "services": [
     {
-      "name": "Antique Sales",
-      "description": "Browse a selection of trusted antique items for collection or display."
+      "name": "Handloom Retail",
+      "description": "Browse a selection of handloom products."
     },
     {
-      "name": "Home Decor",
-      "description": "Enhance your living space with curated decorative accessories and accents."
+      "name": "In-Store Shopping",
+      "description": "Visit our physical location in Sector 22D."
     }
   ]
 };
