@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chai Sutta Bar",
-  "category": "Food & Beverage",
-  "description": "Chai Sutta Bar is a trusted Food & Beverage located at Booths, 58, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booths, 58, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 84272 68353",
+  "name": "Goldi Shah Insurance and Investment Services",
+  "category": "Professional Services",
+  "description": "Goldi Shah Insurance and Investment Services is a trusted Professional Services located at Booths, 156, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booths, 156, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 97811 66786",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Services",
-      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
+      "name": "Insurance Services",
+      "description": "Comprehensive insurance solutions tailored to protect what matters most to you."
+    },
+    {
+      "name": "Investment Services",
+      "description": "Professional investment guidance to help you grow and secure your financial future."
     }
   ]
 };
