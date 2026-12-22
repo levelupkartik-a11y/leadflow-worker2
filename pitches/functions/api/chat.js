@@ -76,13 +76,30 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Arman plumber",
+  "name": "MD MOMIN plumber",
   "category": "plumber",
   "description": "",
-  "address": "House no 2621, Block A, Sector 49, Chandigarh, 160047, India",
-  "phone": "062831 02989",
+  "address": "1078 /A, Small Flats, Dhanas, Chandigarh, 160025, India",
+  "phone": "098783 90480",
   "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours",
-  "services": []
+  "services": [
+    {
+      "name": "Leak Repair",
+      "description": "Identify and fix residential or commercial leaks quickly to prevent water damage."
+    },
+    {
+      "name": "Pipe Installation",
+      "description": "Install new water supply or drainage pipes using quality materials for lasting performance."
+    },
+    {
+      "name": "Drain Cleaning",
+      "description": "Clear clogged drains with professional tools to restore normal flow."
+    },
+    {
+      "name": "Emergency Services",
+      "description": "Rapid response for urgent plumbing issues any time, day or night."
+    }
+  ]
 };
     
     const systemPrompt = {
