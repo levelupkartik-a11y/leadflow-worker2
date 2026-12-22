@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NNEW SMILE CLINIC | Dr. Deepika Gupta | Best Dental Clinic in Chandigarh",
-  "category": "Health & Wellness",
-  "description": "NNEW SMILE CLINIC | Dr. Deepika Gupta | Best Dental Clinic in Chandigarh is a trusted Health & Wellness located at SCO 49, 50-51, near CMC Hospital, 17C, Chandigarh, 160017, India.",
-  "address": "SCO 49, 50-51, near CMC Hospital, 17C, Chandigarh, 160017, India",
-  "phone": "+91 94174 06022",
+  "name": "Veekay Property Dealers (Regd.)",
+  "category": "Professional Services",
+  "description": "Veekay Property Dealers (Regd.) is a trusted Professional Services located at SCO 1116-1117, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 1116-1117, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98144 66788",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Property Services",
+      "description": "Professional property dealing services in Chandigarh."
+    }
+  ]
 };
     
     const systemPrompt = {
