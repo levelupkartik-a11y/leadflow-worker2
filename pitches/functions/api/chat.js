@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pharmacy Care",
+  "name": "DUGGAL MEDICAL STORE & CLINIC (HOMOEOPATHIC MEDICINES)",
   "category": "Health & Wellness",
-  "description": "Pharmacy Care is a trusted Health & Wellness located at Shop No 04, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Shop No 04, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98288 41957",
+  "description": "DUGGAL MEDICAL STORE & CLINIC (HOMOEOPATHIC MEDICINES) is a trusted Health & Wellness located at S.C.O. 2469, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "S.C.O. 2469, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98762 57272",
   "hours": "",
   "services": [
     {
-      "name": "Pharmacy Services",
-      "description": "Comprehensive pharmaceutical support for your health needs."
+      "name": "Homoeopathic Medicines",
+      "description": "We supply a range of homoeopathic remedies for various health conditions."
+    },
+    {
+      "name": "Medical Consultations",
+      "description": "Our clinic offers professional advice and care for patients."
     }
   ]
 };
