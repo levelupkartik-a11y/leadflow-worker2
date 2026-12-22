@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "White box dry cleaner",
+  "name": "The Delicate Sofa Dry Cleaners",
   "category": "laundry",
   "description": "",
-  "address": "309D, Gali No. 7, near Aman karyana store, Daria, Chandigarh, 160101, India",
-  "phone": "086999 97613",
-  "hours": "Monday: 10:00 AM – 9:30 PM, Tuesday: 10:00 AM – 9:30 PM, Wednesday: 10:00 AM – 9:30 PM, Thursday: 10:00 AM – 9:30 PM, Friday: 10:00 AM – 9:30 PM, Saturday: 10:00 AM – 9:30 PM, Sunday: 10:00 AM – 9:30 PM",
+  "address": "2271 Phase, 2, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "098881 06492",
+  "hours": "Monday: 6:00 AM – 10:00 PM, Tuesday: 6:00 AM – 10:00 PM, Wednesday: 6:00 AM – 10:00 PM, Thursday: 6:00 AM – 10:00 PM, Friday: 6:00 AM – 10:00 PM, Saturday: 6:00 AM – 10:00 PM, Sunday: 6:00 AM – 10:00 PM",
   "services": [
     {
       "name": "Dry Cleaning",
-      "description": "Removes stains and preserves the look of suits, dresses, and delicate items."
+      "description": "Professional cleaning for delicate garments and formal wear"
     },
     {
       "name": "Wash & Fold",
-      "description": "Freshly washed, neatly folded clothes ready for pickup or delivery."
+      "description": "Efficient laundry service for everyday clothing"
     },
     {
-      "name": "Stain Treatment",
-      "description": "Targeted care for tough spots using safe, fabric‑friendly solutions."
+      "name": "Upholstery Cleaning",
+      "description": "Specialized care for sofas and household fabrics"
     }
   ]
 };
