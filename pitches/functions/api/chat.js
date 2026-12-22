@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sanjeev Dua ( Lawyer)",
-  "category": "Food & Beverage",
-  "description": "Sanjeev Dua ( Lawyer) is a trusted Food & Beverage located at 3556, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "3556, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 97805 24324",
+  "name": "S. Ghai & Associates",
+  "category": "Professional Services",
+  "description": "S. Ghai & Associates is a trusted Professional Services located at HOUSE NO.2187 F. FLOOR LANE 3B Near Congress Bhawan, 35C, Chandigarh, 160022, India.",
+  "address": "HOUSE NO.2187 F. FLOOR LANE 3B Near Congress Bhawan, 35C, Chandigarh, 160022, India",
+  "phone": "+91 98141 96596",
   "hours": "",
   "services": [
     {
-      "name": "Dine‑In",
-      "description": "Enjoy meals in a comfortable, clean setting."
-    },
-    {
-      "name": "Takeaway",
-      "description": "Order ahead and pick up your food quickly."
-    },
-    {
-      "name": "Catering",
-      "description": "Custom menus for events and gatherings."
+      "name": "Professional Consultation",
+      "description": "Expert advisory and professional services tailored to your needs."
     }
   ]
 };
