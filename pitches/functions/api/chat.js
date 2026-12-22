@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ghazal Restaurant",
+  "name": "The Sip Society",
   "category": "Food & Beverage",
-  "description": "Ghazal Restaurant is a trusted Food & Beverage located at SCO 189 190-191, Road, near Bridge, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India.",
-  "address": "SCO 189 190-191, Road, near Bridge, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India",
-  "phone": "098140 18378",
+  "description": "The Sip Society is a trusted Food & Beverage located at First floor, SCO 21, opposite Hotel Mountview 160011, 10D, Sector 10, Chandigarh, 160011, India.",
+  "address": "First floor, SCO 21, opposite Hotel Mountview 160011, 10D, Sector 10, Chandigarh, 160011, India",
+  "phone": "077107 77101",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Food & Beverage Offerings",
+      "description": "Providing a range of drinks and light bites in a comfortable setting"
+    }
+  ]
 };
     
     const systemPrompt = {
