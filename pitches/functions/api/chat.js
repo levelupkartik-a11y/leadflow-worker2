@@ -76,24 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Honey Properties Tolet And Sale Purchase",
-  "category": "Local Business",
-  "description": "Honey Properties Tolet And Sale Purchase is a trusted Local Business located at House No. 1226, Sector 15-B, Taluja Rd, 15B, Sector 15, Chandigarh, 160015, India.",
-  "address": "House No. 1226, Sector 15-B, Taluja Rd, 15B, Sector 15, Chandigarh, 160015, India",
-  "phone": "078883 99849",
+  "name": "Durga Properties",
+  "category": "Real Estate",
+  "description": "Durga Properties is a trusted Real Estate located at 13, near panjab University, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
+  "address": "13, near panjab University, Sector 15-A, Sector 15, Chandigarh, 160015, India",
+  "phone": "098728 01315",
   "hours": "",
   "services": [
     {
-      "name": "Property Leasing",
-      "description": "We facilitate lease agreements for residential and commercial properties."
+      "name": "Buying & Selling",
+      "description": "Assistance in purchasing or selling residential and commercial properties."
     },
     {
-      "name": "Property Sales",
-      "description": "We assist buyers in purchasing homes and commercial spaces."
+      "name": "Rental Management",
+      "description": "Full-service property rental management."
     },
     {
-      "name": "Purchase Assistance",
-      "description": "We guide clients through property purchase processes and paperwork."
+      "name": "Property Valuation",
+      "description": "Accurate market valuations for informed decisions."
+    },
+    {
+      "name": "Real Estate Consulting",
+      "description": "Professional advice on market trends and investment opportunities."
     }
   ]
 };
