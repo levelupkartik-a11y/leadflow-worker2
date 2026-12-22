@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Maharaja Uniwear",
+  "name": "Kashish Boutique",
   "category": "Retail",
-  "description": "Maharaja Uniwear is a trusted Retail located at 1st Floor SCO 2427, 28, Sector 22, Chandigarh, 160022, India.",
-  "address": "1st Floor SCO 2427, 28, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98148 33925",
+  "description": "Kashish Boutique is a trusted Retail located at shop No 56, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "shop No 56, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 99882 41200",
   "hours": "",
   "services": [
     {
-      "name": "Retail Services",
-      "description": "General retail services available at our Sector 22 location."
+      "name": "Fashion Retail",
+      "description": "Browse a variety of clothing and accessories."
+    },
+    {
+      "name": "In-Store Shopping",
+      "description": "Visit our physical shop for a hands-on experience."
     }
   ]
 };
