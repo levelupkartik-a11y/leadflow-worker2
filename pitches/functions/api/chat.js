@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Uppal Properties",
+  "name": "Chadha Property Consultant",
   "category": "Professional Services",
-  "description": "Uppal Properties is a trusted Professional Services located at Booth 225, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "Booth 225, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98140 33115",
+  "description": "Chadha Property Consultant is a trusted Professional Services located at No. 14, Cabin No. 27, 2nd Floor, Flowers Market, Quite Office, Sector 35A, Chandigarh, 160022, India.",
+  "address": "No. 14, Cabin No. 27, 2nd Floor, Flowers Market, Quite Office, Sector 35A, Chandigarh, 160022, India",
+  "phone": "+91 98141 08377",
   "hours": "",
   "services": [
     {
       "name": "Professional Services",
-      "description": "Reliable and expert professional services tailored to meet your needs."
-    },
-    {
-      "name": "Consultation",
-      "description": "Visit our Chandigarh office for professional guidance and support."
+      "description": "Reliable professional services tailored to your needs."
     }
   ]
 };
