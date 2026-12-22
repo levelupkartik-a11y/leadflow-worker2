@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ajai Property Consultants",
-  "category": "Professional Services",
-  "description": "Ajai Property Consultants is a trusted Professional Services located at SCF-27-28, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCF-27-28, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 62396 47012",
+  "name": "Popular Book Store",
+  "category": "Retail",
+  "description": "Popular Book Store is a trusted Retail located at SCO 5-6, CMC Rd, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 5-6, CMC Rd, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 89682 99490",
   "hours": "",
   "services": [
     {
-      "name": "Property Consultation",
-      "description": "Professional advice on property transactions and management."
-    },
-    {
-      "name": "Local Sector 22 Expertise",
-      "description": "In-depth knowledge of the Sector 22 area in Chandigarh."
+      "name": "Book Retail",
+      "description": "Browse our selection of books and literary items."
     }
   ]
 };
