@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "POLUPUREDDI RAMANA STORE",
+  "name": "Shiv Namkeen",
   "category": "Retail",
-  "description": "POLUPUREDDI RAMANA STORE is a trusted Retail located at FIRST FLOOR, Mobile Phone Market, SCO 141, Sector 22 Market Rd, Sector 22A, Sector 22, Chandigarh, 160022, India.",
-  "address": "FIRST FLOOR, Mobile Phone Market, SCO 141, Sector 22 Market Rd, Sector 22A, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 77027 86570",
+  "description": "Shiv Namkeen is a trusted Retail located at Booth No. 67, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booth No. 67, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 84272 82930",
   "hours": "",
   "services": [
     {
-      "name": "Retail Services",
-      "description": "General retail operations located in the Mobile Phone Market."
+      "name": "Snack Retail",
+      "description": "Purchase authentic Indian namkeen and snacks."
     }
   ]
 };
