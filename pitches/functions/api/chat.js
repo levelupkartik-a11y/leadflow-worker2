@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jithe Tea Othe Me",
+  "name": "Chai Sutta Bar",
   "category": "Food & Beverage",
-  "description": "Jithe Tea Othe Me is a trusted Food & Beverage located at Bay Booth, 4284, Sector 22D, Sector 22, Chandigarh, 160023, India.",
-  "address": "Bay Booth, 4284, Sector 22D, Sector 22, Chandigarh, 160023, India",
-  "phone": "+91 82840 30022",
+  "description": "Chai Sutta Bar is a trusted Food & Beverage located at Booths, 58, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booths, 58, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 84272 68353",
   "hours": "",
   "services": [
     {
-      "name": "Tea and Beverages",
-      "description": "Enjoy a refreshing selection of tea and other beverages in Sector 22, Chandigarh."
-    },
-    {
-      "name": "Food & Refreshments",
-      "description": "Delicious food offerings available at our Chandigarh location."
+      "name": "Food & Beverage Services",
+      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
     }
   ]
 };
