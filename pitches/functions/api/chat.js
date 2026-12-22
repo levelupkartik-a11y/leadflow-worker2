@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Popular Book Store",
-  "category": "Retail",
-  "description": "Popular Book Store is a trusted Retail located at SCO 5-6, CMC Rd, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 5-6, CMC Rd, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 89682 99490",
+  "name": "tyre repair and mechanic",
+  "category": "Home Services",
+  "description": "tyre repair and mechanic is a trusted Home Services located at Emm pee motors, BPCL Peter pump, near Bijwara Market, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "Emm pee motors, BPCL Peter pump, near Bijwara Market, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98769 75986",
   "hours": "",
   "services": [
     {
-      "name": "Book Retail",
-      "description": "Browse our selection of books and literary items."
+      "name": "Tyre Repair",
+      "description": "Professional repair for punctures and tire damage."
+    },
+    {
+      "name": "Mechanic Services",
+      "description": "General mechanical maintenance and inspections."
     }
   ]
 };
