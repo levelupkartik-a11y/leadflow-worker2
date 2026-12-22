@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Veekay Property Dealers (Regd.)",
-  "category": "Professional Services",
-  "description": "Veekay Property Dealers (Regd.) is a trusted Professional Services located at SCO 1116-1117, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 1116-1117, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98144 66788",
+  "name": "Brown Baking Company | Bakery in Chandigarh",
+  "category": "Food & Beverage",
+  "description": "Brown Baking Company | Bakery in Chandigarh is a trusted Food & Beverage located at Plot no. 91, 2, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot no. 91, 2, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 98326 20000",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Baked Goods",
+      "description": "Freshly baked products from a trusted local bakery in Chandigarh."
+    }
+  ]
 };
     
     const systemPrompt = {
