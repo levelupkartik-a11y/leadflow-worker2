@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "King Chinese Bowl Sector 15 Chandigarh",
+  "name": "Ghazal Restaurant",
   "category": "Food & Beverage",
-  "description": "King Chinese Bowl Sector 15 Chandigarh is a trusted Food & Beverage located at 229, Patel Market, 15D, Sector 15, Chandigarh, 160015, India.",
-  "address": "229, Patel Market, 15D, Sector 15, Chandigarh, 160015, India",
-  "phone": "078372 29115",
+  "description": "Ghazal Restaurant is a trusted Food & Beverage located at SCO 189 190-191, Road, near Bridge, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India.",
+  "address": "SCO 189 190-191, Road, near Bridge, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India",
+  "phone": "098140 18378",
   "hours": "",
   "services": []
 };
