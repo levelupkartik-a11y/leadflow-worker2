@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gulzaar Unisex Salon",
-  "category": "Beauty & Personal Care",
-  "description": "Gulzaar Unisex Salon is a trusted Beauty & Personal Care located at Shop no: 64, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Shop no: 64, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 83608 33308",
+  "name": "IL Forno Magico",
+  "category": "Food & Beverage",
+  "description": "IL Forno Magico is a trusted Food & Beverage located at Eating House , Hotel Aroma Complex, Chandigarh, 160022, India.",
+  "address": "Eating House , Hotel Aroma Complex, Chandigarh, 160022, India",
+  "phone": "+91 70098 87226",
   "hours": "",
   "services": []
 };
