@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Perfect Impression",
+  "name": "Sahiba Creations",
   "category": "Local Business",
-  "description": "Perfect Impression is a trusted Local Business located at Booth no 258, Patel Market, 15D, Sector 15, Chandigarh, 160015, India.",
-  "address": "Booth no 258, Patel Market, 15D, Sector 15, Chandigarh, 160015, India",
-  "phone": "097807 36024",
+  "description": "Sahiba Creations is a trusted Local Business located at shop no 39, Bay, 15D, Sector 15, Chandigarh, 160015, India.",
+  "address": "shop no 39, Bay, 15D, Sector 15, Chandigarh, 160015, India",
+  "phone": "098147 18112",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Services",
+      "description": "Please contact us for specific service details."
+    }
+  ]
 };
     
     const systemPrompt = {
