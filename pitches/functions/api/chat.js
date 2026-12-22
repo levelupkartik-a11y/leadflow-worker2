@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "My Pets Mart",
-  "category": "pet store",
+  "name": "Tricity Kennels",
+  "category": "pet boarding service",
   "description": "",
-  "address": "Bayshop, PQFH+V62, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India",
-  "phone": "095010 10960",
-  "hours": "Monday: 9:30 AM – 8:30 PM, Tuesday: 9:30 AM – 8:30 PM, Wednesday: 9:30 AM – 8:30 PM, Thursday: 9:30 AM – 8:30 PM, Friday: 9:30 AM – 8:30 PM, Saturday: 9:30 AM – 8:30 PM, Sunday: 9:30 AM – 8:30 PM",
-  "services": []
+  "address": "H.B. NO 375, Kochar Farms, Rajiv Gandhi Technology Park, Shastri Nagar, Kishangarh, Chandigarh, 160101, India",
+  "phone": "098555 01155",
+  "hours": "Monday: 8:00 AM – 8:00 PM, Tuesday: 8:00 AM – 8:00 PM, Wednesday: 8:00 AM – 8:00 PM, Thursday: 8:00 AM – 8:00 PM, Friday: 8:00 AM – 8:00 PM, Saturday: 8:00 AM – 8:00 PM, Sunday: 8:00 AM – 8:00 PM",
+  "services": [
+    {
+      "name": "Overnight Boarding",
+      "description": "Climate‑controlled kennels with daily feeding and exercise for dogs and cats."
+    },
+    {
+      "name": "Daytime Care",
+      "description": "Supervised play, meals, and rest for pets while owners are at work."
+    },
+    {
+      "name": "Pet Playtime",
+      "description": "Safe indoor and outdoor areas for socialising and exercise."
+    }
+  ]
 };
     
     const systemPrompt = {
