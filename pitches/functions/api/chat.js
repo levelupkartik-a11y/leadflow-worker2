@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Churi House 22",
+  "name": "Jithe Tea Othe Me",
   "category": "Food & Beverage",
-  "description": "Churi House 22 is a trusted Food & Beverage located at 4284, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "4284, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 92530 59959",
+  "description": "Jithe Tea Othe Me is a trusted Food & Beverage located at Bay Booth, 4284, Sector 22D, Sector 22, Chandigarh, 160023, India.",
+  "address": "Bay Booth, 4284, Sector 22D, Sector 22, Chandigarh, 160023, India",
+  "phone": "+91 82840 30022",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Tea and Beverages",
+      "description": "Enjoy a refreshing selection of tea and other beverages in Sector 22, Chandigarh."
+    },
+    {
+      "name": "Food & Refreshments",
+      "description": "Delicious food offerings available at our Chandigarh location."
+    }
+  ]
 };
     
     const systemPrompt = {
