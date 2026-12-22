@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kapda Market - Cheap Winter Clothes",
+  "name": "Perfect Impression",
   "category": "Local Business",
-  "description": "Kapda Market - Cheap Winter Clothes is a trusted Local Business located at QQ3G+P92, Behind Sector 15-A Park(near book market, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
-  "address": "QQ3G+P92, Behind Sector 15-A Park(near book market, Sector 15-A, Sector 15, Chandigarh, 160015, India",
-  "phone": "088778 35037",
+  "description": "Perfect Impression is a trusted Local Business located at Booth no 258, Patel Market, 15D, Sector 15, Chandigarh, 160015, India.",
+  "address": "Booth no 258, Patel Market, 15D, Sector 15, Chandigarh, 160015, India",
+  "phone": "097807 36024",
   "hours": "",
-  "services": [
-    {
-      "name": "Apparel Sales",
-      "description": "Retail of winter clothing for all ages"
-    },
-    {
-      "name": "Seasonal Promotions",
-      "description": "Special discounts on winter collections"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
