@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Turban Centre",
+  "name": "PHIROZI COLLECTION",
   "category": "Retail",
-  "description": "Turban Centre is a trusted Retail located at 1002, Udyog Path, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "1002, Udyog Path, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98146 36376",
+  "description": "PHIROZI COLLECTION is a trusted Retail located at SCF 3, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCF 3, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 89088 88827",
   "hours": "",
   "services": [
     {
-      "name": "Everyday Essentials",
-      "description": "A selection of household items, groceries, and personal care products for daily convenience."
+      "name": "General Retail",
+      "description": "We offer a trusted shopping experience at our Sector 22 location."
     },
     {
-      "name": "Seasonal Specials",
-      "description": "Curated seasonal merchandise and gifts to celebrate holidays and festivals."
-    },
-    {
-      "name": "Customer Assistance",
-      "description": "Personalized help from knowledgeable staff to find the right products quickly."
+      "name": "Location Access",
+      "description": "Find us easily at SCF 3, Sector 22D, Sector 22, Chandigarh."
     }
   ]
 };
