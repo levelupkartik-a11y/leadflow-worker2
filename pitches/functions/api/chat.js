@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The king collection",
+  "name": "Hans Collection |best ladies designer suits in Chandigarh",
   "category": "Retail",
-  "description": "The king collection is a trusted Retail located at SHOP NO - 305, Shastri Market Rd, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "SHOP NO - 305, Shastri Market Rd, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98880 11331",
+  "description": "Hans Collection |best ladies designer suits in Chandigarh is a trusted Retail located at Garrage no 3, Sector 22D, Chandigarh, 160022, India.",
+  "address": "Garrage no 3, Sector 22D, Chandigarh, 160022, India",
+  "phone": "+91 95924 31513",
   "hours": "",
   "services": [
     {
-      "name": "In-Store Shopping",
-      "description": "Browse our collection at our Chandigarh location."
-    },
-    {
-      "name": "Market Access",
-      "description": "Located on Shastri Market Road for easy access."
+      "name": "Ladies Designer Suits",
+      "description": "Browse a curated selection of designer suits for women. Ideal for festive and formal occasions."
     }
   ]
 };
