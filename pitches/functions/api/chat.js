@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Delicate Sofa Dry Cleaners",
+  "name": "Snowwhite Dry Cleaners",
   "category": "laundry",
   "description": "",
-  "address": "2271 Phase, 2, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "098881 06492",
-  "hours": "Monday: 6:00 AM – 10:00 PM, Tuesday: 6:00 AM – 10:00 PM, Wednesday: 6:00 AM – 10:00 PM, Thursday: 6:00 AM – 10:00 PM, Friday: 6:00 AM – 10:00 PM, Saturday: 6:00 AM – 10:00 PM, Sunday: 6:00 AM – 10:00 PM",
+  "address": "SCO No-13, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "079867 69814",
+  "hours": "Monday: 10:00 AM – 8:30 PM, Tuesday: 10:00 AM – 8:30 PM, Wednesday: 10:00 AM – 8:30 PM, Thursday: 10:00 AM – 8:30 PM, Friday: 10:00 AM – 8:30 PM, Saturday: 10:00 AM – 8:30 PM, Sunday: 10:00 AM – 8:30 PM",
   "services": [
     {
       "name": "Dry Cleaning",
-      "description": "Professional cleaning for delicate garments and formal wear"
+      "description": "Expert removal of stains and odors, preserving fabric quality"
     },
     {
       "name": "Wash & Fold",
-      "description": "Efficient laundry service for everyday clothing"
+      "description": "Quick washing, drying, and folding for everyday garments"
     },
     {
-      "name": "Upholstery Cleaning",
-      "description": "Specialized care for sofas and household fabrics"
+      "name": "Ironing",
+      "description": "Crisp, wrinkle‑free finishing for shirts, trousers, and dresses"
     }
   ]
 };
