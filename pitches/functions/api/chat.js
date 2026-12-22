@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shiv Namkeen",
+  "name": "Garg Departmental Store",
   "category": "Retail",
-  "description": "Shiv Namkeen is a trusted Retail located at Booth No. 67, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booth No. 67, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 84272 82930",
+  "description": "Garg Departmental Store is a trusted Retail located at Booth No.25, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booth No.25, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 99150 66623",
   "hours": "",
   "services": [
     {
-      "name": "Snack Retail",
-      "description": "Purchase authentic Indian namkeen and snacks."
+      "name": "Retail Sales",
+      "description": "General retail services available at our market booth."
+    },
+    {
+      "name": "Market Access",
+      "description": "Conveniently located in the bustling Bijwara Market."
     }
   ]
 };
