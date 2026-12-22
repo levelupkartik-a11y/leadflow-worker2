@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "GEM Clinic",
+  "name": "Sachdeva Clinic",
   "category": "Healthcare",
-  "description": "GEM Clinic is a trusted Healthcare located at 229, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
-  "address": "229, Sector 15-A, Sector 15, Chandigarh, 160015, India",
-  "phone": "098780 70229",
+  "description": "Sachdeva Clinic is a trusted Healthcare located at House No-2030 Sector 15-C, Udyan Path, 15C, Sector 15, Chandigarh, 160015, India.",
+  "address": "House No-2030 Sector 15-C, Udyan Path, 15C, Sector 15, Chandigarh, 160015, India",
+  "phone": "098550 33242",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Medical Consultation",
+      "description": "General healthcare services."
+    }
+  ]
 };
     
     const systemPrompt = {
