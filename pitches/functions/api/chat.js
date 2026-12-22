@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mutiyaar The Designer Boutique",
+  "name": "BAGGA JEWELLERS",
   "category": "Retail",
-  "description": "Mutiyaar The Designer Boutique is a trusted Retail located at Booth no. 305, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "Booth no. 305, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 87270 76127",
+  "description": "BAGGA JEWELLERS is a trusted Retail located at S C O 292, Market, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "S C O 292, Market, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 77104 32020",
   "hours": "",
   "services": [
     {
-      "name": "Designer Apparel",
-      "description": "A curated collection of contemporary and classic clothing from top designers."
-    },
-    {
-      "name": "Fashion Accessories",
-      "description": "Elegant bags, scarves, and jewelry that complement any outfit."
-    },
-    {
-      "name": "Personal Styling",
-      "description": "One‑on‑one assistance to help you choose the perfect pieces for any event."
+      "name": "Jewelry Sales",
+      "description": "Retail of gold, silver, and diamond pieces."
     }
   ]
 };
