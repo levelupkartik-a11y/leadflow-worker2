@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Your Beauty Heaven – Ladies Beauty Parlour",
+  "name": "Chand hairdresser",
   "category": "Beauty & Personal Care",
-  "description": "Your Beauty Heaven – Ladies Beauty Parlour is a trusted Beauty & Personal Care located at 3823, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "3823, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 87290 50381",
+  "description": "Chand hairdresser is a trusted Beauty & Personal Care located at Booth No.16,Bijwada Market, Sector 22-D, Chandigarh, 160022, India.",
+  "address": "Booth No.16,Bijwada Market, Sector 22-D, Chandigarh, 160022, India",
+  "phone": "+91 99880 77210",
   "hours": "",
-  "services": [
-    {
-      "name": "Personal Care",
-      "description": "Comprehensive care for your beauty needs."
-    },
-    {
-      "name": "Beauty Treatments",
-      "description": "Trusted services for a refreshed look."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
