@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "New Elegant Luxe - A Unisex Salon",
+  "name": "Shebella Beauty Parlour",
   "category": "Beauty & Wellness",
-  "description": "New Elegant Luxe - A Unisex Salon is a trusted Beauty & Wellness located at SCO 27, First Floor Sector 15 C, 15C, Sector 15, Chandigarh, 160015, India.",
-  "address": "SCO 27, First Floor Sector 15 C, 15C, Sector 15, Chandigarh, 160015, India",
-  "phone": "098885 50233",
+  "description": "Shebella Beauty Parlour is a trusted Beauty & Wellness located at 3553, behind Bk 37 bakery, 15D, Sector 15, Chandigarh, 160015, India.",
+  "address": "3553, behind Bk 37 bakery, 15D, Sector 15, Chandigarh, 160015, India",
+  "phone": "098784 36954",
   "hours": "",
   "services": []
 };
