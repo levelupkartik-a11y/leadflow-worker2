@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Santosh Medicare",
-  "category": "Health & Wellness",
-  "description": "Santosh Medicare is a trusted Health & Wellness located at Booth No. 44, Sub. City Center, Sector 35-C, Chandigarh, 160022, India.",
-  "address": "Booth No. 44, Sub. City Center, Sector 35-C, Chandigarh, 160022, India",
-  "phone": "+91 92164 80630",
+  "name": "Care N Cure",
+  "category": "Retail",
+  "description": "Care N Cure is a trusted Retail located at Booths, 23, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "Booths, 23, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 90419 99024",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Retail Shopping",
+      "description": "Convenient selection of everyday products in a friendly environment."
+    }
+  ]
 };
     
     const systemPrompt = {
