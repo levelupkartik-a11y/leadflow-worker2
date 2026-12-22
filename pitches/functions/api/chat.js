@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Care N Cure",
-  "category": "Retail",
-  "description": "Care N Cure is a trusted Retail located at Booths, 23, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Booths, 23, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 90419 99024",
+  "name": "Rambir",
+  "category": "Health & Wellness",
+  "description": "Rambir is a trusted Health & Wellness located at 434, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "434, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98966 33156",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Convenient selection of everyday products in a friendly environment."
+      "name": "Wellness Consultation",
+      "description": "Professional guidance to support your health and wellness goals."
+    },
+    {
+      "name": "Health Services",
+      "description": "Dedicated health and wellness solutions tailored to your needs."
     }
   ]
 };
