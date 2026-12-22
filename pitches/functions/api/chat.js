@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vinod Rathour painter mistre Chandigarh in mohali",
+  "name": "JP PAINTER & DESIGNERS - BEST PAINTER IN ZIRAKPUR , MOHALI , PANCHKULA - CHANDIGARH",
   "category": "Home Services",
-  "description": "Vinod Rathour painter mistre Chandigarh in mohali is a trusted Home Services located at Sector 48A, Sector 48, Chandigarh, 160047, India.",
-  "address": "Sector 48A, Sector 48, Chandigarh, 160047, India",
-  "phone": "+91 98765 32057",
+  "description": "JP PAINTER & DESIGNERS - BEST PAINTER IN ZIRAKPUR , MOHALI , PANCHKULA - CHANDIGARH is a trusted Home Services located at Industrial Area Phase 1 Chandigarh.",
+  "address": "Industrial Area Phase 1 Chandigarh",
+  "phone": "+91 62802 83694",
   "hours": "",
   "services": [
     {
-      "name": "Interior Painting",
-      "description": "Refresh rooms with smooth, even coats using high‑quality paints."
-    },
-    {
-      "name": "Exterior Painting",
-      "description": "Protect your home’s façade with durable weather‑resistant paint."
-    },
-    {
-      "name": "Wall Finishing",
-      "description": "Smooth imperfections and prime walls for a flawless paint job."
+      "name": "Painting & Design Services",
+      "description": "Interior, exterior, and decorative wall painting delivered with attention to detail"
     }
   ]
 };
