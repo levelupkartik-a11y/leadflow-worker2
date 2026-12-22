@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "TL Kumar Chandigarh- Notary",
-  "category": "Food & Beverage",
-  "description": "TL Kumar Chandigarh- Notary is a trusted Food & Beverage located at 1531, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "1531, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 97792 23000",
+  "name": "Veekay Property Dealers (Regd.)",
+  "category": "Professional Services",
+  "description": "Veekay Property Dealers (Regd.) is a trusted Professional Services located at SCO 1116-1117, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 1116-1117, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98144 66788",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "We offer food and beverages to our customers."
+      "name": "Property Buying Assistance",
+      "description": "We help you locate and purchase residential or commercial properties that fit your budget and preferences."
+    },
+    {
+      "name": "Property Selling Assistance",
+      "description": "We market your property, negotiate offers, and handle paperwork to ensure a smooth sale."
+    },
+    {
+      "name": "Rental Management",
+      "description": "We manage tenant placement, rent collection, and maintenance for landlords seeking hassle‑free rentals."
     }
   ]
 };
