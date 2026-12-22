@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gurbax Dhaba",
+  "name": "Chop Chop Tandoor",
   "category": "Food & Beverage",
-  "description": "Gurbax Dhaba is a trusted Food & Beverage located at Booth 3025-D, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booth 3025-D, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98888 69714",
+  "description": "Chop Chop Tandoor is a trusted Food & Beverage located at Booths, 100, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booths, 100, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 79734 03574",
   "hours": "",
   "services": [
     {
-      "name": "Classic Punjabi Thali",
-      "description": "A complete meal with roti, dal, sabzi, and rice, prepared daily."
+      "name": "Tandoor Dining",
+      "description": "Enjoy classic tandoor preparations in a welcoming atmosphere."
     },
     {
-      "name": "Tandoori Specials",
-      "description": "Freshly grilled chicken, paneer, or fish cooked in a traditional clay oven."
-    },
-    {
-      "name": "Quick Takeaway Snacks",
-      "description": "Samosas, pakoras, and chaats ready for on‑the‑go cravings."
+      "name": "Food Service",
+      "description": "Dining services available at our Sector 22 location."
     }
   ]
 };
