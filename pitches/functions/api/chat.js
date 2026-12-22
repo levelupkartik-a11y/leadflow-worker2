@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Legal FountainHead",
+  "name": "Divorce Lawyer Advocate Gagandeep singh",
   "category": "Professional Services",
-  "description": "Legal FountainHead is a trusted Professional Services located at 3582, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "3582, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 78889 10080",
+  "description": "Divorce Lawyer Advocate Gagandeep singh is a trusted Professional Services located at 3223, Sector 35 Market Rd, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "3223, Sector 35 Market Rd, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 99159 07144",
   "hours": "",
   "services": [
     {
+      "name": "Legal Consultation",
+      "description": "Professional legal advice and representation for divorce and family matters."
+    },
+    {
       "name": "Professional Services",
-      "description": "Reliable professional services tailored to your specific requirements."
+      "description": "Dedicated advocacy and support tailored to your legal needs."
     }
   ]
 };
