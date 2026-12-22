@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sukhdev Auto",
-  "category": "Automotive",
-  "description": "Sukhdev Auto is a trusted Automotive located at Shop No 7, Bijwara Market, near Malwa Tyre, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Shop No 7, Bijwara Market, near Malwa Tyre, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98887 78259",
+  "name": "Radha beauty parlour",
+  "category": "Beauty & Personal Care",
+  "description": "Radha beauty parlour is a trusted Beauty & Personal Care located at Booths, 42, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booths, 42, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98884 26149",
   "hours": "",
   "services": [
     {
-      "name": "General Automotive Services",
-      "description": "We provide trusted automotive care. Visit us for reliable vehicle maintenance."
+      "name": "General Personal Care",
+      "description": "Standard beauty and grooming services for all ages."
+    },
+    {
+      "name": "Styling & Grooming",
+      "description": "Professional styling options tailored to your needs."
     }
   ]
 };
