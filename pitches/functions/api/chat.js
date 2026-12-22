@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Radha beauty parlour",
+  "name": "Gulzaar Unisex Salon",
   "category": "Beauty & Personal Care",
-  "description": "Radha beauty parlour is a trusted Beauty & Personal Care located at Booths, 42, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booths, 42, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98884 26149",
+  "description": "Gulzaar Unisex Salon is a trusted Beauty & Personal Care located at Shop no: 64, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Shop no: 64, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 83608 33308",
   "hours": "",
-  "services": [
-    {
-      "name": "General Personal Care",
-      "description": "Standard beauty and grooming services for all ages."
-    },
-    {
-      "name": "Styling & Grooming",
-      "description": "Professional styling options tailored to your needs."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
