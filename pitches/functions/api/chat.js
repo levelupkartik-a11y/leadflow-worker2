@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Basket",
+  "name": "RUSHIKESH POPATRAO KATKAR STORE",
   "category": "Retail",
-  "description": "The Basket is a trusted Retail located at SCO-270, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "SCO-270, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 88020 30203",
+  "description": "RUSHIKESH POPATRAO KATKAR STORE is a trusted Retail located at Shop No 36, Main Market, 35A, Sector 35, Chandigarh, 160022, India.",
+  "address": "Shop No 36, Main Market, 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 73850 52189",
   "hours": "",
   "services": [
     {
       "name": "Retail Shopping",
-      "description": "Explore a wide variety of retail items available at our store located in Chandigarh."
+      "description": "Explore our variety of retail products available at our Chandigarh location."
     }
   ]
 };
