@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brett Life Sciences LLP",
-  "category": "Health & Wellness",
-  "description": "Brett Life Sciences LLP is a trusted Health & Wellness located at Civil Hospital, 66, Sector 22, Chandigarh, 160022, India.",
-  "address": "Civil Hospital, 66, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 99151 96790",
+  "name": "Chadha Garments",
+  "category": "Retail",
+  "description": "Chadha Garments is a trusted Retail located at shop no 268, 22C, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "shop no 268, 22C, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98152 18159",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness Services",
-      "description": "General health and wellness support located at Civil Hospital."
+      "name": "Garment Sales",
+      "description": "Browse through our selection of clothing items at our Sector 22 store."
     }
   ]
 };
