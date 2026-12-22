@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "JP PROPERTY CONSULTANT",
+  "name": "Harman Properties",
   "category": "Real Estate",
-  "description": "JP PROPERTY CONSULTANT is a trusted Real Estate located at house number 16 first floor, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
-  "address": "house number 16 first floor, Sector 15-A, Sector 15, Chandigarh, 160015, India",
-  "phone": "096465 20520",
+  "description": "Harman Properties is a trusted Real Estate located at H.no. 19 Sec15A, 15B, Sector 15, Chandigarh, 160015, India.",
+  "address": "H.no. 19 Sec15A, 15B, Sector 15, Chandigarh, 160015, India",
+  "phone": "098722 55755",
   "hours": "",
   "services": [
     {
-      "name": "Property Consultation",
-      "description": "Professional advice for buying or selling property in Chandigarh."
+      "name": "Property Sales",
+      "description": "Buy or sell residential and commercial properties in Chandigarh."
     },
     {
-      "name": "Local Market Insights",
-      "description": "Information on real estate trends in Sector 15 and nearby areas."
+      "name": "Rental Assistance",
+      "description": "Find quality rental homes safe and secure for tenants."
+    },
+    {
+      "name": "Property Management",
+      "description": "Professional oversight for owners ensuring consistent income and care."
     }
   ]
 };
