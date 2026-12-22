@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "✅ 𝗦𝘂𝗯𝗵𝗮𝘀𝗵 𝗔𝗴𝗴𝗮𝗿𝘄𝗮𝗹 𝗔𝗱𝘃𝗼𝗰𝗮𝘁𝗲",
+  "name": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh",
   "category": "Professional Services",
-  "description": "✅ 𝗦𝘂𝗯𝗵𝗮𝘀𝗵 𝗔𝗴𝗴𝗮𝗿𝘄𝗮𝗹 𝗔𝗱𝘃𝗼𝗰𝗮𝘁𝗲 is a trusted Professional Services located at 2038, Sector 21C, Sector 21, C, Chandigarh, 160022, India.",
-  "address": "2038, Sector 21C, Sector 21, C, Chandigarh, 160022, India",
-  "phone": "+91 97790 52048",
+  "description": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
+  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98779 82678",
   "hours": "",
   "services": [
     {
-      "name": "Legal Consultation",
-      "description": "Protect your rights with expert legal counsel."
+      "name": "Rental Homes",
+      "description": "Find comfortable and affordable rental homes in prime locations across Chandigarh."
+    },
+    {
+      "name": "Flats for Rent",
+      "description": "Explore a wide selection of flats tailored to fit your lifestyle and budget."
+    },
+    {
+      "name": "Property Consultation",
+      "description": "Get expert advice and guidance from the best property dealer in Chandigarh."
     }
   ]
 };
