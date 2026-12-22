@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sai Boutique",
-  "category": "Retail",
-  "description": "Sai Boutique is a trusted Retail located at Booth No. 128, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booth No. 128, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 97811 74609",
+  "name": "Jyoti Dry Cleaners & Dyers",
+  "category": "Home Services",
+  "description": "Jyoti Dry Cleaners & Dyers is a trusted Home Services located at Shop No. 240, Azad Market, Sector 20D, Sector 20, Chandigarh, 160020, India.",
+  "address": "Shop No. 240, Azad Market, Sector 20D, Sector 20, Chandigarh, 160020, India",
+  "phone": "+91 90412 03051",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Browse our available inventory at Studio No. 128 in Bijwara Market."
+      "name": "Dry Cleaning",
+      "description": "Clean your garments without water, using professional solvents to maintain fabric quality."
+    },
+    {
+      "name": "Fabric Dyeing",
+      "description": "Restore or alter colors of clothing with precise dyeing techniques for lasting results."
     }
   ]
 };
