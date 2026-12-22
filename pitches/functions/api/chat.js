@@ -76,17 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Guru Nanak Medicos Pvt. Ltd.",
+  "name": "Brett Life Sciences LLP",
   "category": "Health & Wellness",
-  "description": "Guru Nanak Medicos Pvt. Ltd. is a trusted Health & Wellness located at 3021, 3022, Sector 22 Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "3021, 3022, Sector 22 Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 84273 53585",
+  "description": "Brett Life Sciences LLP is a trusted Health & Wellness located at Civil Hospital, 66, Sector 22, Chandigarh, 160022, India.",
+  "address": "Civil Hospital, 66, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 99151 96790",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness",
-      "description": "This business operates in the health and wellness category.",
-      "name_fallback": "Health and Wellness Services"
+      "name": "Health & Wellness Services",
+      "description": "General health and wellness support located at Civil Hospital."
     }
   ]
 };
