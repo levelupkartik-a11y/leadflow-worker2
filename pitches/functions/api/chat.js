@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Malwa keys Sco 3002 (back side)",
-  "category": "Home Services",
-  "description": "Malwa keys Sco 3002 (back side) is a trusted Home Services located at SCO 3001, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 3001, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98553 67929",
+  "name": "Sukhdev Auto",
+  "category": "Automotive",
+  "description": "Sukhdev Auto is a trusted Automotive located at Shop No 7, Bijwara Market, near Malwa Tyre, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Shop No 7, Bijwara Market, near Malwa Tyre, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98887 78259",
   "hours": "",
   "services": [
     {
-      "name": "Key Services",
-      "description": "Professional key handling for residential and commercial needs in Chandigarh."
+      "name": "General Automotive Services",
+      "description": "We provide trusted automotive care. Visit us for reliable vehicle maintenance."
     }
   ]
 };
