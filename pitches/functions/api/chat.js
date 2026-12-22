@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Amit Properties",
+  "name": "JP PROPERTY CONSULTANT",
   "category": "Real Estate",
-  "description": "Amit Properties is a trusted Real Estate located at # 15, First Floor, Sector, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
-  "address": "# 15, First Floor, Sector, Sector 15-A, Sector 15, Chandigarh, 160015, India",
-  "phone": "097809 10091",
+  "description": "JP PROPERTY CONSULTANT is a trusted Real Estate located at house number 16 first floor, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
+  "address": "house number 16 first floor, Sector 15-A, Sector 15, Chandigarh, 160015, India",
+  "phone": "096465 20520",
   "hours": "",
   "services": [
     {
-      "name": "Property Buying",
-      "description": "Assistance in selecting and purchasing residential and commercial properties."
+      "name": "Property Consultation",
+      "description": "Professional advice for buying or selling property in Chandigarh."
     },
     {
-      "name": "Property Selling",
-      "description": "Guided support for listing and selling properties at competitive market value."
-    },
-    {
-      "name": "Property Renting",
-      "description": "Facilitating short-term and long-term rental agreements for tenants and landlords."
+      "name": "Local Market Insights",
+      "description": "Information on real estate trends in Sector 15 and nearby areas."
     }
   ]
 };
