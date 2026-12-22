@@ -76,28 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Durga Properties",
+  "name": "Amit Properties",
   "category": "Real Estate",
-  "description": "Durga Properties is a trusted Real Estate located at 13, near panjab University, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
-  "address": "13, near panjab University, Sector 15-A, Sector 15, Chandigarh, 160015, India",
-  "phone": "098728 01315",
+  "description": "Amit Properties is a trusted Real Estate located at # 15, First Floor, Sector, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
+  "address": "# 15, First Floor, Sector, Sector 15-A, Sector 15, Chandigarh, 160015, India",
+  "phone": "097809 10091",
   "hours": "",
   "services": [
     {
-      "name": "Buying & Selling",
-      "description": "Assistance in purchasing or selling residential and commercial properties."
+      "name": "Property Buying",
+      "description": "Assistance in selecting and purchasing residential and commercial properties."
     },
     {
-      "name": "Rental Management",
-      "description": "Full-service property rental management."
+      "name": "Property Selling",
+      "description": "Guided support for listing and selling properties at competitive market value."
     },
     {
-      "name": "Property Valuation",
-      "description": "Accurate market valuations for informed decisions."
-    },
-    {
-      "name": "Real Estate Consulting",
-      "description": "Professional advice on market trends and investment opportunities."
+      "name": "Property Renting",
+      "description": "Facilitating short-term and long-term rental agreements for tenants and landlords."
     }
   ]
 };
