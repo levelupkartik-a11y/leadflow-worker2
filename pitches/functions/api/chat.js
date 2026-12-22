@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Infinity Estates",
-  "category": "Home Services",
-  "description": "Infinity Estates is a trusted Home Services located at Showroom Number 407, 408, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Showroom Number 407, 408, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 88378 63433",
+  "name": "Turnmile Automotive Technologies",
+  "category": "Retail",
+  "description": "Turnmile Automotive Technologies is a trusted Retail located at SCO 85, SECOND FLOOR, SECTOR 35 C, Chandigarh 160022, India.",
+  "address": "SCO 85, SECOND FLOOR, SECTOR 35 C, Chandigarh 160022, India",
+  "phone": "+91 94598 53420",
   "hours": "",
   "services": [
     {
-      "name": "Home Maintenance & Repairs",
-      "description": "General plumbing, electrical, carpentry and cleaning services delivered promptly."
+      "name": "Automotive Retail",
+      "description": "Visit our retail location in Sector 35 C, Chandigarh for your automotive needs."
     }
   ]
 };
