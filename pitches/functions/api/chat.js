@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Diamond Tailors",
-  "category": "Other",
-  "description": "Diamond Tailors is a trusted Other located at SCO No 36, Top Floor Chandi Path Tribune Colony, Sector 29D, Chandigarh, 160030, India.",
-  "address": "SCO No 36, Top Floor Chandi Path Tribune Colony, Sector 29D, Chandigarh, 160030, India",
-  "phone": "+91 98783 30788",
-  "hours": "",
+  "name": "White box dry cleaner",
+  "category": "laundry",
+  "description": "",
+  "address": "309D, Gali No. 7, near Aman karyana store, Daria, Chandigarh, 160101, India",
+  "phone": "086999 97613",
+  "hours": "Monday: 10:00 AM – 9:30 PM, Tuesday: 10:00 AM – 9:30 PM, Wednesday: 10:00 AM – 9:30 PM, Thursday: 10:00 AM – 9:30 PM, Friday: 10:00 AM – 9:30 PM, Saturday: 10:00 AM – 9:30 PM, Sunday: 10:00 AM – 9:30 PM",
   "services": [
     {
-      "name": "Custom Tailoring",
-      "description": "Expert tailoring services tailored to your exact measurements and style preferences."
+      "name": "Dry Cleaning",
+      "description": "Removes stains and preserves the look of suits, dresses, and delicate items."
     },
     {
-      "name": "Alterations",
-      "description": "Professional fitting and alteration services for your garments."
+      "name": "Wash & Fold",
+      "description": "Freshly washed, neatly folded clothes ready for pickup or delivery."
+    },
+    {
+      "name": "Stain Treatment",
+      "description": "Targeted care for tough spots using safe, fabric‑friendly solutions."
     }
   ]
 };
