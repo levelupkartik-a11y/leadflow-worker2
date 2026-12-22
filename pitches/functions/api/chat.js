@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "City Dental Consultants",
-  "category": "Healthcare",
-  "description": "City Dental Consultants is a trusted Healthcare located at 3363, Sector:15- D, 15D, Sector 15, Chandigarh, 160015, India.",
-  "address": "3363, Sector:15- D, 15D, Sector 15, Chandigarh, 160015, India",
-  "phone": "098140 05024",
+  "name": "Honey Properties Tolet And Sale Purchase",
+  "category": "Local Business",
+  "description": "Honey Properties Tolet And Sale Purchase is a trusted Local Business located at House No. 1226, Sector 15-B, Taluja Rd, 15B, Sector 15, Chandigarh, 160015, India.",
+  "address": "House No. 1226, Sector 15-B, Taluja Rd, 15B, Sector 15, Chandigarh, 160015, India",
+  "phone": "078883 99849",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Property Leasing",
+      "description": "We facilitate lease agreements for residential and commercial properties."
+    },
+    {
+      "name": "Property Sales",
+      "description": "We assist buyers in purchasing homes and commercial spaces."
+    },
+    {
+      "name": "Purchase Assistance",
+      "description": "We guide clients through property purchase processes and paperwork."
+    }
+  ]
 };
     
     const systemPrompt = {
