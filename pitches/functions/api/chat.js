@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. R.K. Trigotra | Best Homeopathic Doctor in Chandigarh | Best Homeopathic Doctor in Mohali | Zirakpur",
+  "name": "Dr. Rachna Abrol | Best Gynaecologist in Chandigarh",
   "category": "Health & Wellness",
-  "description": "Dr. R.K. Trigotra | Best Homeopathic Doctor in Chandigarh | Best Homeopathic Doctor in Mohali | Zirakpur is a trusted Health & Wellness located at House No. 2159 - Ground Floor, Sector 22C, Chandigarh, 160022, India.",
-  "address": "House No. 2159 - Ground Floor, Sector 22C, Chandigarh, 160022, India",
-  "phone": "+91 98728 62201",
+  "description": "Dr. Rachna Abrol | Best Gynaecologist in Chandigarh is a trusted Health & Wellness located at 1st SCO- 2417-18, near Aroma Taxi Stand, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "1st SCO- 2417-18, near Aroma Taxi Stand, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98720 39387",
   "hours": "",
   "services": [
     {
-      "name": "Homeopathic Consultation",
-      "description": "Personalized treatment plans based on holistic health principles."
+      "name": "Gynaecological Consultations",
+      "description": "Professional medical advice and care for women's health."
     },
     {
-      "name": "Family Health Care",
-      "description": "Comprehensive homeopathic support for patients of all ages."
+      "name": "General Women's Health",
+      "description": "Comprehensive health assessments and wellness support."
     }
   ]
 };
