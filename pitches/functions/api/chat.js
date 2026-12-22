@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Devisha Makeup Salon",
+  "name": "Fairy Beauty Parlour",
   "category": "Beauty & Wellness",
-  "description": "Devisha Makeup Salon is a trusted Beauty & Wellness located at Sector 15-A, Sector 15, Chandigarh, 160015, India.",
-  "address": "Sector 15-A, Sector 15, Chandigarh, 160015, India",
-  "phone": "088476 98260",
+  "description": "Fairy Beauty Parlour is a trusted Beauty & Wellness located at SCF-11, 15C, Sector 15, Chandigarh, 160015, India.",
+  "address": "SCF-11, 15C, Sector 15, Chandigarh, 160015, India",
+  "phone": "098785 14619",
   "hours": "",
-  "services": [
-    {
-      "name": "Professional Makeup",
-      "description": "Skilled makeup application for your special events."
-    },
-    {
-      "name": "Wellness Services",
-      "description": "Holistic beauty treatments designed for relaxation and care."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
