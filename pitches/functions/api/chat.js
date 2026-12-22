@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. R. K. Sharma",
+  "name": "Dr Bhatia .",
   "category": "Health & Wellness",
-  "description": "Dr. R. K. Sharma is a trusted Health & Wellness located at House 3234, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "House 3234, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 95015 11605",
+  "description": "Dr Bhatia . is a trusted Health & Wellness located at House No 2103 Near Congress Bhavan Sector 35 C, Chandigarh 160022, India.",
+  "address": "House No 2103 Near Congress Bhavan Sector 35 C, Chandigarh 160022, India",
+  "phone": "+91 98141 17500",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness Care",
-      "description": "Professional health and wellness services provided by Dr. R. K. Sharma in Chandigarh."
+      "name": "Health & Wellness Services",
+      "description": "Professional health and wellness care provided at our Chandigarh location."
     }
   ]
 };
