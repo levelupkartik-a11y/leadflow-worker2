@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sagar's Panchhi House",
-  "category": "Retail",
-  "description": "Sagar's Panchhi House is a trusted Retail located at Booth No - 4287, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booth No - 4287, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 99885 83504",
+  "name": "Himanshu Electrician",
+  "category": "Home Services",
+  "description": "Himanshu Electrician is a trusted Home Services located at Sco 801, Scf 809, Sector 22, Chandigarh, 160022, India.",
+  "address": "Sco 801, Scf 809, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 78760 02728",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Visit our store for all your retail shopping needs in Sector 22."
+      "name": "Home Electrical Services",
+      "description": "Professional electrical repairs and maintenance for your home."
     }
   ]
 };
