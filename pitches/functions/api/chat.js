@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ekam Electrical",
-  "category": "wholesaler",
-  "description": "",
-  "address": "Plot no 397, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "090414 78817",
-  "hours": "Monday: 10:30 AM – 8:00 PM, Tuesday: 10:30 AM – 8:00 PM, Wednesday: 10:30 AM – 8:00 PM, Thursday: 10:30 AM – 8:00 PM, Friday: 10:30 AM – 8:00 PM, Saturday: 10:30 AM – 8:00 PM, Sunday: 10:30 AM – 8:00 PM",
-  "services": [
-    {
-      "name": "Electrical Supplies",
-      "description": "Bulk wires, cables, switches, and circuit breakers for residential and commercial projects."
-    },
-    {
-      "name": "Lighting Solutions",
-      "description": "LED fixtures, bulbs, and controls to brighten homes and industrial spaces."
-    },
-    {
-      "name": "Industrial Wiring Products",
-      "description": "Heavy‑duty conductors, conduit, and accessories for large‑scale installations."
-    }
-  ]
+  "name": "Balkar Singh & Sons",
+  "category": "Other",
+  "description": "Balkar Singh & Sons is a trusted Other located at Booth No 95, Janta Market, D,, Sector 27, Chandigarh, 160019, India.",
+  "address": "Booth No 95, Janta Market, D,, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 98786 78877",
+  "hours": "",
+  "services": []
 };
     
     const systemPrompt = {
