@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Azad Aquariums and Fortune fish",
-  "category": "pet store",
+  "name": "Royal Aquarium & Fish Wholesale World",
+  "category": "aquarium",
   "description": "",
-  "address": "Azad Printers Building, 144, press site, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "098140 11543",
-  "hours": "Monday: 10:00 AM – 7:00 PM, Tuesday: 10:00 AM – 7:00 PM, Wednesday: 10:00 AM – 7:00 PM, Thursday: 10:00 AM – 7:00 PM, Friday: 10:00 AM – 7:00 PM, Saturday: 10:00 AM – 7:00 PM, Sunday: 10:00 AM – 7:00 PM",
-  "services": []
+  "address": "Plot number -982, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "075390 75391",
+  "hours": "Monday: 10:00 AM – 9:00 PM, Tuesday: Closed, Wednesday: 10:00 AM – 9:00 PM, Thursday: 10:00 AM – 9:00 PM, Friday: 10:00 AM – 9:00 PM, Saturday: 10:00 AM – 9:00 PM, Sunday: 12:00 – 8:00 PM",
+  "services": [
+    {
+      "name": "Live Fish Wholesale",
+      "description": "Supply of healthy freshwater and marine fish for retailers and enthusiasts."
+    },
+    {
+      "name": "Aquarium Equipment",
+      "description": "Provide tanks, filters, lighting, and décor from reputable brands."
+    },
+    {
+      "name": "Setup Consultation",
+      "description": "Advice on tank design, stocking, and maintenance for optimal fish health."
+    }
+  ]
 };
     
     const systemPrompt = {
