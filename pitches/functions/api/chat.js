@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Skylight Garden",
+  "name": "Tiger Five Chandigarh",
   "category": "Food & Beverage",
-  "description": "The Skylight Garden is a trusted Food & Beverage located at 2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "092165 85140",
+  "description": "Tiger Five Chandigarh is a trusted Food & Beverage located at SCO 5, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO 5, Madhya Marg, Sector 26, Chandigarh, 160019, India",
+  "phone": "062399 26505",
   "hours": "",
   "services": [
     {
-      "name": "Dining",
-      "description": "Enjoy our food menu at our 2nd Floor location."
+      "name": "Dine-In",
+      "description": "Enjoy meals in a welcoming ambience with prompt service."
     },
     {
-      "name": "Beverages",
-      "description": "Sip on drinks while visiting our venue."
+      "name": "Takeaway & Delivery",
+      "description": "Order online for quick pick-up or doorstep delivery."
+    },
+    {
+      "name": "Event Catering",
+      "description": "We provide catering for local events and private parties."
     }
   ]
 };
