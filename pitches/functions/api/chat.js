@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chai sutta point",
-  "category": "Food & Beverage",
-  "description": "Chai sutta point is a trusted Food & Beverage located at Elante Mall, 178-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Elante Mall, 178-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 95178 55505",
+  "name": "Insurance Point",
+  "category": "Professional Services",
+  "description": "Insurance Point is a trusted Professional Services located at Plot No. 903 IND Area Ph 2, Chandigarh, 160002, India.",
+  "address": "Plot No. 903 IND Area Ph 2, Chandigarh, 160002, India",
+  "phone": "+91 99888 82627",
   "hours": "",
   "services": [
     {
-      "name": "Chai",
-      "description": "Traditional Indian tea brewed with aromatic spices."
+      "name": "Health Insurance",
+      "description": "Coverage plans for medical expenses and wellness benefits."
     },
     {
-      "name": "Snacks",
-      "description": "Assorted savory snacks to accompany your tea."
+      "name": "Vehicle Insurance",
+      "description": "Comprehensive protection for cars, motorcycles, and two-wheelers."
+    },
+    {
+      "name": "Property Insurance",
+      "description": "Policies safeguarding homes and commercial properties against risks."
     }
   ]
 };
