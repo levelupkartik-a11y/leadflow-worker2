@@ -76,32 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Avtar Singh Key Maker | Zirakpur Key Maker",
+  "name": "Jasbir Locks",
   "category": "Other",
-  "description": "Avtar Singh Key Maker | Zirakpur Key Maker is a trusted Other located at Industrial Area Phase 1 Chandigarh.",
-  "address": "Industrial Area Phase 1 Chandigarh",
-  "phone": "+91 98781 43038",
+  "description": "Jasbir Locks is a trusted Other located at Booth No.24, Local Bus Stand, Near Indian Place New Motor Market, Sector 13, Panchkula, Chandigarh 160101, India.",
+  "address": "Booth No.24, Local Bus Stand, Near Indian Place New Motor Market, Sector 13, Panchkula, Chandigarh 160101, India",
+  "phone": "+91 84378 45905",
   "hours": "",
   "services": [
     {
-      "name": "Key Duplication",
-      "description": "Exact copies of house, office or vehicle keys, starting at ₹199."
+      "name": "Lock Installation",
+      "description": "Professional installation of residential and commercial locks for enhanced security"
     },
     {
-      "name": "Lock Repair",
-      "description": "Fixing damaged locks to restore security promptly."
+      "name": "Key Cutting",
+      "description": "Accurate duplication of keys for all lock types"
     },
     {
-      "name": "Emergency Lockout",
-      "description": "Rapid response for lockout situations, available after hours."
-    },
-    {
-      "name": "Security Consultation",
-      "description": "Advice on choosing the right locks for homes and businesses."
-    },
-    {
-      "name": "Master Key Systems",
-      "description": "Design and install master key solutions for multiple doors."
+      "name": "Emergency Unlocking",
+      "description": "Rapid response to lockouts, available day and night"
     }
   ]
 };
