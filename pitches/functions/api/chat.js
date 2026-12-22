@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Flavors of The Peak",
+  "name": "Fry Nation Restaurant",
   "category": "Food & Beverage",
-  "description": "Flavors of The Peak is a trusted Food & Beverage located at Booth no. 60, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Booth no. 60, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98774 97537",
+  "description": "Fry Nation Restaurant is a trusted Food & Beverage located at PQG8+27, Booth no 328 C, 35B, Chandigarh, 160022, India.",
+  "address": "PQG8+27, Booth no 328 C, 35B, Chandigarh, 160022, India",
+  "phone": "+91 77400 00590",
   "hours": "",
   "services": [
     {
-      "name": "Food and Beverage Services",
-      "description": "Quality food and beverage options provided at our Chandigarh location."
+      "name": "Dine-In Dining",
+      "description": "Enjoy a great dining experience with a variety of food and beverage options."
+    },
+    {
+      "name": "Takeaway Service",
+      "description": "Grab your favorite meals quickly and conveniently to enjoy on the go."
     }
   ]
 };
