@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "PHIROZI COLLECTION",
+  "name": "The king collection",
   "category": "Retail",
-  "description": "PHIROZI COLLECTION is a trusted Retail located at SCF 3, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCF 3, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 89088 88827",
+  "description": "The king collection is a trusted Retail located at SHOP NO - 305, Shastri Market Rd, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "SHOP NO - 305, Shastri Market Rd, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98880 11331",
   "hours": "",
   "services": [
     {
-      "name": "General Retail",
-      "description": "We offer a trusted shopping experience at our Sector 22 location."
+      "name": "In-Store Shopping",
+      "description": "Browse our collection at our Chandigarh location."
     },
     {
-      "name": "Location Access",
-      "description": "Find us easily at SCF 3, Sector 22D, Sector 22, Chandigarh."
+      "name": "Market Access",
+      "description": "Located on Shastri Market Road for easy access."
     }
   ]
 };
