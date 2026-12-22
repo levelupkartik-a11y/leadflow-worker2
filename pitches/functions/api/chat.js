@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Whispering Holidays",
+  "name": "KRISHNA TRAVELS",
   "category": "Other",
-  "description": "Whispering Holidays is a trusted Other located at SCO:1068-69, Level-1, Sector-22, Chandigarh, 160022, India.",
-  "address": "SCO:1068-69, Level-1, Sector-22, Chandigarh, 160022, India",
-  "phone": "+91 84275 95244",
+  "description": "KRISHNA TRAVELS is a trusted Other located at SCO 1064-65, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 1064-65, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98156 96862",
   "hours": "",
   "services": [
     {
-      "name": "Holiday Planning",
-      "description": "Customized holiday planning and travel arrangements tailored to your needs."
-    },
-    {
-      "name": "Tour Packages",
-      "description": "Exciting tour packages designed for unforgettable vacation experiences."
-    },
-    {
-      "name": "Travel Consultation",
-      "description": "Expert guidance and consultation for all your travel requirements."
+      "name": "Travel Services",
+      "description": "Reliable and trusted travel assistance located in Sector 22, Chandigarh."
     }
   ]
 };
