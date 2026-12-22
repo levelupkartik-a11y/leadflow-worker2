@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gopal sweets",
+  "name": "Yazu Pan Asian Experience, Chandigarh",
   "category": "Food & Beverage",
-  "description": "Gopal sweets is a trusted Food & Beverage located at QQ3C+J5C, 15D, Sector 15, Chandigarh, 160015, India.",
-  "address": "QQ3C+J5C, 15D, Sector 15, Chandigarh, 160015, India",
-  "phone": "097813 00687",
+  "description": "Yazu Pan Asian Experience, Chandigarh is a trusted Food & Beverage located at SCO 29, Back Side of Shaffa Restaurant, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO 29, Back Side of Shaffa Restaurant, Sector 26, Chandigarh, 160019, India",
+  "phone": "072888 02000",
   "hours": "",
   "services": [
     {
-      "name": "Sweet Treats",
-      "description": "Variety of traditional sweets made with authentic recipes."
+      "name": "Pan Asian Cuisine",
+      "description": "A diverse selection of dishes from across Asia"
+    },
+    {
+      "name": "Family-Friendly Dining",
+      "description": "A comfortable environment for all ages"
     }
   ]
 };
