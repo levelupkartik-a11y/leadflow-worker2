@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Gym 22",
+  "name": "Dr. R.K. Trigotra | Best Homeopathic Doctor in Chandigarh | Best Homeopathic Doctor in Mohali | Zirakpur",
   "category": "Health & Wellness",
-  "description": "The Gym 22 is a trusted Health & Wellness located at Aroma, Sector 22-C Market, road, Chandigarh, 160022, India.",
-  "address": "Aroma, Sector 22-C Market, road, Chandigarh, 160022, India",
-  "phone": "+91 82888 79466",
+  "description": "Dr. R.K. Trigotra | Best Homeopathic Doctor in Chandigarh | Best Homeopathic Doctor in Mohali | Zirakpur is a trusted Health & Wellness located at House No. 2159 - Ground Floor, Sector 22C, Chandigarh, 160022, India.",
+  "address": "House No. 2159 - Ground Floor, Sector 22C, Chandigarh, 160022, India",
+  "phone": "+91 98728 62201",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness",
-      "description": "General health and wellness services designed to help you stay active and fit."
+      "name": "Homeopathic Consultation",
+      "description": "Personalized treatment plans based on holistic health principles."
     },
     {
-      "name": "Fitness Training",
-      "description": "Dedicated fitness space for your daily workout routines and physical conditioning."
+      "name": "Family Health Care",
+      "description": "Comprehensive homeopathic support for patients of all ages."
     }
   ]
 };
