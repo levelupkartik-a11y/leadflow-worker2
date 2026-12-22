@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Haridwar 2 Travels",
+  "name": "Holiday Nation",
   "category": "Other",
-  "description": "Haridwar 2 Travels is a trusted Other located at SCF. 124/2, Main Road, Near Chandigarh Railway Station Village, Daria, Chandigarh, 160101, India.",
-  "address": "SCF. 124/2, Main Road, Near Chandigarh Railway Station Village, Daria, Chandigarh, 160101, India",
-  "phone": "+91 98882 94466",
+  "description": "Holiday Nation is a trusted Other located at First Floor, Plot No. 25, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "First Floor, Plot No. 25, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 83604 84751",
   "hours": "",
   "services": []
 };
