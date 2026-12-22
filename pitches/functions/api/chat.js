@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Tiger Five Chandigarh",
+  "name": "Zinnia - Abstract Dining",
   "category": "Food & Beverage",
-  "description": "Tiger Five Chandigarh is a trusted Food & Beverage located at SCO 5, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO 5, Madhya Marg, Sector 26, Chandigarh, 160019, India",
-  "phone": "062399 26505",
+  "description": "Zinnia - Abstract Dining is a trusted Food & Beverage located at 1st and 2nd floor, SCS 23, 10D, Sector 10, Chandigarh, 160011, India.",
+  "address": "1st and 2nd floor, SCS 23, 10D, Sector 10, Chandigarh, 160011, India",
+  "phone": "098163 34177",
   "hours": "",
   "services": [
     {
-      "name": "Dine-In",
-      "description": "Enjoy meals in a welcoming ambience with prompt service."
-    },
-    {
-      "name": "Takeaway & Delivery",
-      "description": "Order online for quick pick-up or doorstep delivery."
-    },
-    {
-      "name": "Event Catering",
-      "description": "We provide catering for local events and private parties."
+      "name": "Dining",
+      "description": "Enjoy a curated dining experience with a focus on abstract culinary concepts."
     }
   ]
 };
