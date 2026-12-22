@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Turnmile Automotive Technologies",
-  "category": "Retail",
-  "description": "Turnmile Automotive Technologies is a trusted Retail located at SCO 85, SECOND FLOOR, SECTOR 35 C, Chandigarh 160022, India.",
-  "address": "SCO 85, SECOND FLOOR, SECTOR 35 C, Chandigarh 160022, India",
-  "phone": "+91 94598 53420",
+  "name": "Malwa keys Sco 3002 (back side)",
+  "category": "Home Services",
+  "description": "Malwa keys Sco 3002 (back side) is a trusted Home Services located at SCO 3001, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 3001, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98553 67929",
   "hours": "",
   "services": [
     {
-      "name": "Automotive Product Retail",
-      "description": "General retail services for automotive technology products."
+      "name": "Key Services",
+      "description": "Professional key handling for residential and commercial needs in Chandigarh."
     }
   ]
 };
