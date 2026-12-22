@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cafe Indian Roots",
+  "name": "United coffee house rewind",
   "category": "Food & Beverage",
-  "description": "Cafe Indian Roots is a trusted Food & Beverage located at side Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "side Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 79737 51842",
+  "description": "United coffee house rewind is a trusted Food & Beverage located at 178 - 178A, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "178 - 178A, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 72900 64251",
   "hours": "",
   "services": [
     {
-      "name": "Cafe Experience",
-      "description": "Enjoy a relaxed setting with authentic Indian cuisine."
+      "name": "Coffee",
+      "description": "Enjoy various types of freshly brewed coffee."
+    },
+    {
+      "name": "Beverages",
+      "description": "Explore our menu of cold and hot drinks."
+    },
+    {
+      "name": "Light Food",
+      "description": "Pair your drink with simple food options."
     }
   ]
 };
