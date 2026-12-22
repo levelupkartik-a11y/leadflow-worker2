@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Kulwant Kaur",
+  "name": "Ujwal Anand Law Office",
   "category": "Professional Services",
-  "description": "Advocate Kulwant Kaur is a trusted Professional Services located at H.No. 207, Ground Floor, 35A, Sector 35, Chandigarh, 160022, India.",
-  "address": "H.No. 207, Ground Floor, 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 94170 03697",
+  "description": "Ujwal Anand Law Office is a trusted Professional Services located at House No. 2357, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "House No. 2357, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98765 80004",
   "hours": "",
   "services": [
     {
-      "name": "Professional Services",
-      "description": "Dedicated professional support provided directly from our Chandigarh office."
+      "name": "Professional Legal Services",
+      "description": "Reliable and professional legal assistance tailored to your requirements."
     }
   ]
 };
