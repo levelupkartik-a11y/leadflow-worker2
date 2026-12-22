@@ -76,16 +76,32 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Best Grocery Mart",
-  "category": "Retail",
-  "description": "Best Grocery Mart is a trusted Retail located at Sco - 816, Sector 22A, Sector 22, Chandigarh, 160022, India.",
-  "address": "Sco - 816, Sector 22A, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 70874 00708",
+  "name": "CAR WASHING | CAR DRY CLEANING | CAR RUBBING | CAR BODY POLISH | VACCUMING |",
+  "category": "Automotive",
+  "description": "CAR WASHING | CAR DRY CLEANING | CAR RUBBING | CAR BODY POLISH | VACCUMING | is a trusted Automotive located at H. G, Petro care, Madhya Marg, Sector 17A, 17A, Sector 17, Chandigarh, 160017, India.",
+  "address": "H. G, Petro care, Madhya Marg, Sector 17A, 17A, Sector 17, Chandigarh, 160017, India",
+  "phone": "+91 94173 40796",
   "hours": "",
   "services": [
     {
-      "name": "Grocery Shopping",
-      "description": "Shop for your daily essentials at our local retail store."
+      "name": "Car Washing",
+      "description": "Thorough exterior cleaning to remove dirt and grime."
+    },
+    {
+      "name": "Car Dry Cleaning",
+      "description": "Deep interior cleaning without excessive water use."
+    },
+    {
+      "name": "Car Rubbing",
+      "description": "Surface preparation for a smooth finish."
+    },
+    {
+      "name": "Car Body Polish",
+      "description": "Enhances paint depth and shine on your vehicle body."
+    },
+    {
+      "name": "Vacuuming",
+      "description": "Complete interior dust and debris removal."
     }
   ]
 };
