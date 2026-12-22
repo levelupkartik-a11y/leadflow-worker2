@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "KRISHNA TRAVELS",
+  "name": "Ankit Tour & Travel - Taxi Service in Chandigarh",
   "category": "Other",
-  "description": "KRISHNA TRAVELS is a trusted Other located at SCO 1064-65, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 1064-65, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98156 96862",
+  "description": "Ankit Tour & Travel - Taxi Service in Chandigarh is a trusted Other located at 527, Sector 22A, Sector 22, Chandigarh, 160022, India.",
+  "address": "527, Sector 22A, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 95922 16911",
   "hours": "",
   "services": [
     {
-      "name": "Travel Services",
-      "description": "Reliable and trusted travel assistance located in Sector 22, Chandigarh."
+      "name": "Local Taxi Service",
+      "description": "Reliable local transportation services within Chandigarh."
+    },
+    {
+      "name": "Outstation Tours",
+      "description": "Comfortable travel arrangements for outstation trips from Chandigarh."
     }
   ]
 };
