@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rahul Grocery",
+  "name": "The Basket",
   "category": "Retail",
-  "description": "Rahul Grocery is a trusted Retail located at PQF7+HCG, Mane Markit, 35B, Sector 35, Chandigarh, 160022, India.",
-  "address": "PQF7+HCG, Mane Markit, 35B, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 95014 11820",
+  "description": "The Basket is a trusted Retail located at SCO-270, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "SCO-270, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 88020 30203",
   "hours": "",
   "services": [
     {
       "name": "Retail Shopping",
-      "description": "Find your everyday household essentials and grocery items conveniently located in Sector 35."
+      "description": "Explore a wide variety of retail items available at our store located in Chandigarh."
     }
   ]
 };
