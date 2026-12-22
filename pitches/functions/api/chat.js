@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "RUSHIKESH POPATRAO KATKAR STORE",
-  "category": "Retail",
-  "description": "RUSHIKESH POPATRAO KATKAR STORE is a trusted Retail located at Shop No 36, Main Market, 35A, Sector 35, Chandigarh, 160022, India.",
-  "address": "Shop No 36, Main Market, 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 73850 52189",
+  "name": "Singla Medicare",
+  "category": "Health & Wellness",
+  "description": "Singla Medicare is a trusted Health & Wellness located at Booths, 26, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "Booths, 26, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 87279 75888",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Explore our variety of retail products available at our Chandigarh location."
+      "name": "Health Consultations",
+      "description": "Professional health and wellness guidance tailored to your needs."
+    },
+    {
+      "name": "Wellness Support",
+      "description": "Dedicated assistance to help you maintain a healthy lifestyle."
     }
   ]
 };
