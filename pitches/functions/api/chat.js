@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rambir",
-  "category": "Health & Wellness",
-  "description": "Rambir is a trusted Health & Wellness located at 434, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "434, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98966 33156",
+  "name": "URBAN MESS",
+  "category": "Retail",
+  "description": "URBAN MESS is a trusted Retail located at Booth no 329, Booth no 301, 328 and 329, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India.",
+  "address": "Booth no 329, Booth no 301, 328 and 329, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India",
+  "phone": "+91 70500 00069",
   "hours": "",
   "services": [
     {
-      "name": "Wellness Consultation",
-      "description": "Professional guidance to support your health and wellness goals."
-    },
-    {
-      "name": "Health Services",
-      "description": "Dedicated health and wellness solutions tailored to your needs."
+      "name": "Retail Shopping",
+      "description": "Browse our selection at Market 35 D, Sector 35D in Chandigarh."
     }
   ]
 };
