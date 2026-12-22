@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Fairy Beauty Parlour",
-  "category": "Beauty & Wellness",
-  "description": "Fairy Beauty Parlour is a trusted Beauty & Wellness located at SCF-11, 15C, Sector 15, Chandigarh, 160015, India.",
-  "address": "SCF-11, 15C, Sector 15, Chandigarh, 160015, India",
-  "phone": "098785 14619",
+  "name": "Le-Elegance",
+  "category": "Healthcare",
+  "description": "Le-Elegance is a trusted Healthcare located at First Floor, SCF 25, near Bhavan Vidhyalaya School, above Maa Jagdamba Suits and Sarees, Sector 15, Panchkula, Haryana 134113, India.",
+  "address": "First Floor, SCF 25, near Bhavan Vidhyalaya School, above Maa Jagdamba Suits and Sarees, Sector 15, Panchkula, Haryana 134113, India",
+  "phone": "090410 71539",
   "hours": "",
   "services": []
 };
