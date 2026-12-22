@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kapil Car A/C Service & Gas Filling Center",
-  "category": "Other",
-  "description": "Kapil Car A/C Service & Gas Filling Center is a trusted Other located at Sco 3002, Kapil Car A/C, near malwa tyres, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Sco 3002, Kapil Car A/C, near malwa tyres, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98882 34545",
+  "name": "Smiling Sugar",
+  "category": "Food & Beverage",
+  "description": "Smiling Sugar is a trusted Food & Beverage located at 3298, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "3298, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 99882 16101",
   "hours": "",
   "services": [
     {
-      "name": "Car A/C Service",
-      "description": "Comprehensive maintenance and repair for your vehicle's air conditioning system."
-    },
-    {
-      "name": "Gas Filling",
-      "description": "Professional refrigerant gas filling to keep your car cool and comfortable."
+      "name": "Food and Beverage Offerings",
+      "description": "Enjoy a selection of food and beverage items at our Chandigarh location."
     }
   ]
 };
