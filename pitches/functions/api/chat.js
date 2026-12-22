@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Alok Sharma , consultant Physician and chest Specialist",
-  "category": "Health & Wellness",
-  "description": "Dr Alok Sharma , consultant Physician and chest Specialist is a trusted Health & Wellness located at grounds, SCO 816, sec 22A, opposit prade, Chandigarh, 160022, India.",
-  "address": "grounds, SCO 816, sec 22A, opposit prade, Chandigarh, 160022, India",
-  "phone": "+91 94644 75273",
+  "name": "Dr Seema Sharma Skin Clinique",
+  "category": "Other",
+  "description": "Dr Seema Sharma Skin Clinique is a trusted Other located at SCO 25-26, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 25-26, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 79868 63085",
   "hours": "",
   "services": [
     {
-      "name": "Consulting Physician",
-      "description": "General medical care and health consultation."
-    },
-    {
-      "name": "Chest Specialization",
-      "description": "Specialized care for respiratory and chest conditions."
+      "name": "Skin Clinic Services",
+      "description": "Professional skin care consultations."
     }
   ]
 };
