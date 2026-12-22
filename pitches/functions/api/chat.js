@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "R P ALL ALTERATION",
+  "name": "Joga Tailors",
   "category": "Other",
-  "description": "R P ALL ALTERATION is a trusted Other located at BACK SIDE PARKING, Shastri Market Rd, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "BACK SIDE PARKING, Shastri Market Rd, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 97811 75343",
+  "description": "Joga Tailors is a trusted Other located at SCO 847, 48 17G, Sector 22A, Chandigarh, 160022, India.",
+  "address": "SCO 847, 48 17G, Sector 22A, Chandigarh, 160022, India",
+  "phone": "+91 98886 75534",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Tailoring",
+      "description": "Professional garment services. Specific service details are not listed in the current research."
+    }
+  ]
 };
     
     const systemPrompt = {
