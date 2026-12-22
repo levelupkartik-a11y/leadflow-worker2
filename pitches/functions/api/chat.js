@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chadha Garments",
+  "name": "TRENDWOOD CLOTHING",
   "category": "Retail",
-  "description": "Chadha Garments is a trusted Retail located at shop no 268, 22C, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "shop no 268, 22C, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98152 18159",
+  "description": "TRENDWOOD CLOTHING is a trusted Retail located at Booths, 318, Shastri Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booths, 318, Shastri Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98725 66974",
   "hours": "",
   "services": [
     {
-      "name": "Garment Sales",
-      "description": "Browse through our selection of clothing items at our Sector 22 store."
+      "name": "Clothing Retail",
+      "description": "Browse our selection of clothing items at our store."
+    },
+    {
+      "name": "In-Store Shopping",
+      "description": "Shop in person at our location in Shastri Market Road."
     }
   ]
 };
