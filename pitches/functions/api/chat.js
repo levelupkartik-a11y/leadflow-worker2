@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "IL Forno Magico",
+  "name": "Red Bakery by Megha",
   "category": "Food & Beverage",
-  "description": "IL Forno Magico is a trusted Food & Beverage located at Eating House , Hotel Aroma Complex, Chandigarh, 160022, India.",
-  "address": "Eating House , Hotel Aroma Complex, Chandigarh, 160022, India",
-  "phone": "+91 70098 87226",
+  "description": "Red Bakery by Megha is a trusted Food & Beverage located at 8, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "8, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 99887 05662",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Baked Goods",
+      "description": "Enjoy a selection of fresh bakery items."
+    },
+    {
+      "name": "Food and Beverage Service",
+      "description": "We serve various food and drink options."
+    }
+  ]
 };
     
     const systemPrompt = {
