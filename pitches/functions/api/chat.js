@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Insurance Point",
+  "name": "LIC life Insurance Agent",
   "category": "Professional Services",
-  "description": "Insurance Point is a trusted Professional Services located at Plot No. 903 IND Area Ph 2, Chandigarh, 160002, India.",
-  "address": "Plot No. 903 IND Area Ph 2, Chandigarh, 160002, India",
-  "phone": "+91 99888 82627",
+  "description": "LIC life Insurance Agent is a trusted Professional Services located at Ram Darbar, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "Ram Darbar, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 62396 86366",
   "hours": "",
-  "services": [
-    {
-      "name": "Health Insurance",
-      "description": "Coverage plans for medical expenses and wellness benefits."
-    },
-    {
-      "name": "Vehicle Insurance",
-      "description": "Comprehensive protection for cars, motorcycles, and two-wheelers."
-    },
-    {
-      "name": "Property Insurance",
-      "description": "Policies safeguarding homes and commercial properties against risks."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
