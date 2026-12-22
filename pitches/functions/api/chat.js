@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bittu Bangle & Art Jewellery",
+  "name": "Manyya Antiques and Home Decor",
   "category": "Retail",
-  "description": "Bittu Bangle & Art Jewellery is a trusted Retail located at S.C.O, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "S.C.O, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 84276 67777",
+  "description": "Manyya Antiques and Home Decor is a trusted Retail located at SCO 1113, 1st floor, next to Rama Store, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 1113, 1st floor, next to Rama Store, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 70180 85593",
   "hours": "",
   "services": [
     {
-      "name": "Bangles",
-      "description": "Shop our selection of bangles available at our shop."
+      "name": "Antique Sales",
+      "description": "Browse a selection of trusted antique items for collection or display."
     },
     {
-      "name": "Art Jewellery",
-      "description": "Browse unique art jewellery pieces for sale."
+      "name": "Home Decor",
+      "description": "Enhance your living space with curated decorative accessories and accents."
     }
   ]
 };
