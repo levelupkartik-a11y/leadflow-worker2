@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Divorce Lawyer Advocate Gagandeep singh",
-  "category": "Professional Services",
-  "description": "Divorce Lawyer Advocate Gagandeep singh is a trusted Professional Services located at 3223, Sector 35 Market Rd, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "3223, Sector 35 Market Rd, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 99159 07144",
+  "name": "Sanjeev Dua ( Lawyer)",
+  "category": "Food & Beverage",
+  "description": "Sanjeev Dua ( Lawyer) is a trusted Food & Beverage located at 3556, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "3556, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 97805 24324",
   "hours": "",
   "services": [
     {
-      "name": "Legal Consultation",
-      "description": "Professional legal advice and representation for divorce and family matters."
+      "name": "Dine‑In",
+      "description": "Enjoy meals in a comfortable, clean setting."
     },
     {
-      "name": "Professional Services",
-      "description": "Dedicated advocacy and support tailored to your legal needs."
+      "name": "Takeaway",
+      "description": "Order ahead and pick up your food quickly."
+    },
+    {
+      "name": "Catering",
+      "description": "Custom menus for events and gatherings."
     }
   ]
 };
