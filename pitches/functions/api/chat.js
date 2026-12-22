@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "kalra saree centre || the ethnic mall || best lehenga, saree, suits and dresses showroom in chandigarh",
+  "name": "Turban Centre",
   "category": "Retail",
-  "description": "kalra saree centre || the ethnic mall || best lehenga, saree, suits and dresses showroom in chandigarh is a trusted Retail located at SCF 12, Shastri Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCF 12, Shastri Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98886 91010",
+  "description": "Turban Centre is a trusted Retail located at 1002, Udyog Path, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "1002, Udyog Path, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98146 36376",
   "hours": "",
   "services": [
     {
-      "name": "Saree Collection",
-      "description": "Wide variety of traditional and modern saree designs."
+      "name": "Everyday Essentials",
+      "description": "A selection of household items, groceries, and personal care products for daily convenience."
     },
     {
-      "name": "Lehenga Showroom",
-      "description": "Premium lehengas suitable for weddings and celebrations."
+      "name": "Seasonal Specials",
+      "description": "Curated seasonal merchandise and gifts to celebrate holidays and festivals."
     },
     {
-      "name": "Suits and Dresses",
-      "description": "Elegant suits and ready-to-wear dresses for all occasions."
+      "name": "Customer Assistance",
+      "description": "Personalized help from knowledgeable staff to find the right products quickly."
     }
   ]
 };
