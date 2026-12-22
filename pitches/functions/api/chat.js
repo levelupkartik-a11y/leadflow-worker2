@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Bhatia .",
-  "category": "Health & Wellness",
-  "description": "Dr Bhatia . is a trusted Health & Wellness located at House No 2103 Near Congress Bhavan Sector 35 C, Chandigarh 160022, India.",
-  "address": "House No 2103 Near Congress Bhavan Sector 35 C, Chandigarh 160022, India",
-  "phone": "+91 98141 17500",
+  "name": "Legal FountainHead",
+  "category": "Professional Services",
+  "description": "Legal FountainHead is a trusted Professional Services located at 3582, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "3582, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 78889 10080",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness Services",
-      "description": "Professional health and wellness care provided at our Chandigarh location."
+      "name": "Professional Services",
+      "description": "Reliable professional services tailored to your specific requirements."
     }
   ]
 };
