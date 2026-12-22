@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Nirmal Medical Store",
+  "name": "Pharmacy Care",
   "category": "Health & Wellness",
-  "description": "Nirmal Medical Store is a trusted Health & Wellness located at Shop No.64, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Shop No.64, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 97811 11582",
+  "description": "Pharmacy Care is a trusted Health & Wellness located at Shop No 04, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Shop No 04, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98288 41957",
   "hours": "",
   "services": [
     {
-      "name": "Medical Supplies",
-      "description": "We stock a range of essential medical items and wellness products."
-    },
-    {
-      "name": "Wellness Products",
-      "description": "Find products dedicated to supporting your general health and well-being."
+      "name": "Pharmacy Services",
+      "description": "Comprehensive pharmaceutical support for your health needs."
     }
   ]
 };
