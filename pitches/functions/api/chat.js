@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Himanshu Electrician",
-  "category": "Home Services",
-  "description": "Himanshu Electrician is a trusted Home Services located at Sco 801, Scf 809, Sector 22, Chandigarh, 160022, India.",
-  "address": "Sco 801, Scf 809, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 78760 02728",
+  "name": "Garg India Corporation",
+  "category": "Retail",
+  "description": "Garg India Corporation is a trusted Retail located at SCO 3007, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 3007, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 94638 87711",
   "hours": "",
   "services": [
     {
-      "name": "Home Electrical Services",
-      "description": "Professional electrical repairs and maintenance for your home."
+      "name": "Retail Shopping",
+      "description": "Explore our wide range of retail products available at our Chandigarh location."
     }
   ]
 };
