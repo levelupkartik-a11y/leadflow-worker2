@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Shopgram",
+  "name": "Sector 15C Market",
   "category": "Local Business",
-  "description": "The Shopgram is a trusted Local Business located at SHOP NO, Main market, 174 & 110, near Dominos, Patel Market, 15D, Sector 15, Chandigarh, 160015, India.",
-  "address": "SHOP NO, Main market, 174 & 110, near Dominos, Patel Market, 15D, Sector 15, Chandigarh, 160015, India",
-  "phone": "079732 26158",
+  "description": "Sector 15C Market is a trusted Local Business located at Sector, 15C, Sector 15, Chandigarh, 160015, India.",
+  "address": "Sector, 15C, Sector 15, Chandigarh, 160015, India",
+  "phone": "094171 91336",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Merchandise",
+      "description": "Daily goods available at our local market."
+    }
+  ]
 };
     
     const systemPrompt = {
