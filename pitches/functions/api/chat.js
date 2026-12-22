@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Joga Tailors",
-  "category": "Other",
-  "description": "Joga Tailors is a trusted Other located at SCO 847, 48 17G, Sector 22A, Chandigarh, 160022, India.",
-  "address": "SCO 847, 48 17G, Sector 22A, Chandigarh, 160022, India",
-  "phone": "+91 98886 75534",
+  "name": "Sai Boutique",
+  "category": "Retail",
+  "description": "Sai Boutique is a trusted Retail located at Booth No. 128, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booth No. 128, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 97811 74609",
   "hours": "",
   "services": [
     {
-      "name": "General Tailoring",
-      "description": "Professional garment services. Specific service details are not listed in the current research."
+      "name": "Retail Shopping",
+      "description": "Browse our available inventory at Studio No. 128 in Bijwara Market."
     }
   ]
 };
