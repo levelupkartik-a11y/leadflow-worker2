@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kartar Tailors",
-  "category": "Other",
-  "description": "Kartar Tailors is a trusted Other located at Shop Number 59, Jan Marg, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Shop Number 59, Jan Marg, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 99881 46946",
+  "name": "Maharaja Uniwear",
+  "category": "Retail",
+  "description": "Maharaja Uniwear is a trusted Retail located at 1st Floor SCO 2427, 28, Sector 22, Chandigarh, 160022, India.",
+  "address": "1st Floor SCO 2427, 28, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98148 33925",
   "hours": "",
   "services": [
     {
-      "name": "Garment Alterations",
-      "description": "Professional adjustments to fit your body perfectly."
-    },
-    {
-      "name": "Bespoke Stitching",
-      "description": "Custom made clothing tailored to your specific measurements."
+      "name": "Retail Services",
+      "description": "General retail services available at our Sector 22 location."
     }
   ]
 };
