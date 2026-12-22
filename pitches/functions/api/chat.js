@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Fateh Travel india tours",
+  "name": "Haridwar 2 Travels",
   "category": "Other",
-  "description": "Fateh Travel india tours is a trusted Other located at SHOP NO - 07 A, 118, Shiva Markit, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "SHOP NO - 07 A, 118, Shiva Markit, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 98143 20121",
+  "description": "Haridwar 2 Travels is a trusted Other located at SCF. 124/2, Main Road, Near Chandigarh Railway Station Village, Daria, Chandigarh, 160101, India.",
+  "address": "SCF. 124/2, Main Road, Near Chandigarh Railway Station Village, Daria, Chandigarh, 160101, India",
+  "phone": "+91 98882 94466",
   "hours": "",
-  "services": [
-    {
-      "name": "Travel Services",
-      "description": "Professional and trusted travel solutions tailored to your needs."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
