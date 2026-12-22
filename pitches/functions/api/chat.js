@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chop Chop Tandoor",
-  "category": "Food & Beverage",
-  "description": "Chop Chop Tandoor is a trusted Food & Beverage located at Booths, 100, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booths, 100, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 79734 03574",
+  "name": "Hollywood salon in sector 22 b",
+  "category": "Beauty & Personal Care",
+  "description": "Hollywood salon in sector 22 b is a trusted Beauty & Personal Care located at moblie market, sco 1003, near bus stand, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "moblie market, sco 1003, near bus stand, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 86996 87687",
   "hours": "",
   "services": [
     {
-      "name": "Tandoor Dining",
-      "description": "Enjoy classic tandoor preparations in a welcoming atmosphere."
+      "name": "Hair Care",
+      "description": "Professional hair styling and grooming services for men and women."
     },
     {
-      "name": "Food Service",
-      "description": "Dining services available at our Sector 22 location."
+      "name": "Personal Grooming",
+      "description": "Comprehensive personal care treatments to enhance your appearance."
     }
   ]
 };
