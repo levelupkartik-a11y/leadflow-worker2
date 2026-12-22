@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Snowwhite Dry Cleaners",
+  "name": "R.S. DRYCLEANERS & LAUNDRY",
   "category": "laundry",
   "description": "",
-  "address": "SCO No-13, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "079867 69814",
-  "hours": "Monday: 10:00 AM – 8:30 PM, Tuesday: 10:00 AM – 8:30 PM, Wednesday: 10:00 AM – 8:30 PM, Thursday: 10:00 AM – 8:30 PM, Friday: 10:00 AM – 8:30 PM, Saturday: 10:00 AM – 8:30 PM, Sunday: 10:00 AM – 8:30 PM",
+  "address": "SCO 43, SECTOR-31D, 31D, Sector 31, Chandigarh, 160030, India",
+  "phone": "099886 36427",
+  "hours": "Monday: 10:30 AM – 9:00 PM, Tuesday: 10:30 AM – 9:00 PM, Wednesday: 10:30 AM – 9:00 PM, Thursday: 10:30 AM – 9:00 PM, Friday: 10:30 AM – 9:00 PM, Saturday: 10:30 AM – 9:00 PM, Sunday: 10:30 AM – 9:00 PM",
   "services": [
     {
       "name": "Dry Cleaning",
-      "description": "Expert removal of stains and odors, preserving fabric quality"
+      "description": "Expert removal of stains and careful cleaning of delicate fabrics."
     },
     {
       "name": "Wash & Fold",
-      "description": "Quick washing, drying, and folding for everyday garments"
+      "description": "Efficient washing and folding for everyday clothing."
     },
     {
       "name": "Ironing",
-      "description": "Crisp, wrinkle‑free finishing for shirts, trousers, and dresses"
+      "description": "Crisp ironing for a polished look."
     }
   ]
 };
