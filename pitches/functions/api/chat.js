@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Badri Plumber & Contractor",
+  "name": "Arman plumber",
   "category": "plumber",
   "description": "",
-  "address": "House No.843, near Old PNB Bank, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
-  "phone": "098762 38791",
-  "hours": "Monday: 8:00 AM – 8:00 PM, Tuesday: 8:00 AM – 8:00 PM, Wednesday: 8:00 AM – 8:00 PM, Thursday: 8:30 AM – 8:00 PM, Friday: 8:00 AM – 8:00 PM, Saturday: 8:00 AM – 8:00 PM, Sunday: 8:00 AM – 8:00 PM",
-  "services": [
-    {
-      "name": "Leak Detection and Repair",
-      "description": "Locate and fix water leaks quickly to prevent damage."
-    },
-    {
-      "name": "Pipe Installation",
-      "description": "Install new supply and drainage pipes for homes and businesses."
-    },
-    {
-      "name": "Drain Cleaning",
-      "description": "Clear clogged drains using professional tools for smooth flow."
-    },
-    {
-      "name": "Bathroom Renovation",
-      "description": "Upgrade bathrooms with new fixtures and plumbing work."
-    }
-  ]
+  "address": "House no 2621, Block A, Sector 49, Chandigarh, 160047, India",
+  "phone": "062831 02989",
+  "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours",
+  "services": []
 };
     
     const systemPrompt = {
