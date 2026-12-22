@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Le-Elegance",
-  "category": "Healthcare",
-  "description": "Le-Elegance is a trusted Healthcare located at First Floor, SCF 25, near Bhavan Vidhyalaya School, above Maa Jagdamba Suits and Sarees, Sector 15, Panchkula, Haryana 134113, India.",
-  "address": "First Floor, SCF 25, near Bhavan Vidhyalaya School, above Maa Jagdamba Suits and Sarees, Sector 15, Panchkula, Haryana 134113, India",
-  "phone": "090410 71539",
+  "name": "Taj Unisex Beauty Salon",
+  "category": "Beauty & Wellness",
+  "description": "Taj Unisex Beauty Salon is a trusted Beauty & Wellness located at sco 14, taj unisex salon, First Floor, main market road, Sector 15, Panchkula, Haryana 134113, India.",
+  "address": "sco 14, taj unisex salon, First Floor, main market road, Sector 15, Panchkula, Haryana 134113, India",
+  "phone": "099153 11821",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Beauty and Wellness Services",
+      "description": "Professional treatments designed to enhance your natural look and provide complete relaxation."
+    }
+  ]
 };
     
     const systemPrompt = {
