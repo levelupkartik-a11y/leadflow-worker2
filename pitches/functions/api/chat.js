@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chadha Property Consultant",
-  "category": "Professional Services",
-  "description": "Chadha Property Consultant is a trusted Professional Services located at No. 14, Cabin No. 27, 2nd Floor, Flowers Market, Quite Office, Sector 35A, Chandigarh, 160022, India.",
-  "address": "No. 14, Cabin No. 27, 2nd Floor, Flowers Market, Quite Office, Sector 35A, Chandigarh, 160022, India",
-  "phone": "+91 98141 08377",
+  "name": "Infinity Estates",
+  "category": "Home Services",
+  "description": "Infinity Estates is a trusted Home Services located at Showroom Number 407, 408, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "Showroom Number 407, 408, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 88378 63433",
   "hours": "",
   "services": [
     {
-      "name": "Professional Services",
-      "description": "Reliable professional services tailored to your needs."
+      "name": "Home Maintenance & Repairs",
+      "description": "General plumbing, electrical, carpentry and cleaning services delivered promptly."
     }
   ]
 };
