@@ -76,12 +76,12 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "sarwan electrical works",
-  "category": "store",
+  "name": "Rattan Electric Store",
+  "category": "wholesaler",
   "description": "",
-  "address": "plot no 287, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "098722 45083",
-  "hours": "Monday: 9:00 AM – 6:00 PM, Tuesday: 9:00 AM – 6:00 PM, Wednesday: 9:00 AM – 6:00 PM, Thursday: 9:00 AM – 6:00 PM, Friday: 9:00 AM – 6:00 PM, Saturday: 9:00 AM – 6:00 PM, Sunday: Closed",
+  "address": "Shop No. 16 MW, Industrial Area Phase - 1, MW Area, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "098150 08786",
+  "hours": "Monday: 9:00 AM – 8:00 PM, Tuesday: 9:00 AM – 8:00 PM, Wednesday: 9:00 AM – 8:00 PM, Thursday: 9:00 AM – 8:00 PM, Friday: 9:00 AM – 8:00 PM, Saturday: 9:00 AM – 8:00 PM, Sunday: 9:00 AM – 1:30 PM",
   "services": []
 };
     
