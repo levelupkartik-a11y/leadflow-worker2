@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Zinnia - Abstract Dining",
+  "name": "Bobba Bobba and Hungroo Cafe",
   "category": "Food & Beverage",
-  "description": "Zinnia - Abstract Dining is a trusted Food & Beverage located at 1st and 2nd floor, SCS 23, 10D, Sector 10, Chandigarh, 160011, India.",
-  "address": "1st and 2nd floor, SCS 23, 10D, Sector 10, Chandigarh, 160011, India",
-  "phone": "098163 34177",
+  "description": "Bobba Bobba and Hungroo Cafe is a trusted Food & Beverage located at Bay Shop 42, 15D, Sector 15, Chandigarh, 160015, India.",
+  "address": "Bay Shop 42, 15D, Sector 15, Chandigarh, 160015, India",
+  "phone": "073378 95786",
   "hours": "",
-  "services": [
-    {
-      "name": "Dining",
-      "description": "Enjoy a curated dining experience with a focus on abstract culinary concepts."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
