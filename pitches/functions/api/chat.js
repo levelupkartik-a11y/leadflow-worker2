@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Karthik Restaurant",
+  "name": "The Skylight Garden",
   "category": "Food & Beverage",
-  "description": "Karthik Restaurant is a trusted Food & Beverage located at 75, 15D, Sector 15, Chandigarh, 160015, India.",
-  "address": "75, 15D, Sector 15, Chandigarh, 160015, India",
-  "phone": "098787 85015",
+  "description": "The Skylight Garden is a trusted Food & Beverage located at 2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "092165 85140",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dining",
+      "description": "Enjoy our food menu at our 2nd Floor location."
+    },
+    {
+      "name": "Beverages",
+      "description": "Sip on drinks while visiting our venue."
+    }
+  ]
 };
     
     const systemPrompt = {
