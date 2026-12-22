@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh",
+  "name": "Veekay Property Dealers (Regd.)",
   "category": "Professional Services",
-  "description": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
-  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98779 82678",
+  "description": "Veekay Property Dealers (Regd.) is a trusted Professional Services located at SCO 1116-1117, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 1116-1117, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98144 66788",
   "hours": "",
-  "services": [
-    {
-      "name": "Property Consultancy",
-      "description": "Expert advice and guidance on navigating the local real estate market."
-    },
-    {
-      "name": "Rental Homes & Flats",
-      "description": "A curated selection of quality rental properties in Chandigarh."
-    },
-    {
-      "name": "Best Property Dealing",
-      "description": "Professional services for buying and selling real estate."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
