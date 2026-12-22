@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Singh Keys",
+  "name": "BHIM LOCK AND KEYS",
   "category": "Other",
-  "description": "Singh Keys is a trusted Other located at Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India.",
-  "address": "Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India",
-  "phone": "+91 98882 81520",
+  "description": "BHIM LOCK AND KEYS is a trusted Other located at SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98155 43888",
   "hours": "",
   "services": []
 };
