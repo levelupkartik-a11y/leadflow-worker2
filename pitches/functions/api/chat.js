@@ -76,12 +76,12 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Modern Pet Shop ( a unit of Modern Store)",
+  "name": "Reya's Elite Pet Arcade",
   "category": "pet store",
   "description": "",
-  "address": "SCF No. 19, Sector 7C, Opposite e-Sampark Centre, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "097797 01337",
-  "hours": "Monday: 10:00 AM – 8:30 PM, Tuesday: 10:00 AM – 8:30 PM, Wednesday: 10:00 AM – 8:30 PM, Thursday: 10:00 AM – 8:30 PM, Friday: 10:00 AM – 8:30 PM, Saturday: 10:00 AM – 8:30 PM, Sunday: 1:00 – 6:00 PM",
+  "address": "Quiet Office-7, City Center, opposite Khukhrain Bhawan, Sector 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "094780 89295",
+  "hours": "Monday: 10:00 AM – 8:00 PM, Tuesday: 10:00 AM – 8:00 PM, Wednesday: 10:00 AM – 8:00 PM, Thursday: 10:00 AM – 8:00 PM, Friday: 10:00 AM – 8:00 PM, Saturday: 10:00 AM – 8:00 PM, Sunday: 10:00 AM – 8:00 PM",
   "services": []
 };
     
