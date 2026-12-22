@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jyoti Dry Cleaners & Dyers",
-  "category": "Home Services",
-  "description": "Jyoti Dry Cleaners & Dyers is a trusted Home Services located at Shop No. 240, Azad Market, Sector 20D, Sector 20, Chandigarh, 160020, India.",
-  "address": "Shop No. 240, Azad Market, Sector 20D, Sector 20, Chandigarh, 160020, India",
-  "phone": "+91 90412 03051",
+  "name": "Press Corner",
+  "category": "Other",
+  "description": "Press Corner is a trusted Other located at Mobile markrt, Sco No 1034 Backside, Sector 22B, Chandigarh, 160022, India.",
+  "address": "Mobile markrt, Sco No 1034 Backside, Sector 22B, Chandigarh, 160022, India",
+  "phone": "+91 97802 73931",
   "hours": "",
   "services": [
     {
-      "name": "Dry Cleaning",
-      "description": "Clean your garments without water, using professional solvents to maintain fabric quality."
-    },
-    {
-      "name": "Fabric Dyeing",
-      "description": "Restore or alter colors of clothing with precise dyeing techniques for lasting results."
+      "name": "General Services",
+      "description": "Local services located within the Mobile Market area."
     }
   ]
 };
