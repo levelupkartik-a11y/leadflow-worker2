@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Fry Nation Restaurant",
-  "category": "Food & Beverage",
-  "description": "Fry Nation Restaurant is a trusted Food & Beverage located at PQG8+27, Booth no 328 C, 35B, Chandigarh, 160022, India.",
-  "address": "PQG8+27, Booth no 328 C, 35B, Chandigarh, 160022, India",
-  "phone": "+91 77400 00590",
+  "name": "Art Glam",
+  "category": "Health & Wellness",
+  "description": "Art Glam is a trusted Health & Wellness located at 1st Floor, SCO 461-462, near McDonald, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "1st Floor, SCO 461-462, near McDonald, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 99070 00097",
   "hours": "",
-  "services": [
-    {
-      "name": "Dine-In Dining",
-      "description": "Enjoy a great dining experience with a variety of food and beverage options."
-    },
-    {
-      "name": "Takeaway Service",
-      "description": "Grab your favorite meals quickly and conveniently to enjoy on the go."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
