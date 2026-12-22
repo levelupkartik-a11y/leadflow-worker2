@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ujwal Anand Law Office",
+  "name": "✅ 𝗦𝘂𝗯𝗵𝗮𝘀𝗵 𝗔𝗴𝗴𝗮𝗿𝘄𝗮𝗹 𝗔𝗱𝘃𝗼𝗰𝗮𝘁𝗲",
   "category": "Professional Services",
-  "description": "Ujwal Anand Law Office is a trusted Professional Services located at House No. 2357, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "House No. 2357, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98765 80004",
+  "description": "✅ 𝗦𝘂𝗯𝗵𝗮𝘀𝗵 𝗔𝗴𝗴𝗮𝗿𝘄𝗮𝗹 𝗔𝗱𝘃𝗼𝗰𝗮𝘁𝗲 is a trusted Professional Services located at 2038, Sector 21C, Sector 21, C, Chandigarh, 160022, India.",
+  "address": "2038, Sector 21C, Sector 21, C, Chandigarh, 160022, India",
+  "phone": "+91 97790 52048",
   "hours": "",
   "services": [
     {
-      "name": "Professional Legal Services",
-      "description": "Reliable and professional legal assistance tailored to your requirements."
+      "name": "Legal Consultation",
+      "description": "Protect your rights with expert legal counsel."
     }
   ]
 };
