@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer",
+  "name": "The Gym 22",
   "category": "Health & Wellness",
-  "description": "Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer is a trusted Health & Wellness located at Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India.",
-  "address": "Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India",
-  "phone": "+91 81949 67484",
+  "description": "The Gym 22 is a trusted Health & Wellness located at Aroma, Sector 22-C Market, road, Chandigarh, 160022, India.",
+  "address": "Aroma, Sector 22-C Market, road, Chandigarh, 160022, India",
+  "phone": "+91 82888 79466",
   "hours": "",
   "services": [
     {
-      "name": "Personal Training",
-      "description": "One-on-one coaching to guide your workout routine. Specific programs are tailored to your fitness level."
+      "name": "Health and Wellness",
+      "description": "General health and wellness services designed to help you stay active and fit."
     },
     {
-      "name": "General Gym Access",
-      "description": "Full access to our fitness center facilities. Train in a dedicated space in Sector 22C."
+      "name": "Fitness Training",
+      "description": "Dedicated fitness space for your daily workout routines and physical conditioning."
     }
   ]
 };
