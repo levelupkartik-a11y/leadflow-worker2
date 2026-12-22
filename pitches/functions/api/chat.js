@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pet's Mart Multi-Speciality Pet Hospital,Vet Lab and PET ICU-Panchkula",
-  "category": "pharmacy",
+  "name": "Modern Pet Shop ( a unit of Modern Store)",
+  "category": "pet store",
   "description": "",
-  "address": "H.B. NO 375, Shastri Nagar Rajiv Gandhi Technology Park,I.T Park Road, Chandigarh, 160101, Kishangarh, Chandigarh, 160101, India",
-  "phone": "099151 10604",
-  "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours",
-  "services": [
-    {
-      "name": "General Veterinary Care",
-      "description": "Routine exams, vaccinations, and health checks for dogs, cats, and small animals."
-    },
-    {
-      "name": "Veterinary Laboratory Services",
-      "description": "In‑house diagnostics, blood tests, and imaging for quick, accurate results."
-    },
-    {
-      "name": "Pet ICU (Intensive Care)",
-      "description": "24‑hour intensive monitoring and emergency treatment for critical patients."
-    },
-    {
-      "name": "Pharmacy & Medication Supply",
-      "description": "Full range of prescription medicines and health products for pets."
-    }
-  ]
+  "address": "SCF No. 19, Sector 7C, Opposite e-Sampark Centre, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "097797 01337",
+  "hours": "Monday: 10:00 AM – 8:30 PM, Tuesday: 10:00 AM – 8:30 PM, Wednesday: 10:00 AM – 8:30 PM, Thursday: 10:00 AM – 8:30 PM, Friday: 10:00 AM – 8:30 PM, Saturday: 10:00 AM – 8:30 PM, Sunday: 1:00 – 6:00 PM",
+  "services": []
 };
     
     const systemPrompt = {
