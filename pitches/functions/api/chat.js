@@ -76,12 +76,12 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Reya's Elite Pet Arcade",
-  "category": "pet store",
+  "name": "Akram plumber",
+  "category": "plumber",
   "description": "",
-  "address": "Quiet Office-7, City Center, opposite Khukhrain Bhawan, Sector 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "094780 89295",
-  "hours": "Monday: 10:00 AM – 8:00 PM, Tuesday: 10:00 AM – 8:00 PM, Wednesday: 10:00 AM – 8:00 PM, Thursday: 10:00 AM – 8:00 PM, Friday: 10:00 AM – 8:00 PM, Saturday: 10:00 AM – 8:00 PM, Sunday: 10:00 AM – 8:00 PM",
+  "address": "BLOCK-22, SHIV SHAKTI ENCLAVE, 2562, Sector 49C, Sector 49, Chandigarh, चंडीगढ़ 160047, India",
+  "phone": "094175 54110",
+  "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours",
   "services": []
 };
     
