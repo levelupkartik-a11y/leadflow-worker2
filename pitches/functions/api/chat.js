@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Puri Properties",
+  "name": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh",
   "category": "Professional Services",
-  "description": "Puri Properties is a trusted Professional Services located at booth no 50, In Main Market, Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
-  "address": "booth no 50, In Main Market, Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98555 05198",
+  "description": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
+  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98779 82678",
   "hours": "",
   "services": [
     {
-      "name": "Property Consultation",
-      "description": "Professional guidance for buying or selling property in Chandigarh."
+      "name": "Property Consultancy",
+      "description": "Expert advice and guidance on navigating the local real estate market."
     },
     {
-      "name": "Local Market expertise",
-      "description": "Insights into the Sector 13 and Modern Housing Complex areas."
+      "name": "Rental Homes & Flats",
+      "description": "A curated selection of quality rental properties in Chandigarh."
+    },
+    {
+      "name": "Best Property Dealing",
+      "description": "Professional services for buying and selling real estate."
     }
   ]
 };
