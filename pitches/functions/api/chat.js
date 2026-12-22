@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sector 15C Market",
+  "name": "Kapda Market - Cheap Winter Clothes",
   "category": "Local Business",
-  "description": "Sector 15C Market is a trusted Local Business located at Sector, 15C, Sector 15, Chandigarh, 160015, India.",
-  "address": "Sector, 15C, Sector 15, Chandigarh, 160015, India",
-  "phone": "094171 91336",
+  "description": "Kapda Market - Cheap Winter Clothes is a trusted Local Business located at QQ3G+P92, Behind Sector 15-A Park(near book market, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
+  "address": "QQ3G+P92, Behind Sector 15-A Park(near book market, Sector 15-A, Sector 15, Chandigarh, 160015, India",
+  "phone": "088778 35037",
   "hours": "",
   "services": [
     {
-      "name": "General Merchandise",
-      "description": "Daily goods available at our local market."
+      "name": "Apparel Sales",
+      "description": "Retail of winter clothing for all ages"
+    },
+    {
+      "name": "Seasonal Promotions",
+      "description": "Special discounts on winter collections"
     }
   ]
 };
