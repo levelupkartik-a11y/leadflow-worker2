@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vardhman furnishing",
-  "category": "Retail",
-  "description": "Vardhman furnishing is a trusted Retail located at Sco 3037, 3038, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Sco 3037, 3038, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98883 42003",
+  "name": "Kartar Tailors",
+  "category": "Other",
+  "description": "Kartar Tailors is a trusted Other located at Shop Number 59, Jan Marg, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Shop Number 59, Jan Marg, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 99881 46946",
   "hours": "",
   "services": [
     {
-      "name": "Retail Furnishing",
-      "description": "Explore products at our trusted retail location in Sector 22D."
+      "name": "Garment Alterations",
+      "description": "Professional adjustments to fit your body perfectly."
+    },
+    {
+      "name": "Bespoke Stitching",
+      "description": "Custom made clothing tailored to your specific measurements."
     }
   ]
 };
