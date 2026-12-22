@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Balkar Singh & Sons",
-  "category": "Other",
-  "description": "Balkar Singh & Sons is a trusted Other located at Booth No 95, Janta Market, D,, Sector 27, Chandigarh, 160019, India.",
-  "address": "Booth No 95, Janta Market, D,, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 98786 78877",
+  "name": "Sonu locksmith",
+  "category": "Home Services",
+  "description": "Sonu locksmith is a trusted Home Services located at Block C, Sector 27, Chandigarh, 160019, India.",
+  "address": "Block C, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 97809 88372",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Lock Installation",
+      "description": "Professional installation of deadbolts, smart locks and other security hardware."
+    },
+    {
+      "name": "Emergency Unlocking",
+      "description": "24/7 assistance to open locked doors without damage."
+    },
+    {
+      "name": "Key Cutting",
+      "description": "Accurate duplication of house, office and vehicle keys."
+    }
+  ]
 };
     
     const systemPrompt = {
