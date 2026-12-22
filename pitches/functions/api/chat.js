@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Pelican",
+  "name": "Hotel Grace Chandigarh",
   "category": "Other",
-  "description": "The Pelican is a trusted Other located at Industrial Cum Business Park, 25/8, Dakshin Marg, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Industrial Cum Business Park, 25/8, Dakshin Marg, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 98783 25256",
+  "description": "Hotel Grace Chandigarh is a trusted Other located at plot No 65, Daria, Chandigarh, 160101, India.",
+  "address": "plot No 65, Daria, Chandigarh, 160101, India",
+  "phone": "+91 85030 00016",
   "hours": "",
   "services": []
 };
