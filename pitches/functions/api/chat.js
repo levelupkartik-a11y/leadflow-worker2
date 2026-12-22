@@ -76,20 +76,17 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Verma Medical Hall",
+  "name": "Guru Nanak Medicos Pvt. Ltd.",
   "category": "Health & Wellness",
-  "description": "Verma Medical Hall is a trusted Health & Wellness located at No.- 1, Booths, 17G, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "No.- 1, Booths, 17G, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98729 99375",
+  "description": "Guru Nanak Medicos Pvt. Ltd. is a trusted Health & Wellness located at 3021, 3022, Sector 22 Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "3021, 3022, Sector 22 Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 84273 53585",
   "hours": "",
   "services": [
     {
-      "name": "Medicines and Essentials",
-      "description": "Access to necessary health and wellness items."
-    },
-    {
-      "name": "Local Accessibility",
-      "description": "Convenient location in Sector 22D, Chandigarh."
+      "name": "Health and Wellness",
+      "description": "This business operates in the health and wellness category.",
+      "name_fallback": "Health and Wellness Services"
     }
   ]
 };
