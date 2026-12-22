@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mom's Kitchen",
+  "name": "Nawabi Chicken",
   "category": "Food & Beverage",
-  "description": "Mom's Kitchen is a trusted Food & Beverage located at Booth Number, 1129 B, Himalaya Marg, Sector 22B, Chandigarh, 160022, India.",
-  "address": "Booth Number, 1129 B, Himalaya Marg, Sector 22B, Chandigarh, 160022, India",
-  "phone": "+91 99155 41563",
+  "description": "Nawabi Chicken is a trusted Food & Beverage located at Booth No.10, 12, near Malwa Tyre, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booth No.10, 12, near Malwa Tyre, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 80006 06080",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Services",
-      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
+      "name": "Dining Services",
+      "description": "We serve food and beverages to customers."
     }
   ]
 };
