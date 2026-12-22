@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "YAVA DESIGNS",
+  "name": "Mutiyaar The Designer Boutique",
   "category": "Local Business",
-  "description": "YAVA DESIGNS is a trusted Local Business located at 2838, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "2838, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "078377 77758",
+  "description": "Mutiyaar The Designer Boutique is a trusted Local Business located at Booth no. 305, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "Booth no. 305, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "087270 76127",
   "hours": "",
-  "services": [
-    {
-      "name": "Design Consulting",
-      "description": "Professional guidance for your specific design needs."
-    },
-    {
-      "name": "Project Execution",
-      "description": "Local support for completing your design projects."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
