@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Smiling Sugar",
-  "category": "Food & Beverage",
-  "description": "Smiling Sugar is a trusted Food & Beverage located at 3298, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "3298, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 99882 16101",
+  "name": "Rahul Grocery",
+  "category": "Retail",
+  "description": "Rahul Grocery is a trusted Retail located at PQF7+HCG, Mane Markit, 35B, Sector 35, Chandigarh, 160022, India.",
+  "address": "PQF7+HCG, Mane Markit, 35B, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 95014 11820",
   "hours": "",
   "services": [
     {
-      "name": "Food and Beverage Offerings",
-      "description": "Enjoy a selection of food and beverage items at our Chandigarh location."
+      "name": "Retail Shopping",
+      "description": "Find your everyday household essentials and grocery items conveniently located in Sector 35."
     }
   ]
 };
