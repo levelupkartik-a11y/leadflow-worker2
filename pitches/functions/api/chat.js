@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Singla Medicare",
+  "name": "M.p. Chemist",
   "category": "Health & Wellness",
-  "description": "Singla Medicare is a trusted Health & Wellness located at Booths, 26, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Booths, 26, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 87279 75888",
+  "description": "M.p. Chemist is a trusted Health & Wellness located at Booth No. 300, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "Booth No. 300, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 83602 74496",
   "hours": "",
   "services": [
     {
-      "name": "Health Consultations",
-      "description": "Professional health and wellness guidance tailored to your needs."
-    },
-    {
-      "name": "Wellness Support",
-      "description": "Dedicated assistance to help you maintain a healthy lifestyle."
+      "name": "Health & Wellness Products",
+      "description": "Essential health and wellness items available at our Chandigarh location."
     }
   ]
 };
