@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "kohli & kohli Property consultants - Best and trusted Property consultants in Chandigarh , Mohali",
+  "name": "Ajai Property Consultants",
   "category": "Professional Services",
-  "description": "kohli & kohli Property consultants - Best and trusted Property consultants in Chandigarh , Mohali is a trusted Professional Services located at Sco 2406, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "Sco 2406, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 99152 29101",
+  "description": "Ajai Property Consultants is a trusted Professional Services located at SCF-27-28, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCF-27-28, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 62396 47012",
   "hours": "",
   "services": [
     {
-      "name": "Property Consulting",
-      "description": "Professional guidance and trusted advisory services for real estate in Chandigarh and Mohali."
+      "name": "Property Consultation",
+      "description": "Professional advice on property transactions and management."
+    },
+    {
+      "name": "Local Sector 22 Expertise",
+      "description": "In-depth knowledge of the Sector 22 area in Chandigarh."
     }
   ]
 };
