@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BK 37 The Ultimate Bakers",
+  "name": "Jasleen Cakery(Home Bakery)",
   "category": "Food & Beverage",
-  "description": "BK 37 The Ultimate Bakers is a trusted Food & Beverage located at 117,118 Sector, Booth no, Sector 37 C, Sector 37, Chandigarh, 160036, India.",
-  "address": "117,118 Sector, Booth no, Sector 37 C, Sector 37, Chandigarh, 160036, India",
-  "phone": "083609 21834",
+  "description": "Jasleen Cakery(Home Bakery) is a trusted Food & Beverage located at 135, Sector 44 A, Sector 44, Chandigarh, 160043, India.",
+  "address": "135, Sector 44 A, Sector 44, Chandigarh, 160043, India",
+  "phone": "098150 63569",
   "hours": "",
   "services": [
     {
-      "name": "Baked Goods",
-      "description": "Bread, pastry, cake selection for all tastes"
+      "name": "Custom Cakes",
+      "description": "We bake fresh cakes to order for your special events."
+    },
+    {
+      "name": "Home Baked Treats",
+      "description": "Enjoy high-quality pastries made with fresh ingredients at home."
     }
   ]
 };
