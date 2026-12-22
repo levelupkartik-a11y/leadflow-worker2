@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Turnmile Automotive Technologies",
-  "category": "Retail",
-  "description": "Turnmile Automotive Technologies is a trusted Retail located at SCO 85, SECOND FLOOR, SECTOR 35 C, Chandigarh 160022, India.",
-  "address": "SCO 85, SECOND FLOOR, SECTOR 35 C, Chandigarh 160022, India",
-  "phone": "+91 94598 53420",
+  "name": "Kapil Car A/C Service & Gas Filling Center",
+  "category": "Other",
+  "description": "Kapil Car A/C Service & Gas Filling Center is a trusted Other located at Sco 3002, Kapil Car A/C, near malwa tyres, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Sco 3002, Kapil Car A/C, near malwa tyres, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98882 34545",
   "hours": "",
   "services": [
     {
-      "name": "Automotive Retail",
-      "description": "Visit our retail location in Sector 35 C, Chandigarh for your automotive needs."
+      "name": "Car A/C Service",
+      "description": "Comprehensive maintenance and repair for your vehicle's air conditioning system."
+    },
+    {
+      "name": "Gas Filling",
+      "description": "Professional refrigerant gas filling to keep your car cool and comfortable."
     }
   ]
 };
