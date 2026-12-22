@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "JP PAINTER & DESIGNERS - BEST PAINTER IN ZIRAKPUR , MOHALI , PANCHKULA - CHANDIGARH",
-  "category": "Home Services",
-  "description": "JP PAINTER & DESIGNERS - BEST PAINTER IN ZIRAKPUR , MOHALI , PANCHKULA - CHANDIGARH is a trusted Home Services located at Industrial Area Phase 1 Chandigarh.",
-  "address": "Industrial Area Phase 1 Chandigarh",
-  "phone": "+91 62802 83694",
+  "name": "The Pelican",
+  "category": "Other",
+  "description": "The Pelican is a trusted Other located at Industrial Cum Business Park, 25/8, Dakshin Marg, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Industrial Cum Business Park, 25/8, Dakshin Marg, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "+91 98783 25256",
   "hours": "",
-  "services": [
-    {
-      "name": "Painting & Design Services",
-      "description": "Interior, exterior, and decorative wall painting delivered with attention to detail"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
