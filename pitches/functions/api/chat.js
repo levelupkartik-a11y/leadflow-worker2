@@ -76,12 +76,12 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Aggarwal Electrical Industries ( DECORKART CHANDIGARH )",
-  "category": "home improvement store",
+  "name": "Shiva Electricals",
+  "category": "wholesaler",
   "description": "",
-  "address": "Plot no 450, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "097800 00540",
-  "hours": "Monday: 10:30 AM – 7:30 PM, Tuesday: 10:30 AM – 7:30 PM, Wednesday: 10:30 AM – 7:30 PM, Thursday: 10:30 AM – 7:30 PM, Friday: 10:30 AM – 7:30 PM, Saturday: 10:30 AM – 7:30 PM, Sunday: 10:30 AM – 4:30 PM",
+  "address": "419/A, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "097817 77035",
+  "hours": "Monday: 9:00 AM – 8:30 PM, Tuesday: 9:00 AM – 8:30 PM, Wednesday: 9:00 AM – 8:30 PM, Thursday: 9:00 AM – 8:30 PM, Friday: 9:00 AM – 8:30 PM, Saturday: 9:00 AM – 8:30 PM, Sunday: 9:00 AM – 8:30 PM",
   "services": []
 };
     
