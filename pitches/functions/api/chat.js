@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Seema Sharma Skin Clinique",
-  "category": "Other",
-  "description": "Dr Seema Sharma Skin Clinique is a trusted Other located at SCO 25-26, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 25-26, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 79868 63085",
+  "name": "TL Kumar Chandigarh- Notary",
+  "category": "Food & Beverage",
+  "description": "TL Kumar Chandigarh- Notary is a trusted Food & Beverage located at 1531, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "1531, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 97792 23000",
   "hours": "",
   "services": [
     {
-      "name": "Skin Clinic Services",
-      "description": "Professional skin care consultations."
+      "name": "Food Service",
+      "description": "We offer food and beverages to our customers."
     }
   ]
 };
