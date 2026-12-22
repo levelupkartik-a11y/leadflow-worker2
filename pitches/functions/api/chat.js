@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shiva Electricals",
-  "category": "wholesaler",
+  "name": "Electrical Panel Work",
+  "category": "manufacturer",
   "description": "",
-  "address": "419/A, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "097817 77035",
-  "hours": "Monday: 9:00 AM – 8:30 PM, Tuesday: 9:00 AM – 8:30 PM, Wednesday: 9:00 AM – 8:30 PM, Thursday: 9:00 AM – 8:30 PM, Friday: 9:00 AM – 8:30 PM, Saturday: 9:00 AM – 8:30 PM, Sunday: 9:00 AM – 8:30 PM",
-  "services": []
+  "address": "no 928, Plot, Phase 2, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "078140 34040",
+  "hours": "",
+  "services": [
+    {
+      "name": "Panel Manufacturing",
+      "description": "Production of standard and custom electrical panels for factories and commercial buildings."
+    },
+    {
+      "name": "Custom Design",
+      "description": "Design engineering to match specific power distribution requirements and space constraints."
+    }
+  ]
 };
     
     const systemPrompt = {
