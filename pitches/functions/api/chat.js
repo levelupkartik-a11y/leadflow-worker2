@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "tyre repair and mechanic",
-  "category": "Home Services",
-  "description": "tyre repair and mechanic is a trusted Home Services located at Emm pee motors, BPCL Peter pump, near Bijwara Market, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "Emm pee motors, BPCL Peter pump, near Bijwara Market, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98769 75986",
+  "name": "Turnmile Automotive Technologies",
+  "category": "Retail",
+  "description": "Turnmile Automotive Technologies is a trusted Retail located at SCO 85, SECOND FLOOR, SECTOR 35 C, Chandigarh 160022, India.",
+  "address": "SCO 85, SECOND FLOOR, SECTOR 35 C, Chandigarh 160022, India",
+  "phone": "+91 94598 53420",
   "hours": "",
   "services": [
     {
-      "name": "Tyre Repair",
-      "description": "Professional repair for punctures and tire damage."
-    },
-    {
-      "name": "Mechanic Services",
-      "description": "General mechanical maintenance and inspections."
+      "name": "Automotive Product Retail",
+      "description": "General retail services for automotive technology products."
     }
   ]
 };
