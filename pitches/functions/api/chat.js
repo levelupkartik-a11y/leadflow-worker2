@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Bali",
+  "name": "BHATIA HEART AND DIABETES CENTRE",
   "category": "Health & Wellness",
-  "description": "Dr Bali is a trusted Health & Wellness located at Booth no.12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
-  "address": "Booth no.12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 76960 07600",
+  "description": "BHATIA HEART AND DIABETES CENTRE is a trusted Health & Wellness located at House No 2103, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "House No 2103, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98761 02813",
   "hours": "",
-  "services": [
-    {
-      "name": "Health & Wellness Services",
-      "description": "Professional health and wellness care provided at our Chandigarh location."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
