@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vee Kay Homoeo Pharma",
+  "name": "Verma Medical Hall",
   "category": "Health & Wellness",
-  "description": "Vee Kay Homoeo Pharma is a trusted Health & Wellness located at SCO 2462 First Floor cabin no.-2, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 2462 First Floor cabin no.-2, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 99882 69963",
+  "description": "Verma Medical Hall is a trusted Health & Wellness located at No.- 1, Booths, 17G, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "No.- 1, Booths, 17G, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98729 99375",
   "hours": "",
   "services": [
     {
-      "name": "Homeopathic Pharmacy",
-      "description": "We specialize in homeopathic health products in Chandigarh."
+      "name": "Medicines and Essentials",
+      "description": "Access to necessary health and wellness items."
     },
     {
-      "name": "Wellness Support",
-      "description": "Trusted support for your general health needs."
+      "name": "Local Accessibility",
+      "description": "Convenient location in Sector 22D, Chandigarh."
     }
   ]
 };
