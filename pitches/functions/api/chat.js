@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "TRENDWOOD CLOTHING",
+  "name": "kalra saree centre || the ethnic mall || best lehenga, saree, suits and dresses showroom in chandigarh",
   "category": "Retail",
-  "description": "TRENDWOOD CLOTHING is a trusted Retail located at Booths, 318, Shastri Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booths, 318, Shastri Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98725 66974",
+  "description": "kalra saree centre || the ethnic mall || best lehenga, saree, suits and dresses showroom in chandigarh is a trusted Retail located at SCF 12, Shastri Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCF 12, Shastri Market Rd, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98886 91010",
   "hours": "",
   "services": [
     {
-      "name": "Clothing Retail",
-      "description": "Browse our selection of clothing items at our store."
+      "name": "Saree Collection",
+      "description": "Wide variety of traditional and modern saree designs."
     },
     {
-      "name": "In-Store Shopping",
-      "description": "Shop in person at our location in Shastri Market Road."
+      "name": "Lehenga Showroom",
+      "description": "Premium lehengas suitable for weddings and celebrations."
+    },
+    {
+      "name": "Suits and Dresses",
+      "description": "Elegant suits and ready-to-wear dresses for all occasions."
     }
   ]
 };
