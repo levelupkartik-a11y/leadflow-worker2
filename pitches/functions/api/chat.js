@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. Rachna Abrol | Best Gynaecologist in Chandigarh",
+  "name": "Dr Alok Sharma , consultant Physician and chest Specialist",
   "category": "Health & Wellness",
-  "description": "Dr. Rachna Abrol | Best Gynaecologist in Chandigarh is a trusted Health & Wellness located at 1st SCO- 2417-18, near Aroma Taxi Stand, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "1st SCO- 2417-18, near Aroma Taxi Stand, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98720 39387",
+  "description": "Dr Alok Sharma , consultant Physician and chest Specialist is a trusted Health & Wellness located at grounds, SCO 816, sec 22A, opposit prade, Chandigarh, 160022, India.",
+  "address": "grounds, SCO 816, sec 22A, opposit prade, Chandigarh, 160022, India",
+  "phone": "+91 94644 75273",
   "hours": "",
   "services": [
     {
-      "name": "Gynaecological Consultations",
-      "description": "Professional medical advice and care for women's health."
+      "name": "Consulting Physician",
+      "description": "General medical care and health consultation."
     },
     {
-      "name": "General Women's Health",
-      "description": "Comprehensive health assessments and wellness support."
+      "name": "Chest Specialization",
+      "description": "Specialized care for respiratory and chest conditions."
     }
   ]
 };
