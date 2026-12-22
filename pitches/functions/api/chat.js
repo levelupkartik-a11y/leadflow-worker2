@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "DUGGAL MEDICAL STORE & CLINIC (HOMOEOPATHIC MEDICINES)",
+  "name": "Navdeep Homoeo Pharmacy",
   "category": "Health & Wellness",
-  "description": "DUGGAL MEDICAL STORE & CLINIC (HOMOEOPATHIC MEDICINES) is a trusted Health & Wellness located at S.C.O. 2469, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "S.C.O. 2469, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98762 57272",
+  "description": "Navdeep Homoeo Pharmacy is a trusted Health & Wellness located at S.C.O - 1064-1065, Cabin, No. 2, Himalaya Marg, Sector 22B, Chandigarh, 160022, India.",
+  "address": "S.C.O - 1064-1065, Cabin, No. 2, Himalaya Marg, Sector 22B, Chandigarh, 160022, India",
+  "phone": "+91 98881 12964",
   "hours": "",
   "services": [
     {
-      "name": "Homoeopathic Medicines",
-      "description": "We supply a range of homoeopathic remedies for various health conditions."
+      "name": "Homeopathic Medicines",
+      "description": "A wide selection of certified homeopathic medicines for common ailments."
     },
     {
-      "name": "Medical Consultations",
-      "description": "Our clinic offers professional advice and care for patients."
+      "name": "Personalized Consultation",
+      "description": "One‑on‑one guidance to choose the right remedy for your health needs."
     }
   ]
 };
