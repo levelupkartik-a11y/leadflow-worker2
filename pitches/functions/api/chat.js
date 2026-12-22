@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sonu locksmith",
-  "category": "Home Services",
-  "description": "Sonu locksmith is a trusted Home Services located at Block C, Sector 27, Chandigarh, 160019, India.",
-  "address": "Block C, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 97809 88372",
+  "name": "All In One Key Maker",
+  "category": "Other",
+  "description": "All In One Key Maker is a trusted Other located at Shop No: 259, 13, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No: 259, 13, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 81466 17501",
   "hours": "",
   "services": [
     {
-      "name": "Lock Installation",
-      "description": "Professional installation of deadbolts, smart locks and other security hardware."
-    },
-    {
-      "name": "Emergency Unlocking",
-      "description": "24/7 assistance to open locked doors without damage."
-    },
-    {
       "name": "Key Cutting",
-      "description": "Accurate duplication of house, office and vehicle keys."
+      "description": "Precision cutting for all standard key types"
+    },
+    {
+      "name": "Key Duplication",
+      "description": "Exact copies of your existing keys quickly"
+    },
+    {
+      "name": "Lock Repair",
+      "description": "Repair and maintenance for residential and commercial locks"
     }
   ]
 };
