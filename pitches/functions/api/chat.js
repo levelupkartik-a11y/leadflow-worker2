@@ -76,13 +76,34 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "CAR KEY MAKER",
+  "name": "Avtar Singh Key Maker | Zirakpur Key Maker",
   "category": "Other",
-  "description": "CAR KEY MAKER is a trusted Other located at SHOP NO 179, Sector 48-C, Motor Market, Sector 48, Chandigarh, 160047, India.",
-  "address": "SHOP NO 179, Sector 48-C, Motor Market, Sector 48, Chandigarh, 160047, India",
-  "phone": "+91 96465 05088",
+  "description": "Avtar Singh Key Maker | Zirakpur Key Maker is a trusted Other located at Industrial Area Phase 1 Chandigarh.",
+  "address": "Industrial Area Phase 1 Chandigarh",
+  "phone": "+91 98781 43038",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Key Duplication",
+      "description": "Exact copies of house, office or vehicle keys, starting at ₹199."
+    },
+    {
+      "name": "Lock Repair",
+      "description": "Fixing damaged locks to restore security promptly."
+    },
+    {
+      "name": "Emergency Lockout",
+      "description": "Rapid response for lockout situations, available after hours."
+    },
+    {
+      "name": "Security Consultation",
+      "description": "Advice on choosing the right locks for homes and businesses."
+    },
+    {
+      "name": "Master Key Systems",
+      "description": "Design and install master key solutions for multiple doors."
+    }
+  ]
 };
     
     const systemPrompt = {
