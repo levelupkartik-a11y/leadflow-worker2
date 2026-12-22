@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Garg Departmental Store",
-  "category": "Retail",
-  "description": "Garg Departmental Store is a trusted Retail located at Booth No.25, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booth No.25, Bijwara Market, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 99150 66623",
+  "name": "Nirmal Medical Store",
+  "category": "Health & Wellness",
+  "description": "Nirmal Medical Store is a trusted Health & Wellness located at Shop No.64, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Shop No.64, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 97811 11582",
   "hours": "",
   "services": [
     {
-      "name": "Retail Sales",
-      "description": "General retail services available at our market booth."
+      "name": "Medical Supplies",
+      "description": "We stock a range of essential medical items and wellness products."
     },
     {
-      "name": "Market Access",
-      "description": "Conveniently located in the bustling Bijwara Market."
+      "name": "Wellness Products",
+      "description": "Find products dedicated to supporting your general health and well-being."
     }
   ]
 };
