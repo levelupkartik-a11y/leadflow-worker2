@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bindra Estates & Builders || Luxury Turnkey Projects In Tricity",
+  "name": "Uppal Properties",
   "category": "Professional Services",
-  "description": "Bindra Estates & Builders || Luxury Turnkey Projects In Tricity is a trusted Professional Services located at Quiet Office No 3 , Ground Floor & First Floor (Cabin No.2 Sector 35A, Chandigarh 160022, India.",
-  "address": "Quiet Office No 3 , Ground Floor & First Floor (Cabin No.2 Sector 35A, Chandigarh 160022, India",
-  "phone": "+91 80545 45475",
+  "description": "Uppal Properties is a trusted Professional Services located at Booth 225, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "Booth 225, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98140 33115",
   "hours": "",
   "services": [
     {
-      "name": "Luxury Turnkey Development",
-      "description": "End-to-end project from design to handover."
+      "name": "Professional Services",
+      "description": "Reliable and expert professional services tailored to meet your needs."
     },
     {
-      "name": "Project Management",
-      "description": "Coordinating contractors, schedules and budgets."
-    },
-    {
-      "name": "Architectural Design",
-      "description": "Custom designs tailored to client preferences."
+      "name": "Consultation",
+      "description": "Visit our Chandigarh office for professional guidance and support."
     }
   ]
 };
