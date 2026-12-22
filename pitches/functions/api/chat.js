@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The magic Painter",
-  "category": "Home Services",
-  "description": "The magic Painter is a trusted Home Services located at 1786, Sector 22B, Adarsh Nagar, Nayagaon, Chandigarh, Punjab 160022, India.",
-  "address": "1786, Sector 22B, Adarsh Nagar, Nayagaon, Chandigarh, Punjab 160022, India",
-  "phone": "+91 62830 56053",
+  "name": "Desi Urban Chai 22 ( best chai / best food in chandigarh )",
+  "category": "Food & Beverage",
+  "description": "Desi Urban Chai 22 ( best chai / best food in chandigarh ) is a trusted Food & Beverage located at 4294, Sector 22D, Sector 22, Chandigarh, 160023, India.",
+  "address": "4294, Sector 22D, Sector 22, Chandigarh, 160023, India",
+  "phone": "+91 99153 89583",
   "hours": "",
   "services": [
     {
-      "name": "Home Services",
-      "description": "Professional home services provided at your location."
+      "name": "Chai",
+      "description": "Enjoy the best chai in Chandigarh, brewed fresh for every order."
+    },
+    {
+      "name": "Food",
+      "description": "Taste the best food in Chandigarh, prepared with quality ingredients."
     }
   ]
 };
