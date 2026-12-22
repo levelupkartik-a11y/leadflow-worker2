@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mi Store / Mi Studio / Xiaomi Chandigarh",
-  "category": "Retail",
-  "description": "Mi Store / Mi Studio / Xiaomi Chandigarh is a trusted Retail located at sco 323, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India.",
-  "address": "sco 323, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 90411 18889",
+  "name": "Dr. R. K. Sharma",
+  "category": "Health & Wellness",
+  "description": "Dr. R. K. Sharma is a trusted Health & Wellness located at House 3234, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "House 3234, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 95015 11605",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Health and Wellness Care",
+      "description": "Professional health and wellness services provided by Dr. R. K. Sharma in Chandigarh."
+    }
+  ]
 };
     
     const systemPrompt = {
