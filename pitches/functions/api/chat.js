@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Kaushal. Clinic of Kaushal Hospital & Maternity Home Chandigarh",
+  "name": "Skin Care Clinic",
   "category": "Healthcare",
-  "description": "Dr Kaushal. Clinic of Kaushal Hospital & Maternity Home Chandigarh is a trusted Healthcare located at house no.1317, B 15B, 15B, Sector 15, Chandigarh, 160015, India.",
-  "address": "house no.1317, B 15B, 15B, Sector 15, Chandigarh, 160015, India",
-  "phone": "093162 12277",
+  "description": "Skin Care Clinic is a trusted Healthcare located at First Floor, 22, opposite Patel Market, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
+  "address": "First Floor, 22, opposite Patel Market, Sector 15-A, Sector 15, Chandigarh, 160015, India",
+  "phone": "098724 22215",
   "hours": "",
   "services": [
     {
-      "name": "General Medicine",
-      "description": "Primary care, routine check-ups, and chronic disease management."
+      "name": "Skin Care Consultation",
+      "description": "Personalized skin analysis and treatment planning based on individual skin type and concerns."
     },
     {
-      "name": "Maternity Care",
-      "description": "Pregnancy monitoring, delivery services, and postnatal support."
+      "name": "Medical Skin Treatments",
+      "description": "Evidence based treatments for acne, pigmentation, aging and other dermatological conditions."
     }
   ]
 };
