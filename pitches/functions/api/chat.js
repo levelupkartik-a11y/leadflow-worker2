@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Oriental Insurance Company Limited",
-  "category": "Professional Services",
-  "description": "The Oriental Insurance Company Limited is a trusted Professional Services located at Sco 37 1st Floor, Sector 30-C, Chandigarh, 160030, India.",
-  "address": "Sco 37 1st Floor, Sector 30-C, Chandigarh, 160030, India",
-  "phone": "+91 97809 52385",
+  "name": "Fateh Travel india tours",
+  "category": "Other",
+  "description": "Fateh Travel india tours is a trusted Other located at SHOP NO - 07 A, 118, Shiva Markit, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "SHOP NO - 07 A, 118, Shiva Markit, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 98143 20121",
   "hours": "",
   "services": [
     {
-      "name": "Insurance Services",
-      "description": "Comprehensive coverage and support for individuals and businesses."
+      "name": "Travel Services",
+      "description": "Professional and trusted travel solutions tailored to your needs."
     }
   ]
 };
