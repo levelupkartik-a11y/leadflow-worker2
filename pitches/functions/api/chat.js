@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "AM Bakers Chandigarh",
+  "name": "BK 37 The Ultimate Bakers",
   "category": "Food & Beverage",
-  "description": "AM Bakers Chandigarh is a trusted Food & Beverage located at House no. 306, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
-  "address": "House no. 306, Sector 15-A, Sector 15, Chandigarh, 160015, India",
-  "phone": "098141 96127",
+  "description": "BK 37 The Ultimate Bakers is a trusted Food & Beverage located at 117,118 Sector, Booth no, Sector 37 C, Sector 37, Chandigarh, 160036, India.",
+  "address": "117,118 Sector, Booth no, Sector 37 C, Sector 37, Chandigarh, 160036, India",
+  "phone": "083609 21834",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Baked Goods",
+      "description": "Bread, pastry, cake selection for all tastes"
+    }
+  ]
 };
     
     const systemPrompt = {
