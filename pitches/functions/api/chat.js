@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "URBAN MESS",
+  "name": "Mutiyaar The Designer Boutique",
   "category": "Retail",
-  "description": "URBAN MESS is a trusted Retail located at Booth no 329, Booth no 301, 328 and 329, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India.",
-  "address": "Booth no 329, Booth no 301, 328 and 329, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India",
-  "phone": "+91 70500 00069",
+  "description": "Mutiyaar The Designer Boutique is a trusted Retail located at Booth no. 305, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "Booth no. 305, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 87270 76127",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Browse our selection at Market 35 D, Sector 35D in Chandigarh."
+      "name": "Designer Apparel",
+      "description": "A curated collection of contemporary and classic clothing from top designers."
+    },
+    {
+      "name": "Fashion Accessories",
+      "description": "Elegant bags, scarves, and jewelry that complement any outfit."
+    },
+    {
+      "name": "Personal Styling",
+      "description": "One‑on‑one assistance to help you choose the perfect pieces for any event."
     }
   ]
 };
