@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Subhash Paints & Hardware Store(DULUX,ASIAN,SIRCA,NIPPON,MRF,DUCO PAINTS,HETTICH,EBCO,QUBA & KITCHEN HARDWARE)",
-  "category": "Retail",
-  "description": "Subhash Paints & Hardware Store(DULUX,ASIAN,SIRCA,NIPPON,MRF,DUCO PAINTS,HETTICH,EBCO,QUBA & KITCHEN HARDWARE) is a trusted Retail located at S.C.O, 2430, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "S.C.O, 2430, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 94175 15440",
+  "name": "The magic Painter",
+  "category": "Home Services",
+  "description": "The magic Painter is a trusted Home Services located at 1786, Sector 22B, Adarsh Nagar, Nayagaon, Chandigarh, Punjab 160022, India.",
+  "address": "1786, Sector 22B, Adarsh Nagar, Nayagaon, Chandigarh, Punjab 160022, India",
+  "phone": "+91 62830 56053",
   "hours": "",
   "services": [
     {
-      "name": "Paint Supplies",
-      "description": "Premium paint brands available including Dulux, Asian, Sirca, Nippon, MRF, and Duco paints."
-    },
-    {
-      "name": "Hardware Products",
-      "description": "High-quality kitchen hardware and fittings from trusted brands like Hettich, Ebco, and Quba."
+      "name": "Home Services",
+      "description": "Professional home services provided at your location."
     }
   ]
 };
