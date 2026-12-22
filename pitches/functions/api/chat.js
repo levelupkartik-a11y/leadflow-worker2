@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh",
-  "category": "Professional Services",
-  "description": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
-  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98779 82678",
+  "name": "Turnmile Automotive Technologies",
+  "category": "Retail",
+  "description": "Turnmile Automotive Technologies is a trusted Retail located at SCO 85, SECOND FLOOR, SECTOR 35 C, Chandigarh 160022, India.",
+  "address": "SCO 85, SECOND FLOOR, SECTOR 35 C, Chandigarh 160022, India",
+  "phone": "+91 94598 53420",
   "hours": "",
   "services": [
     {
-      "name": "Rental Homes",
-      "description": "Find the ideal rental home that matches your needs in Chandigarh."
-    },
-    {
-      "name": "Rental Flats",
-      "description": "Browse a variety of flats available for rent in prime locations."
-    },
-    {
-      "name": "Property Consulting",
-      "description": "Get expert advice from trusted property dealers in Chandigarh."
+      "name": "Automotive Retail",
+      "description": "We provide trusted automotive retail services."
     }
   ]
 };
