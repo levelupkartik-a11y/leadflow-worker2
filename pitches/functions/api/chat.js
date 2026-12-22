@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kapil Car A/C Service & Gas Filling Center",
-  "category": "Other",
-  "description": "Kapil Car A/C Service & Gas Filling Center is a trusted Other located at Sco 3002, Kapil Car A/C, near malwa tyres, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Sco 3002, Kapil Car A/C, near malwa tyres, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98882 34545",
+  "name": "Best Grocery Mart",
+  "category": "Retail",
+  "description": "Best Grocery Mart is a trusted Retail located at Sco - 816, Sector 22A, Sector 22, Chandigarh, 160022, India.",
+  "address": "Sco - 816, Sector 22A, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 70874 00708",
   "hours": "",
   "services": [
     {
-      "name": "A/C Service",
-      "description": "Professional inspection and maintenance of your car's air conditioning system."
-    },
-    {
-      "name": "Gas Filling",
-      "description": "Recharge your vehicle's A/C with high-quality refrigerant gas."
+      "name": "Grocery Shopping",
+      "description": "Shop for your daily essentials at our local retail store."
     }
   ]
 };
