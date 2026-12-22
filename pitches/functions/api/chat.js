@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Yazu Pan Asian Experience, Chandigarh",
+  "name": "King Chinese Bowl Sector 15 Chandigarh",
   "category": "Food & Beverage",
-  "description": "Yazu Pan Asian Experience, Chandigarh is a trusted Food & Beverage located at SCO 29, Back Side of Shaffa Restaurant, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO 29, Back Side of Shaffa Restaurant, Sector 26, Chandigarh, 160019, India",
-  "phone": "072888 02000",
+  "description": "King Chinese Bowl Sector 15 Chandigarh is a trusted Food & Beverage located at 229, Patel Market, 15D, Sector 15, Chandigarh, 160015, India.",
+  "address": "229, Patel Market, 15D, Sector 15, Chandigarh, 160015, India",
+  "phone": "078372 29115",
   "hours": "",
-  "services": [
-    {
-      "name": "Pan Asian Cuisine",
-      "description": "A diverse selection of dishes from across Asia"
-    },
-    {
-      "name": "Family-Friendly Dining",
-      "description": "A comfortable environment for all ages"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
