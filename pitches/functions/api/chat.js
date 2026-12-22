@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Neha Singh",
-  "category": "Healthcare",
-  "description": "Dr Neha Singh is a trusted Healthcare located at House no 7, opposite Gopal sweets, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
-  "address": "House no 7, opposite Gopal sweets, Sector 15-A, Sector 15, Chandigarh, 160015, India",
-  "phone": "084375 10088",
+  "name": "Classic 44",
+  "category": "Food & Beverage",
+  "description": "Classic 44 is a trusted Food & Beverage located at Shop No. 48, Prem Sagar Nanda Marg, 15D, Sector 15, Chandigarh, चंडीगढ़ 160015, India.",
+  "address": "Shop No. 48, Prem Sagar Nanda Marg, 15D, Sector 15, Chandigarh, चंडीगढ़ 160015, India",
+  "phone": "084277 56115",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Beverage Service",
+      "description": "Enjoy a variety of drinks at our Sector 15 location."
+    },
+    {
+      "name": "Food Service",
+      "description": "Sample our food offerings at our Chandigarh shop."
+    }
+  ]
 };
     
     const systemPrompt = {
