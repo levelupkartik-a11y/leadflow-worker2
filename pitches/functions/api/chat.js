@@ -76,12 +76,12 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rattan Electric Store",
-  "category": "wholesaler",
+  "name": "Sawhney Electrical Works - RR Signature",
+  "category": "store",
   "description": "",
-  "address": "Shop No. 16 MW, Industrial Area Phase - 1, MW Area, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "098150 08786",
-  "hours": "Monday: 9:00 AM – 8:00 PM, Tuesday: 9:00 AM – 8:00 PM, Wednesday: 9:00 AM – 8:00 PM, Thursday: 9:00 AM – 8:00 PM, Friday: 9:00 AM – 8:00 PM, Saturday: 9:00 AM – 8:00 PM, Sunday: 9:00 AM – 1:30 PM",
+  "address": "Plot no 371, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "096467 61335",
+  "hours": "Monday: 11:00 AM – 8:00 PM, Tuesday: 11:00 AM – 8:00 PM, Wednesday: 11:00 AM – 8:00 PM, Thursday: 11:00 AM – 8:00 PM, Friday: 11:00 AM – 8:00 PM, Saturday: 11:00 AM – 8:00 PM, Sunday: 11:00 AM – 8:00 PM",
   "services": []
 };
     
