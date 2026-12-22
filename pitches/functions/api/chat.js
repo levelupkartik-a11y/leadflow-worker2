@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jasbir Locks",
-  "category": "Other",
-  "description": "Jasbir Locks is a trusted Other located at Booth No.24, Local Bus Stand, Near Indian Place New Motor Market, Sector 13, Panchkula, Chandigarh 160101, India.",
-  "address": "Booth No.24, Local Bus Stand, Near Indian Place New Motor Market, Sector 13, Panchkula, Chandigarh 160101, India",
-  "phone": "+91 84378 45905",
+  "name": "DAANGI KEY MAKER LOCK REPAIR",
+  "category": "Home Services",
+  "description": "DAANGI KEY MAKER LOCK REPAIR is a trusted Home Services located at H.N, 1267, Phase 10, Sahibzada Ajit Singh Nagar, Punjab 160062, India.",
+  "address": "H.N, 1267, Phase 10, Sahibzada Ajit Singh Nagar, Punjab 160062, India",
+  "phone": "+91 62838 19546",
   "hours": "",
   "services": [
     {
-      "name": "Lock Installation",
-      "description": "Professional installation of residential and commercial locks for enhanced security"
-    },
-    {
       "name": "Key Cutting",
-      "description": "Accurate duplication of keys for all lock types"
+      "description": "Accurate duplication of all standard keys with quick turnaround."
     },
     {
-      "name": "Emergency Unlocking",
-      "description": "Rapid response to lockouts, available day and night"
+      "name": "Lock Repair",
+      "description": "Fixing malfunctioning locks to restore security promptly."
+    },
+    {
+      "name": "Lock Installation",
+      "description": "Professional fitting of new locks for doors and cabinets."
     }
   ]
 };
