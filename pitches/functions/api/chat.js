@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "World Property Centre",
+  "name": "R.K Associates Properties",
   "category": "Professional Services",
-  "description": "World Property Centre is a trusted Professional Services located at SCO 2413-14, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 2413-14, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98153 56555",
+  "description": "R.K Associates Properties is a trusted Professional Services located at 1st Floor, Entry, SCF 27-28, Backside, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "1st Floor, Entry, SCF 27-28, Backside, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98144 44110",
   "hours": "",
   "services": [
     {
       "name": "Property Consultation",
-      "description": "Get professional advice on buying, selling, or renting property."
-    },
-    {
-      "name": "Local Market Expertise",
-      "description": "Access insights on the Chandigarh real estate sector trends."
+      "description": "Professional advice for property matters. Based in Sector 22, Chandigarh."
     }
   ]
 };
