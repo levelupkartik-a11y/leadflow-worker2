@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sachdeva Clinic",
+  "name": "Dr Kaushal. Clinic of Kaushal Hospital & Maternity Home Chandigarh",
   "category": "Healthcare",
-  "description": "Sachdeva Clinic is a trusted Healthcare located at House No-2030 Sector 15-C, Udyan Path, 15C, Sector 15, Chandigarh, 160015, India.",
-  "address": "House No-2030 Sector 15-C, Udyan Path, 15C, Sector 15, Chandigarh, 160015, India",
-  "phone": "098550 33242",
+  "description": "Dr Kaushal. Clinic of Kaushal Hospital & Maternity Home Chandigarh is a trusted Healthcare located at house no.1317, B 15B, 15B, Sector 15, Chandigarh, 160015, India.",
+  "address": "house no.1317, B 15B, 15B, Sector 15, Chandigarh, 160015, India",
+  "phone": "093162 12277",
   "hours": "",
   "services": [
     {
-      "name": "Medical Consultation",
-      "description": "General healthcare services."
+      "name": "General Medicine",
+      "description": "Primary care, routine check-ups, and chronic disease management."
+    },
+    {
+      "name": "Maternity Care",
+      "description": "Pregnancy monitoring, delivery services, and postnatal support."
     }
   ]
 };
