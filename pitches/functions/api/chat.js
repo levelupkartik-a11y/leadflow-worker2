@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Garg India Corporation",
+  "name": "Subhash Paints & Hardware Store(DULUX,ASIAN,SIRCA,NIPPON,MRF,DUCO PAINTS,HETTICH,EBCO,QUBA & KITCHEN HARDWARE)",
   "category": "Retail",
-  "description": "Garg India Corporation is a trusted Retail located at SCO 3007, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 3007, Dakshin Marg, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 94638 87711",
+  "description": "Subhash Paints & Hardware Store(DULUX,ASIAN,SIRCA,NIPPON,MRF,DUCO PAINTS,HETTICH,EBCO,QUBA & KITCHEN HARDWARE) is a trusted Retail located at S.C.O, 2430, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "S.C.O, 2430, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 94175 15440",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Explore our wide range of retail products available at our Chandigarh location."
+      "name": "Paint Supplies",
+      "description": "Premium paint brands available including Dulux, Asian, Sirca, Nippon, MRF, and Duco paints."
+    },
+    {
+      "name": "Hardware Products",
+      "description": "High-quality kitchen hardware and fittings from trusted brands like Hettich, Ebco, and Quba."
     }
   ]
 };
