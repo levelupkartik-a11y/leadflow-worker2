@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "DAANGI KEY MAKER LOCK REPAIR",
-  "category": "Home Services",
-  "description": "DAANGI KEY MAKER LOCK REPAIR is a trusted Home Services located at H.N, 1267, Phase 10, Sahibzada Ajit Singh Nagar, Punjab 160062, India.",
-  "address": "H.N, 1267, Phase 10, Sahibzada Ajit Singh Nagar, Punjab 160062, India",
-  "phone": "+91 62838 19546",
+  "name": "A One Keys",
+  "category": "Other",
+  "description": "A One Keys is a trusted Other located at Khuda Ali, Sher Road, adjoining Kashmiri Halal Dhaba, Banihal wale, Ab Satar, Nayagaon, Chandigarh 160103, India.",
+  "address": "Khuda Ali, Sher Road, adjoining Kashmiri Halal Dhaba, Banihal wale, Ab Satar, Nayagaon, Chandigarh 160103, India",
+  "phone": "+91 70096 33636",
   "hours": "",
-  "services": [
-    {
-      "name": "Key Cutting",
-      "description": "Accurate duplication of all standard keys with quick turnaround."
-    },
-    {
-      "name": "Lock Repair",
-      "description": "Fixing malfunctioning locks to restore security promptly."
-    },
-    {
-      "name": "Lock Installation",
-      "description": "Professional fitting of new locks for doors and cabinets."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
