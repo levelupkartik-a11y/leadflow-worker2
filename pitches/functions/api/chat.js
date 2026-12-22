@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brown Baking Company | Bakery in Chandigarh",
-  "category": "Food & Beverage",
-  "description": "Brown Baking Company | Bakery in Chandigarh is a trusted Food & Beverage located at Plot no. 91, 2, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Plot no. 91, 2, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "+91 98326 20000",
+  "name": "NNEW SMILE CLINIC | Dr. Deepika Gupta | Best Dental Clinic in Chandigarh",
+  "category": "Health & Wellness",
+  "description": "NNEW SMILE CLINIC | Dr. Deepika Gupta | Best Dental Clinic in Chandigarh is a trusted Health & Wellness located at SCO 49, 50-51, near CMC Hospital, 17C, Chandigarh, 160017, India.",
+  "address": "SCO 49, 50-51, near CMC Hospital, 17C, Chandigarh, 160017, India",
+  "phone": "+91 94174 06022",
   "hours": "",
-  "services": [
-    {
-      "name": "Baked Goods",
-      "description": "Freshly baked products from a trusted local bakery in Chandigarh."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
