@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jasleen Cakery(Home Bakery)",
+  "name": "Golden Bakery",
   "category": "Food & Beverage",
-  "description": "Jasleen Cakery(Home Bakery) is a trusted Food & Beverage located at 135, Sector 44 A, Sector 44, Chandigarh, 160043, India.",
-  "address": "135, Sector 44 A, Sector 44, Chandigarh, 160043, India",
-  "phone": "098150 63569",
+  "description": "Golden Bakery is a trusted Food & Beverage located at S C, O374, 37D, Sector 37, Chandigarh, 160036, India.",
+  "address": "S C, O374, 37D, Sector 37, Chandigarh, 160036, India",
+  "phone": "098150 04152",
   "hours": "",
   "services": [
     {
-      "name": "Custom Cakes",
-      "description": "We bake fresh cakes to order for your special events."
+      "name": "Baked Goods",
+      "description": "Assorted breads and pastries made fresh daily."
     },
     {
-      "name": "Home Baked Treats",
-      "description": "Enjoy high-quality pastries made with fresh ingredients at home."
+      "name": "Snacks",
+      "description": "Light bites and sweet treats for any time of day."
     }
   ]
 };
