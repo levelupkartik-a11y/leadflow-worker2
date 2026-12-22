@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ankit Tour & Travel - Taxi Service in Chandigarh",
-  "category": "Other",
-  "description": "Ankit Tour & Travel - Taxi Service in Chandigarh is a trusted Other located at 527, Sector 22A, Sector 22, Chandigarh, 160022, India.",
-  "address": "527, Sector 22A, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 95922 16911",
+  "name": "Luxmi Furniture",
+  "category": "Retail",
+  "description": "Luxmi Furniture is a trusted Retail located at Shop No 248-249, 256-257, Sector 34C, Sector 34, Chandigarh, 160022, India.",
+  "address": "Shop No 248-249, 256-257, Sector 34C, Sector 34, Chandigarh, 160022, India",
+  "phone": "+91 98038 87777",
   "hours": "",
   "services": [
     {
-      "name": "Local Taxi Service",
-      "description": "Reliable local transportation services within Chandigarh."
-    },
-    {
-      "name": "Outstation Tours",
-      "description": "Comfortable travel arrangements for outstation trips from Chandigarh."
+      "name": "Furniture Retail",
+      "description": "Browse our collection of furniture items."
     }
   ]
 };
