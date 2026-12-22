@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mittal Documents",
-  "category": "Health & Wellness",
-  "description": "Mittal Documents is a trusted Health & Wellness located at 07, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "07, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 90419 96999",
+  "name": "The Oriental Insurance Company Limited",
+  "category": "Professional Services",
+  "description": "The Oriental Insurance Company Limited is a trusted Professional Services located at Sco 37 1st Floor, Sector 30-C, Chandigarh, 160030, India.",
+  "address": "Sco 37 1st Floor, Sector 30-C, Chandigarh, 160030, India",
+  "phone": "+91 97809 52385",
   "hours": "",
   "services": [
     {
-      "name": "Health Documentation Services",
-      "description": "Providing accurate and reliable health documentation support for individuals and families."
-    },
-    {
-      "name": "Record Management",
-      "description": "Organizing and maintaining health records to ensure easy access whenever needed."
+      "name": "Insurance Services",
+      "description": "Comprehensive coverage and support for individuals and businesses."
     }
   ]
 };
