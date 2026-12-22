@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Midnight Chef",
+  "name": "Flavors of The Peak",
   "category": "Food & Beverage",
-  "description": "Midnight Chef is a trusted Food & Beverage located at SCO 329 332, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India.",
-  "address": "SCO 329 332, Himalaya Marg, Sub. City Center, 35B, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 86990 53909",
+  "description": "Flavors of The Peak is a trusted Food & Beverage located at Booth no. 60, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "Booth no. 60, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98774 97537",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Services",
-      "description": "Enjoy a variety of quality food and beverage options at our Chandigarh location."
+      "name": "Food and Beverage Services",
+      "description": "Quality food and beverage options provided at our Chandigarh location."
     }
   ]
 };
