@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Desi Urban Chai 22 ( best chai / best food in chandigarh )",
+  "name": "Churi House 22",
   "category": "Food & Beverage",
-  "description": "Desi Urban Chai 22 ( best chai / best food in chandigarh ) is a trusted Food & Beverage located at 4294, Sector 22D, Sector 22, Chandigarh, 160023, India.",
-  "address": "4294, Sector 22D, Sector 22, Chandigarh, 160023, India",
-  "phone": "+91 99153 89583",
+  "description": "Churi House 22 is a trusted Food & Beverage located at 4284, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "4284, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 92530 59959",
   "hours": "",
-  "services": [
-    {
-      "name": "Chai",
-      "description": "Enjoy the best chai in Chandigarh, brewed fresh for every order."
-    },
-    {
-      "name": "Food",
-      "description": "Taste the best food in Chandigarh, prepared with quality ingredients."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
