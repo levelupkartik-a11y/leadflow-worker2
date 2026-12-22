@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bliss Med Clinic",
+  "name": "Smt. Prem Lata Memorial Hospital - Medicine Doctor in Chandigarh | Pediatrician in Chandigarh",
   "category": "Health & Wellness",
-  "description": "Bliss Med Clinic is a trusted Health & Wellness located at H.no 151, Sector 35A, 35A, Sector 35, Chandigarh, 160022, India.",
-  "address": "H.no 151, Sector 35A, 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 88727 45777",
+  "description": "Smt. Prem Lata Memorial Hospital - Medicine Doctor in Chandigarh | Pediatrician in Chandigarh is a trusted Health & Wellness located at 3234, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "3234, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 95015 11605",
   "hours": "",
   "services": [
     {
-      "name": "General Wellness Care",
-      "description": "The clinic provides core health and wellness services. Specific treatments are available on-site."
+      "name": "General Medicine",
+      "description": "Comprehensive medical consultations and health services for patients."
+    },
+    {
+      "name": "Pediatric Care",
+      "description": "Specialized health and wellness care for infants, children, and adolescents."
     }
   ]
 };
