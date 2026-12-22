@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kashish Boutique",
-  "category": "Retail",
-  "description": "Kashish Boutique is a trusted Retail located at shop No 56, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "shop No 56, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 99882 41200",
+  "name": "R P ALL ALTERATION",
+  "category": "Other",
+  "description": "R P ALL ALTERATION is a trusted Other located at BACK SIDE PARKING, Shastri Market Rd, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "BACK SIDE PARKING, Shastri Market Rd, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 97811 75343",
   "hours": "",
-  "services": [
-    {
-      "name": "Fashion Retail",
-      "description": "Browse a variety of clothing and accessories."
-    },
-    {
-      "name": "In-Store Shopping",
-      "description": "Visit our physical shop for a hands-on experience."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
