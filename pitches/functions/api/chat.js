@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Glam house Salon - Best Beauty Salon in Chandigarh",
+  "name": "Your Beauty Heaven – Ladies Beauty Parlour",
   "category": "Beauty & Personal Care",
-  "description": "Glam house Salon - Best Beauty Salon in Chandigarh is a trusted Beauty & Personal Care located at Shop no.138, bajwara market, opposite Kisan Bhawan Chowk, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Shop no.138, bajwara market, opposite Kisan Bhawan Chowk, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 75089 91983",
+  "description": "Your Beauty Heaven – Ladies Beauty Parlour is a trusted Beauty & Personal Care located at 3823, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "3823, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 87290 50381",
   "hours": "",
   "services": [
     {
       "name": "Personal Care",
-      "description": "Professional personal grooming focused on your specific beauty needs."
+      "description": "Comprehensive care for your beauty needs."
+    },
+    {
+      "name": "Beauty Treatments",
+      "description": "Trusted services for a refreshed look."
     }
   ]
 };
