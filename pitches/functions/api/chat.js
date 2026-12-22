@@ -76,28 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Modern Dry Cleaner",
-  "category": "laundry",
+  "name": "Regal Aquarium & Fish Wholesale Pet World",
+  "category": "pet store",
   "description": "",
-  "address": "Shop Number 1094, Industrial Area Phase, 2, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "089688 37172",
-  "hours": "",
+  "address": "SCO 72, near Japanese Garden, Sector 31-C, Sector 31, Chandigarh, 160030, India",
+  "phone": "098889 99418",
+  "hours": "Monday: 10:00 AM – 10:00 PM, Tuesday: 10:00 AM – 10:00 PM, Wednesday: 10:00 AM – 10:00 PM, Thursday: 10:00 AM – 10:00 PM, Friday: 10:00 AM – 10:00 PM, Saturday: 10:00 AM – 10:00 PM, Sunday: 10:00 AM – 10:00 PM",
   "services": [
     {
-      "name": "Dry Cleaning",
-      "description": "Expert cleaning for suits, dresses, and delicate fabrics using gentle solvents."
+      "name": "Live Fish Wholesale",
+      "description": "Bulk fresh fish for home and commercial aquariums."
     },
     {
-      "name": "Wash & Fold",
-      "description": "Efficient laundry service with sorting, washing, and folding for everyday wear."
+      "name": "Aquarium Equipment",
+      "description": "Filters, heaters, lighting, and décor for healthy tanks."
     },
     {
-      "name": "Ironing",
-      "description": "Crisp, wrinkle‑free finishing for shirts, trousers, and other garments."
-    },
-    {
-      "name": "Stain Removal",
-      "description": "Targeted treatment to lift common stains while preserving fabric integrity."
+      "name": "Pet Supplies",
+      "description": "Food, vitamins, and care products for fish and other pets."
     }
   ]
 };
