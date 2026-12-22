@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Luxmi Furniture",
-  "category": "Retail",
-  "description": "Luxmi Furniture is a trusted Retail located at Shop No 248-249, 256-257, Sector 34C, Sector 34, Chandigarh, 160022, India.",
-  "address": "Shop No 248-249, 256-257, Sector 34C, Sector 34, Chandigarh, 160022, India",
-  "phone": "+91 98038 87777",
+  "name": "Raj Shyama Ji Travel Insurance",
+  "category": "Professional Services",
+  "description": "Raj Shyama Ji Travel Insurance is a trusted Professional Services located at 372 2nd Floor, SCO 371, Himalaya Marg, above HDFC Bank, 35B, Sector 35, Chandigarh, 160022, India.",
+  "address": "372 2nd Floor, SCO 371, Himalaya Marg, above HDFC Bank, 35B, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 80576 83209",
   "hours": "",
   "services": [
     {
-      "name": "Furniture Retail",
-      "description": "Browse our collection of furniture items."
+      "name": "Travel Insurance Consultation",
+      "description": "Professional guidance and insurance plans for your upcoming trips."
     }
   ]
 };
