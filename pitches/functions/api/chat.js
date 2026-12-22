@@ -76,13 +76,30 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ramal's Pet Mall",
-  "category": "pet store",
+  "name": "Pet's Mart Multi-Speciality Pet Hospital,Vet Lab and PET ICU-Panchkula",
+  "category": "pharmacy",
   "description": "",
-  "address": "Sector 24D, S.C.O. 202, PQW5+QJV, Sector 24 Market Rd, Sector 24D, Sector 24, Chandigarh, 160023, India",
-  "phone": "082880 04545",
-  "hours": "Monday: 9:00 AM – 8:30 PM, Tuesday: 9:00 AM – 8:30 PM, Wednesday: 9:00 AM – 8:30 PM, Thursday: 9:00 AM – 8:30 PM, Friday: 9:00 AM – 8:30 PM, Saturday: 9:00 AM – 8:30 PM, Sunday: 11:00 AM – 3:00 PM",
-  "services": []
+  "address": "H.B. NO 375, Shastri Nagar Rajiv Gandhi Technology Park,I.T Park Road, Chandigarh, 160101, Kishangarh, Chandigarh, 160101, India",
+  "phone": "099151 10604",
+  "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours",
+  "services": [
+    {
+      "name": "General Veterinary Care",
+      "description": "Routine exams, vaccinations, and health checks for dogs, cats, and small animals."
+    },
+    {
+      "name": "Veterinary Laboratory Services",
+      "description": "In‑house diagnostics, blood tests, and imaging for quick, accurate results."
+    },
+    {
+      "name": "Pet ICU (Intensive Care)",
+      "description": "24‑hour intensive monitoring and emergency treatment for critical patients."
+    },
+    {
+      "name": "Pharmacy & Medication Supply",
+      "description": "Full range of prescription medicines and health products for pets."
+    }
+  ]
 };
     
     const systemPrompt = {
