@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hotel Grace Chandigarh",
-  "category": "Other",
-  "description": "Hotel Grace Chandigarh is a trusted Other located at plot No 65, Daria, Chandigarh, 160101, India.",
-  "address": "plot No 65, Daria, Chandigarh, 160101, India",
-  "phone": "+91 85030 00016",
+  "name": "Cafe Indian Roots",
+  "category": "Food & Beverage",
+  "description": "Cafe Indian Roots is a trusted Food & Beverage located at side Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "side Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 79737 51842",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Cafe Experience",
+      "description": "Enjoy a relaxed setting with authentic Indian cuisine."
+    }
+  ]
 };
     
     const systemPrompt = {

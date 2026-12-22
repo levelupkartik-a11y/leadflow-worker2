@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Cafe Indian Roots | Experience authentic Indian Roots</title>
+<title>Cafe Indian Roots | Fresh flavors at Elante Mall</title>
 <!-- Tailwind CSS -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <!-- Tailwind Configuration -->
@@ -170,8 +170,22 @@
         .nav-link.active::after {
             width: 100%;
         }
+
+        /* Mobile Polish & Touch Targets */
+        @media (max-width: 768px) {
+            button, a.inline-flex {
+                min-height: 48px;
+            }
+            a:active, button:active {
+                transform: scale(0.97);
+            }
+            .px-margin-mobile {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        }
     </style>
-<meta name="description" content="Fresh ingredients. Traditional recipes. Experience authentic Indian cuisine in the heart of Chandigarh. We are open from 10 AM to 10 PM, seven days a week. Pric"></head>
+<meta name="description" content="Cafe Indian Roots is a spot for authentic Indian dishes at Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Chandigarh"><style id="mobile-overflow-guard">html,body{overflow-x:hidden!important;max-width:100%!important;}</style></head>
 <body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-apricot-glaze selection:text-paper-white flex flex-col min-h-screen">
 <!-- TopNavBar Shared Component -->
 <header id="main-header" class="bg-surface/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/10 transition-all duration-300 py-2">
@@ -240,15 +254,15 @@
 <span class="material-symbols-outlined text-[16px]" data-icon="local_dining">local_dining</span>
 <span>Taste the Season</span>
 </div>
-<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Taste of India in Chandigarh</h1>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Fresh ingredients. Traditional recipes. Experience authentic Indian cuisine in the heart of Chandigarh. We are open from 10 AM to 10 PM, seven days a week. Prices start at ?249.</p>
+<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Taste Authentic Indian Roots</h1>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Cafe Indian Roots is a spot for authentic Indian dishes at Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Chandigarh</p>
 <div class="reveal delay-300 pt-4">
-<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#">Visit us today and experience the authentic taste of India!</a>
+<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#">Browse Menu</a>
 </div>
 </div>
 <!-- Imagery Container -->
 <div class="reveal delay-400 md:col-span-7 mt-12 md:mt-0 relative aspect-[4/3] md:aspect-square w-full rounded-2xl overflow-hidden shadow-sm group">
-<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A breathtaking, high-end food photography shot of a rustic Mediterranean feast laid out on a light oak wooden table. The composition is bright, airy, and strictly adheres to a modern organic aesthetic with warm minimalism. Sunlight streams across the scene, highlighting fresh artisanal bread, vibrant roasted vegetables, and a bowl of golden olive oil. The background is softly blurred to emphasize the tactile sophistication of the ingredients, perfectly suited for a light-mode culinary website." src="assets/img-1783962847634-0.jpg">
+<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Rustic Mediterranean feast and modern organic culinary dishes" src="assets/curated/01_rustic_table_feast.jpg">
 </div>
 </div>
 
@@ -278,8 +292,8 @@
 <!-- Bento Grid Layout -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:auto-rows-[300px]">
 <!-- Feature Card (Spans 2 columns on desktop) -->
-<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A stunning, overhead lifestyle shot of a rustic cast-iron skillet filled with a bubbling, golden-brown summer vegetable tart. The tart is surrounded by fresh sprigs of thyme and scattered flour on a deeply textured, light-colored slate countertop. The lighting is dramatic yet warm, casting gentle shadows that define the modern organic aesthetic. The image exudes a sense of high-end, slow-living culinary craftsmanship." src="assets/img-1783962867431-1.jpg" alt="Cafe Experience">
+<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer min-h-[300px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Rustic Heirloom Tomato Galette" src="assets/curated/02_heirloom_galette.jpg" alt="Cafe Experience">
 <div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/90 via-deep-espresso/30 to-transparent"></div>
 <div class="absolute bottom-0 left-0 p-8 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
 <div class="flex gap-2 mb-4">
@@ -287,7 +301,7 @@
 <span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Featured</span>
 </div>
 <h3 class="font-headline-md text-headline-md text-paper-white mb-2">Cafe Experience</h3>
-<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">Delicious meals in a cozy environment. Perfect for any occasion.</p>
+<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">Enjoy a relaxed setting with authentic Indian cuisine.</p>
 </div>
 </article>
 <!-- Smaller Grid Items -->
@@ -340,7 +354,7 @@
 <div class="max-w-3xl mx-auto text-center">
 <span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="eco">eco</span>
 <h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Rooted in Nature</h2>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Fresh ingredients. Traditional recipes. Experience authentic Indian cuisine in the heart of Chandigarh. We are open from 10 AM to 10 PM, seven days a week. Prices start at ?249.</p>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Cafe Indian Roots is a spot for authentic Indian dishes at Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Chandigarh</p>
 </div>
 </section>
 
@@ -361,11 +375,11 @@
 <span class="material-symbols-outlined" data-icon="star">star</span>
 <span class="material-symbols-outlined" data-icon="star">star</span>
 </div>
-<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"Excellent service and amazing food. Must visit in Chandigarh."</p>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"The aroma and warmth made my lunch unforgettable. Highly recommend!"</p>
 <div class="flex items-center gap-4">
-<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">R</div>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">A</div>
 <div>
-    <h4 class="font-label-lg text-label-lg text-deep-espresso">Rohan K.</h4>
+    <h4 class="font-label-lg text-label-lg text-deep-espresso">Anjali R.</h4>
     <span class="font-label-sm text-label-sm text-on-surface-variant">Verified Client</span>
 </div>
 </div>
@@ -405,7 +419,10 @@
             <h4 class="font-label-lg text-deep-espresso font-bold mb-3">Opening Hours</h4>
             <div id="hours-table-container" class="border border-outline-variant/10 rounded-lg overflow-hidden bg-surface-container-lowest">
               <table class="w-full text-left font-body-sm text-body-sm text-on-surface-variant">
-                <tbody><tr class="border-b border-outline-variant/10"><td class="p-3 font-bold text-deep-espresso">monday</td><td class="p-3 text-right">10 AM–10 PM</td></tr><tr class="border-b border-outline-variant/10"><td class="p-3 font-bold text-deep-espresso">tuesday</td><td class="p-3 text-right">10 AM–10 PM</td></tr><tr class="border-b border-outline-variant/10"><td class="p-3 font-bold text-deep-espresso">wednesday</td><td class="p-3 text-right">10 AM–10 PM</td></tr><tr class="border-b border-outline-variant/10"><td class="p-3 font-bold text-deep-espresso">thursday</td><td class="p-3 text-right">10 AM–10 PM</td></tr><tr class="border-b border-outline-variant/10"><td class="p-3 font-bold text-deep-espresso">friday</td><td class="p-3 text-right">10 AM–10 PM</td></tr><tr class="border-b border-outline-variant/10"><td class="p-3 font-bold text-deep-espresso">saturday</td><td class="p-3 text-right">10 AM–10 PM</td></tr><tr class="border-b border-outline-variant/10"><td class="p-3 font-bold text-deep-espresso">sunday</td><td class="p-3 text-right">10 AM–10 PM</td></tr></tbody>
+                <tbody>
+                  <tr class="border-b border-outline-variant/10"><td class="p-3 font-bold text-deep-espresso">Mon - Fri</td><td class="p-3 text-right">11:00 AM - 11:00 PM</td></tr>
+                  <tr class="border-b border-outline-variant/10"><td class="p-3 font-bold text-deep-espresso">Sat - Sun</td><td class="p-3 text-right">11:00 AM - 11:30 PM</td></tr>
+                </tbody>
               </table>
             </div>
           </div>
@@ -422,7 +439,7 @@
 <!-- Brand & Copyright Column -->
 <div class="reveal flex flex-col gap-4 md:col-span-2">
 <span class="font-display-lg text-headline-md text-deep-espresso dark:text-inverse-primary">Cafe Indian Roots</span>
-<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Fresh ingredients. Traditional recipes. Experience authentic Indian cuisine in the heart of Chandigarh. We are open from 10 AM to 10 PM, seven days a ...</p>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Cafe Indian Roots is a spot for authentic Indian dishes at Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Chandigarh...</p>
 <p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant mt-6 opacity-80">
                     © 2026 Cafe Indian Roots. Sourced with passion.
                 </p>
@@ -433,7 +450,7 @@
               <ul class="space-y-4 font-body-md text-body-md text-on-surface-variant" style="list-style: none; padding: 0;">
                 <li>📍 side Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India</li>
                 <li>📞 +91 79737 51842</li>
-                <li>🕒 Daily: 10 AM–10 PM</li>
+                <li>🕒 Open Daily</li>
               </ul>
             </div>
 <!-- Company Column -->
@@ -766,8 +783,8 @@
           const sendBtn = document.getElementById('host-send-btn');
           const suggestions = document.getElementById('host-suggestions');
 
-          const faqs = [{"q":"What are your operating hours?","a":"We are open from 10 AM to 10 PM, seven days a week."},{"q":"Where can I find you?","a":"We are located in Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Industrial Area Phase I, Chandigarh."},{"q":"What are the prices like?","a":"Prices start at ?249 and go up to ?400."},{"q":"Can I book in advance?","a":"Please call us to confirm availability and book your table."},{"q":"Do you offer delivery or takeaway?","a":"Please call us to confirm availability for delivery or takeaway."}];
-          const facts = {"name":"Cafe Indian Roots","category":["Cafe"],"description":"","address":"side Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India","phone":"+91 79737 51842","hours":"monday: 10 AM–10 PM, tuesday: 10 AM–10 PM, wednesday: 10 AM–10 PM, thursday: 10 AM–10 PM, friday: 10 AM–10 PM, saturday: 10 AM–10 PM, sunday: 10 AM–10 PM","services":[{"name":"Cafe Experience","description":"Delicious meals in a cozy environment. Perfect for any occasion."}]};
+          const faqs = [{"q":"What are your operating hours?","a":"We are open during the following hours: our regular business hours."},{"q":"Where are you located?","a":"You can find us at side Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India."},{"q":"How can I contact you?","a":"Please contact us directly for reservations or general inquiries."},{"q":"Do you offer standard services?","a":"Yes, we offer a full range of services tailored to your needs. Please visit our services section above."},{"q":"How can I make a booking?","a":"You can make a booking or inquiry directly through the contact details on our website."}];
+          const facts = {"name":"Cafe Indian Roots","category":"Food & Beverage","description":"Cafe Indian Roots is a trusted Food & Beverage located at side Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India.","address":"side Reliance Smart Bazar, Nexus, Elante Mall, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India","phone":"+91 79737 51842","hours":"","services":[{"name":"Cafe Experience","description":"Enjoy a relaxed setting with authentic Indian cuisine."}]};
           const conversation = [];
           let customQueryCount = 0;
 
