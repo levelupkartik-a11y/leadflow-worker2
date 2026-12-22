@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Harman Properties",
-  "category": "Real Estate",
-  "description": "Harman Properties is a trusted Real Estate located at H.no. 19 Sec15A, 15B, Sector 15, Chandigarh, 160015, India.",
-  "address": "H.no. 19 Sec15A, 15B, Sector 15, Chandigarh, 160015, India",
-  "phone": "098722 55755",
+  "name": "OM Sai Properties",
+  "category": "Local Business",
+  "description": "OM Sai Properties is a trusted Local Business located at House No 14, near gopal sweet pincode 160015, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
+  "address": "House No 14, near gopal sweet pincode 160015, Sector 15-A, Sector 15, Chandigarh, 160015, India",
+  "phone": "079861 21185",
   "hours": "",
   "services": [
     {
-      "name": "Property Sales",
-      "description": "Buy or sell residential and commercial properties in Chandigarh."
-    },
-    {
-      "name": "Rental Assistance",
-      "description": "Find quality rental homes safe and secure for tenants."
-    },
-    {
-      "name": "Property Management",
-      "description": "Professional oversight for owners ensuring consistent income and care."
+      "name": "Local Services",
+      "description": "We operate as a trusted local business entity serving the Chandigarh community."
     }
   ]
 };
