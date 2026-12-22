@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shree Handloom",
+  "name": "Kurl-on Mattresses and Handloom Items - Kartar Chand Dua & Sons",
   "category": "Retail",
-  "description": "Shree Handloom is a trusted Retail located at SCO-3024, Shop No.- 3024-B, SCO-3024, Dakshin Marg, opp. Kisan Bhawan, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO-3024, Shop No.- 3024-B, SCO-3024, Dakshin Marg, opp. Kisan Bhawan, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 99155 04618",
+  "description": "Kurl-on Mattresses and Handloom Items - Kartar Chand Dua & Sons is a trusted Retail located at SCO 3031, opp. Kisan Bhawan Chowk, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 3031, opp. Kisan Bhawan Chowk, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 97797 66032",
   "hours": "",
   "services": [
     {
-      "name": "Handloom Retail",
-      "description": "Browse a selection of handloom products."
+      "name": "Kurl-on Mattresses",
+      "description": "Quality mattresses designed for comfortable and durable sleep."
     },
     {
-      "name": "In-Store Shopping",
-      "description": "Visit our physical location in Sector 22D."
+      "name": "Handloom Items",
+      "description": "Curated collection of traditional handloom textiles and fabrics."
     }
   ]
 };
