@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Adv Dr Deepak Jindal",
-  "category": "Other",
-  "description": "Adv Dr Deepak Jindal is a trusted Other located at 3598, Sector 35 Market Rd, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "3598, Sector 35 Market Rd, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 94172 93545",
+  "name": "Advocate Kulwant Kaur",
+  "category": "Professional Services",
+  "description": "Advocate Kulwant Kaur is a trusted Professional Services located at H.No. 207, Ground Floor, 35A, Sector 35, Chandigarh, 160022, India.",
+  "address": "H.No. 207, Ground Floor, 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 94170 03697",
   "hours": "",
   "services": [
     {
-      "name": "Professional Consultation",
-      "description": "Expert guidance and professional services tailored to your needs."
+      "name": "Professional Services",
+      "description": "Dedicated professional support provided directly from our Chandigarh office."
     }
   ]
 };
