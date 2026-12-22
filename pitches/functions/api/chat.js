@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "M.p. Chemist",
+  "name": "Santosh Medicare",
   "category": "Health & Wellness",
-  "description": "M.p. Chemist is a trusted Health & Wellness located at Booth No. 300, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
-  "address": "Booth No. 300, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 83602 74496",
+  "description": "Santosh Medicare is a trusted Health & Wellness located at Booth No. 44, Sub. City Center, Sector 35-C, Chandigarh, 160022, India.",
+  "address": "Booth No. 44, Sub. City Center, Sector 35-C, Chandigarh, 160022, India",
+  "phone": "+91 92164 80630",
   "hours": "",
-  "services": [
-    {
-      "name": "Health & Wellness Products",
-      "description": "Essential health and wellness items available at our Chandigarh location."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
