@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Swarn Ganga Jewellers",
-  "category": "Retail",
-  "description": "Swarn Ganga Jewellers is a trusted Retail located at Sco 103, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "Sco 103, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 93161 16078",
+  "name": "Band Box",
+  "category": "Other",
+  "description": "Band Box is a trusted Other located at City Center, S.C.O. No. 295, Sector 35D, Chandigarh, 160022, India.",
+  "address": "City Center, S.C.O. No. 295, Sector 35D, Chandigarh, 160022, India",
+  "phone": "+91 97817 81781",
   "hours": "",
-  "services": [
-    {
-      "name": "Jewelry Retail",
-      "description": "Browse and purchase jewelry items at our store."
-    },
-    {
-      "name": "In-Store Consultation",
-      "description": "Visit the shop to view inventory and ask questions."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
