@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Art Glam",
-  "category": "Health & Wellness",
-  "description": "Art Glam is a trusted Health & Wellness located at 1st Floor, SCO 461-462, near McDonald, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "1st Floor, SCO 461-462, near McDonald, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 99070 00097",
+  "name": "Salman's makeover",
+  "category": "Beauty & Personal Care",
+  "description": "Salman's makeover is a trusted Beauty & Personal Care located at Sco 266, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "Sco 266, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 77107 86444",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Beauty & Personal Care",
+      "description": "Professional beauty and personal care services tailored to your needs."
+    }
+  ]
 };
     
     const systemPrompt = {
