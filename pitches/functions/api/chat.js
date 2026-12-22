@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "United coffee house rewind",
+  "name": "Chai sutta point",
   "category": "Food & Beverage",
-  "description": "United coffee house rewind is a trusted Food & Beverage located at 178 - 178A, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "178 - 178A, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 72900 64251",
+  "description": "Chai sutta point is a trusted Food & Beverage located at Elante Mall, 178-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Elante Mall, 178-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 95178 55505",
   "hours": "",
   "services": [
     {
-      "name": "Coffee",
-      "description": "Enjoy various types of freshly brewed coffee."
+      "name": "Chai",
+      "description": "Traditional Indian tea brewed with aromatic spices."
     },
     {
-      "name": "Beverages",
-      "description": "Explore our menu of cold and hot drinks."
-    },
-    {
-      "name": "Light Food",
-      "description": "Pair your drink with simple food options."
+      "name": "Snacks",
+      "description": "Assorted savory snacks to accompany your tea."
     }
   ]
 };
