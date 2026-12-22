@@ -76,24 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "R.S. DRYCLEANERS & LAUNDRY",
+  "name": "Modern Dry Cleaner",
   "category": "laundry",
   "description": "",
-  "address": "SCO 43, SECTOR-31D, 31D, Sector 31, Chandigarh, 160030, India",
-  "phone": "099886 36427",
-  "hours": "Monday: 10:30 AM – 9:00 PM, Tuesday: 10:30 AM – 9:00 PM, Wednesday: 10:30 AM – 9:00 PM, Thursday: 10:30 AM – 9:00 PM, Friday: 10:30 AM – 9:00 PM, Saturday: 10:30 AM – 9:00 PM, Sunday: 10:30 AM – 9:00 PM",
+  "address": "Shop Number 1094, Industrial Area Phase, 2, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "089688 37172",
+  "hours": "",
   "services": [
     {
       "name": "Dry Cleaning",
-      "description": "Expert removal of stains and careful cleaning of delicate fabrics."
+      "description": "Expert cleaning for suits, dresses, and delicate fabrics using gentle solvents."
     },
     {
       "name": "Wash & Fold",
-      "description": "Efficient washing and folding for everyday clothing."
+      "description": "Efficient laundry service with sorting, washing, and folding for everyday wear."
     },
     {
       "name": "Ironing",
-      "description": "Crisp ironing for a polished look."
+      "description": "Crisp, wrinkle‑free finishing for shirts, trousers, and other garments."
+    },
+    {
+      "name": "Stain Removal",
+      "description": "Targeted treatment to lift common stains while preserving fabric integrity."
     }
   ]
 };
