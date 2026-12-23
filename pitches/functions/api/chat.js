@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Matrix - Be,Beautiful Unisex Salon",
-  "category": "Beauty & Personal Care",
-  "description": "Matrix - Be,Beautiful Unisex Salon is a trusted Beauty & Personal Care located at Scf 32 Sector 7-c Inner Market, Chandigarh, 160019, India.",
-  "address": "Scf 32 Sector 7-c Inner Market, Chandigarh, 160019, India",
-  "phone": "+91 98155 59905",
+  "name": "VENOM FIST SPORTS ACADEMY",
+  "category": "Education",
+  "description": "VENOM FIST SPORTS ACADEMY is a trusted Education located at FIRST STEP, IB WORLD SCHOOL, Sector 26, Chandigarh, 160019, India.",
+  "address": "FIRST STEP, IB WORLD SCHOOL, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 88377 86461",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Educational Programs",
+      "description": "Quality education services provided at our Sector 26 location."
+    }
+  ]
 };
     
     const systemPrompt = {
