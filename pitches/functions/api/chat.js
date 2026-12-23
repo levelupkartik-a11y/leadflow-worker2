@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "V-Net Computers Multi Media Gallery",
+  "name": "Chandigarh Furniture Mall",
   "category": "Retail",
-  "description": "V-Net Computers Multi Media Gallery is a trusted Retail located at S.C.O 48-49, sec 9D 1st FLOOR NEAR HDFC bank, Madhya Marg, Chandigarh, 160009, India.",
-  "address": "S.C.O 48-49, sec 9D 1st FLOOR NEAR HDFC bank, Madhya Marg, Chandigarh, 160009, India",
-  "phone": "+91 98154 80351",
+  "description": "Chandigarh Furniture Mall is a trusted Retail located at Plot no 598, near bestech mall, Parkview Residence Colony, Industrial Area Mohali Phase 9, Sahibzada Ajit Singh Nagar, Punjab 160062, India.",
+  "address": "Plot no 598, near bestech mall, Parkview Residence Colony, Industrial Area Mohali Phase 9, Sahibzada Ajit Singh Nagar, Punjab 160062, India",
+  "phone": "+91 98092 69292",
   "hours": "",
   "services": [
     {
-      "name": "Computer Sales",
-      "description": "Wide selection of laptops, desktops, and accessories."
+      "name": "Furniture Sales",
+      "description": "Wide selection of sofas, tables, beds and bedroom sets."
     },
     {
-      "name": "Multimedia Products",
-      "description": "Audio, video, and home theater equipment."
+      "name": "Home Décor Consultation",
+      "description": "Guidance on choosing décor that complements your interior."
     },
     {
-      "name": "Repair & Support",
-      "description": "Basic troubleshooting and repair for purchased items."
+      "name": "Delivery and Assembly",
+      "description": "On‑site delivery and professional assembly services."
     }
   ]
 };
