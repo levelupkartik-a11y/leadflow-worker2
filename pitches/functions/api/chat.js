@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BHIM LOCK AND KEYS",
-  "category": "Other",
-  "description": "BHIM LOCK AND KEYS is a trusted Other located at SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98155 43888",
+  "name": "Sonu locksmith",
+  "category": "Home Services",
+  "description": "Sonu locksmith is a trusted Home Services located at Block C, Sector 27, Chandigarh, 160019, India.",
+  "address": "Block C, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 97809 88372",
   "hours": "",
   "services": [
     {
-      "name": "Lock Installation",
-      "description": "Professional installation of new locks for enhanced security."
-    },
-    {
-      "name": "Key Cutting",
-      "description": "Accurate and efficient key copying and cutting services."
+      "name": "Locksmith Services",
+      "description": "Comprehensive home security and lock solutions."
     }
   ]
 };
