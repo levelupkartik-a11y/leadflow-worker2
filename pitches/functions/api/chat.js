@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The vintage galerie",
-  "category": "Retail",
-  "description": "The vintage galerie is a trusted Retail located at SCO-181, Market, Sector 8C, Sector 8, Chandigarh, 160009, India.",
-  "address": "SCO-181, Market, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 97803 52718",
+  "name": "Namdhari Unique Style",
+  "category": "Other",
+  "description": "Namdhari Unique Style is a trusted Other located at Shop No. 20, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India.",
+  "address": "Shop No. 20, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India",
+  "phone": "+91 73073 20001",
   "hours": "",
-  "services": [
-    {
-      "name": "Vintage Clothing",
-      "description": "Curated collection of authentic retro apparel for men and women"
-    },
-    {
-      "name": "Antique Accessories",
-      "description": "Unique jewelry, bags, and hats from past eras"
-    },
-    {
-      "name": "Home Decor",
-      "description": "Timeless decorative pieces to add character to any space"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
