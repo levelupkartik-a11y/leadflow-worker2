@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Newton Spa - Best Spa in Chandigarh",
-  "category": "Beauty & Personal Care",
-  "description": "Newton Spa - Best Spa in Chandigarh is a trusted Beauty & Personal Care located at Ground Floor, SCO 119, Madhya Marg, Sector 8C, Sector 18, Chandigarh, 160018, India.",
-  "address": "Ground Floor, SCO 119, Madhya Marg, Sector 8C, Sector 18, Chandigarh, 160018, India",
-  "phone": "+91 79732 88676",
+  "name": "Oranze Spa",
+  "category": "Health & Wellness",
+  "description": "Oranze Spa is a trusted Health & Wellness located at Sco 161-162, near Volt Fitness, Sector 8C, Sector 8, Chandigarh, 160009, India.",
+  "address": "Sco 161-162, near Volt Fitness, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 70870 71110",
   "hours": "",
   "services": [
     {
-      "name": "Personal Care Services",
-      "description": "Professional treatments designed to enhance your natural beauty."
-    },
-    {
-      "name": "Spa Relaxation",
-      "description": "Unwind with soothing spa experiences in a serene setting."
+      "name": "Health and Wellness",
+      "description": "Professional wellness services designed to help you relax and rejuvenate."
     }
   ]
 };
