@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Ankush Verma Criminal & Bail Lawyer",
+  "name": "Mittal Real Estate provider",
   "category": "Professional Services",
-  "description": "Advocate Ankush Verma Criminal & Bail Lawyer is a trusted Professional Services located at H.no, Criminal advocate, 629, 8B, Sector 8, Chandigarh, 160009, India.",
-  "address": "H.no, Criminal advocate, 629, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 94173 15629",
+  "description": "Mittal Real Estate provider is a trusted Professional Services located at 2444, Sector 23 C, Sector 23, Chandigarh, 160023, India.",
+  "address": "2444, Sector 23 C, Sector 23, Chandigarh, 160023, India",
+  "phone": "+91 98553 81414",
   "hours": "",
   "services": [
     {
-      "name": "Criminal Defense",
-      "description": "Professional representation for criminal cases."
+      "name": "Real Estate Consultation",
+      "description": "Professional guidance for buying, selling, or renting property."
     },
     {
-      "name": "Bail Proceedings",
-      "description": "Specialized assistance with bail applications and hearings."
+      "name": "Property Management",
+      "description": "Comprehensive management solutions for landlords and investors."
     }
   ]
 };
