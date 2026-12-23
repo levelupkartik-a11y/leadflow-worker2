@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bhatia Brothers",
+  "name": "National Bakery",
   "category": "Food & Beverage",
-  "description": "Bhatia Brothers is a trusted Food & Beverage located at Madhya Marg, Grain Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
-  "address": "Madhya Marg, Grain Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 99152 07515",
+  "description": "National Bakery is a trusted Food & Beverage located at booth number 9, 10, sec19D, Chandigarh 160019, India.",
+  "address": "booth number 9, 10, sec19D, Chandigarh 160019, India",
+  "phone": "+91 98888 88419",
   "hours": "",
   "services": [
     {
-      "name": "Food Services",
-      "description": "We offer food options as a trusted local provider."
+      "name": "Bakery Items",
+      "description": "Freshly prepared food and beverages available on-site."
     },
     {
-      "name": "Beverage Options",
-      "description": "Available beverages to pair with your meal."
+      "name": "Food Service",
+      "description": "Serving customers at our specific booth location in Chandigarh."
     }
   ]
 };
