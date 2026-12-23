@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pink Rose Boutique",
+  "name": "Bittu Fashioners 26",
   "category": "Retail",
-  "description": "Pink Rose Boutique is a trusted Retail located at Booth no 96, Janta market, sce 27 D, D, Sector 27D, Sector 27, Chandigarh, 160019, India.",
-  "address": "Booth no 96, Janta market, sce 27 D, D, Sector 27D, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 99884 42372",
+  "description": "Bittu Fashioners 26 is a trusted Retail located at No. 18, 1st floor, SCO, 19D, Chandigarh, 160019, India.",
+  "address": "No. 18, 1st floor, SCO, 19D, Chandigarh, 160019, India",
+  "phone": "+91 96725 00019",
   "hours": "",
   "services": [
     {
       "name": "Retail Shopping",
-      "description": "Browse our selection of retail items at our Chandigarh location."
+      "description": "Explore our diverse retail offerings in a convenient location."
     }
   ]
 };
