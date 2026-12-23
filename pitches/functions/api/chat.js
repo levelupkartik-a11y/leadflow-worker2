@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rawal Electric Works",
+  "name": "Sharma Electronics Chandigarh",
   "category": "Retail",
-  "description": "Rawal Electric Works is a trusted Retail located at Booth No. 30, 8B, Sector 8, Chandigarh, 160009, India.",
-  "address": "Booth No. 30, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 97800 80048",
+  "description": "Sharma Electronics Chandigarh is a trusted Retail located at Booth No 24, BACKSIDE of Sunder Cycles, Sharma Electronics, Sector 19C, Chandigarh, 160019, India.",
+  "address": "Booth No 24, BACKSIDE of Sunder Cycles, Sharma Electronics, Sector 19C, Chandigarh, 160019, India",
+  "phone": "+91 80802 30007",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Product Sales",
+      "description": "We sell a variety of consumer electronics."
+    },
+    {
+      "name": "After Sales Support",
+      "description": "We provide guidance for product setup and basic troubleshooting."
+    },
+    {
+      "name": "Warranty and Repair",
+      "description": "We offer warranty registration and repair services for purchased items."
+    }
+  ]
 };
     
     const systemPrompt = {
