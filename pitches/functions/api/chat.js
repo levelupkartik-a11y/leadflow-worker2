@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Standard Furniture House",
+  "name": "Garg & Co. Furniture Store",
   "category": "Retail",
-  "description": "Standard Furniture House is a trusted Retail located at Plot no 7, Timber Market, Sector 26 East, Chandigarh, 160019, India.",
-  "address": "Plot no 7, Timber Market, Sector 26 East, Chandigarh, 160019, India",
-  "phone": "+91 98881 78000",
+  "description": "Garg & Co. Furniture Store is a trusted Retail located at 13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 98140 10929",
   "hours": "",
   "services": [
     {
-      "name": "Furniture Retail",
-      "description": "Explore our wide selection of furniture products available at our Chandigarh location."
+      "name": "Retail Furniture",
+      "description": "Explore our selection of quality furniture pieces available at our Chandigarh location."
     }
   ]
 };

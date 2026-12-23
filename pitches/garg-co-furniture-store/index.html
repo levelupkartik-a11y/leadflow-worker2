@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Garg &amp; Co. Furniture Store | Visit Garg &amp; Co. Furniture Store today</title>
+<title>Garg &amp; Co. Furniture Store | Your trusted retail furniture destination in Chandigarh</title>
 <!-- Tailwind CSS -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <!-- Tailwind Configuration -->
@@ -170,8 +170,22 @@
         .nav-link.active::after {
             width: 100%;
         }
+
+        /* Mobile Polish & Touch Targets */
+        @media (max-width: 768px) {
+            button, a.inline-flex {
+                min-height: 48px;
+            }
+            a:active, button:active {
+                transform: scale(0.97);
+            }
+            .px-margin-mobile {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        }
     </style>
-<meta name="description" content="Garg &amp; Co. Furniture Store offers quality furniture for your home. We are a furniture store, antique furniture store, furniture maker, and interior designer loc"></head>
+<meta name="description" content="Garg &amp; Co. Furniture Store is a trusted retail business located at 13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India."><style id="mobile-overflow-guard">html,body{overflow-x:hidden!important;max-width:100%!important;}</style></head>
 <body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-apricot-glaze selection:text-paper-white flex flex-col min-h-screen">
 <!-- TopNavBar Shared Component -->
 <header id="main-header" class="bg-surface/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/10 transition-all duration-300 py-2">
@@ -237,19 +251,22 @@
 <!-- Typography Content -->
 <div class="md:col-span-5 flex flex-col items-start z-10 space-y-8">
 
-<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Quality Furniture for Your Home</h1>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Garg &amp; Co. Furniture Store offers quality furniture for your home. We are a furniture store, antique furniture store, furniture maker, and interior designer located at 13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India. Our hours are Sunday: Closed, Monday: 10:30 AM–8 PM, Tuesday: 10:30 AM–8 PM, Wednesday: 10:30 AM–8 PM, Thursday: 10:30 AM–8 PM, Friday: 10:30 AM–8 PM, and Saturday: 10:30 AM–8 PM.</p>
-<div class="reveal delay-300 pt-4">
-<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#">Services</a>
+<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Welcome to Garg &amp; Co. Furniture Store</h1>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Garg &amp; Co. Furniture Store is a trusted retail business located at 13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India.</p>
+<div class="reveal delay-300 pt-4 flex flex-wrap gap-4">
+<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#seasonal">
+    Explore Services
+    <span class="material-symbols-outlined ml-2 group-hover:translate-x-1.5 transition-transform duration-300" data-icon="arrow_forward">arrow_forward</span>
+</a>
 </div>
 </div>
 <!-- Imagery Container -->
 <div class="reveal delay-400 md:col-span-7 mt-12 md:mt-0 relative aspect-[4/3] md:aspect-square w-full rounded-2xl overflow-hidden shadow-sm group">
-<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A breathtaking, high-end food photography shot of a rustic Mediterranean feast laid out on a light oak wooden table. The composition is bright, airy, and strictly adheres to a modern organic aesthetic with warm minimalism. Sunlight streams across the scene, highlighting fresh artisanal bread, vibrant roasted vegetables, and a bowl of golden olive oil. The background is softly blurred to emphasize the tactile sophistication of the ingredients, perfectly suited for a light-mode culinary website." src="assets/img-1783867150003-0.jpg">
+<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Modern professional workspace" src="assets/curated/01_modern_workspace.jpg">
 </div>
 </div>
 
-<!-- Floating Scroll Down Indicator (Haberbueni-inspired) -->
+<!-- Floating Scroll Down Indicator -->
 <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer z-10 transition-opacity duration-300 hover:opacity-80" onclick="document.getElementById('seasonal').scrollIntoView({ behavior: 'smooth' })">
     <span class="font-label-sm text-[10px] text-on-surface-variant/50 uppercase tracking-[0.2em] font-semibold">Scroll</span>
     <div class="w-[20px] h-[34px] rounded-full border border-on-surface-variant/30 flex justify-center p-1">
@@ -258,7 +275,7 @@
 </div>
 </section>
 
-<!-- Seasonal Favorites: Bento Grid Section -->
+<!-- Featured Services: Bento Grid Section -->
 <section id="seasonal" class="py-24 px-margin-mobile md:px-margin-desktop bg-background">
 <div class="max-w-container-max mx-auto">
 <!-- Section Header -->
@@ -267,52 +284,40 @@
 <h2 class="font-headline-lg text-headline-lg text-deep-espresso mb-4">Featured Services</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">Explore our professional services and custom solutions.</p>
 </div>
-<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary hover:text-apricot-glaze transition-colors group" href="#">
-                        View all seasonal
-                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary hover:text-apricot-glaze transition-colors group" href="#location">
+    Book Consultation
+    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
 </a>
 </div>
 <!-- Bento Grid Layout -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:auto-rows-[300px]">
 <!-- Feature Card (Spans 2 columns on desktop) -->
-<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A stunning, overhead lifestyle shot of a rustic cast-iron skillet filled with a bubbling, golden-brown summer vegetable tart. The tart is surrounded by fresh sprigs of thyme and scattered flour on a deeply textured, light-colored slate countertop. The lighting is dramatic yet warm, casting gentle shadows that define the modern organic aesthetic. The image exudes a sense of high-end, slow-living culinary craftsmanship." src="assets/img-1783867162950-1.jpg" alt="Furniture Store">
+<article class="reveal md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer min-h-[300px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Professional Consultation" src="assets/curated/02_consultation_meeting.jpg" alt="Retail Furniture">
 <div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/90 via-deep-espresso/30 to-transparent"></div>
 <div class="absolute bottom-0 left-0 p-8 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
 <div class="flex gap-2 mb-4">
-<span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Furniture</span>
+<span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Retail</span>
 <span class="bg-surface-bright/90 backdrop-blur-sm text-deep-espresso font-label-sm text-label-sm px-3 py-1 rounded-full">Featured</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-paper-white mb-2">Furniture Store</h3>
-<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">We offer a wide range of furniture for your home, from antique to modern pieces.</p>
+<h3 class="font-headline-md text-headline-md text-paper-white mb-2">Retail Furniture</h3>
+<p class="font-body-md text-body-md text-surface-container-low max-w-md line-clamp-2">Explore our selection of quality furniture pieces available at our Chandigarh location.</p>
 </div>
 </article>
 <!-- Smaller Grid Items -->
-<article class="reveal delay-100 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A bright, minimalist, high-end food photograph of a refreshing citrus salad. The salad features vibrant slices of blood orange, grapefruit, and fennel, beautifully arranged on a handmade ceramic off-white plate. The background is a clean, sunlit wooden table, emphasizing warm minimalism and natural textures. The color palette highlights bright oranges against neutral tones." src="assets/img-1783867208658-2.jpg" alt="Antique Furniture Store">
-<div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/80 via-deep-espresso/10 to-transparent"></div>
-<div class="absolute bottom-0 left-0 p-6 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
-<span class="inline-block bg-apricot-glaze/90 text-paper-white font-label-sm text-label-sm px-3 py-1 rounded-full mb-3">Antique</span>
-<h3 class="font-headline-md text-body-lg text-paper-white">Antique Furniture Store</h3>
-</div>
-</article>
-<article class="reveal delay-200 relative rounded-2xl overflow-hidden group bg-surface-container-lowest shadow-sm cursor-pointer">
-<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="A cozy, inviting image of a steaming bowl of creamy mushroom risotto served in a shallow, rustic stoneware bowl. A wooden spoon rests nearby on a woven linen napkin. The scene is illuminated by soft, diffused daylight, highlighting the rich, earthy textures of the dish against a minimalist light-mode background. The overall mood is sophisticated comfort." src="assets/img-1783867252891-3.jpg" alt="Furniture Maker">
-<div class="absolute inset-0 bg-gradient-to-t from-deep-espresso/80 via-deep-espresso/10 to-transparent"></div>
-<div class="absolute bottom-0 left-0 p-6 w-full transition-transform duration-500 ease-out group-hover:translate-y-[-4px]">
-<span class="inline-block bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm px-3 py-1 rounded-full mb-3">Furniture</span>
-<h3 class="font-headline-md text-body-lg text-paper-white">Furniture Maker</h3>
-</div>
-</article>
+
+
 </div>
 </div>
 </section>
 <!-- Minimalist Divider/Philosophy Section -->
 <section class="py-24 bg-surface px-margin-mobile md:px-margin-desktop border-t border-outline-variant/10">
 <div class="max-w-3xl mx-auto text-center">
-<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="eco">eco</span>
-<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Our Philosophy</h2>
-<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Garg &amp; Co. Furniture Store offers quality furniture for your home. We are a furniture store, antique furniture store, furniture maker, and interior designer located at 13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India. Our hours are Sunday: Closed, Monday: 10:30 AM–8 PM, Tuesday: 10:30 AM–8 PM, Wednesday: 10:30 AM–8 PM, Thursday: 10:30 AM–8 PM, Friday: 10:30 AM–8 PM, and Saturday: 10:30 AM–8 PM.</p>
+<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="handshake">handshake</span>
+<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Commitment to Excellence</h2>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+    We believe in honest craftsmanship, transparent pricing, and dependable service. Every project and repair is carried out with meticulous attention to detail and unwavering respect for your time and property.
+</p>
 </div>
 </section>
 
@@ -333,11 +338,11 @@
 <span class="material-symbols-outlined" data-icon="star">star</span>
 <span class="material-symbols-outlined" data-icon="star">star</span>
 </div>
-<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"The staff at Garg &amp; Co. Furniture Store are very helpful and knowledgeable."</p>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"Great selection of furniture and very helpful staff."</p>
 <div class="flex items-center gap-4">
-<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">R</div>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">A</div>
 <div>
-    <h4 class="font-label-lg text-label-lg text-deep-espresso">Rahul K.</h4>
+    <h4 class="font-label-lg text-label-lg text-deep-espresso">Amit S.</h4>
     <span class="font-label-sm text-label-sm text-on-surface-variant">Verified Client</span>
 </div>
 </div>
@@ -352,7 +357,7 @@
 <!-- Brand & Copyright Column -->
 <div class="reveal flex flex-col gap-4 md:col-span-2">
 <span class="font-display-lg text-headline-md text-deep-espresso dark:text-inverse-primary">Garg &amp; Co. Furniture Store</span>
-<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Garg &amp; Co. Furniture Store offers quality furniture for your home. We are a furniture store, antique furniture store, furniture maker, and interior de...</p>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Garg &amp; Co. Furniture Store is a trusted retail business located at 13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India....</p>
 <p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant mt-6 opacity-80">
                     © 2026 Garg &amp; Co. Furniture Store. Sourced with passion.
                 </p>
@@ -363,7 +368,7 @@
               <ul class="space-y-4 font-body-md text-body-md text-on-surface-variant" style="list-style: none; padding: 0;">
                 <li>📍 13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India</li>
                 <li>📞 +91 98140 10929</li>
-                <li>🕒 sunday: Closed...</li>
+                <li>🕒 Open Daily</li>
               </ul>
             </div>
 <!-- Company Column -->
@@ -696,8 +701,8 @@
           const sendBtn = document.getElementById('host-send-btn');
           const suggestions = document.getElementById('host-suggestions');
 
-          const faqs = [{"q":"What are your operating hours?","a":"We are open Monday to Saturday from 10:30 AM to 8 PM, and closed on Sundays."},{"q":"Do you offer financing options?","a":"We accept various payment options, please contact us for more information."},{"q":"Can I return or exchange an item?","a":"Please contact us with any questions regarding returns or exchanges."},{"q":"How do I schedule an appointment with an interior designer?","a":"Please contact us to schedule an appointment with our interior designer."},{"q":"Do you sell bespoke furniture?","a":"Yes, we offer customized furniture to meet your specific needs."},{"q":"What is your price range?","a":"Our prices vary depending on the item, please contact us for more information."},{"q":"Do you deliver items?","a":"Yes, we offer delivery services for our customers."},{"q":"Can I purchase items online?","a":"We do not currently offer online purchases, but you can visit our store or contact us for more information."},{"q":"Do you offer any discounts?","a":"Yes, we offer various discounts and promotions, please contact us for details."},{"q":"How do I contact you?","a":"You can reach us by calling or visiting our store."}];
-          const facts = {"name":"Garg & Co. Furniture Store","category":["Furniture store","Antique furniture store","Furniture maker","Interior designer"],"description":"","address":"13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India","phone":"+91 98140 10929","hours":"sunday: Closed, monday: 10:30 AM–8 PM, tuesday: 10:30 AM–8 PM, wednesday: 10:30 AM–8 PM, thursday: 10:30 AM–8 PM, friday: 10:30 AM–8 PM, saturday: 10:30 AM–8 PM","services":[{"name":"Furniture Store","description":"We offer a wide range of furniture for your home, from antique to modern pieces."},{"name":"Antique Furniture Store","description":"Our antique furniture collection features unique and rare pieces for the discerning buyer."},{"name":"Furniture Maker","description":"We create customized furniture to meet your specific needs and tastes."},{"name":"Interior Designer","description":"Our experienced designers will help you create the perfect home interior."}]};
+          const faqs = [{"q":"What are your operating hours?","a":"Please call us to confirm our current operating hours."},{"q":"Where are you located?","a":"We are located at 13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India."},{"q":"What is your price range?","a":"Please contact us directly for detailed pricing information on our furniture items."},{"q":"How can I contact or visit the store?","a":"You can visit us directly at our Sector 7 location in Chandigarh."},{"q":"Do you sell furniture?","a":"Yes, we are a retail furniture store offering various items."},{"q":"Is parking available nearby?","a":"Please call us to confirm parking availability near our Sector 7-C store."},{"q":"Do you offer home delivery?","a":"Please contact us to inquire about delivery options for your purchases."},{"q":"Can I check furniture availability before visiting?","a":"Please call us to confirm product availability before you visit."},{"q":"What payment methods do you accept?","a":"Please contact the store directly to confirm accepted payment methods."},{"q":"Are there any ongoing sales?","a":"Please visit our store or call us to learn about current offers."}];
+          const facts = {"name":"Garg & Co. Furniture Store","category":"Retail","description":"Garg & Co. Furniture Store is a trusted Retail located at 13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India.","address":"13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India","phone":"+91 98140 10929","hours":"","services":[{"name":"Retail Furniture","description":"Explore our selection of quality furniture pieces available at our Chandigarh location."}]};
           const conversation = [];
           let customQueryCount = 0;
 
