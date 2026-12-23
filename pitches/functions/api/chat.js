@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. Mithun Hastir Clinic- Best General Physician in Tricity",
-  "category": "Health & Wellness",
-  "description": "Dr. Mithun Hastir Clinic- Best General Physician in Tricity is a trusted Health & Wellness located at # 4, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
-  "address": "# 4, Sector 15-A, Sector 15, Chandigarh, 160015, India",
-  "phone": "+91 78370 77044",
+  "name": "Advocate Ankush Verma Criminal & Bail Lawyer",
+  "category": "Professional Services",
+  "description": "Advocate Ankush Verma Criminal & Bail Lawyer is a trusted Professional Services located at H.no, Criminal advocate, 629, 8B, Sector 8, Chandigarh, 160009, India.",
+  "address": "H.no, Criminal advocate, 629, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 94173 15629",
   "hours": "",
   "services": [
     {
-      "name": "General Physician Consultation",
-      "description": "Comprehensive health checks and routine medical care."
+      "name": "Criminal Defense",
+      "description": "Professional representation for criminal cases."
+    },
+    {
+      "name": "Bail Proceedings",
+      "description": "Specialized assistance with bail applications and hearings."
     }
   ]
 };
