@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Punjabi Bridal Jewellery",
+  "name": "silver sunar",
   "category": "Retail",
-  "description": "Punjabi Bridal Jewellery is a trusted Retail located at SCF 31, 8B, Sector 8, Chandigarh, 160008, India.",
-  "address": "SCF 31, 8B, Sector 8, Chandigarh, 160008, India",
-  "phone": "+91 81462 32349",
+  "description": "silver sunar is a trusted Retail located at Sco.13, Garg Furniture, Entry Both Side, near Madhya Marg, Sector 7-C, Sector 8, Chandigarh, 160009, India.",
+  "address": "Sco.13, Garg Furniture, Entry Both Side, near Madhya Marg, Sector 7-C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98772 78778",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Silver Products",
+      "description": "Explore a wide range of silver items available for purchase at our store."
+    }
+  ]
 };
     
     const systemPrompt = {
