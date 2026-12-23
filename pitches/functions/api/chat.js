@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "N.K. Electro World",
+  "name": "HelpIndoor Electrician in Chandigarh",
   "category": "Retail",
-  "description": "N.K. Electro World is a trusted Retail located at 160, Shastri Nagar, Manimajra, Chandigarh, 160101, India.",
-  "address": "160, Shastri Nagar, Manimajra, Chandigarh, 160101, India",
-  "phone": "+91 98772 49590",
+  "description": "HelpIndoor Electrician in Chandigarh is a trusted Retail located at Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India.",
+  "address": "Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India",
+  "phone": "+91 99887 75550",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Browse our selection of products at our Chandigarh store location."
+      "name": "Electrical Retail",
+      "description": "Access to essential electrical goods and supplies."
     }
   ]
 };
