@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "HelpIndoor Electrician in Chandigarh",
-  "category": "Retail",
-  "description": "HelpIndoor Electrician in Chandigarh is a trusted Retail located at Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India.",
-  "address": "Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India",
-  "phone": "+91 99887 75550",
+  "name": "Shiv Electrician and Ac technician",
+  "category": "Home Services",
+  "description": "Shiv Electrician and Ac technician is a trusted Home Services located at B, Sector 30, Sector 20, Chandigarh, 160030, India.",
+  "address": "B, Sector 30, Sector 20, Chandigarh, 160030, India",
+  "phone": "+91 97799 99791",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Retail",
-      "description": "Access to essential electrical goods and supplies."
+      "name": "Electrical Services",
+      "description": "Professional troubleshooting, wiring, and electrical repairs for your home."
+    },
+    {
+      "name": "AC Technician Services",
+      "description": "Expert air conditioner installation, maintenance, and repair services."
     }
   ]
 };
