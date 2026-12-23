@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vita Booth 26",
+  "name": "Kanel Scandinavian Bakery",
   "category": "Food & Beverage",
-  "description": "Vita Booth 26 is a trusted Food & Beverage located at gate no 3, vita booth, near police line, Timber Market, Sector 26, Chandigarh, 160019, India.",
-  "address": "gate no 3, vita booth, near police line, Timber Market, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 95015 83070",
+  "description": "Kanel Scandinavian Bakery is a trusted Food & Beverage located at Sco 193, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "Sco 193, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 88473 26238",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage",
-      "description": "Serving local food and drinks in Sector 26."
+      "name": "Baked Goods",
+      "description": "Enjoy fresh Scandinavian bread and pastries."
+    },
+    {
+      "name": "Fresh Roast",
+      "description": "Taste authentic flavors prepared daily."
     }
   ]
 };
