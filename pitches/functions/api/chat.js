@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Diya Tour & Travel Chandigarh",
-  "category": "Other",
-  "description": "Diya Tour & Travel Chandigarh is a trusted Other located at Taxi Stand 22, Sector 22B, Chandigarh, 160022, India.",
-  "address": "Taxi Stand 22, Sector 22B, Chandigarh, 160022, India",
-  "phone": "+91 98723 15209",
+  "name": "Brothers Amritsari Kulcha Hub",
+  "category": "Food & Beverage",
+  "description": "Brothers Amritsari Kulcha Hub is a trusted Food & Beverage located at Madhya Marg, behind Bharat Petrol Pump, 9C, Sector 9, Chandigarh, 160009, India.",
+  "address": "Madhya Marg, behind Bharat Petrol Pump, 9C, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 88474 84215",
   "hours": "",
   "services": [
     {
-      "name": "Travel Agency Services",
-      "description": "Comprehensive support for trip planning and bookings."
-    },
-    {
-      "name": "Local Travel Assistance",
-      "description": "Help with transportation and logistics in Sector 22B."
+      "name": "Amritsari Kulcha",
+      "description": "Fluffy kulchas stuffed with spicy potato or paneer, served hot."
     }
   ]
 };
