@@ -76,32 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Ivy Sandhu Skin, Hair, LASER, Cosmetology & Hair Transplant Clinic",
-  "category": "Health & Wellness",
-  "description": "Dr Ivy Sandhu Skin, Hair, LASER, Cosmetology & Hair Transplant Clinic is a trusted Health & Wellness located at No. 156 Sector 27A, Chandigarh 160019, India.",
-  "address": "No. 156 Sector 27A, Chandigarh 160019, India",
-  "phone": "+91 81050 91125",
+  "name": "AMBALA STORE",
+  "category": "Retail",
+  "description": "AMBALA STORE is a trusted Retail located at shop 183, Subzi Mandi, Sector 26, Chandigarh, 160002, India.",
+  "address": "shop 183, Subzi Mandi, Sector 26, Chandigarh, 160002, India",
+  "phone": "+91 98726 41164",
   "hours": "",
   "services": [
     {
-      "name": "Skin Care",
-      "description": "Professional dermatology services for healthy, clear skin."
+      "name": "Groceries",
+      "description": "Fresh produce, staples, and packaged foods for daily meals"
     },
     {
-      "name": "Hair Transplant",
-      "description": "Specialized hair restoration procedures for visible results."
+      "name": "Household Supplies",
+      "description": "Cleaning, kitchen, and utility items to keep your home running smoothly"
     },
     {
-      "name": "Laser Treatment",
-      "description": "Advanced laser therapy for various cosmetic concerns."
-    },
-    {
-      "name": "Cosmetology",
-      "description": "Aesthetic treatments designed to enhance your natural look."
-    },
-    {
-      "name": "Hair Care",
-      "description": "Comprehensive solutions for hair health and growth."
+      "name": "Personal Care Items",
+      "description": "Soap, shampoo, and basic health products for the whole family"
     }
   ]
 };
