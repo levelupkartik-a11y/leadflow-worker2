@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rannvijay Realty",
+  "name": "NAV Technocrats Private Limited",
   "category": "Professional Services",
-  "description": "Rannvijay Realty is a trusted Professional Services located at SCO-145/146, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "SCO-145/146, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 84110 00001",
+  "description": "NAV Technocrats Private Limited is a trusted Professional Services located at SCO 52-53, Second floor , Cabin, 207, Madhya Marg, 9D, Chandigarh, 160009, India.",
+  "address": "SCO 52-53, Second floor , Cabin, 207, Madhya Marg, 9D, Chandigarh, 160009, India",
+  "phone": "+91 84274 11433",
   "hours": "",
   "services": [
     {
-      "name": "Real Estate Consultation",
-      "description": "Professional guidance on buying, selling, and investing in property."
-    },
-    {
-      "name": "Property Buying & Selling Assistance",
-      "description": "Full support throughout the transaction process, from listing to closing."
-    },
-    {
-      "name": "Investment Analysis",
-      "description": "Assessment of property investment opportunities and market trends."
+      "name": "General Professional Consulting",
+      "description": "We provide core professional services tailored to your specific business needs."
     }
   ]
 };
