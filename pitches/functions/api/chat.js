@@ -76,20 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Auto Rickshaw",
+  "name": "Car Service & Repairing Shop In Chandigarh",
   "category": "Home Services",
-  "description": "Auto Rickshaw is a trusted Home Services located at Palike Bajar, 19c, Sector 8, Chandigarh, 160009, India.",
-  "address": "Palike Bajar, 19c, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 75659 46474",
+  "description": "Car Service & Repairing Shop In Chandigarh is a trusted Home Services located at Shop No 106, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "Shop No 106, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 83989 70970",
   "hours": "",
   "services": [
     {
-      "name": "General Home Maintenance",
-      "description": "General home maintenance, including plumbing, electrical, and minor repairs, performed reliably."
+      "name": "Oil Change",
+      "description": "Complete oil and filter replacement for all vehicle models."
     },
     {
-      "name": "Emergency Repairs",
-      "description": "Emergency repairs handled quickly to minimize inconvenience."
+      "name": "Brake Service",
+      "description": "Inspection, pad replacement and rotor resurfacing to ensure safe braking."
+    },
+    {
+      "name": "Engine Diagnostics",
+      "description": "Computer‑based diagnosis to pinpoint engine issues quickly."
+    },
+    {
+      "name": "Transmission Repair",
+      "description": "Repair and overhaul of manual and automatic transmissions."
     }
   ]
 };
