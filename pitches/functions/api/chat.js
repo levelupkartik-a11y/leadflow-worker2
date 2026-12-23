@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Aneja Cane Furniture",
+  "name": "The vintage galerie",
   "category": "Retail",
-  "description": "Aneja Cane Furniture is a trusted Retail located at Booth No 26, Inner Market, 9D CHD, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "Booth No 26, Inner Market, 9D CHD, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 98881 35264",
+  "description": "The vintage galerie is a trusted Retail located at SCO-181, Market, Sector 8C, Sector 8, Chandigarh, 160009, India.",
+  "address": "SCO-181, Market, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 97803 52718",
   "hours": "",
   "services": [
     {
-      "name": "Cane Furniture Sales",
-      "description": "Selling durable cane furniture for homes and offices."
+      "name": "Vintage Clothing",
+      "description": "Curated collection of authentic retro apparel for men and women"
+    },
+    {
+      "name": "Antique Accessories",
+      "description": "Unique jewelry, bags, and hats from past eras"
+    },
+    {
+      "name": "Home Decor",
+      "description": "Timeless decorative pieces to add character to any space"
     }
   ]
 };
