@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "M K Electronics",
+  "name": "SPARKLES fashion that works",
   "category": "Retail",
   "description": "",
-  "address": "Booth No. 80, Sub. City Center, Sector 35-C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98888 92562",
+  "address": "Inner Market, S.C.O 287, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98766 24560",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Women’s Apparel",
+      "description": "Modern dresses, tops, and skirts for everyday and special occasions."
+    },
+    {
+      "name": "Men’s Apparel",
+      "description": "Stylish shirts, trousers, and jackets for a sharp look."
+    },
+    {
+      "name": "Accessories",
+      "description": "Bags, belts, and jewelry to complete any outfit."
+    }
+  ]
 };
     
     const systemPrompt = {
