@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "DR SACHIN MITTAL",
+  "name": "Arch Dental",
   "category": "Health & Wellness",
-  "description": "DR SACHIN MITTAL is a trusted Health & Wellness located at 1st Floor, Sector 9 C, SCO No. 174-175, Madhya Marg, near Grewal Eye Institute, 9C, Sector 9, Chandigarh, 160009, India.",
-  "address": "1st Floor, Sector 9 C, SCO No. 174-175, Madhya Marg, near Grewal Eye Institute, 9C, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 99149 44499",
+  "description": "Arch Dental is a trusted Health & Wellness located at Arch Dental S.C.F - 17 - First Floor Sector 9-D (inner market, Chandigarh 160009, India.",
+  "address": "Arch Dental S.C.F - 17 - First Floor Sector 9-D (inner market, Chandigarh 160009, India",
+  "phone": "+91 70873 96009",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Dental Care",
+      "description": "Professional dental exams, cleanings, and preventative care for your oral health."
+    },
+    {
+      "name": "Health & Wellness Consultations",
+      "description": "Dedicated dental health and wellness services tailored to your individual needs."
+    }
+  ]
 };
     
     const systemPrompt = {
