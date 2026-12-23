@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Balkar Singh & Sons",
-  "category": "Other",
-  "description": "Balkar Singh & Sons is a trusted Other located at Booth No 95, Janta Market, D,, Sector 27, Chandigarh, 160019, India.",
-  "address": "Booth No 95, Janta Market, D,, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 98786 78877",
+  "name": "Qizo",
+  "category": "Food & Beverage",
+  "description": "Qizo is a trusted Food & Beverage located at SCO 43, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO 43, Madhya Marg, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98888 52250",
   "hours": "",
   "services": [
     {
-      "name": "General Services",
-      "description": "Reliable and professional services tailored to meet your needs at our Chandigarh location."
+      "name": "Dine-In",
+      "description": "Enjoy our delicious food and beverage offerings in a welcoming environment."
+    },
+    {
+      "name": "Beverages",
+      "description": "Refresh yourself with our selection of drinks."
     }
   ]
 };
