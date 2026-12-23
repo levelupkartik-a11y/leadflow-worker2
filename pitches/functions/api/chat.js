@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Farman's Hats Off",
+  "name": "Matrix - Be,Beautiful Unisex Salon",
   "category": "Beauty & Personal Care",
-  "description": "Farman's Hats Off is a trusted Beauty & Personal Care located at Sco 187 Sec-7c inner market, Chandigarh 160019, India.",
-  "address": "Sco 187 Sec-7c inner market, Chandigarh 160019, India",
-  "phone": "+91 97807 63891",
+  "description": "Matrix - Be,Beautiful Unisex Salon is a trusted Beauty & Personal Care located at Scf 32 Sector 7-c Inner Market, Chandigarh, 160019, India.",
+  "address": "Scf 32 Sector 7-c Inner Market, Chandigarh, 160019, India",
+  "phone": "+91 98155 59905",
   "hours": "",
   "services": []
 };
