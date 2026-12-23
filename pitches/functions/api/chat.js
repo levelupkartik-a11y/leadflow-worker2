@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rama Provision Store - Grocery Store in Chandigarh Sector 8B",
+  "name": "DASARATH SARDAR STORE",
   "category": "Retail",
-  "description": "Rama Provision Store - Grocery Store in Chandigarh Sector 8B is a trusted Retail located at BOOTH NUMBER-6&7, 8B, Sector 8, Chandigarh, 160009, India.",
-  "address": "BOOTH NUMBER-6&7, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 90419 42790",
+  "description": "DASARATH SARDAR STORE is a trusted Retail located at SHOP NO 48, TRIBUNE COLONY MAIN MARKET, GOVIND VIHAR, Sector 9, Chandigarh, 160009, India.",
+  "address": "SHOP NO 48, TRIBUNE COLONY MAIN MARKET, GOVIND VIHAR, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 74499 57708",
   "hours": "",
   "services": [
     {
-      "name": "Daily Provisions",
-      "description": "Access essential grocery items for your household needs."
+      "name": "General Retail",
+      "description": "We provide general retail services to customers in the local market area."
     }
   ]
 };
