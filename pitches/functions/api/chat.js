@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "ANAND MOTORS 26 TIMBER MARKET",
-  "category": "Other",
-  "description": "ANAND MOTORS 26 TIMBER MARKET is a trusted Other located at Khosla Timber, Shop No.7 Timber Market, opposite Plot No.5, Transport Area, Sector 26, Chandigarh, 160019, India.",
-  "address": "Khosla Timber, Shop No.7 Timber Market, opposite Plot No.5, Transport Area, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98887 13194",
+  "name": "FSK MOTORS",
+  "category": "Home Services",
+  "description": "FSK MOTORS is a trusted Home Services located at SCO 22/3, Block C, Sector 27, Chandigarh, 160019, India.",
+  "address": "SCO 22/3, Block C, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 82849 20202",
   "hours": "",
-  "services": [
-    {
-      "name": "General Services",
-      "description": "We offer standard support for vehicle-related needs."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
