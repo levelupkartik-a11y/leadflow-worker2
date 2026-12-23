@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Anuj tailor",
+  "name": "BeDi taylors & Co",
   "category": "Other",
-  "description": "Anuj tailor is a trusted Other located at 721/9, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
-  "address": "721/9, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
-  "phone": "+91 98888 03925",
+  "description": "BeDi taylors & Co is a trusted Other located at Sco 57-58-59, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India.",
+  "address": "Sco 57-58-59, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India",
+  "phone": "+91 98155 00965",
   "hours": "",
   "services": [
     {
       "name": "Custom Tailoring",
-      "description": "Expert tailoring services for custom clothing and alterations."
+      "description": "Expert tailoring services crafted to your measurements and preferences."
+    },
+    {
+      "name": "Alterations and Fitting",
+      "description": "Professional alterations to ensure your garments fit you perfectly."
     }
   ]
 };
