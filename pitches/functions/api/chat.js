@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "TravelFox (Visa & Travel Services)",
-  "category": "Professional Services",
+  "name": "vankam punjab",
+  "category": "Food & Beverage",
   "description": "",
-  "address": "Sco 145-146, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 99143 92176",
+  "address": "booth no.5, inner market, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 70096 57284",
   "hours": "",
-  "services": [
-    {
-      "name": "Visa Processing",
-      "description": "Complete handling of visa applications, document review, and submission for all major destinations"
-    },
-    {
-      "name": "Travel Consultation",
-      "description": "Personalized travel advice, itinerary planning, and entry requirement checks to keep your trip on track"
-    },
-    {
-      "name": "Passport Assistance",
-      "description": "Guidance on passport renewal, corrections, and fast-track services for urgent travel needs"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
