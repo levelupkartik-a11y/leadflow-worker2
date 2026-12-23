@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "JAIN LADIES TAILOR",
-  "category": "Retail",
-  "description": "JAIN LADIES TAILOR is a trusted Retail located at 3450 (TOP FLOOR, Sector 27D, Sector 27, Chandigarh, 160019, India.",
-  "address": "3450 (TOP FLOOR, Sector 27D, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 98781 15520",
+  "name": "Vijay Dry Cleaners (Since 1965)",
+  "category": "Home Services",
+  "description": "Vijay Dry Cleaners (Since 1965) is a trusted Home Services located at S C F No 41 (Inner Market, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "S C F No 41 (Inner Market, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 97800 00224",
   "hours": "",
   "services": [
     {
-      "name": "Retail Services",
-      "description": "Quality retail offerings located conveniently in Sector 27, Chandigarh."
+      "name": "Dry Cleaning",
+      "description": "Professional cleaning services for your everyday and special garments."
+    },
+    {
+      "name": "Garment Care",
+      "description": "Expert handling of your clothes to keep them fresh and clean."
     }
   ]
 };
