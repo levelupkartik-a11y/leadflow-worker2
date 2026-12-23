@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SHIV KARYANA STORE",
+  "name": "Rama Provision Store - Grocery Store in Chandigarh Sector 8B",
   "category": "Retail",
-  "description": "SHIV KARYANA STORE is a trusted Retail located at Shop No. 24, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "Shop No. 24, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 78891 78477",
+  "description": "Rama Provision Store - Grocery Store in Chandigarh Sector 8B is a trusted Retail located at BOOTH NUMBER-6&7, 8B, Sector 8, Chandigarh, 160009, India.",
+  "address": "BOOTH NUMBER-6&7, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 90419 42790",
   "hours": "",
   "services": [
     {
-      "name": "Everyday Essentials",
-      "description": "A range of groceries, household supplies, and personal care products"
-    },
-    {
-      "name": "Local Convenience",
-      "description": "Quick, friendly service for daily shopping needs"
+      "name": "Daily Provisions",
+      "description": "Access essential grocery items for your household needs."
     }
   ]
 };
