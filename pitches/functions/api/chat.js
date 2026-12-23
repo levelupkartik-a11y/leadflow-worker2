@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Naushad hair salon",
-  "category": "Food & Beverage",
-  "description": "Naushad hair salon is a trusted Food & Beverage located at Booth No 29, Sector 18-C, Gandhi Market, Chandigarh, 160018, India.",
-  "address": "Booth No 29, Sector 18-C, Gandhi Market, Chandigarh, 160018, India",
-  "phone": "+91 98146 96928",
+  "name": "English baker's",
+  "category": "Other",
+  "description": "English baker's is a trusted Other located at 119, inner market, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "119, inner market, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 96546 81668",
   "hours": "",
   "services": []
 };
