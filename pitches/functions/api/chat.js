@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mittal Real Estate provider",
+  "name": "The VIP Address",
   "category": "Professional Services",
-  "description": "Mittal Real Estate provider is a trusted Professional Services located at 2444, Sector 23 C, Sector 23, Chandigarh, 160023, India.",
-  "address": "2444, Sector 23 C, Sector 23, Chandigarh, 160023, India",
-  "phone": "+91 98553 81414",
+  "description": "The VIP Address is a trusted Professional Services located at Inner Market, SCO 197 FF, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "Inner Market, SCO 197 FF, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 82838 49849",
   "hours": "",
   "services": [
     {
-      "name": "Real Estate Consultation",
-      "description": "Professional guidance for buying, selling, or renting property."
+      "name": "General Professional Support",
+      "description": "Comprehensive assistance for various professional requirements."
     },
     {
-      "name": "Property Management",
-      "description": "Comprehensive management solutions for landlords and investors."
+      "name": "On-Site Consultations",
+      "description": "Meet with us at our convenient Inner Market location."
     }
   ]
 };
