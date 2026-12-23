@@ -76,24 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mercury Dry Cleaners",
+  "name": "Akram plumber",
   "category": "Home Services",
-  "description": "Mercury Dry Cleaners is a trusted Home Services located at SCF 16, 1st Floor, Geri Route Road, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "SCF 16, 1st Floor, Geri Route Road, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 98141 66837",
+  "description": "Akram plumber is a trusted Home Services located at BLOCK-22, SHIV SHAKTI ENCLAVE, 2562, Sector 49C, Sector 49, Chandigarh, 160047, India.",
+  "address": "BLOCK-22, SHIV SHAKTI ENCLAVE, 2562, Sector 49C, Sector 49, Chandigarh, 160047, India",
+  "phone": "+91 94175 54110",
   "hours": "",
   "services": [
     {
-      "name": "Dry Cleaning",
-      "description": "Professional dry cleaning for a wide range of garments."
+      "name": "Plumbing Repairs",
+      "description": "Fix pipe leaks, faulty fixtures, and broken fittings efficiently."
     },
     {
-      "name": "Wash and Iron",
-      "description": "Washing and ironing services for everyday clothing."
+      "name": "Pipe Installation",
+      "description": "Install new pipes and fittings for homes and small offices."
     },
     {
-      "name": "Garment Care",
-      "description": "Specialized care for delicate and formal wear."
+      "name": "Drain Cleaning",
+      "description": "Clear clogged drains using safe, effective methods."
+    },
+    {
+      "name": "Emergency Plumbing",
+      "description": "24/7 urgent response for leak and pipe emergencies."
     }
   ]
 };
