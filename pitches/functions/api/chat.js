@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cowboy Rodeo CAFE LOUNGE & BAR",
+  "name": "Eddies Chandigarh",
   "category": "Food & Beverage",
-  "description": "Cowboy Rodeo CAFE LOUNGE & BAR is a trusted Food & Beverage located at Market Building, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "Market Building, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 99152 14555",
+  "description": "Eddies Chandigarh is a trusted Food & Beverage located at SCO 5, Back entry, inside Tiger Five, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO 5, Back entry, inside Tiger Five, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98770 76005",
   "hours": "",
   "services": [
     {
-      "name": "Cafe Dining",
-      "description": "Enjoy meals and drinks in a lounge setting."
+      "name": "Dining",
+      "description": "Enjoy food and beverages at our Sector 26 location."
     },
     {
-      "name": "Bar Service",
-      "description": "Visit our bar for beverages at the Market Building."
+      "name": "Food & Beverage",
+      "description": "We serve as a trusted local food and beverage provider."
     }
   ]
 };
