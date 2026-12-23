@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Pet Shop Mohali Sohana",
-  "category": "Retail",
-  "description": "The Pet Shop Mohali Sohana is a trusted Retail located at KK Building, Kharar - Landran Rd, Sohana, Chandigarh, Sahibzada Ajit Singh Nagar, Punjab 140308, India.",
-  "address": "KK Building, Kharar - Landran Rd, Sohana, Chandigarh, Sahibzada Ajit Singh Nagar, Punjab 140308, India",
-  "phone": "+91 98888 83739",
+  "name": "cs electrical",
+  "category": "Home Services",
+  "description": "cs electrical is a trusted Home Services located at shop no 7, near Shiv Mandir Road, Adarsh Nagar, Nayagaon, Panchkula, Haryana 160103, India.",
+  "address": "shop no 7, near Shiv Mandir Road, Adarsh Nagar, Nayagaon, Panchkula, Haryana 160103, India",
+  "phone": "+91 98767 28818",
   "hours": "",
   "services": [
     {
-      "name": "Pet Supplies",
-      "description": "Wide range of pet food, toys, and accessories for cats, dogs, and other pets."
+      "name": "Electrical Services",
+      "description": "Comprehensive solutions including installations, repairs, and maintenance for residential properties."
     }
   ]
 };
