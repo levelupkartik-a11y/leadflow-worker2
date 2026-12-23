@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Flexity gym & spa",
+  "name": "TRI-CITY FITNESS GYM",
   "category": "Health & Wellness",
-  "description": "Flexity gym & spa is a trusted Health & Wellness located at S.C.O 4, MADHYAM MARG, Sector 26, Chandigarh, 160019, India.",
-  "address": "S.C.O 4, MADHYAM MARG, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98726 60669",
+  "description": "TRI-CITY FITNESS GYM is a trusted Health & Wellness located at SCO 25, Block C, Sector 27, Chandigarh, 160019, India.",
+  "address": "SCO 25, Block C, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 98721 13831",
   "hours": "",
   "services": [
     {
-      "name": "Gym Facility",
-      "description": "Equipped space for your physical fitness and training routines."
+      "name": "General Fitness",
+      "description": "Standard gym access for strength and cardio workouts."
     },
     {
-      "name": "Spa Services",
-      "description": "Relaxing spa treatments to help you unwind and rejuvenate."
+      "name": "Health Training",
+      "description": "Structured programs to improve overall physical wellness."
+    },
+    {
+      "name": "Wellness Support",
+      "description": "Comprehensive resources for maintaining a healthy lifestyle."
     }
   ]
 };
