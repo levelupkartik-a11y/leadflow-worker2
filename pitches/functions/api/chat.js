@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pipe and Barrel",
+  "name": "Dharmender Tea & Paratha Stall",
   "category": "Food & Beverage",
-  "description": "Pipe and Barrel is a trusted Food & Beverage located at 156-157 Sector- 9 C, Chandigarh 160009, India.",
-  "address": "156-157 Sector- 9 C, Chandigarh 160009, India",
-  "phone": "+91 84230 00900",
+  "description": "Dharmender Tea & Paratha Stall is a trusted Food & Beverage located at Sector, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "Sector, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 94634 41275",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "We provide quality food options for our customers."
+      "name": "Hot Beverages",
+      "description": "Enjoy hot tea and other refreshing drinks."
     },
     {
-      "name": "Beverage Sales",
-      "description": "We offer a selection of drinks to complement your meal."
+      "name": "Fresh Parathas",
+      "description": "Savor freshly made, crispy parathas served daily."
+    },
+    {
+      "name": "Quick Service",
+      "description": "Fast, reliable service for your daily breakfast needs."
     }
   ]
 };
