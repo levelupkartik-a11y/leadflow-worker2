@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Red Wine Luxury Spa",
-  "category": "Beauty & Personal Care",
-  "description": "Red Wine Luxury Spa is a trusted Beauty & Personal Care located at Sco 161-162, Ground floor, Sector 8C, Chandigarh, 160009, India.",
-  "address": "Sco 161-162, Ground floor, Sector 8C, Chandigarh, 160009, India",
-  "phone": "+91 82890 70430",
+  "name": "Raj Hair Dresser",
+  "category": "Food & Beverage",
+  "description": "Raj Hair Dresser is a trusted Food & Beverage located at Booth No. 29, Mini Market, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "Booth No. 29, Mini Market, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 96469 60080",
   "hours": "",
   "services": [
     {
-      "name": "Spa Treatments",
-      "description": "Relaxing body and facial therapies. Described under the luxury spa brand."
-    },
-    {
-      "name": "Personal Care",
-      "description": "General beauty services. Located in Sector 8C, Chandigarh."
+      "name": "Food Service",
+      "description": "We provide trusted food and beverage services."
     }
   ]
 };
