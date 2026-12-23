@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "THE KEY ZONE",
+  "name": "Avtar Singh Key Maker | Zirakpur Key Maker",
   "category": "Other",
-  "description": "THE KEY ZONE is a trusted Other located at Booths, Bijwara Market, 140, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booths, Bijwara Market, 140, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 83600 05048",
+  "description": "Avtar Singh Key Maker | Zirakpur Key Maker is a trusted Other located at Sector 9 Chandigarh.",
+  "address": "Sector 9 Chandigarh",
+  "phone": "+91 98781 43038",
   "hours": "",
   "services": []
 };
