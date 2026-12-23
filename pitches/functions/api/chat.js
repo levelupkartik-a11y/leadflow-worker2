@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kanel Scandinavian Bakery",
+  "name": "Black Forest Bakery",
   "category": "Food & Beverage",
-  "description": "Kanel Scandinavian Bakery is a trusted Food & Beverage located at Sco 193, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "Sco 193, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 88473 26238",
+  "description": "Black Forest Bakery is a trusted Food & Beverage located at SCO 11, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO 11, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98759 19257",
   "hours": "",
   "services": [
     {
-      "name": "Baked Goods",
-      "description": "Enjoy fresh Scandinavian bread and pastries."
-    },
-    {
-      "name": "Fresh Roast",
-      "description": "Taste authentic flavors prepared daily."
+      "name": "Food & Beverage",
+      "description": "Enjoy a selection of food and drink options at our location."
     }
   ]
 };
