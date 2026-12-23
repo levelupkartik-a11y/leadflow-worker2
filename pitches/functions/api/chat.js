@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "lalit trading company",
+  "name": "R K Traders",
   "category": "Retail",
-  "description": "lalit trading company is a trusted Retail located at Grain Market, Subzi Mandi, Sector 26 East, Chandigarh, 160019, India.",
-  "address": "Grain Market, Subzi Mandi, Sector 26 East, Chandigarh, 160019, India",
-  "phone": "+91 84270 96754",
+  "description": "R K Traders is a trusted Retail located at SCF 90, Grain Market, Subzi Mandi, Sector 26 East, Chandigarh, 160019, India.",
+  "address": "SCF 90, Grain Market, Subzi Mandi, Sector 26 East, Chandigarh, 160019, India",
+  "phone": "+91 92153 20272",
   "hours": "",
-  "services": [
-    {
-      "name": "Everyday Essentials",
-      "description": "Provides daily necessities like groceries and personal care items at fair prices."
-    },
-    {
-      "name": "Household Goods",
-      "description": "Offers cleaning supplies, cookware, and basic home accessories for local families."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
