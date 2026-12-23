@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ada- An Indi Cookhouse",
-  "category": "Other",
+  "name": "The Fries Empire - TFE",
+  "category": "Food & Beverage",
   "description": "",
-  "address": "Booth No.4, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 90411 33307",
+  "address": "Booth No. 2, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 81120 00019",
   "hours": "",
   "services": []
 };
