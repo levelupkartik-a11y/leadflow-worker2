@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Organic Fresco",
-  "category": "Food & Beverage",
-  "description": "Organic Fresco is a trusted Food & Beverage located at SCF - 1, Inner Market, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "SCF - 1, Inner Market, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 62806 26433",
+  "name": "Advocate Arjun Shukla Chandigarh Office",
+  "category": "Professional Services",
+  "description": "Advocate Arjun Shukla Chandigarh Office is a trusted Professional Services located at H No 221, Sector 9C, Sector 9, Chandigarh, 160009, India.",
+  "address": "H No 221, Sector 9C, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 98788 06777",
   "hours": "",
   "services": [
     {
-      "name": "Dining",
-      "description": "Enjoy fresh food and beverages at our market location."
+      "name": "Legal Representation",
+      "description": "Professional advocacy services for various legal matters."
+    },
+    {
+      "name": "Legal Consultation",
+      "description": "Direct advice on legal issues and case strategies."
     }
   ]
 };
