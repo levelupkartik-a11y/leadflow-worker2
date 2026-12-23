@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BOMBAY TAILORS",
+  "name": "Anuj tailor",
   "category": "Other",
-  "description": "BOMBAY TAILORS is a trusted Other located at Shop No, 3, Shitla Mata Mandir, B.d.c, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
-  "address": "Shop No, 3, Shitla Mata Mandir, B.d.c, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98885 37636",
+  "description": "Anuj tailor is a trusted Other located at 721/9, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
+  "address": "721/9, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
+  "phone": "+91 98888 03925",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Custom Tailoring",
+      "description": "Expert tailoring services for custom clothing and alterations."
+    }
+  ]
 };
     
     const systemPrompt = {
