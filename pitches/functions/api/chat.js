@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "24x7 Lab and Pharmacy in Chandigarh - City Hospital Chandigarh",
-  "category": "Health & Wellness",
-  "description": "24x7 Lab and Pharmacy in Chandigarh - City Hospital Chandigarh is a trusted Health & Wellness located at SCO 10-11, CITY HOSPITAL, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India.",
-  "address": "SCO 10-11, CITY HOSPITAL, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 96440 00067",
+  "name": "Rawal Electric Works",
+  "category": "Retail",
+  "description": "Rawal Electric Works is a trusted Retail located at Booth No. 30, 8B, Sector 8, Chandigarh, 160009, India.",
+  "address": "Booth No. 30, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 97800 80048",
   "hours": "",
-  "services": [
-    {
-      "name": "Diagnostic Testing",
-      "description": "Medical lab services available for your health checks."
-    },
-    {
-      "name": "Pharmacy",
-      "description": "Dispensing of medications and essential health products."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
