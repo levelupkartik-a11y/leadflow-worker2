@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "cs electrical",
-  "category": "Home Services",
-  "description": "cs electrical is a trusted Home Services located at shop no 7, near Shiv Mandir Road, Adarsh Nagar, Nayagaon, Panchkula, Haryana 160103, India.",
-  "address": "shop no 7, near Shiv Mandir Road, Adarsh Nagar, Nayagaon, Panchkula, Haryana 160103, India",
-  "phone": "+91 98767 28818",
+  "name": "Electrical Work & Solution (Rohit)",
+  "category": "Food & Beverage",
+  "description": "Electrical Work & Solution (Rohit) is a trusted Food & Beverage located at 5, sector 27, Sector 27, Chandigarh, 160019, India.",
+  "address": "5, sector 27, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 85568 28812",
   "hours": "",
-  "services": [
-    {
-      "name": "Electrical Services",
-      "description": "Comprehensive solutions including installations, repairs, and maintenance for residential properties."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
