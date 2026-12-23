@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The G.T. Road Chandigarh",
+  "name": "Sundarams",
   "category": "Food & Beverage",
-  "description": "The G.T. Road Chandigarh is a trusted Food & Beverage located at SCO 12, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO 12, Madhya Marg, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98759 88973",
+  "description": "Sundarams is a trusted Food & Beverage located at SCO - 35, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO - 35, Madhya Marg, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 93160 17509",
   "hours": "",
   "services": [
     {
-      "name": "Dining",
-      "description": "Enjoy a variety of food options at our Sector 26 location."
+      "name": "Food and Beverage Service",
+      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
     }
   ]
 };
