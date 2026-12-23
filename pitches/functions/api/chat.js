@@ -76,16 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rajput Jewellers",
+  "name": "Gohrisons Jewellers",
   "category": "Retail",
-  "description": "Rajput Jewellers is a trusted Retail located at SCF No. 29, beside Barista Coffee, 8B, Sector 8, Chandigarh, 160009, India.",
-  "address": "SCF No. 29, beside Barista Coffee, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 97803 06045",
+  "description": "Gohrisons Jewellers is a trusted Retail located at SCF 11, 8B, Sector 8, Chandigarh, 160009, India.",
+  "address": "SCF 11, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 62801 57559",
   "hours": "",
   "services": [
     {
-      "name": "Jewellery Retail",
-      "description": "Professional retail services for jewellery customers."
+      "name": "Gold Jewellery",
+      "description": "Classic and contemporary gold pieces ranging from rings to necklaces."
+    },
+    {
+      "name": "Diamond Jewellery",
+      "description": "Certified diamond collections including earrings, pendants, and wedding sets."
+    },
+    {
+      "name": "Custom Design",
+      "description": "Personalized jewellery design to bring your unique vision to life."
+    },
+    {
+      "name": "Repair & Maintenance",
+      "description": "Professional repair services to restore and maintain your precious pieces."
     }
   ]
 };
