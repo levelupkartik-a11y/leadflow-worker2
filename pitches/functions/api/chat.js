@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "New Gitanjali Jewellers",
+  "name": "Standard Furniture House",
   "category": "Retail",
-  "description": "New Gitanjali Jewellers is a trusted Retail located at PR98+WM3, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
-  "address": "PR98+WM3, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 78887 20523",
+  "description": "Standard Furniture House is a trusted Retail located at Plot no 7, Timber Market, Sector 26 East, Chandigarh, 160019, India.",
+  "address": "Plot no 7, Timber Market, Sector 26 East, Chandigarh, 160019, India",
+  "phone": "+91 98881 78000",
   "hours": "",
   "services": [
     {
-      "name": "Retail Jewelry",
-      "description": "Explore our trusted retail selection located conveniently in Sector 26, Chandigarh."
+      "name": "Furniture Retail",
+      "description": "Explore our wide selection of furniture products available at our Chandigarh location."
     }
   ]
 };
