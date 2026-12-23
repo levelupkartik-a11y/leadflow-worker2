@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Birbhan Grocery Store",
+  "name": "Shree Durga Karyana Store",
   "category": "Retail",
-  "description": "Birbhan Grocery Store is a trusted Retail located at Main Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
-  "address": "Main Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 91157 98675",
+  "description": "Shree Durga Karyana Store is a trusted Retail located at Booth no 124-125, New Laxmi Narayan Market, Sector 26, Chandigarh, 160019, India.",
+  "address": "Booth no 124-125, New Laxmi Narayan Market, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 99882 25505",
   "hours": "",
   "services": [
     {
-      "name": "Retail Groceries",
-      "description": "Find your daily household grocery essentials conveniently located in Sector 26, Chandigarh."
+      "name": "Retail Shopping",
+      "description": "Visit our store for your daily shopping needs in Sector 26, Chandigarh."
     }
   ]
 };
