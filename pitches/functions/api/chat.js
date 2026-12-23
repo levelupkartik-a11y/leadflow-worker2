@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Delight Emporiums",
+  "name": "JAIN LADIES TAILOR",
   "category": "Retail",
-  "description": "Delight Emporiums is a trusted Retail located at SCO-10,1st Floor, D, Block D, Sector 30, Chandigarh, 160030, India.",
-  "address": "SCO-10,1st Floor, D, Block D, Sector 30, Chandigarh, 160030, India",
-  "phone": "+91 99880 81086",
+  "description": "JAIN LADIES TAILOR is a trusted Retail located at 3450 (TOP FLOOR, Sector 27D, Sector 27, Chandigarh, 160019, India.",
+  "address": "3450 (TOP FLOOR, Sector 27D, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 98781 15520",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Explore a wide variety of retail products tailored to your needs."
-    },
-    {
-      "name": "In-Store Assistance",
-      "description": "Friendly assistance available to help you find what you need during your visit."
+      "name": "Retail Services",
+      "description": "Quality retail offerings located conveniently in Sector 27, Chandigarh."
     }
   ]
 };
