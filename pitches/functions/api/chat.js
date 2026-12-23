@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rumours Diva",
+  "name": "Rajput Jewellers",
   "category": "Retail",
-  "description": "Rumours Diva is a trusted Retail located at SCS 36, 8B, Sector 8, Chandigarh, 160009, India.",
-  "address": "SCS 36, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 90412 33356",
+  "description": "Rajput Jewellers is a trusted Retail located at SCF No. 29, beside Barista Coffee, 8B, Sector 8, Chandigarh, 160009, India.",
+  "address": "SCF No. 29, beside Barista Coffee, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 97803 06045",
   "hours": "",
   "services": [
     {
-      "name": "Product Sales",
-      "description": "Retail sales of assorted goods."
+      "name": "Jewellery Retail",
+      "description": "Professional retail services for jewellery customers."
     }
   ]
 };
