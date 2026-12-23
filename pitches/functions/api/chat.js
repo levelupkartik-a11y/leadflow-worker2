@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mr. Darji",
-  "category": "Retail",
-  "description": "Mr. Darji is a trusted Retail located at Showroom no 0036, SCO 35-36, near District Court, Bridge Market, 17C, Sector 17, Chandigarh, 160017, India.",
-  "address": "Showroom no 0036, SCO 35-36, near District Court, Bridge Market, 17C, Sector 17, Chandigarh, 160017, India",
-  "phone": "+91 98884 88811",
+  "name": "ZABIH TAILORING STUDIO",
+  "category": "Other",
+  "description": "ZABIH TAILORING STUDIO is a trusted Other located at 1st Floor, S.C.O. No.89-90-91, Jan Marg, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India.",
+  "address": "1st Floor, S.C.O. No.89-90-91, Jan Marg, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India",
+  "phone": "+91 98153 92613",
   "hours": "",
-  "services": [
-    {
-      "name": "In-Store Shopping",
-      "description": "Browse and purchase a range of goods in person."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
