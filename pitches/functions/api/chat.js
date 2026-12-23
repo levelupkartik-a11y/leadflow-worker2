@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Eden Beauty & Luxury Spa",
+  "name": "Red Wine Luxury Spa",
   "category": "Beauty & Personal Care",
-  "description": "Eden Beauty & Luxury Spa is a trusted Beauty & Personal Care located at First Floor, SCO- 41-42, Madhya Marg, near Maruti suzuki, Sector 8C, Sector 8, Chandigarh, 160009, India.",
-  "address": "First Floor, SCO- 41-42, Madhya Marg, near Maruti suzuki, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 87299 97955",
+  "description": "Red Wine Luxury Spa is a trusted Beauty & Personal Care located at Sco 161-162, Ground floor, Sector 8C, Chandigarh, 160009, India.",
+  "address": "Sco 161-162, Ground floor, Sector 8C, Chandigarh, 160009, India",
+  "phone": "+91 82890 70430",
   "hours": "",
   "services": []
 };
