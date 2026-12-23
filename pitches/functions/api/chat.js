@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "LYKKE",
-  "category": "Food & Beverage",
-  "description": "LYKKE is a trusted Food & Beverage located at SCO 12, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "SCO 12, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 97799 74700",
+  "name": "SHIV KARYANA STORE",
+  "category": "Retail",
+  "description": "SHIV KARYANA STORE is a trusted Retail located at Shop No. 24, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "Shop No. 24, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 78891 78477",
   "hours": "",
   "services": [
     {
-      "name": "Beverage Services",
-      "description": "We offer quality drinks at our Sector 9 location."
+      "name": "Everyday Essentials",
+      "description": "A range of groceries, household supplies, and personal care products"
     },
     {
-      "name": "Food Options",
-      "description": "Explore our food offerings at our central Chandigarh address."
+      "name": "Local Convenience",
+      "description": "Quick, friendly service for daily shopping needs"
     }
   ]
 };
