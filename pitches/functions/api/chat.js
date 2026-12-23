@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "ZABIH TAILORING STUDIO",
+  "name": "Kings tailors",
   "category": "Other",
-  "description": "ZABIH TAILORING STUDIO is a trusted Other located at 1st Floor, S.C.O. No.89-90-91, Jan Marg, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India.",
-  "address": "1st Floor, S.C.O. No.89-90-91, Jan Marg, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India",
-  "phone": "+91 98153 92613",
+  "description": "Kings tailors is a trusted Other located at Sco 49-51, Shopping Plaza, 17C, BASEMENT, Chandigarh, 160017, India.",
+  "address": "Sco 49-51, Shopping Plaza, 17C, BASEMENT, Chandigarh, 160017, India",
+  "phone": "+91 90710 00008",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Clothing Alterations",
+      "description": "Adjustments and alterations for your garments."
+    },
+    {
+      "name": "Custom Stitching",
+      "description": "Tailored fits for your clothing needs."
+    }
+  ]
 };
     
     const systemPrompt = {
