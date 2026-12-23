@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Original Harman Tailors",
+  "name": "Delight Emporiums",
   "category": "Retail",
-  "description": "Original Harman Tailors is a trusted Retail located at SCO 4-5, First Floor A, Sector 17B Above SBI Treasury Branch, Chandigarh 160017, India.",
-  "address": "SCO 4-5, First Floor A, Sector 17B Above SBI Treasury Branch, Chandigarh 160017, India",
-  "phone": "+91 98722 03100",
+  "description": "Delight Emporiums is a trusted Retail located at SCO-10,1st Floor, D, Block D, Sector 30, Chandigarh, 160030, India.",
+  "address": "SCO-10,1st Floor, D, Block D, Sector 30, Chandigarh, 160030, India",
+  "phone": "+91 99880 81086",
   "hours": "",
   "services": [
     {
-      "name": "Retail Services",
-      "description": "Visit our trusted retail location for your needs."
+      "name": "Retail Shopping",
+      "description": "Explore a wide variety of retail products tailored to your needs."
+    },
+    {
+      "name": "In-Store Assistance",
+      "description": "Friendly assistance available to help you find what you need during your visit."
     }
   ]
 };
