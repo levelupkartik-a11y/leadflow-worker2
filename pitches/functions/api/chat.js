@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Qizo",
+  "name": "The Finch Chandigarh",
   "category": "Food & Beverage",
-  "description": "Qizo is a trusted Food & Beverage located at SCO 43, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO 43, Madhya Marg, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98888 52250",
+  "description": "The Finch Chandigarh is a trusted Food & Beverage located at SCO 10 Back Lane, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO 10 Back Lane, Madhya Marg, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 90236 91893",
   "hours": "",
   "services": [
     {
-      "name": "Dine-In",
-      "description": "Enjoy our delicious food and beverage offerings in a welcoming environment."
+      "name": "Dine‑In",
+      "description": "Comfortable seating for enjoying meals any time of day"
+    },
+    {
+      "name": "Takeaway",
+      "description": "Quick packaging for meals you can enjoy at home"
     },
     {
       "name": "Beverages",
-      "description": "Refresh yourself with our selection of drinks."
+      "description": "Selection of coffee, tea, and fresh juices"
     }
   ]
 };
