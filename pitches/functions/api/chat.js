@@ -76,13 +76,34 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Vanity Box",
-  "category": "Retail",
+  "name": "UNITED INDIA INSURANCE COMPANY LIMITED",
+  "category": "Professional Services",
   "description": "",
-  "address": "Sco 78-79, Madhya Marg, near HDFC BANK, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 98555 34220",
+  "address": "first floor, Sector 8 C, SCO 177-78, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98143 02563",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Life Insurance",
+      "description": "Protect your family's financial security with flexible term and whole life plans."
+    },
+    {
+      "name": "Health Insurance",
+      "description": "Cover medical expenses and hospitalisation with affordable individual and family health policies."
+    },
+    {
+      "name": "Motor Insurance",
+      "description": "Safeguard your vehicle against accidents, theft and third‑party liabilities with comprehensive coverage."
+    },
+    {
+      "name": "Travel Insurance",
+      "description": "Enjoy peace of mind abroad with coverage for trip cancellations, medical emergencies and lost baggage."
+    },
+    {
+      "name": "Business Insurance",
+      "description": "Protect your enterprise with customized property, liability and employee protection plans."
+    }
+  ]
 };
     
     const systemPrompt = {
