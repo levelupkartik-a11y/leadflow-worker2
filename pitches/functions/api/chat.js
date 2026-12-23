@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kala Kriti",
-  "category": "Retail",
+  "name": "Avsai Legal LLP",
+  "category": "Professional Services",
   "description": "",
-  "address": "inner market, SCF 4-5-6, next to Dominos Pizza, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 83820 00003",
+  "address": "Sai Sadan, House no. 551, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98140 27754",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Legal Consultation",
+      "description": "Initial meeting to understand your case and outline options."
+    },
+    {
+      "name": "Contract Drafting",
+      "description": "Prepare clear, enforceable agreements tailored to your needs."
+    },
+    {
+      "name": "Litigation Support",
+      "description": "Represent you in court and manage legal proceedings."
+    }
+  ]
 };
     
     const systemPrompt = {
