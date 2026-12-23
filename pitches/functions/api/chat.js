@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "DASARATH SARDAR STORE",
-  "category": "Retail",
-  "description": "DASARATH SARDAR STORE is a trusted Retail located at SHOP NO 48, TRIBUNE COLONY MAIN MARKET, GOVIND VIHAR, Sector 9, Chandigarh, 160009, India.",
-  "address": "SHOP NO 48, TRIBUNE COLONY MAIN MARKET, GOVIND VIHAR, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 74499 57708",
+  "name": "Manish Fruit Shop",
+  "category": "Other",
+  "description": "Manish Fruit Shop is a trusted Other located at Booth no 6, mini market, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "Booth no 6, mini market, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 82838 62785",
   "hours": "",
   "services": [
     {
-      "name": "General Retail",
-      "description": "We provide general retail services to customers in the local market area."
+      "name": "Fruit Sales",
+      "description": "Fresh apples, oranges, mangoes, bananas and more."
+    },
+    {
+      "name": "Fruit Basket Preparation",
+      "description": "We assemble custom fruit baskets for events and gifts."
+    },
+    {
+      "name": "Consultation on fruit selection",
+      "description": "Our staff helps choose best fruits for your needs."
     }
   ]
 };
