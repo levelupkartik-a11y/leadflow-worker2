@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Salad eat",
-  "category": "Other",
-  "description": "Salad eat is a trusted Other located at Booth no 120, behind citco pump, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "Booth no 120, behind citco pump, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 85699 68813",
+  "name": "NABOBS",
+  "category": "Food & Beverage",
+  "description": "NABOBS is a trusted Food & Beverage located at SCS 2, Inner Market, Sector 9D, Chandigarh, 160009, India.",
+  "address": "SCS 2, Inner Market, Sector 9D, Chandigarh, 160009, India",
+  "phone": "+91 70879 73294",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Food Service",
+      "description": "Enjoy your favorite meals at our Inner Market location."
+    },
+    {
+      "name": "Beverages",
+      "description": "Refresh yourself with our selection of drinks."
+    }
+  ]
 };
     
     const systemPrompt = {
