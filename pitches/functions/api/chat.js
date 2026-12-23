@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Focotea",
+  "name": "Khan's Cafe Shop",
   "category": "Food & Beverage",
-  "description": "Focotea is a trusted Food & Beverage located at PQWV+V8V, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "PQWV+V8V, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 98888 80404",
+  "description": "Khan's Cafe Shop is a trusted Food & Beverage located at S.C.O 6,7, Back side of IDFC Bank, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "S.C.O 6,7, Back side of IDFC Bank, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 98761 09922",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "We serve a variety of food items."
-    },
-    {
-      "name": "Beverages",
-      "description": "Enjoy a selection of drinks with your meal."
+      "name": "Food & Beverage Service",
+      "description": "Enjoy a variety of food and drink options at our in-person cafe."
     }
   ]
 };
