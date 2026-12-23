@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Prince Mobile Zone",
+  "name": "Verma Electronics",
   "category": "Retail",
-  "description": "Prince Mobile Zone is a trusted Retail located at Booth No 61 Chandigarh Chandigarh, Chandigarh, 160019, India.",
-  "address": "Booth No 61 Chandigarh Chandigarh, Chandigarh, 160019, India",
-  "phone": "+91 73555 55910",
+  "description": "Verma Electronics is a trusted Retail located at Shop No 333, BDC Shitla Mata Mandir, Phase 1, Transport Area, Sector 26, Chandigarh, 160019, India.",
+  "address": "Shop No 333, BDC Shitla Mata Mandir, Phase 1, Transport Area, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98780 26526",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Visit our store located at Booth No 61 Chandigarh Chandigarh, Chandigarh, 160019, India."
+      "name": "Electronics Retail",
+      "description": "Browse our selection of quality electronic items and accessories available at our store."
     }
   ]
 };
