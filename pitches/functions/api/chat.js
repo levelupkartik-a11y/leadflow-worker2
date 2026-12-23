@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "HelpIndoor Electrician in Chandigarh",
-  "category": "Retail",
-  "description": "HelpIndoor Electrician in Chandigarh is a trusted Retail located at Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India.",
-  "address": "Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India",
-  "phone": "+91 99887 75550",
+  "name": "Dalbir Plumber",
+  "category": "Home Services",
+  "description": "Dalbir Plumber is a trusted Home Services located at Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India.",
+  "address": "Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India",
+  "phone": "+91 98880 56235",
   "hours": "",
-  "services": [
-    {
-      "name": "Indoor Electrical Repairs",
-      "description": "Professional assistance for various indoor electrical issues in Chandigarh."
-    },
-    {
-      "name": "Local Customer Support",
-      "description": "Responsive service for residents in Phase 9 and surrounding areas."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
