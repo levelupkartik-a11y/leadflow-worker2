@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mona Electricals",
-  "category": "Other",
+  "name": "Khalsa Key Maker",
+  "category": "Home Services",
   "description": "",
-  "address": "Shop No. 41, Sector 35 C, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98880 59499",
+  "address": "Shop no. 1, chowk, near Nijjer Road, Sector 126, tourist, Model Town, Kharar, Mundi Kharar, Punjab 140301, India",
+  "phone": "+91 88470 04423",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Key Cutting & Duplication",
+      "description": "Precise cutting of new and duplicate keys for all lock types. Same‑day service available."
+    }
+  ]
 };
     
     const systemPrompt = {
