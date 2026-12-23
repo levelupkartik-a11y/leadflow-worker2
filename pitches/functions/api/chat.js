@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Finch Chandigarh",
-  "category": "Food & Beverage",
-  "description": "The Finch Chandigarh is a trusted Food & Beverage located at SCO 10 Back Lane, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO 10 Back Lane, Madhya Marg, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 90236 91893",
+  "name": "Octane fitness",
+  "category": "Health & Wellness",
+  "description": "Octane fitness is a trusted Health & Wellness located at S.C.O 28 1st & 2nd Floor, above hdfc bank, Sector 26, Chandigarh, 160019, India.",
+  "address": "S.C.O 28 1st & 2nd Floor, above hdfc bank, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98789 76138",
   "hours": "",
   "services": [
     {
-      "name": "Dine‑In",
-      "description": "Comfortable seating for enjoying meals any time of day"
-    },
-    {
-      "name": "Takeaway",
-      "description": "Quick packaging for meals you can enjoy at home"
-    },
-    {
-      "name": "Beverages",
-      "description": "Selection of coffee, tea, and fresh juices"
+      "name": "Health & Wellness",
+      "description": "Professional health and wellness services tailored to your fitness needs."
     }
   ]
 };
