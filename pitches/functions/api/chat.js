@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "School of IELTS",
-  "category": "Education",
-  "description": "School of IELTS is a trusted Education located at Top Floor, SCO 167-168, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India.",
-  "address": "Top Floor, SCO 167-168, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 98782 11211",
+  "name": "Auto Rickshaw",
+  "category": "Home Services",
+  "description": "Auto Rickshaw is a trusted Home Services located at Palike Bajar, 19c, Sector 8, Chandigarh, 160009, India.",
+  "address": "Palike Bajar, 19c, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 75659 46474",
   "hours": "",
   "services": [
     {
-      "name": "IELTS Classroom Courses",
-      "description": "Live classes covering all IELTS modules with expert guidance"
+      "name": "General Home Maintenance",
+      "description": "General home maintenance, including plumbing, electrical, and minor repairs, performed reliably."
     },
     {
-      "name": "Mock Test Sessions",
-      "description": "Full-length practice tests with detailed feedback to improve performance"
+      "name": "Emergency Repairs",
+      "description": "Emergency repairs handled quickly to minimize inconvenience."
     }
   ]
 };
