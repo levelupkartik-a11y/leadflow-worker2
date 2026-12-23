@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kuldeep Emporium",
+  "name": "Thakur Fashion",
   "category": "Retail",
-  "description": "Kuldeep Emporium is a trusted Retail located at SCO-85, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "SCO-85, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 99922 41356",
+  "description": "Thakur Fashion is a trusted Retail located at 210 phase-1 bapu dham colony, chd, Sector 26, Chandigarh, 160019, India.",
+  "address": "210 phase-1 bapu dham colony, chd, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 70090 16676",
   "hours": "",
   "services": [
     {
-      "name": "General Retail Shopping",
-      "description": "Browse our available products at our Sector 35 location. We aim to serve customers with trust and quality."
+      "name": "Retail Shopping",
+      "description": "Explore our wide range of retail products available at our Chandigarh location."
     }
   ]
 };
