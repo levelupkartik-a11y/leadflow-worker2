@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh",
-  "category": "Professional Services",
-  "description": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
-  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98779 82678",
+  "name": "Little Heart School",
+  "category": "Education",
+  "description": "Little Heart School is a trusted Education located at H.no 127, 128, Phase 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
+  "address": "H.no 127, 128, Phase 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98766 70925",
   "hours": "",
   "services": [
     {
-      "name": "Home Rentals",
-      "description": "We assist clients in locating available rental homes across Chandigarh."
+      "name": "Primary Education",
+      "description": "Foundation learning for early grade students."
     },
     {
-      "name": "Flat Rentals",
-      "description": "Find suitable apartment and flat options with our consultation services."
-    },
-    {
-      "name": "Property Consultation",
-      "description": "Get professional guidance for buying or selling property in the region."
+      "name": "Elementary Education",
+      "description": "Core academic instruction for school-age children."
     }
   ]
 };
