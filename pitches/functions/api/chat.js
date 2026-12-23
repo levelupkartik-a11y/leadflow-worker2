@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ratta & Associates",
+  "name": "wadhawan real estate",
   "category": "Professional Services",
-  "description": "Ratta & Associates is a trusted Professional Services located at 352 D, Sector 9, Chandigarh, 160009, India.",
-  "address": "352 D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 98154 60073",
+  "description": "wadhawan real estate is a trusted Professional Services located at sco no. 37, sec no 8B, inner market, near Subway, 8B, Sector 8, Chandigarh, 160009, India.",
+  "address": "sco no. 37, sec no 8B, inner market, near Subway, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98150 00058",
   "hours": "",
   "services": [
     {
-      "name": "Professional Consultation",
-      "description": "Expert advice tailored to your specific business needs."
+      "name": "Property Consulting",
+      "description": "Professional guidance on local real estate transactions."
     },
     {
-      "name": "Office Support",
-      "description": "Reliable administrative and operational assistance."
+      "name": "Market Advisory",
+      "description": "Insider knowledge of the Chandigarh property market."
     }
   ]
 };
