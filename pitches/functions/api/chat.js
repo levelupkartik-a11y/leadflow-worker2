@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Namdhari Unique Style",
-  "category": "Other",
-  "description": "Namdhari Unique Style is a trusted Other located at Shop No. 20, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India.",
-  "address": "Shop No. 20, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India",
-  "phone": "+91 73073 20001",
+  "name": "Original Harman Tailors",
+  "category": "Retail",
+  "description": "Original Harman Tailors is a trusted Retail located at SCO 4-5, First Floor A, Sector 17B Above SBI Treasury Branch, Chandigarh 160017, India.",
+  "address": "SCO 4-5, First Floor A, Sector 17B Above SBI Treasury Branch, Chandigarh 160017, India",
+  "phone": "+91 98722 03100",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Custom Tailoring",
+      "description": "We create bespoke suits, shirts, and trousers tailored to your measurements for a perfect fit."
+    },
+    {
+      "name": "Alterations",
+      "description": "Our alteration specialists adjust length, waist, sleeves, and hems to meet your exact preferences."
+    },
+    {
+      "name": "Suit Repairs",
+      "description": "We repair buttons, zippers, and seams, extending the life of your wardrobe."
+    }
+  ]
 };
     
     const systemPrompt = {
