@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shree Durga Karyana Store",
+  "name": "lalit trading company",
   "category": "Retail",
-  "description": "Shree Durga Karyana Store is a trusted Retail located at Booth no 124-125, New Laxmi Narayan Market, Sector 26, Chandigarh, 160019, India.",
-  "address": "Booth no 124-125, New Laxmi Narayan Market, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 99882 25505",
+  "description": "lalit trading company is a trusted Retail located at Grain Market, Subzi Mandi, Sector 26 East, Chandigarh, 160019, India.",
+  "address": "Grain Market, Subzi Mandi, Sector 26 East, Chandigarh, 160019, India",
+  "phone": "+91 84270 96754",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Visit our store for your daily shopping needs in Sector 26, Chandigarh."
+      "name": "Everyday Essentials",
+      "description": "Provides daily necessities like groceries and personal care items at fair prices."
+    },
+    {
+      "name": "Household Goods",
+      "description": "Offers cleaning supplies, cookware, and basic home accessories for local families."
     }
   ]
 };
