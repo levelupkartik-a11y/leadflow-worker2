@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "JAYVIKRANT JAGYALAL SAKET STORE",
-  "category": "Health & Wellness",
+  "name": "M K Electronics",
+  "category": "Retail",
   "description": "",
-  "address": "GROUND FLOOR, SCO 23, near ALLEN INSTITUTE, 35A, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 97559 59426",
+  "address": "Booth No. 80, Sub. City Center, Sector 35-C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98888 92562",
   "hours": "",
   "services": []
 };
