@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pardeep Tour & Travels - AC And Non AC Bus Service In Chandigarh",
+  "name": "Salad eat",
   "category": "Other",
-  "description": "Pardeep Tour & Travels - AC And Non AC Bus Service In Chandigarh is a trusted Other located at Cabin No 5, 2nd Floor, Shop No.137-138, Sector 8C, Sector 8, Chandigarh, 160009, India.",
-  "address": "Cabin No 5, 2nd Floor, Shop No.137-138, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 94634 24242",
+  "description": "Salad eat is a trusted Other located at Booth no 120, behind citco pump, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "Booth no 120, behind citco pump, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 85699 68813",
   "hours": "",
-  "services": [
-    {
-      "name": "AC Bus Service",
-      "description": "Air‑conditioned buses for comfortable city travel."
-    },
-    {
-      "name": "Non‑AC Bus Service",
-      "description": "Standard buses offering affordable local transit."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
