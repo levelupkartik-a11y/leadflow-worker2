@@ -76,28 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mukesh Plumber",
+  "name": "Yogesh all type plumbing work",
   "category": "Home Services",
-  "description": "Mukesh Plumber is a trusted Home Services located at SCF 40A, Phase 10, Sector 64, Sahibzada Ajit Singh Nagar, Punjab 160062, India.",
-  "address": "SCF 40A, Phase 10, Sector 64, Sahibzada Ajit Singh Nagar, Punjab 160062, India",
-  "phone": "+91 99885 88317",
+  "description": "Yogesh all type plumbing work is a trusted Home Services located at Kaimbwala, Chandigarh, 160001, India.",
+  "address": "Kaimbwala, Chandigarh, 160001, India",
+  "phone": "+91 98131 86951",
   "hours": "",
   "services": [
     {
-      "name": "Leak Repair",
-      "description": "Quick detection and fixing of water leaks to prevent damage and reduce water waste."
-    },
-    {
-      "name": "Drain Cleaning",
-      "description": "Professional cleaning of clogged drains using modern tools for smooth water flow."
-    },
-    {
-      "name": "Pipe Installation",
-      "description": "Secure installation of new plumbing pipes for kitchens, bathrooms, and outdoor fixtures."
-    },
-    {
-      "name": "Water Heater Service",
-      "description": "Inspection, repair, and maintenance of electric and gas water heaters to ensure hot water reliability."
+      "name": "General Plumbing Work",
+      "description": "Professional plumbing services for all your household needs."
     }
   ]
 };
