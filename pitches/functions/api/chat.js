@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "National Electronics",
+  "name": "Meharsons Electronics Pvt Ltd",
   "category": "Retail",
-  "description": "National Electronics is a trusted Retail located at 230, Madhya Marg, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
-  "address": "230, Madhya Marg, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
-  "phone": "+91 98889 96549",
+  "description": "Meharsons Electronics Pvt Ltd is a trusted Retail located at SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98884 36699",
   "hours": "",
   "services": [
     {
-      "name": "Retail Electronics",
-      "description": "Browse a wide selection of electronics at our Chandigarh storefront."
-    },
-    {
-      "name": "In-Store Shopping",
-      "description": "Visit our physical location on Madhya Marg for all your retail electronics purchases."
+      "name": "Electronics Retail",
+      "description": "Explore our wide range of electronic products available at our Chandigarh store."
     }
   ]
 };
