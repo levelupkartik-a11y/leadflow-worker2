@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mahalakshmi Medicos",
+  "name": "Arora Medicine Centre",
   "category": "Health & Wellness",
-  "description": "Mahalakshmi Medicos is a trusted Health & Wellness located at Shop No.13, Phase, 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
-  "address": "Shop No.13, Phase, 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 95929 47786",
+  "description": "Arora Medicine Centre is a trusted Health & Wellness located at Booth No 16, Sector 7-C, Sector 26, Chandigarh, 160019, India.",
+  "address": "Booth No 16, Sector 7-C, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 87259 19228",
   "hours": "",
   "services": [
     {
-      "name": "Health And Wellness Products",
-      "description": "Essential wellness items and health supplies available for the community."
+      "name": "Health and Wellness Products",
+      "description": "Providing reliable health and wellness items to support your daily well-being."
+    },
+    {
+      "name": "Medicine and Pharmacy Support",
+      "description": "Essential medical supplies and remedies available at our Chandigarh location."
     }
   ]
 };
