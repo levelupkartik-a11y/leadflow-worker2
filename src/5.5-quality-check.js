@@ -245,6 +245,43 @@ async function runQualityCheck(buildDir, researchData, copyData) {
       }
     });
 
+    // F. Mismatched Generic Stock Photo & Duplicate Image Gate
+    console.log(`[QA] Checking stock-photo relevance and duplicate images in ${file}...`);
+    const bannedStockTokens = ['01_modern_workspace', '02_consultation_meeting', '03_technician_tools'];
+    const bizText = `${researchData.category || ''} ${researchData.title || ''}`;
+    const isOfficeOrRepairBiz = /\b(office|coworking|workspace|software|it\s+service|tech\s+company|consult|consulting|consultant|agency|architect|accountant|legal|law\s+firm|advocate|repair|mechanic|plumb|plumber|electrician|hardware|technician|service\s+cent)/i.test(bizText);
+    const localSrcCounts = new Map();
+
+    $('img').each((_, el) => {
+      const img = $(el);
+      const rawSrc = (img.attr('src') || '').trim();
+      if (!rawSrc) return;
+
+      const lowerSrc = rawSrc.toLowerCase();
+      if (!isOfficeOrRepairBiz) {
+        const hit = bannedStockTokens.find(token => lowerSrc.includes(token));
+        if (hit) {
+          console.error(`[QA] MISMATCHED STOCK PHOTO: "${rawSrc}" (${hit}) used for non-office/repair business "${researchData.title || ''}" (${researchData.category || ''}).`);
+          result.success = false;
+          result.failedReason = `Mismatched generic stock photo: ${hit}`;
+        }
+      }
+
+      const isAvatar = img.hasClass('avatar') || img.hasClass('author-avatar');
+      if (!isAvatar && rawSrc.startsWith('assets/')) {
+        const normalizedSrc = lowerSrc.split('?')[0];
+        localSrcCounts.set(normalizedSrc, (localSrcCounts.get(normalizedSrc) || 0) + 1);
+      }
+    });
+
+    for (const [assetSrc, count] of localSrcCounts.entries()) {
+      if (count >= 3) {
+        console.error(`[QA] DUPLICATE LOCAL IMAGE: "${assetSrc}" reused ${count} times in ${file}.`);
+        result.success = false;
+        result.failedReason = `Excessive duplicate local image: ${assetSrc} (reused ${count} times)`;
+      }
+    }
+
     fs.writeFileSync(filePath, $.html(), 'utf8');
   }
 

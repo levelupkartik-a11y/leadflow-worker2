@@ -2,51 +2,108 @@ const { composioExecute, withTimeout, normalizePhoneNumber } = require('./utils'
 
 const SPREADSHEET_ID = '1fWDfzFew_vKfKErtoBzahlyDbG_NMvcZDpXPSDaMJ9k';
 
+const SOCIAL_DOMAINS = [
+  'instagram.com', 'facebook.com', 'fb.com', 'g.co', 'google.com',
+  'zomato.com', 'swiggy.com', 'practo.com', 'justdial.com', 'indiamart.com', 'linktr.ee'
+];
+
+/**
+ * Strips branch suffixes, SEO fluff, and city/sector spam; caps at 5 words.
+ */
+function sanitizeBusinessName(businessName) {
+  if (!businessName) return 'there';
+  let name = String(businessName)
+    .split(/[-|,]/)[0]
+    .replace(/\.{2,}.*$/, '')
+    .replace(/\b(best|top|leading|#1|no\.?\s*1)\b.*$/i, '')
+    .replace(/\bin\s+chandigarh\b.*$/i, '')
+    .replace(/\bsector\s*\d+[a-z]?\b.*$/i, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!name) {
+    name = String(businessName).split(/[-|,]/)[0].replace(/\s+/g, ' ').trim();
+  }
+  const words = name.split(' ').filter(Boolean);
+  return (words.slice(0, 5).join(' ') || 'there').trim();
+}
+
+function getDomainOnly(url) {
+  if (!url) return '';
+  try {
+    return new URL(url.startsWith('http') ? url : `https://${url}`).hostname.replace(/^www\./i, '').toLowerCase();
+  } catch (e) {
+    return String(url).replace(/^https?:\/\//i, '').replace(/^www\./i, '').split('/')[0].toLowerCase();
+  }
+}
+
+function classifyTargetUrl(url) {
+  const host = getDomainOnly(url);
+  if (!host) return 'social';
+  if (SOCIAL_DOMAINS.some(d => host === d || host.endsWith(`.${d}`))) {
+    return 'social';
+  }
+  return 'real_site';
+}
+
+function getSocialLabel(url) {
+  const host = getDomainOnly(url);
+  if (host.includes('instagram.com')) return 'an Instagram page';
+  if (host.includes('facebook.com') || host.includes('fb.com')) return 'a Facebook page';
+  if (host.includes('g.co') || host.includes('google.com')) return 'a Google link';
+  return 'a listing link';
+}
+
 /**
  * Builds a short, natural 1-line opener (no link in message #1).
  */
 function buildOpenerMessage(businessName) {
-  const cleanName = businessName
-    ? businessName.split('-')[0].split('|')[0].split(',')[0].trim()
-    : 'there';
+  const cleanName = sanitizeBusinessName(businessName);
   return `Hey, is this ${cleanName}?`;
 }
 
 /**
- * Builds high-converting personalized pitch copy for WhatsApp.
- * Optimized for Indian local business owners: simple, everyday English,
- * zero corporate buzzwords or AI jargon, friendly, direct, and conversational.
+ * Builds tight 2-line plain-English follow-up copy for WhatsApp (zero emojis, zero buzzwords).
  */
 function buildWhatsAppPitch(businessName, targetUrl, rating = '', category = '', pitchType = 'website', sheetName = '') {
-  // Clean the business name (strip branch suffixes, city names, pipes)
-  const cleanName = businessName 
-    ? businessName.split('-')[0].split('|')[0].split(',')[0].trim() 
-    : 'there';
-
-  const cleanCategory = category ? category.toLowerCase().replace(/[^a-zA-Z0-9\s&]/g, '').trim() : 'services';
-  const areaPhrase = sheetName && sheetName !== 'Config' ? ` in ${sheetName}` : '';
-  const ratingNum = parseFloat(rating);
-  const ratingPhrase = (!isNaN(ratingNum) && ratingNum >= 4.0) ? ` Really liked your ${rating} rating.` : '';
+  const cleanName = sanitizeBusinessName(businessName);
 
   if (pitchType === 'ads') {
-    // ─────────────── PITCH FOR BUSINESSES WITH AN EXISTING WEBSITE ───────────────
-    return `Hi ${cleanName} team, saw your business on Google Maps${areaPhrase} and checked out your website (${targetUrl}) — really clean setup.
-
-You already have solid ratings, and there's an easy gap to bring in 20-30+ extra customer calls and bookings every month through targeted Instagram and Google ads (no locked-in retainers).
-
-Would you be against me sending over a quick 2-minute plan for ${cleanName}?`;
+    if (classifyTargetUrl(targetUrl) === 'social') {
+      const socialLabel = getSocialLabel(targetUrl);
+      return `Sorry, I am not a customer. Saw ${cleanName} only has ${socialLabel} on Google, no website yet.
+We make simple websites and run Instagram ads in Chandigarh. Want to know more, or leave it?`;
+    }
+    const domainOnly = getDomainOnly(targetUrl);
+    return `Sorry, I am not a customer. Saw your website ${domainOnly} and had 2 simple Instagram ad ideas to get more calls for ${cleanName}.
+Should I send them here, or leave it?`;
   }
 
-  // ─────────────── PITCH FOR BUSINESSES WITHOUT A WEBSITE ───────────────
-  return `Hi ${cleanName} team, saw your business on Google Maps${areaPhrase}.${ratingPhrase}
+  return `Sorry, I am not a customer. Saw ${cleanName} had no website on Google, so I made a quick demo for you: ${targetUrl}
+This is just a basic sample, real one looks much better. Want to see it, or not needed?`;
+}
 
-Noticed you don't have an official website listed there yet, so I put together a quick mobile preview for you to check out:
+/**
+ * Builds reception/front-desk handoff copy asking to pass along to the owner.
+ */
+function buildReceptionFollowUp(businessName, targetUrl, pitchType = 'website') {
+  const cleanName = sanitizeBusinessName(businessName);
+  if (pitchType === 'ads') {
+    return `This message is for the owner, not a booking. I have 2 simple ad ideas for ${cleanName}.
+Can you tell the owner, or share their number?`;
+  }
+  return `This message is for the owner, not a booking. I made a sample website for ${cleanName}: ${targetUrl}
+Can you share this with the owner, or give me their number?`;
+}
 
-${targetUrl}
-
-(It's just a fast initial demo with your photos, reviews, and a 1-tap WhatsApp booking button — the full custom site we build is much sharper.)
-
-Would you be opposed to taking a quick 1-minute look and telling me what you think?`;
+/**
+ * Builds 1-line Day-2 bump copy (fired once ~44h after followup_sent with zero reply).
+ */
+function buildBumpMessage(businessName, pitchType = 'website') {
+  const cleanName = sanitizeBusinessName(businessName);
+  if (pitchType === 'ads') {
+    return `Should I send those 2 ad ideas for ${cleanName}, or not needed right now?`;
+  }
+  return `Should I delete ${cleanName}'s demo website, or keep it open for 2 more days?`;
 }
 
 /**
@@ -115,6 +172,7 @@ async function sendWhatsAppPitch(phone, businessName, targetUrl, rating = '', ca
 
   const useOpener = process.env.OUTREACH_OPENER !== 'false';
   const followUpText = buildWhatsAppPitch(businessName, targetUrl, rating, category, pitchType, sheetName);
+  const receptionFollowUpText = buildReceptionFollowUp(businessName, targetUrl, pitchType);
   const messageText = useOpener ? buildOpenerMessage(businessName) : followUpText;
   console.log(`[Step 8] Target Phone: ${phoneInfo.formatted}`);
   console.log(`[Step 8] Message Preview (${useOpener ? 'OPENER' : 'FULL PITCH'}):\n---\n${messageText}\n---`);
@@ -152,7 +210,7 @@ async function sendWhatsAppPitch(phone, businessName, targetUrl, rating = '', ca
             body: messageText,
             ...(useOpener ? {
               followUp: followUpText,
-              leadMeta: { businessName, targetUrl, pitchType, sheetName, rowId }
+              leadMeta: { businessName, targetUrl, pitchType, sheetName, rowId, receptionFollowUp: receptionFollowUpText }
             } : {})
           })
         }),
@@ -186,12 +244,12 @@ async function sendWhatsAppPitch(phone, businessName, targetUrl, rating = '', ca
     try {
       console.log('[Step 8] Sending via Meta WhatsApp Cloud API...');
       const graphUrl = `https://graph.facebook.com/v20.0/${process.env.WHATSAPP_PHONE_NUMBER_ID}/messages`;
-      
-      const cleanName = businessName 
-        ? businessName.split('-')[0].split('|')[0].split(',')[0].trim() 
+
+      const cleanName = businessName
+        ? businessName.split('-')[0].split('|')[0].split(',')[0].trim()
         : 'there';
 
-      const templateName = (pitchType === 'ads') 
+      const templateName = (pitchType === 'ads')
         ? (process.env.WHATSAPP_ADS_TEMPLATE || 'leadflow_ads_pitch')
         : (process.env.WHATSAPP_WEBSITE_TEMPLATE || 'leadflow_website_pitch');
 
@@ -282,6 +340,77 @@ async function sendWhatsAppPitch(phone, businessName, targetUrl, rating = '', ca
 }
 
 /**
+ * Dispatches a 1-line Day-2 bump without re-arming awaiting_reply on the gateway.
+ */
+async function sendWhatsAppBump(phone, businessName, pitchType = 'website', rowId = null, sheetName = null) {
+  console.log(`[Step 8] Sending Day-2 bump (${pitchType.toUpperCase()}) for "${businessName}"...`);
+  let dispatchPhone = phone;
+  const isTestMode = !!process.env.TEST_OUTREACH_PHONE;
+  if (isTestMode) {
+    console.log(`[Step 8] ⚠️ TEST MODE ACTIVE: Diverting bump from "${phone}" to "${process.env.TEST_OUTREACH_PHONE}"`);
+    dispatchPhone = process.env.TEST_OUTREACH_PHONE;
+  }
+
+  const phoneInfo = normalizePhoneNumber(dispatchPhone);
+  if (!phoneInfo.valid) {
+    return { success: false, skipped: true, reason: phoneInfo.reason };
+  }
+
+  const messageText = buildBumpMessage(businessName, pitchType);
+  console.log(`[Step 8] Bump Preview:\n---\n${messageText}\n---`);
+
+  if (process.env.DRY_RUN_WHATSAPP === 'true') {
+    return { success: true, simulated: true, provider: 'dry-run' };
+  }
+
+  if (!process.env.WHATSAPP_API_URL) {
+    return { success: true, simulated: true, provider: 'simulator' };
+  }
+
+  try {
+    const sendUrl = process.env.WHATSAPP_API_URL.endsWith('/send')
+      ? process.env.WHATSAPP_API_URL
+      : `${process.env.WHATSAPP_API_URL.replace(/\/$/, '')}/send`;
+    const headers = { 'Content-Type': 'application/json' };
+    if (process.env.WHATSAPP_TOKEN) {
+      headers['x-api-key'] = process.env.WHATSAPP_TOKEN;
+    }
+
+    const res = await withTimeout(
+      fetch(sendUrl, {
+        method: 'POST',
+        headers,
+        body: JSON.stringify({
+          token: process.env.WHATSAPP_TOKEN,
+          to: phoneInfo.digitsOnly,
+          message: messageText,
+          body: messageText
+        })
+      }),
+      30000,
+      'Free Cloud WhatsApp Gateway Bump'
+    );
+    const json = await res.json();
+    if (!res.ok || json.success === false) {
+      const errMsg = json.error || JSON.stringify(json);
+      if (json.skipped) return { success: false, skipped: true, reason: errMsg };
+      const isDisconnected = res.status === 503 || errMsg.toLowerCase().includes('not connected');
+      if (isDisconnected) return { success: false, disconnected: true, error: errMsg };
+      throw new Error(errMsg);
+    }
+
+    const bumpIso = new Date().toISOString();
+    if (rowId && sheetName && !isTestMode) {
+      await updateWhatsAppSheetStatus(sheetName, rowId, `BUMP_SENT:${bumpIso}`);
+    }
+    return { success: true, provider: 'cloud-gateway', messageId: json.messageId, bumpSentAt: bumpIso };
+  } catch (err) {
+    console.error('[Step 8] Day-2 bump failed:', err.message);
+    return { success: false, error: err.message };
+  }
+}
+
+/**
  * Updates Google Sheet with WhatsApp outreach status and updates Status column to Outreached/Pitched.
  */
 async function updateWhatsAppSheetStatus(sheetName, rowId, statusText) {
@@ -307,8 +436,13 @@ async function updateWhatsAppSheetStatus(sheetName, rowId, statusText) {
       values: [[statusText]]
     });
 
-    // 3. For Sheet 2+, if sent/opener_sent/simulated, update Column H ("Status") from "New" to "Outreached"
-    if (!isSheet1 && (statusText === 'SENT' || statusText === 'OPENER_SENT' || statusText.startsWith('SIMULATED'))) {
+    // 3. For Sheet 2+, if sent/opener_sent/followup_sent/simulated, update Column H ("Status") to "Outreached"
+    if (!isSheet1 && (
+      statusText === 'SENT' ||
+      statusText === 'OPENER_SENT' ||
+      statusText.startsWith('FOLLOWUP_SENT') ||
+      statusText.startsWith('SIMULATED')
+    )) {
       await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
         spreadsheet_id: SPREADSHEET_ID,
         sheet_name: sheetName,
@@ -326,9 +460,16 @@ async function updateWhatsAppSheetStatus(sheetName, rowId, statusText) {
 
 module.exports = {
   normalizePhoneNumber,
+  sanitizeBusinessName,
+  classifyTargetUrl,
+  getDomainOnly,
+  getSocialLabel,
   buildOpenerMessage,
   buildWhatsAppPitch,
+  buildReceptionFollowUp,
+  buildBumpMessage,
   checkGatewayConnected,
   sendWhatsAppPitch,
+  sendWhatsAppBump,
   updateWhatsAppSheetStatus
 };

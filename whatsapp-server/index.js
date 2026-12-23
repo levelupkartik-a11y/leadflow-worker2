@@ -41,12 +41,38 @@ const lidToPhone = new Map(); // lidId -> digits10
 const inboxMessages = []; // recent incoming messages (capped at 200)
 const PENDING_FILE = path.join(AUTH_DIR, 'pending_leads.json');
 
+const PENDING_TTL_MS = 30 * 24 * 60 * 60 * 1000;
+
+function isAutoGreeting(text) {
+  const s = String(text || '').trim();
+  if (!s) return false;
+  if (s.length > 120 && /(thank you for contacting|welcome to|instructions|connect with you|away|business hours)/i.test(s)) {
+    return true;
+  }
+  return /(reply|press)\s*[1-9]/i.test(s);
+}
+
+function isPhoneRedirect(text) {
+  const cleaned = String(text || '').replace(/[\s\-().]/g, '');
+  if (/^(?:\+?91|0)?[1-9]\d{6,11}$/.test(cleaned)) {
+    return cleaned;
+  }
+  return null;
+}
+
+function isGatekeeperReply(text) {
+  return /(reception|front desk|staff|call on|call this|manager|not available|owner is|wrong number)/i.test(String(text || ''));
+}
+
 function savePendingLeadsToDisk() {
   try {
     if (!fs.existsSync(AUTH_DIR)) fs.mkdirSync(AUTH_DIR, { recursive: true });
+    const cutoff = Date.now() - PENDING_TTL_MS;
     const rows = [];
     for (const [k, v] of pendingLeads.entries()) {
-      if (!k.startsWith('lid:') && v.state === 'awaiting_reply') rows.push(v);
+      if (k.startsWith('lid:') || !v?.phone) continue;
+      const ts = Date.parse(v.lastIncomingAt || v.followupSentAt || v.bumpSentAt || v.createdAt || '') || Date.now();
+      if (ts >= cutoff) rows.push(v);
     }
     fs.writeFileSync(PENDING_FILE, JSON.stringify(rows.slice(-500)), 'utf8');
   } catch (e) {}
@@ -57,16 +83,21 @@ function loadPendingLeadsFromDisk() {
     if (!fs.existsSync(PENDING_FILE)) return;
     const rows = JSON.parse(fs.readFileSync(PENDING_FILE, 'utf8'));
     if (!Array.isArray(rows)) return;
+    const cutoff = Date.now() - PENDING_TTL_MS;
+    let restored = 0;
     for (const lead of rows) {
-      if (!lead?.phone || lead.state !== 'awaiting_reply') continue;
+      if (!lead?.phone) continue;
+      const ts = Date.parse(lead.lastIncomingAt || lead.followupSentAt || lead.bumpSentAt || lead.createdAt || '') || Date.now();
+      if (ts < cutoff) continue;
       pendingLeads.set(lead.phone, lead);
       if (lead.lid) {
         pendingLeads.set(`lid:${lead.lid}`, lead);
         lidToPhone.set(lead.lid, lead.phone);
       }
+      restored++;
     }
-    if (rows.length > 0) {
-      console.log(`[WhatsApp Gateway] Restored ${rows.length} awaiting_reply lead(s) from disk.`);
+    if (restored > 0) {
+      console.log(`[WhatsApp Gateway] Restored ${restored} lead(s) from disk.`);
     }
   } catch (e) {}
 }
@@ -109,11 +140,20 @@ async function registerPendingLead(rawDigits, meta = {}) {
     phone: digits10,
     businessName: meta.businessName || '',
     followupText: meta.followupText,
+    receptionFollowUp: meta.receptionFollowUp || '',
+    pitchType: meta.pitchType || 'website',
     sheetName: meta.sheetName || '',
     rowId: meta.rowId || null,
     state: 'awaiting_reply',
     lid: null,
-    createdAt: new Date().toISOString()
+    createdAt: new Date().toISOString(),
+    followupSentAt: null,
+    lastIncomingAt: null,
+    lastIncomingText: null,
+    postPitchReplyCount: 0,
+    bumpSentAt: null,
+    redirectTo: null,
+    replyTag: null
   };
   pendingLeads.set(digits10, leadObj);
 
@@ -303,11 +343,11 @@ async function startWhatsApp() {
           const digits10 = phoneJid ? senderStr.replace(/\D/g, '').slice(-10) : '';
           let lead = (digits10 ? pendingLeads.get(digits10) : null) || (rawLidId ? pendingLeads.get(`lid:${rawLidId}`) : null);
 
-          // Last-resort fallback: match pushName against awaiting_reply businessName if LID wasn't cached
+          // Last-resort fallback: match pushName against known leads if LID wasn't cached
           if (!lead && msg.pushName) {
             const pNorm = msg.pushName.toLowerCase().replace(/[^a-z0-9\s]/g, '').trim();
             for (const candidate of pendingLeads.values()) {
-              if (candidate.state !== 'awaiting_reply' || !candidate.businessName) continue;
+              if (!candidate?.businessName) continue;
               const bClean = candidate.businessName.split(/[-|,]/)[0].toLowerCase().replace(/[^a-z0-9\s]/g, '').trim();
               if (bClean.length >= 4 && (pNorm.includes(bClean) || bClean.includes(pNorm))) {
                 lead = candidate;
@@ -317,38 +357,70 @@ async function startWhatsApp() {
             }
           }
 
+          const nowIso = new Date().toISOString();
           const entry = {
             from: senderStr,
             rawJid,
             businessName: lead?.businessName || null,
             text,
-            timestamp: new Date().toISOString(),
+            timestamp: nowIso,
             pushName: msg.pushName || ''
           };
           inboxMessages.unshift(entry);
           if (inboxMessages.length > 200) inboxMessages.pop();
           console.log(`[WhatsApp Gateway] 📩 Reply from +${entry.from} (${rawJid}, matched=${lead?.businessName || 'none'}): "${text.slice(0, 80)}"`);
 
-          if (lead && lead.state === 'awaiting_reply' && lead.followupText) {
-            lead.state = 'followup_queued';
-            const replyTarget = phoneJid || rawJid;
-            const delayMs = (Math.floor(Math.random() * 10) + 12) * 1000;
-            console.log(`[WhatsApp Gateway] ⏳ Queueing 2-step followup to "${lead.businessName}" in ${delayMs / 1000}s...`);
-            setTimeout(async () => {
-              try {
-                if (connectionState === 'connected' && sock) {
-                  await withTimeout(sock.sendMessage(replyTarget, { text: lead.followupText }), 25000, 'followup sendMessage');
-                  lead.state = 'followup_sent';
-                  savePendingLeadsToDisk();
-                  console.log(`[WhatsApp Gateway] ✅ Sent 2-step followup to "${lead.businessName}" (${replyTarget})`);
-                } else {
-                  lead.state = 'awaiting_reply';
-                }
-              } catch (sendErr) {
-                lead.state = 'awaiting_reply';
-                console.error('[WhatsApp Gateway] Followup send error:', sendErr.message);
+          if (lead) {
+            lead.lastIncomingAt = nowIso;
+            lead.lastIncomingText = text.slice(0, 300);
+
+            if (lead.state === 'followup_sent' || lead.state === 'bump_sent' || lead.state === 'replied') {
+              lead.postPitchReplyCount = (lead.postPitchReplyCount || 0) + 1;
+              lead.state = 'replied';
+              savePendingLeadsToDisk();
+            } else if (lead.state === 'awaiting_reply' || lead.state === 'bot_greeting_seen') {
+              const redirectNum = isPhoneRedirect(text);
+              if (redirectNum) {
+                lead.state = 'redirect_number';
+                lead.redirectTo = redirectNum;
+                savePendingLeadsToDisk();
+                console.log(`[WhatsApp Gateway] 🚫 Holding followup for "${lead.businessName}" (landline/number redirect: ${redirectNum})`);
+              } else if (isAutoGreeting(text)) {
+                lead.state = 'bot_greeting_seen';
+                savePendingLeadsToDisk();
+                console.log(`[WhatsApp Gateway] 🤖 Holding followup for "${lead.businessName}" (auto-greeting detected)`);
+              } else if (lead.followupText) {
+                const isGatekeeper = isGatekeeperReply(text);
+                const textToSend = (isGatekeeper && lead.receptionFollowUp) ? lead.receptionFollowUp : lead.followupText;
+                if (isGatekeeper) lead.replyTag = 'gatekeeper';
+                const prevState = lead.state;
+                lead.state = 'followup_queued';
+                savePendingLeadsToDisk();
+                const replyTarget = phoneJid || rawJid;
+                const delayMs = (Math.floor(Math.random() * 10) + 12) * 1000;
+                console.log(`[WhatsApp Gateway] ⏳ Queueing 2-step followup${isGatekeeper ? ' [gatekeeper]' : ''} to "${lead.businessName}" in ${delayMs / 1000}s...`);
+                setTimeout(async () => {
+                  try {
+                    if (connectionState === 'connected' && sock) {
+                      await withTimeout(sock.sendMessage(replyTarget, { text: textToSend }), 25000, 'followup sendMessage');
+                      lead.state = 'followup_sent';
+                      lead.followupSentAt = new Date().toISOString();
+                      savePendingLeadsToDisk();
+                      console.log(`[WhatsApp Gateway] ✅ Sent 2-step followup to "${lead.businessName}" (${replyTarget})`);
+                    } else {
+                      lead.state = prevState;
+                      savePendingLeadsToDisk();
+                    }
+                  } catch (sendErr) {
+                    lead.state = prevState;
+                    savePendingLeadsToDisk();
+                    console.error('[WhatsApp Gateway] Followup send error:', sendErr.message);
+                  }
+                }, delayMs);
               }
-            }, delayMs);
+            } else {
+              savePendingLeadsToDisk();
+            }
           }
         } catch (err) {
           console.error('[WhatsApp Gateway] Incoming message handler error:', err.message);
@@ -488,13 +560,43 @@ app.post('/register-lead', async (req, res) => {
   res.json({ success: true, registered: lead.phone, lid: lead.lid });
 });
 
+// 2.6b Mark a lead as Day-2 bumped (protected by API_KEY)
+app.post('/mark-bumped', (req, res) => {
+  if (!isAuthorized(req)) return res.status(401).json({ success: false, error: 'Unauthorized' });
+  const { phone, bumpSentAt } = req.body || {};
+  const digits10 = String(phone || '').replace(/\D/g, '').slice(-10);
+  if (!digits10) return res.status(400).json({ success: false, error: 'Missing phone' });
+  const lead = pendingLeads.get(digits10);
+  if (!lead) return res.status(404).json({ success: false, error: 'Lead not found' });
+  lead.state = 'bump_sent';
+  lead.bumpSentAt = bumpSentAt || new Date().toISOString();
+  savePendingLeadsToDisk();
+  res.json({ success: true, phone: digits10, bumpSentAt: lead.bumpSentAt });
+});
+
 // 2.7 Read incoming replies and registered followups
 app.get('/messages', (req, res) => {
   if (!isAuthorized(req)) return res.status(401).json({ success: false, error: 'Unauthorized' });
   const registeredLeads = [];
   for (const [key, val] of pendingLeads.entries()) {
     if (!key.startsWith('lid:')) {
-      registeredLeads.push({ phone: key, lid: val.lid, businessName: val.businessName, state: val.state });
+      registeredLeads.push({
+        phone: key,
+        lid: val.lid,
+        businessName: val.businessName,
+        state: val.state,
+        sheetName: val.sheetName || '',
+        rowId: val.rowId || null,
+        pitchType: val.pitchType || 'website',
+        createdAt: val.createdAt || null,
+        followupSentAt: val.followupSentAt || null,
+        lastIncomingAt: val.lastIncomingAt || null,
+        lastIncomingText: val.lastIncomingText || null,
+        postPitchReplyCount: val.postPitchReplyCount || 0,
+        bumpSentAt: val.bumpSentAt || null,
+        redirectTo: val.redirectTo || null,
+        replyTag: val.replyTag || null
+      });
     }
   }
   res.json({
@@ -657,6 +759,8 @@ app.post('/send', async (req, res) => {
       await registerPendingLead(digits, {
         businessName: leadMeta?.businessName,
         followupText: followUp,
+        receptionFollowUp: leadMeta?.receptionFollowUp,
+        pitchType: leadMeta?.pitchType,
         sheetName: leadMeta?.sheetName,
         rowId: leadMeta?.rowId
       });
