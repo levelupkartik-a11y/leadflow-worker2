@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kala Kriti",
-  "category": "Retail",
-  "description": "Kala Kriti is a trusted Retail located at SCO 19, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "SCO 19, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 99159 51234",
+  "name": "Organic Fresco",
+  "category": "Food & Beverage",
+  "description": "Organic Fresco is a trusted Food & Beverage located at SCF - 1, Inner Market, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "SCF - 1, Inner Market, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 62806 26433",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Browse our in-store collection of quality products."
-    },
-    {
-      "name": "Customer Service",
-      "description": "Friendly assistance for all your shopping questions."
+      "name": "Dining",
+      "description": "Enjoy fresh food and beverages at our market location."
     }
   ]
 };
