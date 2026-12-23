@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rishi Tailors & Co",
-  "category": "Other",
-  "description": "Rishi Tailors & Co is a trusted Other located at above JeanJoint Emporeum, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India.",
-  "address": "above JeanJoint Emporeum, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India",
-  "phone": "+91 98780 03715",
+  "name": "Mercury Dry Cleaners",
+  "category": "Home Services",
+  "description": "Mercury Dry Cleaners is a trusted Home Services located at SCF 16, 1st Floor, Geri Route Road, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "SCF 16, 1st Floor, Geri Route Road, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 98141 66837",
   "hours": "",
   "services": [
     {
-      "name": "Custom Tailoring",
-      "description": "Professional fitting for custom garments."
+      "name": "Dry Cleaning",
+      "description": "Professional dry cleaning for a wide range of garments."
     },
     {
-      "name": "Alterations & Repairs",
-      "description": "Adjustments to improve the fit of existing clothing."
+      "name": "Wash and Iron",
+      "description": "Washing and ironing services for everyday clothing."
+    },
+    {
+      "name": "Garment Care",
+      "description": "Specialized care for delicate and formal wear."
     }
   ]
 };
