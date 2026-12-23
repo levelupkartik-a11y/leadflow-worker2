@@ -76,32 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Car Service & Repairing Shop In Chandigarh",
-  "category": "Home Services",
-  "description": "Car Service & Repairing Shop In Chandigarh is a trusted Home Services located at Shop No 106, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "Shop No 106, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 83989 70970",
+  "name": "Suresh Auto Service Janata Colony",
+  "category": "Automotive",
+  "description": "Suresh Auto Service Janata Colony is a trusted Automotive located at near Pawan Jawalers, Janta Colony, Sector 9, Nayagaon, Chandigarh, Punjab 160009, India.",
+  "address": "near Pawan Jawalers, Janta Colony, Sector 9, Nayagaon, Chandigarh, Punjab 160009, India",
+  "phone": "+91 75088 65350",
   "hours": "",
   "services": [
     {
-      "name": "General Car Servicing",
-      "description": "Comprehensive check-up including oil change, filter replacement, and system inspections."
+      "name": "General Automotive Service",
+      "description": "Full-service auto care for sedans and hatchbacks."
     },
     {
-      "name": "Engine Repair",
-      "description": "Diagnosis and repair of engine issues to restore performance."
-    },
-    {
-      "name": "Brake Service",
-      "description": "Inspection, pad replacement, and brake system maintenance for safety."
-    },
-    {
-      "name": "Air Conditioning Service",
-      "description": "Cooling system check, refrigerant refill, and component repairs."
-    },
-    {
-      "name": "Electrical Diagnostics",
-      "description": "Identify and fix electrical faults and lighting problems."
+      "name": "Vehicle Maintenance",
+      "description": "Routine checks to keep your car running smoothly."
     }
   ]
 };
