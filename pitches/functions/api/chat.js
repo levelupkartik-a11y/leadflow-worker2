@@ -76,20 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kasim plumber",
+  "name": "Mukesh Plumber",
   "category": "Home Services",
-  "description": "Kasim plumber is a trusted Home Services located at 2556, Sector 49C, Sector 49, Chandigarh, 160047, India.",
-  "address": "2556, Sector 49C, Sector 49, Chandigarh, 160047, India",
-  "phone": "+91 97800 63149",
+  "description": "Mukesh Plumber is a trusted Home Services located at SCF 40A, Phase 10, Sector 64, Sahibzada Ajit Singh Nagar, Punjab 160062, India.",
+  "address": "SCF 40A, Phase 10, Sector 64, Sahibzada Ajit Singh Nagar, Punjab 160062, India",
+  "phone": "+91 99885 88317",
   "hours": "",
   "services": [
     {
-      "name": "General Plumbing",
-      "description": "Professional plumbing services for residential homes in Chandigarh."
+      "name": "Leak Repair",
+      "description": "Quick detection and fixing of water leaks to prevent damage and reduce water waste."
     },
     {
-      "name": "Home Maintenance",
-      "description": "Routine plumbing maintenance to keep your home systems running smoothly."
+      "name": "Drain Cleaning",
+      "description": "Professional cleaning of clogged drains using modern tools for smooth water flow."
+    },
+    {
+      "name": "Pipe Installation",
+      "description": "Secure installation of new plumbing pipes for kitchens, bathrooms, and outdoor fixtures."
+    },
+    {
+      "name": "Water Heater Service",
+      "description": "Inspection, repair, and maintenance of electric and gas water heaters to ensure hot water reliability."
     }
   ]
 };
