@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The VIP Address",
+  "name": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh",
   "category": "Professional Services",
-  "description": "The VIP Address is a trusted Professional Services located at Inner Market, SCO 197 FF, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "Inner Market, SCO 197 FF, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 82838 49849",
+  "description": "Negi Associates | Property Consultants | Rental Home & Flats | Best Property Dealer in Chandigarh is a trusted Professional Services located at ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India.",
+  "address": "ground floor, Quit office 12, Sector 35 Market Rd, 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98779 82678",
   "hours": "",
   "services": [
     {
-      "name": "General Professional Support",
-      "description": "Comprehensive assistance for various professional requirements."
+      "name": "Home Rentals",
+      "description": "We assist clients in locating available rental homes across Chandigarh."
     },
     {
-      "name": "On-Site Consultations",
-      "description": "Meet with us at our convenient Inner Market location."
+      "name": "Flat Rentals",
+      "description": "Find suitable apartment and flat options with our consultation services."
+    },
+    {
+      "name": "Property Consultation",
+      "description": "Get professional guidance for buying or selling property in the region."
     }
   ]
 };
