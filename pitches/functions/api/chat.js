@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hair & Scissors Beauty Salon",
+  "name": "Farman's Hats Off",
   "category": "Beauty & Personal Care",
-  "description": "Hair & Scissors Beauty Salon is a trusted Beauty & Personal Care located at Scf 183 , 1st Floor, near PLAYGROUND, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "Scf 183 , 1st Floor, near PLAYGROUND, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 98557 83393",
+  "description": "Farman's Hats Off is a trusted Beauty & Personal Care located at Sco 187 Sec-7c inner market, Chandigarh 160019, India.",
+  "address": "Sco 187 Sec-7c inner market, Chandigarh 160019, India",
+  "phone": "+91 97807 63891",
   "hours": "",
-  "services": [
-    {
-      "name": "Haircut",
-      "description": "Professional hair styling and cuts for all ages and hair types."
-    },
-    {
-      "name": "Personal Care",
-      "description": "General beauty and grooming services to enhance your appearance."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
