@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Raj Hair Dresser",
+  "name": "LYKKE",
   "category": "Food & Beverage",
-  "description": "Raj Hair Dresser is a trusted Food & Beverage located at Booth No. 29, Mini Market, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "Booth No. 29, Mini Market, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 96469 60080",
+  "description": "LYKKE is a trusted Food & Beverage located at SCO 12, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "SCO 12, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 97799 74700",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "We provide trusted food and beverage services."
+      "name": "Beverage Services",
+      "description": "We offer quality drinks at our Sector 9 location."
+    },
+    {
+      "name": "Food Options",
+      "description": "Explore our food offerings at our central Chandigarh address."
     }
   ]
 };
