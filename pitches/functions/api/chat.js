@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kings tailors",
+  "name": "Rishi Tailors & Co",
   "category": "Other",
-  "description": "Kings tailors is a trusted Other located at Sco 49-51, Shopping Plaza, 17C, BASEMENT, Chandigarh, 160017, India.",
-  "address": "Sco 49-51, Shopping Plaza, 17C, BASEMENT, Chandigarh, 160017, India",
-  "phone": "+91 90710 00008",
+  "description": "Rishi Tailors & Co is a trusted Other located at above JeanJoint Emporeum, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India.",
+  "address": "above JeanJoint Emporeum, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India",
+  "phone": "+91 98780 03715",
   "hours": "",
   "services": [
     {
-      "name": "Clothing Alterations",
-      "description": "Adjustments and alterations for your garments."
+      "name": "Custom Tailoring",
+      "description": "Professional fitting for custom garments."
     },
     {
-      "name": "Custom Stitching",
-      "description": "Tailored fits for your clothing needs."
+      "name": "Alterations & Repairs",
+      "description": "Adjustments to improve the fit of existing clothing."
     }
   ]
 };
