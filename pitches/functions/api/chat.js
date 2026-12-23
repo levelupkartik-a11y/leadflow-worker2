@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "S R Electronics Store",
+  "name": "Sharma Electronics Chandigarh",
   "category": "Retail",
-  "description": "S R Electronics Store is a trusted Retail located at 2241, Mani Majra Rd, next to FOUJI DHABA, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "2241, Mani Majra Rd, next to FOUJI DHABA, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 90415 55551",
+  "description": "Sharma Electronics Chandigarh is a trusted Retail located at Booth No 24, BACKSIDE of Sunder Cycles, Sharma Electronics, Sector 19C, Chandigarh, 160019, India.",
+  "address": "Booth No 24, BACKSIDE of Sunder Cycles, Sharma Electronics, Sector 19C, Chandigarh, 160019, India",
+  "phone": "+91 80802 30007",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Electronics Retail",
+      "description": "Quality retail electronics available directly at our Chandigarh location."
+    }
+  ]
 };
     
     const systemPrompt = {
