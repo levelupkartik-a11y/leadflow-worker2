@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pyramid Spa",
+  "name": "Newton Spa - Best Spa in Chandigarh",
   "category": "Beauty & Personal Care",
-  "description": "Pyramid Spa is a trusted Beauty & Personal Care located at Sco 108, Madhya Marg, Sector 8C, Sector 62, Chandigarh, 160009, India.",
-  "address": "Sco 108, Madhya Marg, Sector 8C, Sector 62, Chandigarh, 160009, India",
-  "phone": "+91 97808 11100",
+  "description": "Newton Spa - Best Spa in Chandigarh is a trusted Beauty & Personal Care located at Ground Floor, SCO 119, Madhya Marg, Sector 8C, Sector 18, Chandigarh, 160018, India.",
+  "address": "Ground Floor, SCO 119, Madhya Marg, Sector 8C, Sector 18, Chandigarh, 160018, India",
+  "phone": "+91 79732 88676",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Personal Care Services",
+      "description": "Professional treatments designed to enhance your natural beauty."
+    },
+    {
+      "name": "Spa Relaxation",
+      "description": "Unwind with soothing spa experiences in a serene setting."
+    }
+  ]
 };
     
     const systemPrompt = {
