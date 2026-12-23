@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "सेक्टर 9 D मार्केट",
+  "name": "Veer ji Malai Chaap Wale",
   "category": "Food & Beverage",
-  "description": "सेक्टर 9 D मार्केट is a trusted Food & Beverage located at Mini market, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "Mini market, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 82104 78334",
+  "description": "Veer ji Malai Chaap Wale is a trusted Food & Beverage located at Backside of Citco Petrol Pump, Booth no - 119, Sector 9-C, Madhya Marg, Sector, 9C, Chandigarh, 160009, India.",
+  "address": "Backside of Citco Petrol Pump, Booth no - 119, Sector 9-C, Madhya Marg, Sector, 9C, Chandigarh, 160009, India",
+  "phone": "+91 88728 87219",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage",
-      "description": "Selling fresh snacks and drinks"
+      "name": "Malai Chaap",
+      "description": "Signature creamy paneer and soya chaap specialties."
+    },
+    {
+      "name": "Quick Bites",
+      "description": "Fast service for fans at the nearby Citco Petrol Pump."
     }
   ]
 };
