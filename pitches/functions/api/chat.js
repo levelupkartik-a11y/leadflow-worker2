@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shiv Electrician and Ac technician",
+  "name": "Sonu locksmith",
   "category": "Home Services",
-  "description": "Shiv Electrician and Ac technician is a trusted Home Services located at B, Sector 30, Sector 20, Chandigarh, 160030, India.",
-  "address": "B, Sector 30, Sector 20, Chandigarh, 160030, India",
-  "phone": "+91 97799 99791",
+  "description": "Sonu locksmith is a trusted Home Services located at Block C, Sector 27, Chandigarh, 160019, India.",
+  "address": "Block C, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 97809 88372",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Services",
-      "description": "Professional troubleshooting, wiring, and electrical repairs for your home."
-    },
-    {
-      "name": "AC Technician Services",
-      "description": "Expert air conditioner installation, maintenance, and repair services."
+      "name": "Home Services",
+      "description": "Professional home services located conveniently in Sector 27, Chandigarh."
     }
   ]
 };
