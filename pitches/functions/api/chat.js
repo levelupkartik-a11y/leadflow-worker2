@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Electrical Work & Solution (Rohit)",
+  "name": "Peachy Flagship",
   "category": "Food & Beverage",
-  "description": "Electrical Work & Solution (Rohit) is a trusted Food & Beverage located at 5, sector 27, Sector 27, Chandigarh, 160019, India.",
-  "address": "5, sector 27, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 85568 28812",
+  "description": "Peachy Flagship is a trusted Food & Beverage located at SCF-24, inner market, 8B, Sector 8, Chandigarh, 160009, India.",
+  "address": "SCF-24, inner market, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 82888 41113",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Food Service",
+      "description": "Enjoy a variety of food options at our counter."
+    },
+    {
+      "name": "Beverage Service",
+      "description": "Freshly prepared drinks to complement your meal."
+    }
+  ]
 };
     
     const systemPrompt = {
