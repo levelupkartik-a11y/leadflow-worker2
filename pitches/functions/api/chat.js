@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Drinks & Co.",
+  "name": "Miniso",
   "category": "Retail",
   "description": "",
-  "address": "inner market, SCF 18, adjoining Dayal Opticals, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 80548 00786",
+  "address": "SCO 8, Inner Market, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 86289 12240",
   "hours": "",
   "services": []
 };
