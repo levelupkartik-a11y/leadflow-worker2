@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kasim plumber",
+  "name": "Badri Plumber & Contractor",
   "category": "Home Services",
-  "description": "Kasim plumber is a trusted Home Services located at 2556, Sector 49C, Sector 49, Chandigarh, 160047, India.",
-  "address": "2556, Sector 49C, Sector 49, Chandigarh, 160047, India",
-  "phone": "+91 97800 63149",
+  "description": "Badri Plumber & Contractor is a trusted Home Services located at House No.843, near Old PNB Bank, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
+  "address": "House No.843, near Old PNB Bank, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 98762 38791",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Residential Plumbing Repair",
+      "description": "Fix leaks, clogs, and water heater issues in your home."
+    },
+    {
+      "name": "Commercial Plumbing Services",
+      "description": "Maintain and repair plumbing systems for offices and retail spaces."
+    },
+    {
+      "name": "Pipe Installation",
+      "description": "Install new pipes, fixtures, and fittings during renovations or new builds."
+    }
+  ]
 };
     
     const systemPrompt = {
