@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vishal medicos bapu dham",
+  "name": "Mahalakshmi Medicos",
   "category": "Health & Wellness",
-  "description": "Vishal medicos bapu dham is a trusted Health & Wellness located at SHOP NO - 07 A, 21, Bapu Dham Colony, sec 26, Chandigarh, 160019, India.",
-  "address": "SHOP NO - 07 A, 21, Bapu Dham Colony, sec 26, Chandigarh, 160019, India",
-  "phone": "+91 99146 77670",
+  "description": "Mahalakshmi Medicos is a trusted Health & Wellness located at Shop No.13, Phase, 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
+  "address": "Shop No.13, Phase, 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 95929 47786",
   "hours": "",
   "services": [
     {
       "name": "Health And Wellness Products",
-      "description": "Essential health and wellness items available at our Chandigarh location."
+      "description": "Essential wellness items and health supplies available for the community."
     }
   ]
 };
