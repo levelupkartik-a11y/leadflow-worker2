@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ajay Kumar Mehta & Advocates",
+  "name": "wadhawan real estate",
   "category": "Professional Services",
   "description": "",
-  "address": "1028, Sector 8-C Internal Rd, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 98760 71028",
+  "address": "sco no. 37, sec no 8B, inner market, near Subway, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98150 00058",
   "hours": "",
   "services": []
 };
