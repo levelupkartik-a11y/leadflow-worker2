@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ammo's Cafe",
+  "name": "Cafe Cha’a Brewers",
   "category": "Food & Beverage",
   "description": "",
-  "address": "187, Sector 35 Market Rd, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 90414 10241",
+  "address": "SCO 328 A, Himalaya Marg, 35B, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 97797 27795",
   "hours": "",
-  "services": [
-    {
-      "name": "Coffee & Tea",
-      "description": "A selection of brewed coffee, espresso drinks, and teas prepared fresh."
-    },
-    {
-      "name": "Breakfast Items",
-      "description": "Light breakfast options including toast, sandwiches, and pastries."
-    },
-    {
-      "name": "Snacks & Desserts",
-      "description": "Savory snacks and sweet treats for a quick bite."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
