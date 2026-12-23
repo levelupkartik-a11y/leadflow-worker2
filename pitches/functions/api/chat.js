@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Badri Plumber & Contractor",
+  "name": "Mohd israful plumber",
   "category": "Home Services",
-  "description": "Badri Plumber & Contractor is a trusted Home Services located at House No.843, near Old PNB Bank, Burail, Burail Village, Sector 45, Chandigarh, 160047, India.",
-  "address": "House No.843, near Old PNB Bank, Burail, Burail Village, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 98762 38791",
+  "description": "Mohd israful plumber is a trusted Home Services located at Sector 49C, Sector 49, Chandigarh, 160047, India.",
+  "address": "Sector 49C, Sector 49, Chandigarh, 160047, India",
+  "phone": "+91 95921 96319",
   "hours": "",
-  "services": [
-    {
-      "name": "Residential Plumbing Repair",
-      "description": "Fix leaks, clogs, and water heater issues in your home."
-    },
-    {
-      "name": "Commercial Plumbing Services",
-      "description": "Maintain and repair plumbing systems for offices and retail spaces."
-    },
-    {
-      "name": "Pipe Installation",
-      "description": "Install new pipes, fixtures, and fittings during renovations or new builds."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
