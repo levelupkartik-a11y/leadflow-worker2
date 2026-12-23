@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Shiba Mittal, M.D Best Gynecologist, Diploma ART (Germany), Advanced Diploma in Laparoscopy (Kiel,Germany)",
-  "category": "Health & Wellness",
-  "description": "Dr Shiba Mittal, M.D Best Gynecologist, Diploma ART (Germany), Advanced Diploma in Laparoscopy (Kiel,Germany) is a trusted Health & Wellness located at 1ST FLOOR, SCO 174-175, Madhya Marg, adjoining HAIRMASTERS, Sector 9 C, Sector 9, Chandigarh, 160009, India.",
-  "address": "1ST FLOOR, SCO 174-175, Madhya Marg, adjoining HAIRMASTERS, Sector 9 C, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 99149 44499",
+  "name": "Kala Kriti",
+  "category": "Retail",
+  "description": "Kala Kriti is a trusted Retail located at SCO 19, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "SCO 19, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 99159 51234",
   "hours": "",
   "services": [
     {
-      "name": "General Gynecology",
-      "description": "Comprehensive care for women's health needs."
+      "name": "Retail Shopping",
+      "description": "Browse our in-store collection of quality products."
     },
     {
-      "name": "Assisted Reproductive Technology",
-      "description": "Services backed by a Diploma in ART from Germany."
-    },
-    {
-      "name": "Laparoscopic Surgery",
-      "description": "Advanced procedures supported by a Diploma from Kiel, Germany."
+      "name": "Customer Service",
+      "description": "Friendly assistance for all your shopping questions."
     }
   ]
 };
