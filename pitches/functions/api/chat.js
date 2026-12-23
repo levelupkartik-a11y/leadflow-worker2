@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Haryana Garments",
+  "name": "Kuldeep Emporium",
   "category": "Retail",
-  "description": "Haryana Garments is a trusted Retail located at Parking, SHOP NO 357 Sadar Bazar Sector 19 PARK VEHICLE IN MANCHANDA BOOK STORE, Chandigarh, 160019, India.",
-  "address": "Parking, SHOP NO 357 Sadar Bazar Sector 19 PARK VEHICLE IN MANCHANDA BOOK STORE, Chandigarh, 160019, India",
-  "phone": "+91 76966 18600",
+  "description": "Kuldeep Emporium is a trusted Retail located at SCO-85, 35C, Sector 35, Chandigarh, 160022, India.",
+  "address": "SCO-85, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 99922 41356",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Explore our retail selection located in Chandigarh."
+      "name": "General Retail Shopping",
+      "description": "Browse our available products at our Sector 35 location. We aim to serve customers with trust and quality."
     }
   ]
 };
