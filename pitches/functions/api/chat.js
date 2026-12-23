@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "VENOM FIST SPORTS ACADEMY",
-  "category": "Education",
-  "description": "VENOM FIST SPORTS ACADEMY is a trusted Education located at FIRST STEP, IB WORLD SCHOOL, Sector 26, Chandigarh, 160019, India.",
-  "address": "FIRST STEP, IB WORLD SCHOOL, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 88377 86461",
+  "name": "Dr. Rattan Verma (Verma Clinic)",
+  "category": "Health & Wellness",
+  "description": "Dr. Rattan Verma (Verma Clinic) is a trusted Health & Wellness located at 100, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
+  "address": "100, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
+  "phone": "+91 94174 31525",
   "hours": "",
   "services": [
     {
-      "name": "Educational Programs",
-      "description": "Quality education services provided at our Sector 26 location."
+      "name": "General Health Consultation",
+      "description": "Professional medical advice and wellness guidance."
+    },
+    {
+      "name": "Wellness Care",
+      "description": "Support for overall health and well-being."
     }
   ]
 };
