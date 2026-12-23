@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "My Pets Mart - Best Pet Shop and Pet Groomers,Pet Pharmacy in Chandigarh | Panchkula| Mohali",
-  "category": "Health & Wellness",
-  "description": "My Pets Mart - Best Pet Shop and Pet Groomers,Pet Pharmacy in Chandigarh | Panchkula| Mohali is a trusted Health & Wellness located at PQFH+V62, Bayshop, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India.",
-  "address": "PQFH+V62, Bayshop, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India",
-  "phone": "+91 95010 10960",
+  "name": "The Pet Shop Mohali Sohana",
+  "category": "Retail",
+  "description": "The Pet Shop Mohali Sohana is a trusted Retail located at KK Building, Kharar - Landran Rd, Sohana, Chandigarh, Sahibzada Ajit Singh Nagar, Punjab 140308, India.",
+  "address": "KK Building, Kharar - Landran Rd, Sohana, Chandigarh, Sahibzada Ajit Singh Nagar, Punjab 140308, India",
+  "phone": "+91 98888 83739",
   "hours": "",
   "services": [
     {
-      "name": "Pet Shop",
-      "description": "Browse a wide range of pet supplies and essentials."
-    },
-    {
-      "name": "Pet Grooming",
-      "description": "Professional grooming services to keep your pet clean."
-    },
-    {
-      "name": "Pet Pharmacy",
-      "description": "Access necessary medications and health products for pets."
+      "name": "Pet Supplies",
+      "description": "Wide range of pet food, toys, and accessories for cats, dogs, and other pets."
     }
   ]
 };
