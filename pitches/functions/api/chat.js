@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "ABN Stores",
-  "category": "Retail",
-  "description": "ABN Stores is a trusted Retail located at SCF 18, Inner Market, 9D, Chandigarh, 160009, India.",
-  "address": "SCF 18, Inner Market, 9D, Chandigarh, 160009, India",
-  "phone": "+91 97802 34545",
+  "name": "Dr. Parminder Kaur",
+  "category": "Health & Wellness",
+  "description": "Dr. Parminder Kaur is a trusted Health & Wellness located at Ground Floor, Indira IVF, SCO 156-159, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "Ground Floor, Indira IVF, SCO 156-159, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 92161 51325",
   "hours": "",
-  "services": [
-    {
-      "name": "Daily Essentials",
-      "description": "We stock groceries, household items, and everyday essentials for quick and easy shopping."
-    },
-    {
-      "name": "Convenient Shopping",
-      "description": "Our store layout makes it easy to find what you need in minutes."
-    },
-    {
-      "name": "Community Hub",
-      "description": "We support local communities by offering seasonal promotions and community events."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
