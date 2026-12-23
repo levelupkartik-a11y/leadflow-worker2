@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "English baker's",
-  "category": "Other",
-  "description": "English baker's is a trusted Other located at 119, inner market, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "119, inner market, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 96546 81668",
+  "name": "Classic 44",
+  "category": "Food & Beverage",
+  "description": "Classic 44 is a trusted Food & Beverage located at SCO 37, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "SCO 37, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "+91 82848 58019",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dine-In Service",
+      "description": "Enjoy your meal at our convenient location in Sector 19."
+    },
+    {
+      "name": "Takeaway Options",
+      "description": "Grab your favourite items to go from our counter."
+    }
+  ]
 };
     
     const systemPrompt = {
