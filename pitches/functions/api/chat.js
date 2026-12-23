@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "DISHAPHARMA CARE PVT LTD",
-  "category": "Other",
-  "description": "DISHAPHARMA CARE PVT LTD is a trusted Other located at grain market, SCF 298, SECTOR 26, Sector 26, Chandigarh, 160019, India.",
-  "address": "grain market, SCF 298, SECTOR 26, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 99883 68066",
+  "name": "Rakesh Medicos",
+  "category": "Health & Wellness",
+  "description": "Rakesh Medicos is a trusted Health & Wellness located at PR99+83C, Unnamed Road, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
+  "address": "PR99+83C, Unnamed Road, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
+  "phone": "+91 98558 52755",
   "hours": "",
   "services": [
     {
-      "name": "General Services",
-      "description": "Reliable and professional services offered at our Chandigarh location."
+      "name": "Health & Wellness Products",
+      "description": "Essential items and wellness supplies to support your daily health needs."
     }
   ]
 };
