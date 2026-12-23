@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "𝗔 𝗧𝗼 𝗭 𝗸𝗲𝘆𝘀 - Best Key Maker | Duplicate Key Maker | Flip Key | Car Key Maker in Chandigarh",
+  "name": "THE KEY ZONE",
   "category": "Other",
-  "description": "𝗔 𝗧𝗼 𝗭 𝗸𝗲𝘆𝘀 - Best Key Maker | Duplicate Key Maker | Flip Key | Car Key Maker in Chandigarh is a trusted Other located at Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India.",
-  "address": "Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 83603 76236",
+  "description": "THE KEY ZONE is a trusted Other located at Booths, Bijwara Market, 140, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booths, Bijwara Market, 140, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 83600 05048",
   "hours": "",
-  "services": [
-    {
-      "name": "Key Duplication",
-      "description": "Create accurate copies of your existing keys with precision."
-    },
-    {
-      "name": "Car Key Making",
-      "description": "Specialized services for creating new car keys."
-    },
-    {
-      "name": "Flip Key Cutting",
-      "description": "Professional cutting for flip-style keys."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
