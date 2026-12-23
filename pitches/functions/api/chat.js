@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Avtar Singh Key Maker | Zirakpur Key Maker",
+  "name": "BHIM LOCK AND KEYS",
   "category": "Other",
-  "description": "Avtar Singh Key Maker | Zirakpur Key Maker is a trusted Other located at Sector 9 Chandigarh.",
-  "address": "Sector 9 Chandigarh",
-  "phone": "+91 98781 43038",
+  "description": "BHIM LOCK AND KEYS is a trusted Other located at SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "SCO 3002, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98155 43888",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Lock Installation",
+      "description": "Professional installation of new locks for enhanced security."
+    },
+    {
+      "name": "Key Cutting",
+      "description": "Accurate and efficient key copying and cutting services."
+    }
+  ]
 };
     
     const systemPrompt = {
