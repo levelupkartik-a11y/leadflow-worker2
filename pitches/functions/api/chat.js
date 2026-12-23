@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chambers of Aman Singh Brar",
+  "name": "Sanjay Majithia Office",
   "category": "Professional Services",
-  "description": "Chambers of Aman Singh Brar is a trusted Professional Services located at H.No.163, Sector 9B, Sector 9, Chandigarh, 160009, India.",
-  "address": "H.No.163, Sector 9B, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 98737 42433",
+  "description": "Sanjay Majithia Office is a trusted Professional Services located at 46/9, 9A, Sector 9, Chandigarh, 160009, India.",
+  "address": "46/9, 9A, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 98151 95396",
   "hours": "",
   "services": []
 };
