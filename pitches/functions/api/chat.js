@@ -76,16 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sonu locksmith",
-  "category": "Home Services",
-  "description": "Sonu locksmith is a trusted Home Services located at Block C, Sector 27, Chandigarh, 160019, India.",
-  "address": "Block C, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 97809 88372",
+  "name": "✅𝗦𝗶𝗻𝗴𝗵 𝗞𝗲𝘆𝘀 - Duplicate Key Maker | Flip Key | Sensor Key | Computerized Keys in Mohali",
+  "category": "Other",
+  "description": "✅𝗦𝗶𝗻𝗴𝗵 𝗞𝗲𝘆𝘀 - Duplicate Key Maker | Flip Key | Sensor Key | Computerized Keys in Mohali is a trusted Other located at Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India.",
+  "address": "Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India",
+  "phone": "+91 98882 81520",
   "hours": "",
   "services": [
     {
-      "name": "Locksmith Services",
-      "description": "Comprehensive home security and lock solutions."
+      "name": "Duplicate Key Maker",
+      "description": "Quickly create exact copies of your existing keys."
+    },
+    {
+      "name": "Flip Key",
+      "description": "Modern flip key customization and creation."
+    },
+    {
+      "name": "Sensor Key",
+      "description": "Advanced sensor key solutions for secure access."
+    },
+    {
+      "name": "Computerized Keys",
+      "description": "Precision-coded keys for high-security systems."
     }
   ]
 };
