@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sony Medicals",
+  "name": "SUDHA PHARMACY CHANDIGARH",
   "category": "Health & Wellness",
-  "description": "Sony Medicals is a trusted Health & Wellness located at Booth No 114-115 sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "Booth No 114-115 sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 98766 56345",
+  "description": "SUDHA PHARMACY CHANDIGARH is a trusted Health & Wellness located at Shop no.777, 6c, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop no.777, 6c, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98729 04296",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness Services",
-      "description": "Visit us at our location in Chandigarh for your health and wellness needs."
+      "name": "Health and Wellness Products",
+      "description": "Offering essential health and wellness products to support your daily well-being."
+    },
+    {
+      "name": "Local Pharmacy Services",
+      "description": "Conveniently located in Sector 13 to serve your health needs."
     }
   ]
 };
