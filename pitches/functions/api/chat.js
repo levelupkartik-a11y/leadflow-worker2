@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Office of Amanpreet Singh (Advocate)",
+  "name": "Ajay Kumar Mehta & Advocates",
   "category": "Professional Services",
   "description": "",
-  "address": "House No. 77, Sector 8A, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 81462 81977",
+  "address": "1028, Sector 8-C Internal Rd, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98760 71028",
   "hours": "",
   "services": []
 };
