@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "FSK MOTORS",
-  "category": "Home Services",
-  "description": "FSK MOTORS is a trusted Home Services located at SCO 22/3, Block C, Sector 27, Chandigarh, 160019, India.",
-  "address": "SCO 22/3, Block C, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 82849 20202",
+  "name": "New Chandigarh Auto Centre - Phool Chand",
+  "category": "Retail",
+  "description": "New Chandigarh Auto Centre - Phool Chand is a trusted Retail located at Booth No. 11 (27-28 Light Point), Block C, Chandigarh, 160019, India.",
+  "address": "Booth No. 11 (27-28 Light Point), Block C, Chandigarh, 160019, India",
+  "phone": "+91 88729 94533",
   "hours": "",
   "services": []
 };
