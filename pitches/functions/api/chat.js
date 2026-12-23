@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Black Forest Bakery",
+  "name": "Bhatia Brothers",
   "category": "Food & Beverage",
-  "description": "Black Forest Bakery is a trusted Food & Beverage located at SCO 11, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO 11, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98759 19257",
+  "description": "Bhatia Brothers is a trusted Food & Beverage located at Madhya Marg, Grain Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
+  "address": "Madhya Marg, Grain Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 99152 07515",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage",
-      "description": "Enjoy a selection of food and drink options at our location."
+      "name": "Food Services",
+      "description": "We offer food options as a trusted local provider."
+    },
+    {
+      "name": "Beverage Options",
+      "description": "Available beverages to pair with your meal."
     }
   ]
 };
