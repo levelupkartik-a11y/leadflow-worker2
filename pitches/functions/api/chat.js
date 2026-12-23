@@ -76,28 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Anwar Plumber",
+  "name": "Dalbir Plumber",
   "category": "Home Services",
-  "description": "Anwar Plumber is a trusted Home Services located at 2534/1, near Velly of animals park, Sector 49C, Sector 49, Chandigarh, 160047, India.",
-  "address": "2534/1, near Velly of animals park, Sector 49C, Sector 49, Chandigarh, 160047, India",
-  "phone": "+91 78887 02496",
+  "description": "Dalbir Plumber is a trusted Home Services located at Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India.",
+  "address": "Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India",
+  "phone": "+91 98880 56235",
   "hours": "",
   "services": [
     {
-      "name": "Leak Repair",
-      "description": "Fixing water leaks to prevent damage and water waste."
+      "name": "Plumbing Repairs",
+      "description": "Professional repair services for all your household plumbing issues."
     },
     {
-      "name": "Drain Cleaning",
-      "description": "Removing blockages to restore proper flow and avoid backups."
-    },
-    {
-      "name": "Pipe Installation",
-      "description": "Installing new pipes for water supply and drainage systems."
-    },
-    {
-      "name": "Emergency Service",
-      "description": "24/7 support for urgent plumbing problems."
+      "name": "Pipe Maintenance",
+      "description": "Reliable maintenance checks to keep your water systems running smoothly."
     }
   ]
 };
