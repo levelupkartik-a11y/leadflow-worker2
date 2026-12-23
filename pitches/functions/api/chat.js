@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Little Heart School",
-  "category": "Education",
-  "description": "Little Heart School is a trusted Education located at H.no 127, 128, Phase 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
-  "address": "H.no 127, 128, Phase 1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98766 70925",
+  "name": "ANAND MOTORS 26 TIMBER MARKET",
+  "category": "Other",
+  "description": "ANAND MOTORS 26 TIMBER MARKET is a trusted Other located at Khosla Timber, Shop No.7 Timber Market, opposite Plot No.5, Transport Area, Sector 26, Chandigarh, 160019, India.",
+  "address": "Khosla Timber, Shop No.7 Timber Market, opposite Plot No.5, Transport Area, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98887 13194",
   "hours": "",
   "services": [
     {
-      "name": "Primary Education",
-      "description": "Foundation learning for early grade students."
-    },
-    {
-      "name": "Elementary Education",
-      "description": "Core academic instruction for school-age children."
+      "name": "General Services",
+      "description": "We offer standard support for vehicle-related needs."
     }
   ]
 };
