@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pooja Auto",
-  "category": "Home Services",
-  "description": "Pooja Auto is a trusted Home Services located at Khuda Ali Sher Road, Sector 1, Chandigarh, Nayagaon, Chandigarh 160001, India.",
-  "address": "Khuda Ali Sher Road, Sector 1, Chandigarh, Nayagaon, Chandigarh 160001, India",
-  "phone": "+91 73078 45594",
+  "name": "Golden Glow Spa CHD",
+  "category": "Beauty & Personal Care",
+  "description": "Golden Glow Spa CHD is a trusted Beauty & Personal Care located at 1st Floor, SCO 4,5, above Yo China Restaurant, 9D, Chandigarh, 160009, India.",
+  "address": "1st Floor, SCO 4,5, above Yo China Restaurant, 9D, Chandigarh, 160009, India",
+  "phone": "+91 72980 00808",
   "hours": "",
   "services": [
     {
-      "name": "Home Services",
-      "description": "Trusted local services for your home needs."
+      "name": "Personal Care",
+      "description": "Dependable services for your beauty and wellness needs."
+    },
+    {
+      "name": "Beauty Treatments",
+      "description": "Professional care tailored to your personal requirements."
     }
   ]
 };
