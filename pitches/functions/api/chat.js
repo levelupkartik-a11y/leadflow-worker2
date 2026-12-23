@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Khokha",
+  "name": "सेक्टर 9 D मार्केट",
   "category": "Food & Beverage",
-  "description": "Khokha is a trusted Food & Beverage located at Booth No 123, Madhya Marg, Sector 9 c, Sector 17, Chandigarh, 160009, India.",
-  "address": "Booth No 123, Madhya Marg, Sector 9 c, Sector 17, Chandigarh, 160009, India",
-  "phone": "+91 82840 14000",
+  "description": "सेक्टर 9 D मार्केट is a trusted Food & Beverage located at Mini market, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "Mini market, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 82104 78334",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Service",
-      "description": "We provide a range of snacks, meals, and drinks at our booth."
+      "name": "Food & Beverage",
+      "description": "Selling fresh snacks and drinks"
     }
   ]
 };
