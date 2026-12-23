@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Eddies Chandigarh",
+  "name": "The G.T. Road Chandigarh",
   "category": "Food & Beverage",
-  "description": "Eddies Chandigarh is a trusted Food & Beverage located at SCO 5, Back entry, inside Tiger Five, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO 5, Back entry, inside Tiger Five, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98770 76005",
+  "description": "The G.T. Road Chandigarh is a trusted Food & Beverage located at SCO 12, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO 12, Madhya Marg, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98759 88973",
   "hours": "",
   "services": [
     {
       "name": "Dining",
-      "description": "Enjoy food and beverages at our Sector 26 location."
-    },
-    {
-      "name": "Food & Beverage",
-      "description": "We serve as a trusted local food and beverage provider."
+      "description": "Enjoy a variety of food options at our Sector 26 location."
     }
   ]
 };
