@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mums Mall",
-  "category": "Retail",
-  "description": "Mums Mall is a trusted Retail located at Sco 149, 150, Madhya Marg, Sector 9 - C, Sector 9, Chandigarh, 160009, India.",
-  "address": "Sco 149, 150, Madhya Marg, Sector 9 - C, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 99157 20029",
+  "name": "Cowboy Rodeo CAFE LOUNGE & BAR",
+  "category": "Food & Beverage",
+  "description": "Cowboy Rodeo CAFE LOUNGE & BAR is a trusted Food & Beverage located at Market Building, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "Market Building, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 99152 14555",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Browse our selection of retail products."
+      "name": "Cafe Dining",
+      "description": "Enjoy meals and drinks in a lounge setting."
     },
     {
-      "name": "Store Access",
-      "description": "Visit our location in Sector 9, Chandigarh."
+      "name": "Bar Service",
+      "description": "Visit our bar for beverages at the Market Building."
     }
   ]
 };
