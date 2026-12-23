@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kohinoor Tailors Kohinoor world",
-  "category": "Other",
-  "description": "Kohinoor Tailors Kohinoor world is a trusted Other located at S.C.O. 53 54-55, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India.",
-  "address": "S.C.O. 53 54-55, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India",
-  "phone": "+91 82890 02224",
+  "name": "Mr. Darji",
+  "category": "Retail",
+  "description": "Mr. Darji is a trusted Retail located at Showroom no 0036, SCO 35-36, near District Court, Bridge Market, 17C, Sector 17, Chandigarh, 160017, India.",
+  "address": "Showroom no 0036, SCO 35-36, near District Court, Bridge Market, 17C, Sector 17, Chandigarh, 160017, India",
+  "phone": "+91 98884 88811",
   "hours": "",
   "services": [
     {
-      "name": "Custom Stitching",
-      "description": "Tailor-made garment creation."
-    },
-    {
-      "name": "Alterations",
-      "description": "Adjustments for existing clothing."
+      "name": "In-Store Shopping",
+      "description": "Browse and purchase a range of goods in person."
     }
   ]
 };
