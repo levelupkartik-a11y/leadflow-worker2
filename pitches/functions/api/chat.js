@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "online grocery store chandigarh kariyana panchkula mohali",
+  "name": "Birbhan Grocery Store",
   "category": "Retail",
-  "description": "online grocery store chandigarh kariyana panchkula mohali is a trusted Retail located at SCF 152, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCF 152, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98555 36358",
+  "description": "Birbhan Grocery Store is a trusted Retail located at Main Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
+  "address": "Main Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 91157 98675",
   "hours": "",
   "services": [
     {
-      "name": "Grocery Retail",
-      "description": "We offer a wide selection of grocery items for your daily needs."
-    },
-    {
-      "name": "Local Delivery & Pickup",
-      "description": "Conveniently located at Subzi Mandi, Sector 26, Chandigarh for easy shopping."
+      "name": "Retail Groceries",
+      "description": "Find your daily household grocery essentials conveniently located in Sector 26, Chandigarh."
     }
   ]
 };
