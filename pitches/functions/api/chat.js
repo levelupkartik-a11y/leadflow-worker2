@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "S.K. Jewellers",
+  "name": "Sunny Suiting shirting custom tailoring",
   "category": "Retail",
   "description": "",
-  "address": "Booth No-182, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98883 65905",
+  "address": "SCO 288, d, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 97804 62247",
   "hours": "",
   "services": [
     {
-      "name": "Fine Jewellery",
-      "description": "Gold, diamond, and precious gem pieces crafted to timeless designs"
+      "name": "Custom Suits",
+      "description": "Made-to-measure suits crafted from selected fabrics for a personalized fit."
+    },
+    {
+      "name": "Tailored Shirts",
+      "description": "Shirts stitched to your exact measurements with attention to detail."
+    },
+    {
+      "name": "Alterations",
+      "description": "Professional alterations to improve fit of existing garments."
     }
   ]
 };
