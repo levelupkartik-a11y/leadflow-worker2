@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Golden Glow Spa CHD",
+  "name": "Red Wine Luxury Spa",
   "category": "Beauty & Personal Care",
-  "description": "Golden Glow Spa CHD is a trusted Beauty & Personal Care located at 1st Floor, SCO 4,5, above Yo China Restaurant, 9D, Chandigarh, 160009, India.",
-  "address": "1st Floor, SCO 4,5, above Yo China Restaurant, 9D, Chandigarh, 160009, India",
-  "phone": "+91 72980 00808",
+  "description": "Red Wine Luxury Spa is a trusted Beauty & Personal Care located at Sco 161-162, Ground floor, Sector 8C, Chandigarh, 160009, India.",
+  "address": "Sco 161-162, Ground floor, Sector 8C, Chandigarh, 160009, India",
+  "phone": "+91 82890 70430",
   "hours": "",
   "services": [
     {
-      "name": "Personal Care",
-      "description": "Dependable services for your beauty and wellness needs."
+      "name": "Spa Treatments",
+      "description": "Relaxing body and facial therapies. Described under the luxury spa brand."
     },
     {
-      "name": "Beauty Treatments",
-      "description": "Professional care tailored to your personal requirements."
+      "name": "Personal Care",
+      "description": "General beauty services. Located in Sector 8C, Chandigarh."
     }
   ]
 };
