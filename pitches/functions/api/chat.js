@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Suresh Auto Service Janata Colony",
-  "category": "Automotive",
-  "description": "Suresh Auto Service Janata Colony is a trusted Automotive located at near Pawan Jawalers, Janta Colony, Sector 9, Nayagaon, Chandigarh, Punjab 160009, India.",
-  "address": "near Pawan Jawalers, Janta Colony, Sector 9, Nayagaon, Chandigarh, Punjab 160009, India",
-  "phone": "+91 75088 65350",
+  "name": "FSK MOTORS",
+  "category": "Home Services",
+  "description": "FSK MOTORS is a trusted Home Services located at SCO 22/3, Block C, Sector 27, Chandigarh, 160019, India.",
+  "address": "SCO 22/3, Block C, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 82849 20202",
   "hours": "",
   "services": [
     {
-      "name": "General Automotive Service",
-      "description": "Full-service auto care for sedans and hatchbacks."
-    },
-    {
-      "name": "Vehicle Maintenance",
-      "description": "Routine checks to keep your car running smoothly."
+      "name": "General Home Solutions",
+      "description": "We provide general assistance and solutions for your household needs in Chandigarh."
     }
   ]
 };
