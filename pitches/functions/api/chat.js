@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Arman plumber",
+  "name": "Golu Plumber",
   "category": "Home Services",
-  "description": "Arman plumber is a trusted Home Services located at House no 2621, Block A, Sector 49, Chandigarh, 160047, India.",
-  "address": "House no 2621, Block A, Sector 49, Chandigarh, 160047, India",
-  "phone": "+91 62831 02989",
+  "description": "Golu Plumber is a trusted Home Services located at House no 2621, Sector 49C, Sector 49, Chandigarh, 160047, India.",
+  "address": "House no 2621, Sector 49C, Sector 49, Chandigarh, 160047, India",
+  "phone": "+91 70610 89847",
   "hours": "",
   "services": [
     {
-      "name": "Home Plumbing Services",
-      "description": "Professional plumbing and repair services for your home needs."
+      "name": "General Plumbing",
+      "description": "Professional plumbing services for your home needs."
     }
   ]
 };
