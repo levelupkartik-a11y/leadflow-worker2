@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Tillie's unisex salon",
-  "category": "Health & Wellness",
-  "description": "Tillie's unisex salon is a trusted Health & Wellness located at PQQX+JC7, 8B, Sector 8, Chandigarh, 160009, India.",
-  "address": "PQQX+JC7, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 84272 13787",
+  "name": "Betty & May's",
+  "category": "Food & Beverage",
+  "description": "Betty & May's is a trusted Food & Beverage located at 8B, Sector 8, Chandigarh, 160009, India.",
+  "address": "8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 86997 78870",
   "hours": "",
   "services": [
     {
-      "name": "Unisex Hair Services",
-      "description": "Professional haircutting and styling for men and women."
+      "name": "Dine-in",
+      "description": "Enjoy meals in a relaxed environment."
     },
     {
-      "name": "Wellness Treatments",
-      "description": "Relaxing services focused on general health and wellness."
+      "name": "Takeaway",
+      "description": "Order food to go with convenient packaging."
     }
   ]
 };
