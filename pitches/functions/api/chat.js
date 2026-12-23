@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Arora Medicine Centre",
-  "category": "Health & Wellness",
-  "description": "Arora Medicine Centre is a trusted Health & Wellness located at Booth No 16, Sector 7-C, Sector 26, Chandigarh, 160019, India.",
-  "address": "Booth No 16, Sector 7-C, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 87259 19228",
+  "name": "DISHAPHARMA CARE PVT LTD",
+  "category": "Other",
+  "description": "DISHAPHARMA CARE PVT LTD is a trusted Other located at grain market, SCF 298, SECTOR 26, Sector 26, Chandigarh, 160019, India.",
+  "address": "grain market, SCF 298, SECTOR 26, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 99883 68066",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness Products",
-      "description": "Providing reliable health and wellness items to support your daily well-being."
-    },
-    {
-      "name": "Medicine and Pharmacy Support",
-      "description": "Essential medical supplies and remedies available at our Chandigarh location."
+      "name": "General Services",
+      "description": "Reliable and professional services offered at our Chandigarh location."
     }
   ]
 };
