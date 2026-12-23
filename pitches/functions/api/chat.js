@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "MEGASTAR LAW ASSOCIATES",
-  "category": "Other",
-  "description": "MEGASTAR LAW ASSOCIATES is a trusted Other located at 158, 9B, Sector 9, Chandigarh, 160009, India.",
-  "address": "158, 9B, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 98885 14798",
+  "name": "Rannvijay Realty",
+  "category": "Professional Services",
+  "description": "Rannvijay Realty is a trusted Professional Services located at SCO-145/146, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "SCO-145/146, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 84110 00001",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Real Estate Consultation",
+      "description": "Professional guidance on buying, selling, and investing in property."
+    },
+    {
+      "name": "Property Buying & Selling Assistance",
+      "description": "Full support throughout the transaction process, from listing to closing."
+    },
+    {
+      "name": "Investment Analysis",
+      "description": "Assessment of property investment opportunities and market trends."
+    }
+  ]
 };
     
     const systemPrompt = {
