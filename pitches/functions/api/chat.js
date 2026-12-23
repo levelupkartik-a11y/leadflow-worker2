@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "National Bakery",
-  "category": "Food & Beverage",
-  "description": "National Bakery is a trusted Food & Beverage located at booth number 9, 10, sec19D, Chandigarh 160019, India.",
-  "address": "booth number 9, 10, sec19D, Chandigarh 160019, India",
-  "phone": "+91 98888 88419",
+  "name": "online grocery store chandigarh kariyana panchkula mohali",
+  "category": "Retail",
+  "description": "online grocery store chandigarh kariyana panchkula mohali is a trusted Retail located at SCF 152, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCF 152, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98555 36358",
   "hours": "",
   "services": [
     {
-      "name": "Bakery Items",
-      "description": "Freshly prepared food and beverages available on-site."
+      "name": "Grocery Retail",
+      "description": "We offer a wide selection of grocery items for your daily needs."
     },
     {
-      "name": "Food Service",
-      "description": "Serving customers at our specific booth location in Chandigarh."
+      "name": "Local Delivery & Pickup",
+      "description": "Conveniently located at Subzi Mandi, Sector 26, Chandigarh for easy shopping."
     }
   ]
 };
