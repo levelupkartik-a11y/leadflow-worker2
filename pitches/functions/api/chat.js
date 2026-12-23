@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Classic 44",
+  "name": "Vita Booth 26",
   "category": "Food & Beverage",
-  "description": "Classic 44 is a trusted Food & Beverage located at SCO 37, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "SCO 37, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "+91 82848 58019",
+  "description": "Vita Booth 26 is a trusted Food & Beverage located at gate no 3, vita booth, near police line, Timber Market, Sector 26, Chandigarh, 160019, India.",
+  "address": "gate no 3, vita booth, near police line, Timber Market, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 95015 83070",
   "hours": "",
   "services": [
     {
-      "name": "Dine-In Service",
-      "description": "Enjoy your meal at our convenient location in Sector 19."
-    },
-    {
-      "name": "Takeaway Options",
-      "description": "Grab your favourite items to go from our counter."
+      "name": "Food & Beverage",
+      "description": "Serving local food and drinks in Sector 26."
     }
   ]
 };
