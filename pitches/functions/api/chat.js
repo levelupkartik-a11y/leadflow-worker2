@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Verma Electronics",
+  "name": "National Electronics",
   "category": "Retail",
-  "description": "Verma Electronics is a trusted Retail located at Shop No 333, BDC Shitla Mata Mandir, Phase 1, Transport Area, Sector 26, Chandigarh, 160019, India.",
-  "address": "Shop No 333, BDC Shitla Mata Mandir, Phase 1, Transport Area, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98780 26526",
+  "description": "National Electronics is a trusted Retail located at 230, Madhya Marg, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
+  "address": "230, Madhya Marg, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
+  "phone": "+91 98889 96549",
   "hours": "",
   "services": [
     {
-      "name": "Electronics Retail",
-      "description": "Browse our selection of quality electronic items and accessories available at our store."
+      "name": "Retail Electronics",
+      "description": "Browse a wide selection of electronics at our Chandigarh storefront."
+    },
+    {
+      "name": "In-Store Shopping",
+      "description": "Visit our physical location on Madhya Marg for all your retail electronics purchases."
     }
   ]
 };
