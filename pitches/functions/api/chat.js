@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Arjun Shukla Chandigarh Office",
+  "name": "Ratta & Associates",
   "category": "Professional Services",
-  "description": "Advocate Arjun Shukla Chandigarh Office is a trusted Professional Services located at H No 221, Sector 9C, Sector 9, Chandigarh, 160009, India.",
-  "address": "H No 221, Sector 9C, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 98788 06777",
+  "description": "Ratta & Associates is a trusted Professional Services located at 352 D, Sector 9, Chandigarh, 160009, India.",
+  "address": "352 D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 98154 60073",
   "hours": "",
   "services": [
     {
-      "name": "Legal Representation",
-      "description": "Professional advocacy services for various legal matters."
+      "name": "Professional Consultation",
+      "description": "Expert advice tailored to your specific business needs."
     },
     {
-      "name": "Legal Consultation",
-      "description": "Direct advice on legal issues and case strategies."
+      "name": "Office Support",
+      "description": "Reliable administrative and operational assistance."
     }
   ]
 };
