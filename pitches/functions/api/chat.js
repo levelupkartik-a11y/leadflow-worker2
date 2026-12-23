@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rama Provision Store",
+  "name": "Drinks & Co.",
   "category": "Retail",
   "description": "",
-  "address": "BOOTH NUMBER-6&7, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 90419 42790",
+  "address": "inner market, SCF 18, adjoining Dayal Opticals, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 80548 00786",
   "hours": "",
-  "services": [
-    {
-      "name": "Daily Essentials",
-      "description": "Fresh vegetables, grains, and household items for everyday needs."
-    },
-    {
-      "name": "Snacks & Beverages",
-      "description": "Quick bites and drinks to keep you energized while you shop."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
