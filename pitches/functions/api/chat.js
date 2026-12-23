@@ -76,28 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rannvijay Realty",
-  "category": "Professional Services",
-  "description": "",
-  "address": "SCO-145/146, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 84110 00001",
+  "name": "School of IELTS",
+  "category": "Education",
+  "description": "School of IELTS is a trusted Education located at Top Floor, SCO 167-168, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India.",
+  "address": "Top Floor, SCO 167-168, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98782 11211",
   "hours": "",
   "services": [
     {
-      "name": "Property Buying",
-      "description": "Guided assistance to find and purchase homes that match your budget and preferences."
+      "name": "IELTS Classroom Courses",
+      "description": "Live classes covering all IELTS modules with expert guidance"
     },
     {
-      "name": "Property Selling",
-      "description": "Strategic marketing and negotiation to sell your property quickly at optimal price."
-    },
-    {
-      "name": "Leasing Services",
-      "description": "Help locating rental homes and managing lease agreements with tenants."
-    },
-    {
-      "name": "Property Management",
-      "description": "Full‑service management covering maintenance, rent collection, and tenant relations."
+      "name": "Mock Test Sessions",
+      "description": "Full-length practice tests with detailed feedback to improve performance"
     }
   ]
 };
