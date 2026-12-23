@@ -76,28 +76,32 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Next Gen Homeopathic Clinic- Best Homeopathy Doctor | Thyroid | Diabetics |Cervical Pain| Skin & hairs Homeopathy Treatment",
+  "name": "Dr Ivy Sandhu Skin, Hair, LASER, Cosmetology & Hair Transplant Clinic",
   "category": "Health & Wellness",
-  "description": "Next Gen Homeopathic Clinic- Best Homeopathy Doctor | Thyroid | Diabetics |Cervical Pain| Skin & hairs Homeopathy Treatment is a trusted Health & Wellness located at 2881, Sector 40C, Sector 40D, Chandigarh, 160036, India.",
-  "address": "2881, Sector 40C, Sector 40D, Chandigarh, 160036, India",
-  "phone": "+91 73409 43231",
+  "description": "Dr Ivy Sandhu Skin, Hair, LASER, Cosmetology & Hair Transplant Clinic is a trusted Health & Wellness located at No. 156 Sector 27A, Chandigarh 160019, India.",
+  "address": "No. 156 Sector 27A, Chandigarh 160019, India",
+  "phone": "+91 81050 91125",
   "hours": "",
   "services": [
     {
-      "name": "Thyroid Treatment",
-      "description": "Specialized homeopathic care for thyroid disorders and hormonal balance."
+      "name": "Skin Care",
+      "description": "Professional dermatology services for healthy, clear skin."
     },
     {
-      "name": "Diabetes Care",
-      "description": "Natural management strategies for diabetic patients to improve overall health."
+      "name": "Hair Transplant",
+      "description": "Specialized hair restoration procedures for visible results."
     },
     {
-      "name": "Cervical Pain Relief",
-      "description": "Targeted treatments to alleviate neck pain and improve mobility."
+      "name": "Laser Treatment",
+      "description": "Advanced laser therapy for various cosmetic concerns."
     },
     {
-      "name": "Skin and Hair Therapy",
-      "description": "Effective homeopathic solutions for various skin and hair concerns."
+      "name": "Cosmetology",
+      "description": "Aesthetic treatments designed to enhance your natural look."
+    },
+    {
+      "name": "Hair Care",
+      "description": "Comprehensive solutions for hair health and growth."
     }
   ]
 };
