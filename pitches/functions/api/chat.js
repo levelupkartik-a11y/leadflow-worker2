@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bansal Traders",
-  "category": "Food & Beverage",
-  "description": "Bansal Traders is a trusted Food & Beverage located at Ground Floor, grain market, SCF 91, near Satsang Bhawan, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
-  "address": "Ground Floor, grain market, SCF 91, near Satsang Bhawan, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 77173 50391",
+  "name": "Sabzi Mandi Sector 26",
+  "category": "Other",
+  "description": "Sabzi Mandi Sector 26 is a trusted Other located at Shop no 12, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
+  "address": "Shop no 12, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98727 44698",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Offerings",
-      "description": "Quality food and beverage products available at our Chandigarh location."
+      "name": "Vegetable Sales",
+      "description": "Purchase fresh vegetables at our local shop."
     }
   ]
 };
