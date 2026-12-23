@@ -76,16 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Golu Plumber",
+  "name": "Anwar Plumber",
   "category": "Home Services",
-  "description": "Golu Plumber is a trusted Home Services located at House no 2621, Sector 49C, Sector 49, Chandigarh, 160047, India.",
-  "address": "House no 2621, Sector 49C, Sector 49, Chandigarh, 160047, India",
-  "phone": "+91 70610 89847",
+  "description": "Anwar Plumber is a trusted Home Services located at 2534/1, near Velly of animals park, Sector 49C, Sector 49, Chandigarh, 160047, India.",
+  "address": "2534/1, near Velly of animals park, Sector 49C, Sector 49, Chandigarh, 160047, India",
+  "phone": "+91 78887 02496",
   "hours": "",
   "services": [
     {
-      "name": "General Plumbing",
-      "description": "Professional plumbing services for your home needs."
+      "name": "Leak Repair",
+      "description": "Fixing water leaks to prevent damage and water waste."
+    },
+    {
+      "name": "Drain Cleaning",
+      "description": "Removing blockages to restore proper flow and avoid backups."
+    },
+    {
+      "name": "Pipe Installation",
+      "description": "Installing new pipes for water supply and drainage systems."
+    },
+    {
+      "name": "Emergency Service",
+      "description": "24/7 support for urgent plumbing problems."
     }
   ]
 };
