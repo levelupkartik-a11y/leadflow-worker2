@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brothers Amritsari Kulcha Hub",
+  "name": "Boom Box Cafe",
   "category": "Food & Beverage",
-  "description": "Brothers Amritsari Kulcha Hub is a trusted Food & Beverage located at Madhya Marg, behind Bharat Petrol Pump, 9C, Sector 9, Chandigarh, 160009, India.",
-  "address": "Madhya Marg, behind Bharat Petrol Pump, 9C, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 88474 84215",
+  "description": "Boom Box Cafe is a trusted Food & Beverage located at 35-36, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "35-36, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 82690 00046",
   "hours": "",
-  "services": [
-    {
-      "name": "Amritsari Kulcha",
-      "description": "Fluffy kulchas stuffed with spicy potato or paneer, served hot."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
