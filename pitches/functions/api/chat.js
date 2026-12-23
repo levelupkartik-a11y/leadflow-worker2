@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Arch Dental",
-  "category": "Health & Wellness",
-  "description": "Arch Dental is a trusted Health & Wellness located at Arch Dental S.C.F - 17 - First Floor Sector 9-D (inner market, Chandigarh 160009, India.",
-  "address": "Arch Dental S.C.F - 17 - First Floor Sector 9-D (inner market, Chandigarh 160009, India",
-  "phone": "+91 70873 96009",
+  "name": "ABN Stores",
+  "category": "Retail",
+  "description": "ABN Stores is a trusted Retail located at SCF 18, Inner Market, 9D, Chandigarh, 160009, India.",
+  "address": "SCF 18, Inner Market, 9D, Chandigarh, 160009, India",
+  "phone": "+91 97802 34545",
   "hours": "",
   "services": [
     {
-      "name": "General Dental Care",
-      "description": "Professional dental exams, cleanings, and preventative care for your oral health."
+      "name": "Daily Essentials",
+      "description": "We stock groceries, household items, and everyday essentials for quick and easy shopping."
     },
     {
-      "name": "Health & Wellness Consultations",
-      "description": "Dedicated dental health and wellness services tailored to your individual needs."
+      "name": "Convenient Shopping",
+      "description": "Our store layout makes it easy to find what you need in minutes."
+    },
+    {
+      "name": "Community Hub",
+      "description": "We support local communities by offering seasonal promotions and community events."
     }
   ]
 };
