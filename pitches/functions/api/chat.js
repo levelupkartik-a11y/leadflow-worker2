@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Original Harman Tailors",
-  "category": "Retail",
-  "description": "Original Harman Tailors is a trusted Retail located at SCO 4-5, First Floor A, Sector 17B Above SBI Treasury Branch, Chandigarh 160017, India.",
-  "address": "SCO 4-5, First Floor A, Sector 17B Above SBI Treasury Branch, Chandigarh 160017, India",
-  "phone": "+91 98722 03100",
+  "name": "BeDi taylors & Co",
+  "category": "Other",
+  "description": "BeDi taylors & Co is a trusted Other located at Sco 57-58-59, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India.",
+  "address": "Sco 57-58-59, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India",
+  "phone": "+91 98155 00965",
   "hours": "",
   "services": [
     {
-      "name": "Custom Tailoring",
-      "description": "We create bespoke suits, shirts, and trousers tailored to your measurements for a perfect fit."
+      "name": "Local Services",
+      "description": "We provide reliable support to clients in the Chandigarh area."
     },
     {
-      "name": "Alterations",
-      "description": "Our alteration specialists adjust length, waist, sleeves, and hems to meet your exact preferences."
-    },
-    {
-      "name": "Suit Repairs",
-      "description": "We repair buttons, zippers, and seams, extending the life of your wardrobe."
+      "name": "On-site Assistance",
+      "description": "Visit our Shop Plaza office for direct help and guidance."
     }
   ]
 };
