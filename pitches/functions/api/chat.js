@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dalbir Plumber",
+  "name": "Irfan plumber",
   "category": "Home Services",
-  "description": "Dalbir Plumber is a trusted Home Services located at Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India.",
-  "address": "Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India",
-  "phone": "+91 98880 56235",
+  "description": "Irfan plumber is a trusted Home Services located at ४९ D, Sector 50, Chandigarh, 160047, India.",
+  "address": "४९ D, Sector 50, Chandigarh, 160047, India",
+  "phone": "+91 82944 95386",
   "hours": "",
   "services": [
     {
-      "name": "Plumbing Repairs",
-      "description": "Professional repair services for all your household plumbing issues."
-    },
-    {
-      "name": "Pipe Maintenance",
-      "description": "Reliable maintenance checks to keep your water systems running smoothly."
+      "name": "Home Services",
+      "description": "Professional home services provided locally in Chandigarh."
     }
   ]
 };
