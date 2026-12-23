@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gem furniture",
-  "category": "Retail",
-  "description": "Gem furniture is a trusted Retail located at Showroom no.30, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "Showroom no.30, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 86990 36077",
+  "name": "BOMBAY TAILORS",
+  "category": "Other",
+  "description": "BOMBAY TAILORS is a trusted Other located at Shop No, 3, Shitla Mata Mandir, B.d.c, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
+  "address": "Shop No, 3, Shitla Mata Mandir, B.d.c, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98885 37636",
   "hours": "",
   "services": []
 };
