@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Flymiles Visa Consultants",
-  "category": "Professional Services",
+  "name": "Masalchi",
+  "category": "Food & Beverage",
   "description": "",
-  "address": "First Floor, SCO 273, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 99924 18998",
+  "address": "Hotel Icon, SCO 58, Union bank Of India, SCO 58, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 95011 13907",
   "hours": "",
   "services": []
 };
