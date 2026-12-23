@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. Rachna's Skin Clinic, Chandigarh",
-  "category": "Health & Wellness",
+  "name": "Sachdeva's - 8",
+  "category": "Retail",
   "description": "",
-  "address": "SCO 27, Second Floor, Inner Market, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 98148 16614",
+  "address": "Booth No, 44 & 71, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98157 65433",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Product Sales",
+      "description": "Browse and purchase a curated selection of items at our booth."
+    },
+    {
+      "name": "Customer Assistance",
+      "description": "Our staff helps you find the right product quickly."
+    }
+  ]
 };
     
     const systemPrompt = {
