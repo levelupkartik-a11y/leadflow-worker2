@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NABOBS",
+  "name": "Khokha",
   "category": "Food & Beverage",
-  "description": "NABOBS is a trusted Food & Beverage located at SCS 2, Inner Market, Sector 9D, Chandigarh, 160009, India.",
-  "address": "SCS 2, Inner Market, Sector 9D, Chandigarh, 160009, India",
-  "phone": "+91 70879 73294",
+  "description": "Khokha is a trusted Food & Beverage located at Booth No 123, Madhya Marg, Sector 9 c, Sector 17, Chandigarh, 160009, India.",
+  "address": "Booth No 123, Madhya Marg, Sector 9 c, Sector 17, Chandigarh, 160009, India",
+  "phone": "+91 82840 14000",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "Enjoy your favorite meals at our Inner Market location."
-    },
-    {
-      "name": "Beverages",
-      "description": "Refresh yourself with our selection of drinks."
+      "name": "Food & Beverage Service",
+      "description": "We provide a range of snacks, meals, and drinks at our booth."
     }
   ]
 };
