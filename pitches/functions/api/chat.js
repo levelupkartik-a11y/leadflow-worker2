@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Garg & Co. Furniture Store",
+  "name": "Gem furniture",
   "category": "Retail",
-  "description": "Garg & Co. Furniture Store is a trusted Retail located at 13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "13, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 98140 10929",
+  "description": "Gem furniture is a trusted Retail located at Showroom no.30, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "Showroom no.30, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 86990 36077",
   "hours": "",
-  "services": [
-    {
-      "name": "Retail Furniture",
-      "description": "Explore our selection of quality furniture pieces available at our Chandigarh location."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
