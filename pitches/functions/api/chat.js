@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Arman plumber",
+  "name": "MD MOMIN plumber",
   "category": "Home Services",
-  "description": "Arman plumber is a trusted Home Services located at House no 2621, Block A, Sector 49, Chandigarh, 160047, India.",
-  "address": "House no 2621, Block A, Sector 49, Chandigarh, 160047, India",
-  "phone": "+91 62831 02989",
+  "description": "MD MOMIN plumber is a trusted Home Services located at Small Flats, 1078 /A, Dhanas, Chandigarh, 160025, India.",
+  "address": "Small Flats, 1078 /A, Dhanas, Chandigarh, 160025, India",
+  "phone": "+91 98783 90480",
   "hours": "",
   "services": []
 };
