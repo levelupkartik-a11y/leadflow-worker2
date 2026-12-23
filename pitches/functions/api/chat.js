@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Own Spa Chandigarh",
+  "name": "Pyramid Spa",
   "category": "Beauty & Personal Care",
-  "description": "Own Spa Chandigarh is a trusted Beauty & Personal Care located at Sco 161, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160008, India.",
-  "address": "Sco 161, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160008, India",
-  "phone": "+91 99884 75916",
+  "description": "Pyramid Spa is a trusted Beauty & Personal Care located at Sco 108, Madhya Marg, Sector 8C, Sector 62, Chandigarh, 160009, India.",
+  "address": "Sco 108, Madhya Marg, Sector 8C, Sector 62, Chandigarh, 160009, India",
+  "phone": "+91 97808 11100",
   "hours": "",
   "services": []
 };
