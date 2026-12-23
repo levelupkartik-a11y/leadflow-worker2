@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "StudioB2 Unisex Luxury Salon",
-  "category": "Beauty & Personal Care",
+  "name": "Dr. Rachna's Skin Clinic, Chandigarh",
+  "category": "Health & Wellness",
   "description": "",
-  "address": "Studio B2, Unisex Luxury Salon Bliss & Beyond, SCF-11, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 98160 78000",
+  "address": "SCO 27, Second Floor, Inner Market, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98148 16614",
   "hours": "",
   "services": []
 };
