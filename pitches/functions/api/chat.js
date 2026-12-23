@@ -76,28 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "✅𝗦𝗶𝗻𝗴𝗵 𝗞𝗲𝘆𝘀 - Duplicate Key Maker | Flip Key | Sensor Key | Computerized Keys in Mohali",
-  "category": "Other",
-  "description": "✅𝗦𝗶𝗻𝗴𝗵 𝗞𝗲𝘆𝘀 - Duplicate Key Maker | Flip Key | Sensor Key | Computerized Keys in Mohali is a trusted Other located at Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India.",
-  "address": "Shop 166, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India",
-  "phone": "+91 98882 81520",
+  "name": "Ajay Singh Key Maker",
+  "category": "Home Services",
+  "description": "Ajay Singh Key Maker is a trusted Home Services located at Bay Shop No. 95, Sector 27-D, Sector 27D, Sector 27 D, Sector 27, Chandigarh, 160019, India.",
+  "address": "Bay Shop No. 95, Sector 27-D, Sector 27D, Sector 27 D, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 88727 35789",
   "hours": "",
   "services": [
     {
-      "name": "Duplicate Key Maker",
-      "description": "Quickly create exact copies of your existing keys."
-    },
-    {
-      "name": "Flip Key",
-      "description": "Modern flip key customization and creation."
-    },
-    {
-      "name": "Sensor Key",
-      "description": "Advanced sensor key solutions for secure access."
-    },
-    {
-      "name": "Computerized Keys",
-      "description": "Precision-coded keys for high-security systems."
+      "name": "Key Making",
+      "description": "Professional key cutting services for homes and vehicles."
     }
   ]
 };
