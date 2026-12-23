@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Oranze Spa",
-  "category": "Health & Wellness",
-  "description": "Oranze Spa is a trusted Health & Wellness located at Sco 161-162, near Volt Fitness, Sector 8C, Sector 8, Chandigarh, 160009, India.",
-  "address": "Sco 161-162, near Volt Fitness, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 70870 71110",
+  "name": "Naushad hair salon",
+  "category": "Food & Beverage",
+  "description": "Naushad hair salon is a trusted Food & Beverage located at Booth No 29, Sector 18-C, Gandhi Market, Chandigarh, 160018, India.",
+  "address": "Booth No 29, Sector 18-C, Gandhi Market, Chandigarh, 160018, India",
+  "phone": "+91 98146 96928",
   "hours": "",
-  "services": [
-    {
-      "name": "Health and Wellness",
-      "description": "Professional wellness services designed to help you relax and rejuvenate."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
