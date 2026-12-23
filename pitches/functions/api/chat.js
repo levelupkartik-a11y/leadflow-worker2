@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Sabir Singh",
+  "name": "Office of Amanpreet Singh (Advocate)",
   "category": "Professional Services",
   "description": "",
-  "address": "House Number 149, Sector 8A, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 99157 69878",
+  "address": "House No. 77, Sector 8A, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 81462 81977",
   "hours": "",
-  "services": [
-    {
-      "name": "Legal Consultation",
-      "description": "Personalized advice on civil, criminal, and family law matters"
-    },
-    {
-      "name": "Litigation Representation",
-      "description": "Full representation in courts for disputes and legal proceedings"
-    },
-    {
-      "name": "Document Drafting",
-      "description": "Preparation of contracts, agreements, and legal documents"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
