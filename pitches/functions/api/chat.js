@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NAV Technocrats Private Limited",
-  "category": "Professional Services",
-  "description": "NAV Technocrats Private Limited is a trusted Professional Services located at SCO 52-53, Second floor , Cabin, 207, Madhya Marg, 9D, Chandigarh, 160009, India.",
-  "address": "SCO 52-53, Second floor , Cabin, 207, Madhya Marg, 9D, Chandigarh, 160009, India",
-  "phone": "+91 84274 11433",
+  "name": "Guru Nanak Auto Repair",
+  "category": "Home Services",
+  "description": "Guru Nanak Auto Repair is a trusted Home Services located at Booth no. 96, Sector-09, Panchkula, Haryana 134113, India.",
+  "address": "Booth no. 96, Sector-09, Panchkula, Haryana 134113, India",
+  "phone": "+91 76269 65535",
   "hours": "",
   "services": [
     {
-      "name": "General Professional Consulting",
-      "description": "We provide core professional services tailored to your specific business needs."
+      "name": "Vehicle Maintenance",
+      "description": "Comprehensive care for your car in Panchkula."
+    },
+    {
+      "name": "Auto Services",
+      "description": "General repairs and service support."
     }
   ]
 };
