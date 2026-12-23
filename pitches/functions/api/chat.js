@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Electrical Works || Electrician in Chandigarh || HOME SERVICES",
-  "category": "Home Services",
-  "description": "Electrical Works || Electrician in Chandigarh || HOME SERVICES is a trusted Home Services located at 3000, 23C, Sector 23, Chandigarh, 160023, India.",
-  "address": "3000, 23C, Sector 23, Chandigarh, 160023, India",
-  "phone": "+91 79730 60764",
+  "name": "Khursheed Electronic And Electrical",
+  "category": "Retail",
+  "description": "Khursheed Electronic And Electrical is a trusted Retail located at Booth Number 7, near Masjid Bapu Dham Colony, B.D. Colony, Transport Area, Sector 26, Chandigarh, 160019, India.",
+  "address": "Booth Number 7, near Masjid Bapu Dham Colony, B.D. Colony, Transport Area, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 84456 22698",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Retail Shopping",
+      "description": "Visit our store for electronic and electrical products."
+    }
+  ]
 };
     
     const systemPrompt = {
