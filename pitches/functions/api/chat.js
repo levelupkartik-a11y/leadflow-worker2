@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Canyon Spa",
+  "name": "The One Spa",
   "category": "Beauty & Personal Care",
-  "description": "Canyon Spa is a trusted Beauty & Personal Care located at First Floor, Luxury Spa & Foot Therapy, Sco 64/65, Sector 8C, Sector 8, Chandigarh, 160009, India.",
-  "address": "First Floor, Luxury Spa & Foot Therapy, Sco 64/65, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 90564 86465",
+  "description": "The One Spa is a trusted Beauty & Personal Care located at Sco No 82-83 Ground Floor, Madhya Marg, near HDFC Bank, Sector 8C, Chandigarh, 160009, India.",
+  "address": "Sco No 82-83 Ground Floor, Madhya Marg, near HDFC Bank, Sector 8C, Chandigarh, 160009, India",
+  "phone": "+91 78320 07832",
   "hours": "",
-  "services": [
-    {
-      "name": "Spa Treatments",
-      "description": "Relaxing massages and body treatments designed to relieve stress and rejuvenate the skin."
-    },
-    {
-      "name": "Foot Therapy",
-      "description": "Specialized foot care to soothe tired feet and improve circulation."
-    },
-    {
-      "name": "Beauty Services",
-      "description": "Professional grooming, facials, and skin care tailored to your individual needs."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
