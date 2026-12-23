@@ -76,28 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NISHANT PLUMBER",
-  "category": "Home Services",
-  "description": "NISHANT PLUMBER is a trusted Home Services located at 15D, Sector 15, Plumbing, Chandigarh, 160015, India.",
-  "address": "15D, Sector 15, Plumbing, Chandigarh, 160015, India",
-  "phone": "+91 97819 89730",
+  "name": "𝗔 𝗧𝗼 𝗭 𝗸𝗲𝘆𝘀 - Best Key Maker | Duplicate Key Maker | Flip Key | Car Key Maker in Chandigarh",
+  "category": "Other",
+  "description": "𝗔 𝗧𝗼 𝗭 𝗸𝗲𝘆𝘀 - Best Key Maker | Duplicate Key Maker | Flip Key | Car Key Maker in Chandigarh is a trusted Other located at Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India.",
+  "address": "Booth No. 146, Bhagat Singh Market, near by Government Model High School, Sector 22D, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 83603 76236",
   "hours": "",
   "services": [
     {
-      "name": "Leak Repair",
-      "description": "Repairing pipe leaks quickly to prevent water damage."
+      "name": "Key Duplication",
+      "description": "Create accurate copies of your existing keys with precision."
     },
     {
-      "name": "Drain Cleaning",
-      "description": "Clearing clogged drains using modern equipment."
+      "name": "Car Key Making",
+      "description": "Specialized services for creating new car keys."
     },
     {
-      "name": "Faucet Installation",
-      "description": "Installing and replacing faucets for efficient water use."
-    },
-    {
-      "name": "Pipe Replacement",
-      "description": "Replacing old pipes with durable materials for long-term reliability."
+      "name": "Flip Key Cutting",
+      "description": "Professional cutting for flip-style keys."
     }
   ]
 };
