@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Opulence Spa & Beauty",
-  "category": "Beauty & Personal Care",
-  "description": "Opulence Spa & Beauty is a trusted Beauty & Personal Care located at 1st Floor, Sco, no. 12, Madhya Marg, above House of Jhonson, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "1st Floor, Sco, no. 12, Madhya Marg, above House of Jhonson, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 99155 53339",
+  "name": "Sonu Hair Dresser",
+  "category": "Food & Beverage",
+  "description": "Sonu Hair Dresser is a trusted Food & Beverage located at Shop No 367, phase-1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
+  "address": "Shop No 367, phase-1, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 99883 25384",
   "hours": "",
   "services": [
     {
-      "name": "Spa Treatments",
-      "description": "Relaxing spa services designed for comfort and care."
-    },
-    {
-      "name": "Beauty Services",
-      "description": "Professional beauty treatments for personal care."
+      "name": "Dining",
+      "description": "Enjoy food and beverages at our Sector 26 location."
     }
   ]
 };
