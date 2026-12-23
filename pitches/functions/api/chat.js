@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Band Box",
-  "category": "Other",
-  "description": "Band Box is a trusted Other located at City Center, S.C.O. No. 295, Sector 35D, Chandigarh, 160022, India.",
-  "address": "City Center, S.C.O. No. 295, Sector 35D, Chandigarh, 160022, India",
-  "phone": "+91 97817 81781",
+  "name": "JAYVIKRANT JAGYALAL SAKET STORE",
+  "category": "Health & Wellness",
+  "description": "",
+  "address": "GROUND FLOOR, SCO 23, near ALLEN INSTITUTE, 35A, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 97559 59426",
   "hours": "",
   "services": []
 };
