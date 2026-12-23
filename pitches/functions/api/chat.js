@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "CHANDIGARH PAINTER SERVICE",
+  "name": "Narayan house painting in Chandigarh",
   "category": "Home Services",
-  "description": "CHANDIGARH PAINTER SERVICE is a trusted Home Services located at Sector 11-A, Sector 11, Chandigarh, 160011, India.",
-  "address": "Sector 11-A, Sector 11, Chandigarh, 160011, India",
-  "phone": "+91 94631 88018",
+  "description": "Narayan house painting in Chandigarh is a trusted Home Services located at 1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
+  "address": "1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
+  "phone": "+91 91157 03851",
   "hours": "",
   "services": [
     {
-      "name": "Interior Painting",
-      "description": "Professional painting services for your home interiors. We ensure a smooth and clean finish."
-    },
-    {
-      "name": "Exterior Painting",
-      "description": "Durable exterior paint solutions for your property. We protect your walls with quality materials."
+      "name": "House Painting",
+      "description": "Professional painting services for residential properties in the Chandigarh area."
     }
   ]
 };
