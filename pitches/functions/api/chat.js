@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dharmender Tea & Paratha Stall",
-  "category": "Food & Beverage",
-  "description": "Dharmender Tea & Paratha Stall is a trusted Food & Beverage located at Sector, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "Sector, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 94634 41275",
+  "name": "Dr Shiba Mittal, M.D Best Gynecologist, Diploma ART (Germany), Advanced Diploma in Laparoscopy (Kiel,Germany)",
+  "category": "Health & Wellness",
+  "description": "Dr Shiba Mittal, M.D Best Gynecologist, Diploma ART (Germany), Advanced Diploma in Laparoscopy (Kiel,Germany) is a trusted Health & Wellness located at 1ST FLOOR, SCO 174-175, Madhya Marg, adjoining HAIRMASTERS, Sector 9 C, Sector 9, Chandigarh, 160009, India.",
+  "address": "1ST FLOOR, SCO 174-175, Madhya Marg, adjoining HAIRMASTERS, Sector 9 C, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 99149 44499",
   "hours": "",
   "services": [
     {
-      "name": "Hot Beverages",
-      "description": "Enjoy hot tea and other refreshing drinks."
+      "name": "General Gynecology",
+      "description": "Comprehensive care for women's health needs."
     },
     {
-      "name": "Fresh Parathas",
-      "description": "Savor freshly made, crispy parathas served daily."
+      "name": "Assisted Reproductive Technology",
+      "description": "Services backed by a Diploma in ART from Germany."
     },
     {
-      "name": "Quick Service",
-      "description": "Fast, reliable service for your daily breakfast needs."
+      "name": "Laparoscopic Surgery",
+      "description": "Advanced procedures supported by a Diploma from Kiel, Germany."
     }
   ]
 };
