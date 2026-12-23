@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "AMBALA STORE",
-  "category": "Retail",
-  "description": "AMBALA STORE is a trusted Retail located at shop 183, Subzi Mandi, Sector 26, Chandigarh, 160002, India.",
-  "address": "shop 183, Subzi Mandi, Sector 26, Chandigarh, 160002, India",
-  "phone": "+91 98726 41164",
+  "name": "Bansal Traders",
+  "category": "Food & Beverage",
+  "description": "Bansal Traders is a trusted Food & Beverage located at Ground Floor, grain market, SCF 91, near Satsang Bhawan, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
+  "address": "Ground Floor, grain market, SCF 91, near Satsang Bhawan, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 77173 50391",
   "hours": "",
   "services": [
     {
-      "name": "Groceries",
-      "description": "Fresh produce, staples, and packaged foods for daily meals"
-    },
-    {
-      "name": "Household Supplies",
-      "description": "Cleaning, kitchen, and utility items to keep your home running smoothly"
-    },
-    {
-      "name": "Personal Care Items",
-      "description": "Soap, shampoo, and basic health products for the whole family"
+      "name": "Food & Beverage Offerings",
+      "description": "Quality food and beverage products available at our Chandigarh location."
     }
   ]
 };
