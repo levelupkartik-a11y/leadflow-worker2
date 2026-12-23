@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Yogesh all type plumbing work",
+  "name": "Arman plumber",
   "category": "Home Services",
-  "description": "Yogesh all type plumbing work is a trusted Home Services located at Kaimbwala, Chandigarh, 160001, India.",
-  "address": "Kaimbwala, Chandigarh, 160001, India",
-  "phone": "+91 98131 86951",
+  "description": "Arman plumber is a trusted Home Services located at House no 2621, Block A, Sector 49, Chandigarh, 160047, India.",
+  "address": "House no 2621, Block A, Sector 49, Chandigarh, 160047, India",
+  "phone": "+91 62831 02989",
   "hours": "",
   "services": [
     {
-      "name": "General Plumbing Work",
-      "description": "Professional plumbing services for all your household needs."
+      "name": "Home Plumbing Services",
+      "description": "Professional plumbing and repair services for your home needs."
     }
   ]
 };
