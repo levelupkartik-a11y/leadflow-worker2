@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "silver sunar",
+  "name": "Gem furniture",
   "category": "Retail",
-  "description": "silver sunar is a trusted Retail located at Sco.13, Garg Furniture, Entry Both Side, near Madhya Marg, Sector 7-C, Sector 8, Chandigarh, 160009, India.",
-  "address": "Sco.13, Garg Furniture, Entry Both Side, near Madhya Marg, Sector 7-C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 98772 78778",
+  "description": "Gem furniture is a trusted Retail located at Showroom no.30, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "Showroom no.30, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 86990 36077",
   "hours": "",
-  "services": [
-    {
-      "name": "Silver Products",
-      "description": "Explore a wide range of silver items available for purchase at our store."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
