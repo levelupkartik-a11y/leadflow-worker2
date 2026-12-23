@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Guru Nanak Auto Repair",
-  "category": "Home Services",
-  "description": "Guru Nanak Auto Repair is a trusted Home Services located at Booth no. 96, Sector-09, Panchkula, Haryana 134113, India.",
-  "address": "Booth no. 96, Sector-09, Panchkula, Haryana 134113, India",
-  "phone": "+91 76269 65535",
+  "name": "V-Net Computers Multi Media Gallery",
+  "category": "Retail",
+  "description": "V-Net Computers Multi Media Gallery is a trusted Retail located at S.C.O 48-49, sec 9D 1st FLOOR NEAR HDFC bank, Madhya Marg, Chandigarh, 160009, India.",
+  "address": "S.C.O 48-49, sec 9D 1st FLOOR NEAR HDFC bank, Madhya Marg, Chandigarh, 160009, India",
+  "phone": "+91 98154 80351",
   "hours": "",
   "services": [
     {
-      "name": "Vehicle Maintenance",
-      "description": "Comprehensive care for your car in Panchkula."
+      "name": "Computer Sales",
+      "description": "Wide selection of laptops, desktops, and accessories."
     },
     {
-      "name": "Auto Services",
-      "description": "General repairs and service support."
+      "name": "Multimedia Products",
+      "description": "Audio, video, and home theater equipment."
+    },
+    {
+      "name": "Repair & Support",
+      "description": "Basic troubleshooting and repair for purchased items."
     }
   ]
 };
