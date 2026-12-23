@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "HAIR RAISERZ",
-  "category": "Beauty & Personal Care",
-  "description": "HAIR RAISERZ is a trusted Beauty & Personal Care located at SCO 25, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "SCO 25, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 98154 39658",
+  "name": "DR SACHIN MITTAL",
+  "category": "Health & Wellness",
+  "description": "DR SACHIN MITTAL is a trusted Health & Wellness located at 1st Floor, Sector 9 C, SCO No. 174-175, Madhya Marg, near Grewal Eye Institute, 9C, Sector 9, Chandigarh, 160009, India.",
+  "address": "1st Floor, Sector 9 C, SCO No. 174-175, Madhya Marg, near Grewal Eye Institute, 9C, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 99149 44499",
   "hours": "",
   "services": []
 };
