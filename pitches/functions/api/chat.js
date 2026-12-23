@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Aarogya Chemist",
+  "name": "Sony Medicals",
   "category": "Health & Wellness",
-  "description": "Aarogya Chemist is a trusted Health & Wellness located at Shop No 15, Sector 27D, Sector 27, Chandigarh, 160019, India.",
-  "address": "Shop No 15, Sector 27D, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 84273 33988",
+  "description": "Sony Medicals is a trusted Health & Wellness located at Booth No 114-115 sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "Booth No 114-115 sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 98766 56345",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness Support",
-      "description": "General health and wellness services."
+      "name": "Health & Wellness Services",
+      "description": "Visit us at our location in Chandigarh for your health and wellness needs."
     }
   ]
 };
