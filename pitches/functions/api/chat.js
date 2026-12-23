@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sanjay Majithia Office",
-  "category": "Professional Services",
-  "description": "Sanjay Majithia Office is a trusted Professional Services located at 46/9, 9A, Sector 9, Chandigarh, 160009, India.",
-  "address": "46/9, 9A, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 98151 95396",
+  "name": "MEGASTAR LAW ASSOCIATES",
+  "category": "Other",
+  "description": "MEGASTAR LAW ASSOCIATES is a trusted Other located at 158, 9B, Sector 9, Chandigarh, 160009, India.",
+  "address": "158, 9B, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 98885 14798",
   "hours": "",
   "services": []
 };
