@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sabzi Mandi Sector 26",
-  "category": "Other",
-  "description": "Sabzi Mandi Sector 26 is a trusted Other located at Shop no 12, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
-  "address": "Shop no 12, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98727 44698",
+  "name": "Dr. Mithun Hastir Clinic- Best General Physician in Tricity",
+  "category": "Health & Wellness",
+  "description": "Dr. Mithun Hastir Clinic- Best General Physician in Tricity is a trusted Health & Wellness located at # 4, Sector 15-A, Sector 15, Chandigarh, 160015, India.",
+  "address": "# 4, Sector 15-A, Sector 15, Chandigarh, 160015, India",
+  "phone": "+91 78370 77044",
   "hours": "",
   "services": [
     {
-      "name": "Vegetable Sales",
-      "description": "Purchase fresh vegetables at our local shop."
+      "name": "General Physician Consultation",
+      "description": "Comprehensive health checks and routine medical care."
     }
   ]
 };
