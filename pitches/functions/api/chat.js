@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Vijay Dry Cleaners (Since 1965)",
+  "name": "Akram plumber",
   "category": "Home Services",
-  "description": "Vijay Dry Cleaners (Since 1965) is a trusted Home Services located at S C F No 41 (Inner Market, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "S C F No 41 (Inner Market, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 97800 00224",
+  "description": "Akram plumber is a trusted Home Services located at BLOCK-22, SHIV SHAKTI ENCLAVE, 2562, Sector 49C, Sector 49, Chandigarh, 160047, India.",
+  "address": "BLOCK-22, SHIV SHAKTI ENCLAVE, 2562, Sector 49C, Sector 49, Chandigarh, 160047, India",
+  "phone": "+91 94175 54110",
   "hours": "",
   "services": [
     {
-      "name": "Dry Cleaning",
-      "description": "Professional cleaning services for your everyday and special garments."
-    },
-    {
-      "name": "Garment Care",
-      "description": "Expert handling of your clothes to keep them fresh and clean."
+      "name": "General Plumbing Services",
+      "description": "Professional plumbing repairs and maintenance for your home."
     }
   ]
 };
