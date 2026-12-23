@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Anwar Plumber",
-  "category": "Home Services",
-  "description": "Anwar Plumber is a trusted Home Services located at 2534/1, near Velly of animals park, Sector 49C, Sector 49, Chandigarh, 160047, India.",
-  "address": "2534/1, near Velly of animals park, Sector 49C, Sector 49, Chandigarh, 160047, India",
-  "phone": "+91 78887 02496",
+  "name": "HelpIndoor Electrician in Chandigarh",
+  "category": "Retail",
+  "description": "HelpIndoor Electrician in Chandigarh is a trusted Retail located at Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India.",
+  "address": "Chandigarh Housing Board Flats, Phase 9, Chandigarh, 160047, India",
+  "phone": "+91 99887 75550",
   "hours": "",
   "services": [
     {
-      "name": "Plumbing Repairs",
-      "description": "Professional plumbing repairs for residential properties."
+      "name": "Indoor Electrical Repairs",
+      "description": "Professional assistance for various indoor electrical issues in Chandigarh."
+    },
+    {
+      "name": "Local Customer Support",
+      "description": "Responsive service for residents in Phase 9 and surrounding areas."
     }
   ]
 };
