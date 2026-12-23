@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ali's Midaas",
+  "name": "StudioB2 Unisex Luxury Salon",
   "category": "Beauty & Personal Care",
   "description": "",
-  "address": "First Floor, Sco 1 & 2, Inner Market, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 62390 54063",
+  "address": "Studio B2, Unisex Luxury Salon Bliss & Beyond, SCF-11, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98160 78000",
   "hours": "",
   "services": []
 };
