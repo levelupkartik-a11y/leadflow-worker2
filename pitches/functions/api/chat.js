@@ -76,32 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "UNITED INDIA INSURANCE COMPANY LIMITED",
+  "name": "TravelFox (Visa & Travel Services)",
   "category": "Professional Services",
   "description": "",
-  "address": "first floor, Sector 8 C, SCO 177-78, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 98143 02563",
+  "address": "Sco 145-146, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 99143 92176",
   "hours": "",
   "services": [
     {
-      "name": "Life Insurance",
-      "description": "Protect your family's financial security with flexible term and whole life plans."
+      "name": "Visa Processing",
+      "description": "Complete handling of visa applications, document review, and submission for all major destinations"
     },
     {
-      "name": "Health Insurance",
-      "description": "Cover medical expenses and hospitalisation with affordable individual and family health policies."
+      "name": "Travel Consultation",
+      "description": "Personalized travel advice, itinerary planning, and entry requirement checks to keep your trip on track"
     },
     {
-      "name": "Motor Insurance",
-      "description": "Safeguard your vehicle against accidents, theft and third‑party liabilities with comprehensive coverage."
-    },
-    {
-      "name": "Travel Insurance",
-      "description": "Enjoy peace of mind abroad with coverage for trip cancellations, medical emergencies and lost baggage."
-    },
-    {
-      "name": "Business Insurance",
-      "description": "Protect your enterprise with customized property, liability and employee protection plans."
+      "name": "Passport Assistance",
+      "description": "Guidance on passport renewal, corrections, and fast-track services for urgent travel needs"
     }
   ]
 };
