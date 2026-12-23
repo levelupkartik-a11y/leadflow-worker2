@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Aradhaya Beauty Salon",
+  "name": "Paradise Salon & Spa",
   "category": "Beauty & Personal Care",
-  "description": "Aradhaya Beauty Salon is a trusted Beauty & Personal Care located at Booth no. 24, inner market, near Jassal Tailor, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "Booth no. 24, inner market, near Jassal Tailor, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 98774 29162",
+  "description": "Paradise Salon & Spa is a trusted Beauty & Personal Care located at First Floor, Sco No 5A, Madhya Marg, beside Nick Bakers, Just, Sector 7, Chandigarh, 160019, India.",
+  "address": "First Floor, Sco No 5A, Madhya Marg, beside Nick Bakers, Just, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 84378 43857",
   "hours": "",
   "services": [
     {
-      "name": "Beauty Treatments",
-      "description": "Professional personal care services for a refreshed look."
+      "name": "Beauty and Personal Care",
+      "description": "Professional beauty treatments and personal care services tailored to your needs."
+    },
+    {
+      "name": "Hair and Spa Treatments",
+      "description": "Relaxing and rejuvenating spa and hair care services in Sector 7."
     }
   ]
 };
