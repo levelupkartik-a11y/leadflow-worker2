@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sharma Electronics Chandigarh",
+  "name": "Mums Mall",
   "category": "Retail",
-  "description": "Sharma Electronics Chandigarh is a trusted Retail located at Booth No 24, BACKSIDE of Sunder Cycles, Sharma Electronics, Sector 19C, Chandigarh, 160019, India.",
-  "address": "Booth No 24, BACKSIDE of Sunder Cycles, Sharma Electronics, Sector 19C, Chandigarh, 160019, India",
-  "phone": "+91 80802 30007",
+  "description": "Mums Mall is a trusted Retail located at Sco 149, 150, Madhya Marg, Sector 9 - C, Sector 9, Chandigarh, 160009, India.",
+  "address": "Sco 149, 150, Madhya Marg, Sector 9 - C, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 99157 20029",
   "hours": "",
   "services": [
     {
-      "name": "Retail Services",
-      "description": "We provide general retail services from our booth in Sector 19C. Visit us for our trusted local offerings."
+      "name": "Retail Shopping",
+      "description": "Browse our selection of retail products."
+    },
+    {
+      "name": "Store Access",
+      "description": "Visit our location in Sector 9, Chandigarh."
     }
   ]
 };
