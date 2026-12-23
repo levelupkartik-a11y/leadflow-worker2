@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Meharsons Electronics Pvt Ltd",
+  "name": "Om Electric Company",
   "category": "Retail",
-  "description": "Meharsons Electronics Pvt Ltd is a trusted Retail located at SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "SCO - 1096, near IndusInd Bank, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98884 36699",
+  "description": "Om Electric Company is a trusted Retail located at SCO 19, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO 19, Madhya Marg, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98141 45647",
   "hours": "",
-  "services": [
-    {
-      "name": "Electronics Retail",
-      "description": "Explore our wide range of electronic products available at our Chandigarh store."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
