@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Khan's Cafe Shop",
-  "category": "Food & Beverage",
-  "description": "Khan's Cafe Shop is a trusted Food & Beverage located at S.C.O 6,7, Back side of IDFC Bank, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "S.C.O 6,7, Back side of IDFC Bank, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 98761 09922",
+  "name": "Diya Tour & Travel Chandigarh",
+  "category": "Other",
+  "description": "Diya Tour & Travel Chandigarh is a trusted Other located at Taxi Stand 22, Sector 22B, Chandigarh, 160022, India.",
+  "address": "Taxi Stand 22, Sector 22B, Chandigarh, 160022, India",
+  "phone": "+91 98723 15209",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Service",
-      "description": "Enjoy a variety of food and drink options at our in-person cafe."
+      "name": "Travel Agency Services",
+      "description": "Comprehensive support for trip planning and bookings."
+    },
+    {
+      "name": "Local Travel Assistance",
+      "description": "Help with transportation and logistics in Sector 22B."
     }
   ]
 };
