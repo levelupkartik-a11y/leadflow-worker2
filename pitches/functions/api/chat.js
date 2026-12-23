@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Peachy Flagship",
-  "category": "Food & Beverage",
-  "description": "Peachy Flagship is a trusted Food & Beverage located at SCF-24, inner market, 8B, Sector 8, Chandigarh, 160009, India.",
-  "address": "SCF-24, inner market, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 82888 41113",
+  "name": "Pardeep Tour & Travels - AC And Non AC Bus Service In Chandigarh",
+  "category": "Other",
+  "description": "Pardeep Tour & Travels - AC And Non AC Bus Service In Chandigarh is a trusted Other located at Cabin No 5, 2nd Floor, Shop No.137-138, Sector 8C, Sector 8, Chandigarh, 160009, India.",
+  "address": "Cabin No 5, 2nd Floor, Shop No.137-138, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 94634 24242",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "Enjoy a variety of food options at our counter."
+      "name": "AC Bus Service",
+      "description": "Air‑conditioned buses for comfortable city travel."
     },
     {
-      "name": "Beverage Service",
-      "description": "Freshly prepared drinks to complement your meal."
+      "name": "Non‑AC Bus Service",
+      "description": "Standard buses offering affordable local transit."
     }
   ]
 };
