@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Nav Jewellers",
+  "name": "The Vanity Box",
   "category": "Retail",
   "description": "",
-  "address": "8B, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 98155 53083",
+  "address": "Sco 78-79, Madhya Marg, near HDFC BANK, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98555 34220",
   "hours": "",
-  "services": [
-    {
-      "name": "Gold Jewellery",
-      "description": "Classic gold pieces ranging from necklaces to rings, crafted with traditional precision."
-    },
-    {
-      "name": "Diamond Jewellery",
-      "description": "Brilliant diamond sets and pendants designed for special occasions."
-    },
-    {
-      "name": "Custom Design",
-      "description": "Tailored jewellery designs created to match your personal style."
-    },
-    {
-      "name": "Repair & Polishing",
-      "description": "Professional repair, cleaning, and polishing services to restore sparkle."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
