@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Paris Dry Cleaners",
-  "category": "Home Services",
+  "name": "Mona Electricals",
+  "category": "Other",
   "description": "",
-  "address": "Booth No 214, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 99159 78597",
+  "address": "Shop No. 41, Sector 35 C, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98880 59499",
   "hours": "",
-  "services": [
-    {
-      "name": "Dry Cleaning",
-      "description": "Expert cleaning and pressing for all garments, using gentle processes to preserve fabric quality."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
