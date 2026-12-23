@@ -76,13 +76,30 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Masalchi",
-  "category": "Food & Beverage",
+  "name": "Nav Jewellers",
+  "category": "Retail",
   "description": "",
-  "address": "Hotel Icon, SCO 58, Union bank Of India, SCO 58, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 95011 13907",
+  "address": "8B, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 98155 53083",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Gold Jewellery",
+      "description": "Classic gold pieces ranging from necklaces to rings, crafted with traditional precision."
+    },
+    {
+      "name": "Diamond Jewellery",
+      "description": "Brilliant diamond sets and pendants designed for special occasions."
+    },
+    {
+      "name": "Custom Design",
+      "description": "Tailored jewellery designs created to match your personal style."
+    },
+    {
+      "name": "Repair & Polishing",
+      "description": "Professional repair, cleaning, and polishing services to restore sparkle."
+    }
+  ]
 };
     
     const systemPrompt = {
