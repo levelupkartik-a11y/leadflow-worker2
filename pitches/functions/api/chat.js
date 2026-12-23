@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Siv Plumber",
+  "name": "KIYAN ELECTRICIAN ELECTRICALS",
   "category": "Home Services",
-  "description": "Siv Plumber is a trusted Home Services located at 02612, Block, B006, Guru Teg Bahadur Nagar, Kharar, Punjab 140301, India.",
-  "address": "02612, Block, B006, Guru Teg Bahadur Nagar, Kharar, Punjab 140301, India",
-  "phone": "+91 98766 47281",
+  "description": "KIYAN ELECTRICIAN ELECTRICALS is a trusted Home Services located at 577, 25D, Slum, Sector 25, Chandigarh, 160014, India.",
+  "address": "577, 25D, Slum, Sector 25, Chandigarh, 160014, India",
+  "phone": "+91 79864 99485",
   "hours": "",
   "services": [
     {
-      "name": "General Home Services",
-      "description": "Professional home maintenance and repair services tailored to your household needs."
-    },
-    {
-      "name": "Plumbing Solutions",
-      "description": "Expert plumbing repairs and installations handled efficiently at your location."
+      "name": "Electrical Services",
+      "description": "Professional home electrical services located in Chandigarh."
     }
   ]
 };
