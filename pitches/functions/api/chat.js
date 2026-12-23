@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bittu Fashioners 26",
+  "name": "Haryana Garments",
   "category": "Retail",
-  "description": "Bittu Fashioners 26 is a trusted Retail located at No. 18, 1st floor, SCO, 19D, Chandigarh, 160019, India.",
-  "address": "No. 18, 1st floor, SCO, 19D, Chandigarh, 160019, India",
-  "phone": "+91 96725 00019",
+  "description": "Haryana Garments is a trusted Retail located at Parking, SHOP NO 357 Sadar Bazar Sector 19 PARK VEHICLE IN MANCHANDA BOOK STORE, Chandigarh, 160019, India.",
+  "address": "Parking, SHOP NO 357 Sadar Bazar Sector 19 PARK VEHICLE IN MANCHANDA BOOK STORE, Chandigarh, 160019, India",
+  "phone": "+91 76966 18600",
   "hours": "",
   "services": [
     {
       "name": "Retail Shopping",
-      "description": "Explore our diverse retail offerings in a convenient location."
+      "description": "Explore our retail selection located in Chandigarh."
     }
   ]
 };
