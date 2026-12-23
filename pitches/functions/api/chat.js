@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "wadhawan real estate",
+  "name": "GR Properties",
   "category": "Professional Services",
   "description": "",
-  "address": "sco no. 37, sec no 8B, inner market, near Subway, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 98150 00058",
+  "address": "GR Properties, SCO 120-121, Second Floor, Sector 8-C, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 92161 68453",
   "hours": "",
   "services": []
 };
