@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "R K Traders",
-  "category": "Retail",
-  "description": "R K Traders is a trusted Retail located at SCF 90, Grain Market, Subzi Mandi, Sector 26 East, Chandigarh, 160019, India.",
-  "address": "SCF 90, Grain Market, Subzi Mandi, Sector 26 East, Chandigarh, 160019, India",
-  "phone": "+91 92153 20272",
+  "name": "Vishal medicos bapu dham",
+  "category": "Health & Wellness",
+  "description": "Vishal medicos bapu dham is a trusted Health & Wellness located at SHOP NO - 07 A, 21, Bapu Dham Colony, sec 26, Chandigarh, 160019, India.",
+  "address": "SHOP NO - 07 A, 21, Bapu Dham Colony, sec 26, Chandigarh, 160019, India",
+  "phone": "+91 99146 77670",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Health And Wellness Products",
+      "description": "Essential health and wellness items available at our Chandigarh location."
+    }
+  ]
 };
     
     const systemPrompt = {
