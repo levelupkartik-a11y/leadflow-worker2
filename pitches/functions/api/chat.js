@@ -76,20 +76,32 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "wadhawan real estate",
-  "category": "Professional Services",
-  "description": "wadhawan real estate is a trusted Professional Services located at sco no. 37, sec no 8B, inner market, near Subway, 8B, Sector 8, Chandigarh, 160009, India.",
-  "address": "sco no. 37, sec no 8B, inner market, near Subway, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 98150 00058",
+  "name": "Car Service & Repairing Shop In Chandigarh",
+  "category": "Home Services",
+  "description": "Car Service & Repairing Shop In Chandigarh is a trusted Home Services located at Shop No 106, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "Shop No 106, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 83989 70970",
   "hours": "",
   "services": [
     {
-      "name": "Property Consulting",
-      "description": "Professional guidance on local real estate transactions."
+      "name": "General Car Servicing",
+      "description": "Comprehensive check-up including oil change, filter replacement, and system inspections."
     },
     {
-      "name": "Market Advisory",
-      "description": "Insider knowledge of the Chandigarh property market."
+      "name": "Engine Repair",
+      "description": "Diagnosis and repair of engine issues to restore performance."
+    },
+    {
+      "name": "Brake Service",
+      "description": "Inspection, pad replacement, and brake system maintenance for safety."
+    },
+    {
+      "name": "Air Conditioning Service",
+      "description": "Cooling system check, refrigerant refill, and component repairs."
+    },
+    {
+      "name": "Electrical Diagnostics",
+      "description": "Identify and fix electrical faults and lighting problems."
     }
   ]
 };
