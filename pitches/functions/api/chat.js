@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shine & Glow Beauty Salon",
+  "name": "Aradhaya Beauty Salon",
   "category": "Beauty & Personal Care",
-  "description": "Shine & Glow Beauty Salon is a trusted Beauty & Personal Care located at Booth no. 8, Shine & Glow beauty saloon, Sector 27D, Sector 27, Chandigarh, 160019, India.",
-  "address": "Booth no. 8, Shine & Glow beauty saloon, Sector 27D, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 70876 25673",
+  "description": "Aradhaya Beauty Salon is a trusted Beauty & Personal Care located at Booth no. 24, inner market, near Jassal Tailor, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "Booth no. 24, inner market, near Jassal Tailor, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 98774 29162",
   "hours": "",
   "services": [
     {
       "name": "Beauty Treatments",
-      "description": "Professional facial and skin care services."
-    },
-    {
-      "name": "Hair Styling",
-      "description": "Cuts, coloring, and styling by skilled stylists."
+      "description": "Professional personal care services for a refreshed look."
     }
   ]
 };
