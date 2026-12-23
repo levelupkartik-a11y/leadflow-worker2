@@ -76,20 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Yogesh all type plumbing work",
+  "name": "NISHANT PLUMBER",
   "category": "Home Services",
-  "description": "Yogesh all type plumbing work is a trusted Home Services located at Kaimbwala, Chandigarh, 160001, India.",
-  "address": "Kaimbwala, Chandigarh, 160001, India",
-  "phone": "+91 98131 86951",
+  "description": "NISHANT PLUMBER is a trusted Home Services located at 15D, Sector 15, Plumbing, Chandigarh, 160015, India.",
+  "address": "15D, Sector 15, Plumbing, Chandigarh, 160015, India",
+  "phone": "+91 97819 89730",
   "hours": "",
   "services": [
     {
-      "name": "General Plumbing",
-      "description": "Handling all types of plumbing work for residential homes."
+      "name": "Leak Repair",
+      "description": "Repairing pipe leaks quickly to prevent water damage."
     },
     {
-      "name": "Home Services",
-      "description": "Trusted home services located in Kaimbwala, Chandigarh."
+      "name": "Drain Cleaning",
+      "description": "Clearing clogged drains using modern equipment."
+    },
+    {
+      "name": "Faucet Installation",
+      "description": "Installing and replacing faucets for efficient water use."
+    },
+    {
+      "name": "Pipe Replacement",
+      "description": "Replacing old pipes with durable materials for long-term reliability."
     }
   ]
 };
