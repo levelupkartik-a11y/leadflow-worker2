@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sundarams",
-  "category": "Food & Beverage",
-  "description": "Sundarams is a trusted Food & Beverage located at SCO - 35, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO - 35, Madhya Marg, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 93160 17509",
+  "name": "Hair & Scissors Beauty Salon",
+  "category": "Beauty & Personal Care",
+  "description": "Hair & Scissors Beauty Salon is a trusted Beauty & Personal Care located at Scf 183 , 1st Floor, near PLAYGROUND, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "Scf 183 , 1st Floor, near PLAYGROUND, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 98557 83393",
   "hours": "",
   "services": [
     {
-      "name": "Food and Beverage Service",
-      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
+      "name": "Haircut",
+      "description": "Professional hair styling and cuts for all ages and hair types."
+    },
+    {
+      "name": "Personal Care",
+      "description": "General beauty and grooming services to enhance your appearance."
     }
   ]
 };
