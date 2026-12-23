@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Red Wine Luxury Spa",
+  "name": "Canyon Spa",
   "category": "Beauty & Personal Care",
-  "description": "Red Wine Luxury Spa is a trusted Beauty & Personal Care located at Sco 161-162, Ground floor, Sector 8C, Chandigarh, 160009, India.",
-  "address": "Sco 161-162, Ground floor, Sector 8C, Chandigarh, 160009, India",
-  "phone": "+91 82890 70430",
+  "description": "Canyon Spa is a trusted Beauty & Personal Care located at First Floor, Luxury Spa & Foot Therapy, Sco 64/65, Sector 8C, Sector 8, Chandigarh, 160009, India.",
+  "address": "First Floor, Luxury Spa & Foot Therapy, Sco 64/65, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 90564 86465",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Spa Treatments",
+      "description": "Relaxing massages and body treatments designed to relieve stress and rejuvenate the skin."
+    },
+    {
+      "name": "Foot Therapy",
+      "description": "Specialized foot care to soothe tired feet and improve circulation."
+    },
+    {
+      "name": "Beauty Services",
+      "description": "Professional grooming, facials, and skin care tailored to your individual needs."
+    }
+  ]
 };
     
     const systemPrompt = {
