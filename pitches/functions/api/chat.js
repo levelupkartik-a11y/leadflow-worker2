@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "TAÎLORED",
-  "category": "Retail",
-  "description": "TAÎLORED is a trusted Retail located at SCO 73, 74, 75 Level 0, next to Hot Millions, Chandigarh, 160017, India.",
-  "address": "SCO 73, 74, 75 Level 0, next to Hot Millions, Chandigarh, 160017, India",
-  "phone": "+91 99888 88469",
+  "name": "Kohinoor Tailors Kohinoor world",
+  "category": "Other",
+  "description": "Kohinoor Tailors Kohinoor world is a trusted Other located at S.C.O. 53 54-55, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India.",
+  "address": "S.C.O. 53 54-55, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India",
+  "phone": "+91 82890 02224",
   "hours": "",
   "services": [
     {
-      "name": "Retail Store",
-      "description": "Visit our shop at Level 0 for general retail products."
+      "name": "Custom Stitching",
+      "description": "Tailor-made garment creation."
+    },
+    {
+      "name": "Alterations",
+      "description": "Adjustments for existing clothing."
     }
   ]
 };
