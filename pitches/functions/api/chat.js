@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Car Service & Repairing Shop In Chandigarh",
-  "category": "Home Services",
-  "description": "Car Service & Repairing Shop In Chandigarh is a trusted Home Services located at Shop No 106, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "Shop No 106, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 83989 70970",
+  "name": "Eden Beauty & Luxury Spa",
+  "category": "Beauty & Personal Care",
+  "description": "Eden Beauty & Luxury Spa is a trusted Beauty & Personal Care located at First Floor, SCO- 41-42, Madhya Marg, near Maruti suzuki, Sector 8C, Sector 8, Chandigarh, 160009, India.",
+  "address": "First Floor, SCO- 41-42, Madhya Marg, near Maruti suzuki, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 87299 97955",
   "hours": "",
-  "services": [
-    {
-      "name": "Oil Change",
-      "description": "Complete oil and filter replacement for all vehicle models."
-    },
-    {
-      "name": "Brake Service",
-      "description": "Inspection, pad replacement and rotor resurfacing to ensure safe braking."
-    },
-    {
-      "name": "Engine Diagnostics",
-      "description": "Computer‑based diagnosis to pinpoint engine issues quickly."
-    },
-    {
-      "name": "Transmission Repair",
-      "description": "Repair and overhaul of manual and automatic transmissions."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
