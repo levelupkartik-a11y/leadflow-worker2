@@ -76,30 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gohrisons Jewellers",
+  "name": "Punjabi Bridal Jewellery",
   "category": "Retail",
-  "description": "Gohrisons Jewellers is a trusted Retail located at SCF 11, 8B, Sector 8, Chandigarh, 160009, India.",
-  "address": "SCF 11, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 62801 57559",
+  "description": "Punjabi Bridal Jewellery is a trusted Retail located at SCF 31, 8B, Sector 8, Chandigarh, 160008, India.",
+  "address": "SCF 31, 8B, Sector 8, Chandigarh, 160008, India",
+  "phone": "+91 81462 32349",
   "hours": "",
-  "services": [
-    {
-      "name": "Gold Jewellery",
-      "description": "Classic and contemporary gold pieces ranging from rings to necklaces."
-    },
-    {
-      "name": "Diamond Jewellery",
-      "description": "Certified diamond collections including earrings, pendants, and wedding sets."
-    },
-    {
-      "name": "Custom Design",
-      "description": "Personalized jewellery design to bring your unique vision to life."
-    },
-    {
-      "name": "Repair & Maintenance",
-      "description": "Professional repair services to restore and maintain your precious pieces."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
