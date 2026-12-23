@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sonu locksmith",
-  "category": "Home Services",
-  "description": "Sonu locksmith is a trusted Home Services located at Block C, Sector 27, Chandigarh, 160019, India.",
-  "address": "Block C, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 97809 88372",
+  "name": "Balkar Singh & Sons",
+  "category": "Other",
+  "description": "Balkar Singh & Sons is a trusted Other located at Booth No 95, Janta Market, D,, Sector 27, Chandigarh, 160019, India.",
+  "address": "Booth No 95, Janta Market, D,, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 98786 78877",
   "hours": "",
   "services": [
     {
-      "name": "Home Services",
-      "description": "Professional home services located conveniently in Sector 27, Chandigarh."
+      "name": "General Services",
+      "description": "Reliable and professional services tailored to meet your needs at our Chandigarh location."
     }
   ]
 };
