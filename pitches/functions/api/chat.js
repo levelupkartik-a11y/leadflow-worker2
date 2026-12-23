@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rakesh Medicos",
+  "name": "Nishu Medicare",
   "category": "Health & Wellness",
-  "description": "Rakesh Medicos is a trusted Health & Wellness located at PR99+83C, Unnamed Road, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
-  "address": "PR99+83C, Unnamed Road, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
-  "phone": "+91 98558 52755",
+  "description": "Nishu Medicare is a trusted Health & Wellness located at Shop No 15, B.D. Colony, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
+  "address": "Shop No 15, B.D. Colony, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
+  "phone": "+91 99884 18879",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness Products",
-      "description": "Essential items and wellness supplies to support your daily health needs."
+      "name": "General Health Check‑ups",
+      "description": "Thorough examinations to monitor your overall health and detect any concerns early."
+    },
+    {
+      "name": "Wellness Consultations",
+      "description": "Personalized advice on nutrition, exercise, and lifestyle to improve well‑being."
     }
   ]
 };
