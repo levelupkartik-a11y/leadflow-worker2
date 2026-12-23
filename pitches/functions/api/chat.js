@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Om Electric Company",
+  "name": "S R Electronics Store",
   "category": "Retail",
-  "description": "Om Electric Company is a trusted Retail located at SCO 19, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO 19, Madhya Marg, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98141 45647",
+  "description": "S R Electronics Store is a trusted Retail located at 2241, Mani Majra Rd, next to FOUJI DHABA, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "2241, Mani Majra Rd, next to FOUJI DHABA, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 90415 55551",
   "hours": "",
   "services": []
 };
