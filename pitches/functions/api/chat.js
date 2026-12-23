@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Paradise Salon & Spa",
+  "name": "Opulence Spa & Beauty",
   "category": "Beauty & Personal Care",
-  "description": "Paradise Salon & Spa is a trusted Beauty & Personal Care located at First Floor, Sco No 5A, Madhya Marg, beside Nick Bakers, Just, Sector 7, Chandigarh, 160019, India.",
-  "address": "First Floor, Sco No 5A, Madhya Marg, beside Nick Bakers, Just, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 84378 43857",
+  "description": "Opulence Spa & Beauty is a trusted Beauty & Personal Care located at 1st Floor, Sco, no. 12, Madhya Marg, above House of Jhonson, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "1st Floor, Sco, no. 12, Madhya Marg, above House of Jhonson, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 99155 53339",
   "hours": "",
   "services": [
     {
-      "name": "Beauty and Personal Care",
-      "description": "Professional beauty treatments and personal care services tailored to your needs."
+      "name": "Spa Treatments",
+      "description": "Relaxing spa services designed for comfort and care."
     },
     {
-      "name": "Hair and Spa Treatments",
-      "description": "Relaxing and rejuvenating spa and hair care services in Sector 7."
+      "name": "Beauty Services",
+      "description": "Professional beauty treatments for personal care."
     }
   ]
 };
