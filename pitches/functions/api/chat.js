@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gem furniture",
-  "category": "Retail",
-  "description": "Gem furniture is a trusted Retail located at Showroom no.30, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "Showroom no.30, Madhya Marg, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 86990 36077",
+  "name": "My Pets Mart - Best Pet Shop and Pet Groomers,Pet Pharmacy in Chandigarh | Panchkula| Mohali",
+  "category": "Health & Wellness",
+  "description": "My Pets Mart - Best Pet Shop and Pet Groomers,Pet Pharmacy in Chandigarh | Panchkula| Mohali is a trusted Health & Wellness located at PQFH+V62, Bayshop, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India.",
+  "address": "PQFH+V62, Bayshop, 1, behind Post Office, Sector 21C, Sector 21, Chandigarh, 160022, India",
+  "phone": "+91 95010 10960",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Pet Shop",
+      "description": "Browse a wide range of pet supplies and essentials."
+    },
+    {
+      "name": "Pet Grooming",
+      "description": "Professional grooming services to keep your pet clean."
+    },
+    {
+      "name": "Pet Pharmacy",
+      "description": "Access necessary medications and health products for pets."
+    }
+  ]
 };
     
     const systemPrompt = {
