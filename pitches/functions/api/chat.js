@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chandigarh Furniture Mall",
+  "name": "Aneja Cane Furniture",
   "category": "Retail",
-  "description": "Chandigarh Furniture Mall is a trusted Retail located at Plot no 598, near bestech mall, Parkview Residence Colony, Industrial Area Mohali Phase 9, Sahibzada Ajit Singh Nagar, Punjab 160062, India.",
-  "address": "Plot no 598, near bestech mall, Parkview Residence Colony, Industrial Area Mohali Phase 9, Sahibzada Ajit Singh Nagar, Punjab 160062, India",
-  "phone": "+91 98092 69292",
+  "description": "Aneja Cane Furniture is a trusted Retail located at Booth No 26, Inner Market, 9D CHD, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "Booth No 26, Inner Market, 9D CHD, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 98881 35264",
   "hours": "",
   "services": [
     {
-      "name": "Furniture Sales",
-      "description": "Wide selection of sofas, tables, beds and bedroom sets."
-    },
-    {
-      "name": "Home Décor Consultation",
-      "description": "Guidance on choosing décor that complements your interior."
-    },
-    {
-      "name": "Delivery and Assembly",
-      "description": "On‑site delivery and professional assembly services."
+      "name": "Cane Furniture Sales",
+      "description": "Selling durable cane furniture for homes and offices."
     }
   ]
 };
