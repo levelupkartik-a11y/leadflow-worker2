@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Khursheed Electronic And Electrical",
+  "name": "N.K. Electro World",
   "category": "Retail",
-  "description": "Khursheed Electronic And Electrical is a trusted Retail located at Booth Number 7, near Masjid Bapu Dham Colony, B.D. Colony, Transport Area, Sector 26, Chandigarh, 160019, India.",
-  "address": "Booth Number 7, near Masjid Bapu Dham Colony, B.D. Colony, Transport Area, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 84456 22698",
+  "description": "N.K. Electro World is a trusted Retail located at 160, Shastri Nagar, Manimajra, Chandigarh, 160101, India.",
+  "address": "160, Shastri Nagar, Manimajra, Chandigarh, 160101, India",
+  "phone": "+91 98772 49590",
   "hours": "",
   "services": [
     {
       "name": "Retail Shopping",
-      "description": "Visit our store for electronic and electrical products."
+      "description": "Browse our selection of products at our Chandigarh store location."
     }
   ]
 };
