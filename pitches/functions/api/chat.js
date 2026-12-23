@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "A One Keys",
-  "category": "Other",
-  "description": "A One Keys is a trusted Other located at Khuda Ali, Sher Road, adjoining Kashmiri Halal Dhaba, Banihal wale, Ab Satar, Nayagaon, Chandigarh 160103, India.",
-  "address": "Khuda Ali, Sher Road, adjoining Kashmiri Halal Dhaba, Banihal wale, Ab Satar, Nayagaon, Chandigarh 160103, India",
-  "phone": "+91 70096 33636",
+  "name": "CHANDIGARH PAINTER SERVICE",
+  "category": "Home Services",
+  "description": "CHANDIGARH PAINTER SERVICE is a trusted Home Services located at Sector 11-A, Sector 11, Chandigarh, 160011, India.",
+  "address": "Sector 11-A, Sector 11, Chandigarh, 160011, India",
+  "phone": "+91 94631 88018",
   "hours": "",
   "services": [
     {
-      "name": "General Services",
-      "description": "Reliable and trusted services provided at our Nayagaon location."
+      "name": "Interior Painting",
+      "description": "Professional painting services for your home interiors. We ensure a smooth and clean finish."
+    },
+    {
+      "name": "Exterior Painting",
+      "description": "Durable exterior paint solutions for your property. We protect your walls with quality materials."
     }
   ]
 };
