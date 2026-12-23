@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Thakur Fashion",
+  "name": "New Gitanjali Jewellers",
   "category": "Retail",
-  "description": "Thakur Fashion is a trusted Retail located at 210 phase-1 bapu dham colony, chd, Sector 26, Chandigarh, 160019, India.",
-  "address": "210 phase-1 bapu dham colony, chd, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 70090 16676",
+  "description": "New Gitanjali Jewellers is a trusted Retail located at PR98+WM3, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
+  "address": "PR98+WM3, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 78887 20523",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Explore our wide range of retail products available at our Chandigarh location."
+      "name": "Retail Jewelry",
+      "description": "Explore our trusted retail selection located conveniently in Sector 26, Chandigarh."
     }
   ]
 };
