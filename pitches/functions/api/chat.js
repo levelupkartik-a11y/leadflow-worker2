@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sharma Electronics Chandigarh",
+  "name": "Parkhi Unique Collection",
   "category": "Retail",
-  "description": "Sharma Electronics Chandigarh is a trusted Retail located at Booth No 24, BACKSIDE of Sunder Cycles, Sharma Electronics, Sector 19C, Chandigarh, 160019, India.",
-  "address": "Booth No 24, BACKSIDE of Sunder Cycles, Sharma Electronics, Sector 19C, Chandigarh, 160019, India",
-  "phone": "+91 80802 30007",
+  "description": "Parkhi Unique Collection is a trusted Retail located at Guru Gobind Singh College For Women, Transport Road, Sector 26, Chandigarh, 160019, India.",
+  "address": "Guru Gobind Singh College For Women, Transport Road, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 75288 30745",
   "hours": "",
   "services": [
     {
-      "name": "Electronics Retail",
-      "description": "Quality retail electronics available directly at our Chandigarh location."
+      "name": "Retail Shopping",
+      "description": "Explore a variety of unique retail products at our Chandigarh location."
     }
   ]
 };
