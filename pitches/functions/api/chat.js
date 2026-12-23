@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dalbir Plumber",
+  "name": "Yogesh all type plumbing work",
   "category": "Home Services",
-  "description": "Dalbir Plumber is a trusted Home Services located at Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India.",
-  "address": "Zirakpur Dhakoli Zirakpur, Panchkula, Chandigarh, Punjab 160104, India",
-  "phone": "+91 98880 56235",
+  "description": "Yogesh all type plumbing work is a trusted Home Services located at Kaimbwala, Chandigarh, 160001, India.",
+  "address": "Kaimbwala, Chandigarh, 160001, India",
+  "phone": "+91 98131 86951",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Plumbing",
+      "description": "Handling all types of plumbing work for residential homes."
+    },
+    {
+      "name": "Home Services",
+      "description": "Trusted home services located in Kaimbwala, Chandigarh."
+    }
+  ]
 };
     
     const systemPrompt = {
