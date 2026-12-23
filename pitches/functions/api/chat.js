@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BeDi taylors & Co",
-  "category": "Other",
-  "description": "BeDi taylors & Co is a trusted Other located at Sco 57-58-59, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India.",
-  "address": "Sco 57-58-59, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India",
-  "phone": "+91 98155 00965",
+  "name": "TAÎLORED",
+  "category": "Retail",
+  "description": "TAÎLORED is a trusted Retail located at SCO 73, 74, 75 Level 0, next to Hot Millions, Chandigarh, 160017, India.",
+  "address": "SCO 73, 74, 75 Level 0, next to Hot Millions, Chandigarh, 160017, India",
+  "phone": "+91 99888 88469",
   "hours": "",
   "services": [
     {
-      "name": "Local Services",
-      "description": "We provide reliable support to clients in the Chandigarh area."
-    },
-    {
-      "name": "On-site Assistance",
-      "description": "Visit our Shop Plaza office for direct help and guidance."
+      "name": "Retail Store",
+      "description": "Visit our shop at Level 0 for general retail products."
     }
   ]
 };
