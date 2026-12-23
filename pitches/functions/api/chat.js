@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Khalsa Key Maker",
-  "category": "Home Services",
+  "name": "Ammo's Cafe",
+  "category": "Food & Beverage",
   "description": "",
-  "address": "Shop no. 1, chowk, near Nijjer Road, Sector 126, tourist, Model Town, Kharar, Mundi Kharar, Punjab 140301, India",
-  "phone": "+91 88470 04423",
+  "address": "187, Sector 35 Market Rd, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 90414 10241",
   "hours": "",
   "services": [
     {
-      "name": "Key Cutting & Duplication",
-      "description": "Precise cutting of new and duplicate keys for all lock types. Same‑day service available."
+      "name": "Coffee & Tea",
+      "description": "A selection of brewed coffee, espresso drinks, and teas prepared fresh."
+    },
+    {
+      "name": "Breakfast Items",
+      "description": "Light breakfast options including toast, sandwiches, and pastries."
+    },
+    {
+      "name": "Snacks & Desserts",
+      "description": "Savory snacks and sweet treats for a quick bite."
     }
   ]
 };
