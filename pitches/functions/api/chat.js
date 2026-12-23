@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "vankam punjab",
-  "category": "Food & Beverage",
+  "name": "Ada- An Indi Cookhouse",
+  "category": "Other",
   "description": "",
-  "address": "booth no.5, inner market, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 70096 57284",
+  "address": "Booth No.4, 8B, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 90411 33307",
   "hours": "",
   "services": []
 };
