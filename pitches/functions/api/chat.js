@@ -76,38 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Adv. Ankush Verma Criminal Advocate in Chandigarh | Punjab, Haryana High Court | MACT Lawyers | NDPS & Court Marriage |Bail",
+  "name": "Chambers of Aman Singh Brar",
   "category": "Professional Services",
-  "description": "Adv. Ankush Verma Criminal Advocate in Chandigarh | Punjab, Haryana High Court | MACT Lawyers | NDPS & Court Marriage |Bail is a trusted Professional Services located at H.no, Criminal advocate, 629, 8B, Sector 8, Chandigarh, 160009, India.",
-  "address": "H.no, Criminal advocate, 629, 8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 94173 15629",
+  "description": "Chambers of Aman Singh Brar is a trusted Professional Services located at H.No.163, Sector 9B, Sector 9, Chandigarh, 160009, India.",
+  "address": "H.No.163, Sector 9B, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 98737 42433",
   "hours": "",
-  "services": [
-    {
-      "name": "Criminal Advocacy",
-      "description": "Expert representation for criminal cases in local courts."
-    },
-    {
-      "name": "High Court Representation",
-      "description": "Legal counsel for Punjab and Haryana High Court matters."
-    },
-    {
-      "name": "MACT Claim Lawyers",
-      "description": "Specialized legal assistance for Motor Accident Claims Tribunal cases."
-    },
-    {
-      "name": "NDPS Case Defense",
-      "description": "Legal support for drug-related offenses under the NDPS Act."
-    },
-    {
-      "name": "Court Marriage Services",
-      "description": "Legalization and assistance for court marriage procedures."
-    },
-    {
-      "name": "Bail Petitions",
-      "description": "Filing and arguing bail applications in relevant courts."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
