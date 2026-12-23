@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Octane fitness",
+  "name": "Flexity gym & spa",
   "category": "Health & Wellness",
-  "description": "Octane fitness is a trusted Health & Wellness located at S.C.O 28 1st & 2nd Floor, above hdfc bank, Sector 26, Chandigarh, 160019, India.",
-  "address": "S.C.O 28 1st & 2nd Floor, above hdfc bank, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98789 76138",
+  "description": "Flexity gym & spa is a trusted Health & Wellness located at S.C.O 4, MADHYAM MARG, Sector 26, Chandigarh, 160019, India.",
+  "address": "S.C.O 4, MADHYAM MARG, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98726 60669",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness",
-      "description": "Professional health and wellness services tailored to your fitness needs."
+      "name": "Gym Facility",
+      "description": "Equipped space for your physical fitness and training routines."
+    },
+    {
+      "name": "Spa Services",
+      "description": "Relaxing spa treatments to help you unwind and rejuvenate."
     }
   ]
 };
