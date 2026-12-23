@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Manish Fruit Shop",
-  "category": "Other",
-  "description": "Manish Fruit Shop is a trusted Other located at Booth no 6, mini market, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "Booth no 6, mini market, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 82838 62785",
+  "name": "KARTIK ANIL PATIL STORE",
+  "category": "Retail",
+  "description": "KARTIK ANIL PATIL STORE is a trusted Retail located at SHOP NO 14, MAIN MARKET, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "SHOP NO 14, MAIN MARKET, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 70307 39334",
   "hours": "",
   "services": [
     {
-      "name": "Fruit Sales",
-      "description": "Fresh apples, oranges, mangoes, bananas and more."
-    },
-    {
-      "name": "Fruit Basket Preparation",
-      "description": "We assemble custom fruit baskets for events and gifts."
-    },
-    {
-      "name": "Consultation on fruit selection",
-      "description": "Our staff helps choose best fruits for your needs."
+      "name": "Retail Store Front",
+      "description": "A dedicated retail location for local shopping needs."
     }
   ]
 };
