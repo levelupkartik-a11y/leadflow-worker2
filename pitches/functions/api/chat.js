@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Narayan house painting in Chandigarh",
-  "category": "Home Services",
-  "description": "Narayan house painting in Chandigarh is a trusted Home Services located at 1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India.",
-  "address": "1841, Burail, Burail Village, Sector 45-B, Chandigarh, 160047, India",
-  "phone": "+91 91157 03851",
+  "name": "Focotea",
+  "category": "Food & Beverage",
+  "description": "Focotea is a trusted Food & Beverage located at PQWV+V8V, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "PQWV+V8V, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 98888 80404",
   "hours": "",
   "services": [
     {
-      "name": "House Painting",
-      "description": "Professional painting services for residential properties in the Chandigarh area."
+      "name": "Food Service",
+      "description": "We serve a variety of food items."
+    },
+    {
+      "name": "Beverages",
+      "description": "Enjoy a selection of drinks with your meal."
     }
   ]
 };
