@@ -76,20 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. Rattan Verma (Verma Clinic)",
+  "name": "Next Gen Homeopathic Clinic- Best Homeopathy Doctor | Thyroid | Diabetics |Cervical Pain| Skin & hairs Homeopathy Treatment",
   "category": "Health & Wellness",
-  "description": "Dr. Rattan Verma (Verma Clinic) is a trusted Health & Wellness located at 100, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
-  "address": "100, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
-  "phone": "+91 94174 31525",
+  "description": "Next Gen Homeopathic Clinic- Best Homeopathy Doctor | Thyroid | Diabetics |Cervical Pain| Skin & hairs Homeopathy Treatment is a trusted Health & Wellness located at 2881, Sector 40C, Sector 40D, Chandigarh, 160036, India.",
+  "address": "2881, Sector 40C, Sector 40D, Chandigarh, 160036, India",
+  "phone": "+91 73409 43231",
   "hours": "",
   "services": [
     {
-      "name": "General Health Consultation",
-      "description": "Professional medical advice and wellness guidance."
+      "name": "Thyroid Treatment",
+      "description": "Specialized homeopathic care for thyroid disorders and hormonal balance."
     },
     {
-      "name": "Wellness Care",
-      "description": "Support for overall health and well-being."
+      "name": "Diabetes Care",
+      "description": "Natural management strategies for diabetic patients to improve overall health."
+    },
+    {
+      "name": "Cervical Pain Relief",
+      "description": "Targeted treatments to alleviate neck pain and improve mobility."
+    },
+    {
+      "name": "Skin and Hair Therapy",
+      "description": "Effective homeopathic solutions for various skin and hair concerns."
     }
   ]
 };
