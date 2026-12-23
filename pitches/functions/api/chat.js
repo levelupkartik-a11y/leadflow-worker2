@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Veer ji Malai Chaap Wale",
-  "category": "Food & Beverage",
-  "description": "Veer ji Malai Chaap Wale is a trusted Food & Beverage located at Backside of Citco Petrol Pump, Booth no - 119, Sector 9-C, Madhya Marg, Sector, 9C, Chandigarh, 160009, India.",
-  "address": "Backside of Citco Petrol Pump, Booth no - 119, Sector 9-C, Madhya Marg, Sector, 9C, Chandigarh, 160009, India",
-  "phone": "+91 88728 87219",
+  "name": "HAIR RAISERZ",
+  "category": "Beauty & Personal Care",
+  "description": "HAIR RAISERZ is a trusted Beauty & Personal Care located at SCO 25, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "SCO 25, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 98154 39658",
   "hours": "",
-  "services": [
-    {
-      "name": "Malai Chaap",
-      "description": "Signature creamy paneer and soya chaap specialties."
-    },
-    {
-      "name": "Quick Bites",
-      "description": "Fast service for fans at the nearby Citco Petrol Pump."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
