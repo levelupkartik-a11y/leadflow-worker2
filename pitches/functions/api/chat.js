@@ -76,13 +76,30 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "GR Properties",
+  "name": "Rannvijay Realty",
   "category": "Professional Services",
   "description": "",
-  "address": "GR Properties, SCO 120-121, Second Floor, Sector 8-C, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 92161 68453",
+  "address": "SCO-145/146, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 84110 00001",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Property Buying",
+      "description": "Guided assistance to find and purchase homes that match your budget and preferences."
+    },
+    {
+      "name": "Property Selling",
+      "description": "Strategic marketing and negotiation to sell your property quickly at optimal price."
+    },
+    {
+      "name": "Leasing Services",
+      "description": "Help locating rental homes and managing lease agreements with tenants."
+    },
+    {
+      "name": "Property Management",
+      "description": "Full‑service management covering maintenance, rent collection, and tenant relations."
+    }
+  ]
 };
     
     const systemPrompt = {
