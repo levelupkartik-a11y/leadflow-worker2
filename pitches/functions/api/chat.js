@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chandigarh electrician",
+  "name": "Electrical Works || Electrician in Chandigarh || HOME SERVICES",
   "category": "Home Services",
-  "description": "Chandigarh electrician is a trusted Home Services located at Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 70099 27322",
+  "description": "Electrical Works || Electrician in Chandigarh || HOME SERVICES is a trusted Home Services located at 3000, 23C, Sector 23, Chandigarh, 160023, India.",
+  "address": "3000, 23C, Sector 23, Chandigarh, 160023, India",
+  "phone": "+91 79730 60764",
   "hours": "",
-  "services": [
-    {
-      "name": "Home Services",
-      "description": "Professional home services located conveniently at Elante Mall in Chandigarh."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
