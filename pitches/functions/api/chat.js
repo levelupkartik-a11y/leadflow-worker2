@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Nishu Medicare",
+  "name": "Aarogya Chemist",
   "category": "Health & Wellness",
-  "description": "Nishu Medicare is a trusted Health & Wellness located at Shop No 15, B.D. Colony, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
-  "address": "Shop No 15, B.D. Colony, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
-  "phone": "+91 99884 18879",
+  "description": "Aarogya Chemist is a trusted Health & Wellness located at Shop No 15, Sector 27D, Sector 27, Chandigarh, 160019, India.",
+  "address": "Shop No 15, Sector 27D, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 84273 33988",
   "hours": "",
   "services": [
     {
-      "name": "General Health Check‑ups",
-      "description": "Thorough examinations to monitor your overall health and detect any concerns early."
-    },
-    {
-      "name": "Wellness Consultations",
-      "description": "Personalized advice on nutrition, exercise, and lifestyle to improve well‑being."
+      "name": "Health & Wellness Support",
+      "description": "General health and wellness services."
     }
   ]
 };
