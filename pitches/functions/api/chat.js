@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Boom Box Cafe",
+  "name": "SRAN DESI GHEE MEAT",
   "category": "Food & Beverage",
-  "description": "Boom Box Cafe is a trusted Food & Beverage located at 35-36, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "35-36, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 82690 00046",
+  "description": "SRAN DESI GHEE MEAT is a trusted Food & Beverage located at Booth no 106 & 107, Sector, behind Citco Petrol Pump, 9C, Chandigarh, 160009, India.",
+  "address": "Booth no 106 & 107, Sector, behind Citco Petrol Pump, 9C, Chandigarh, 160009, India",
+  "phone": "+91 97797 71213",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Ghee Meat",
+      "description": "Freshly prepared dish made with desi ghee for authentic taste."
+    },
+    {
+      "name": "Food Service",
+      "description": "Quick and reliable food service at our Chandigarh location."
+    }
+  ]
 };
     
     const systemPrompt = {
