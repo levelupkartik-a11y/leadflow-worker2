@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Betty & May's",
-  "category": "Food & Beverage",
-  "description": "Betty & May's is a trusted Food & Beverage located at 8B, Sector 8, Chandigarh, 160009, India.",
-  "address": "8B, Sector 8, Chandigarh, 160009, India",
-  "phone": "+91 86997 78870",
+  "name": "24x7 Lab and Pharmacy in Chandigarh - City Hospital Chandigarh",
+  "category": "Health & Wellness",
+  "description": "24x7 Lab and Pharmacy in Chandigarh - City Hospital Chandigarh is a trusted Health & Wellness located at SCO 10-11, CITY HOSPITAL, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India.",
+  "address": "SCO 10-11, CITY HOSPITAL, Madhya Marg, Sector 8C, Sector 8, Chandigarh, 160009, India",
+  "phone": "+91 96440 00067",
   "hours": "",
   "services": [
     {
-      "name": "Dine-in",
-      "description": "Enjoy meals in a relaxed environment."
+      "name": "Diagnostic Testing",
+      "description": "Medical lab services available for your health checks."
     },
     {
-      "name": "Takeaway",
-      "description": "Order food to go with convenient packaging."
+      "name": "Pharmacy",
+      "description": "Dispensing of medications and essential health products."
     }
   ]
 };
