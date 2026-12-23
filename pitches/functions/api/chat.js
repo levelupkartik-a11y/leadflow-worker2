@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "KARTIK ANIL PATIL STORE",
+  "name": "Sharma Electronics Chandigarh",
   "category": "Retail",
-  "description": "KARTIK ANIL PATIL STORE is a trusted Retail located at SHOP NO 14, MAIN MARKET, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "SHOP NO 14, MAIN MARKET, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "+91 70307 39334",
+  "description": "Sharma Electronics Chandigarh is a trusted Retail located at Booth No 24, BACKSIDE of Sunder Cycles, Sharma Electronics, Sector 19C, Chandigarh, 160019, India.",
+  "address": "Booth No 24, BACKSIDE of Sunder Cycles, Sharma Electronics, Sector 19C, Chandigarh, 160019, India",
+  "phone": "+91 80802 30007",
   "hours": "",
   "services": [
     {
-      "name": "Retail Store Front",
-      "description": "A dedicated retail location for local shopping needs."
+      "name": "Retail Services",
+      "description": "We provide general retail services from our booth in Sector 19C. Visit us for our trusted local offerings."
     }
   ]
 };
