@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "KIYAN ELECTRICIAN ELECTRICALS",
+  "name": "Chandigarh electrician",
   "category": "Home Services",
-  "description": "KIYAN ELECTRICIAN ELECTRICALS is a trusted Home Services located at 577, 25D, Slum, Sector 25, Chandigarh, 160014, India.",
-  "address": "577, 25D, Slum, Sector 25, Chandigarh, 160014, India",
-  "phone": "+91 79864 99485",
+  "description": "Chandigarh electrician is a trusted Home Services located at Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Elante Mall, Phase-1, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "+91 70099 27322",
   "hours": "",
   "services": [
     {
-      "name": "Electrical Services",
-      "description": "Professional home electrical services located in Chandigarh."
+      "name": "Home Services",
+      "description": "Professional home services located conveniently at Elante Mall in Chandigarh."
     }
   ]
 };
