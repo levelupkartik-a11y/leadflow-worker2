@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BeDi taylors & Co",
+  "name": "Namdhari Unique Style",
   "category": "Other",
-  "description": "BeDi taylors & Co is a trusted Other located at Sco 57-58-59, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India.",
-  "address": "Sco 57-58-59, Shopping Plaza, 17C, Sector 17, Chandigarh, 160017, India",
-  "phone": "+91 98155 00965",
+  "description": "Namdhari Unique Style is a trusted Other located at Shop No. 20, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India.",
+  "address": "Shop No. 20, Shopping Plaza, 17D, Sector 17, Chandigarh, 160017, India",
+  "phone": "+91 73073 20001",
   "hours": "",
   "services": [
     {
-      "name": "Custom Tailoring",
-      "description": "Expert tailoring services crafted to your measurements and preferences."
-    },
-    {
-      "name": "Alterations and Fitting",
-      "description": "Professional alterations to ensure your garments fit you perfectly."
+      "name": "Quality Service",
+      "description": "Reliable and professional service provided at our Chandigarh location."
     }
   ]
 };
