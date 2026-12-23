@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SUDHA PHARMACY CHANDIGARH",
-  "category": "Health & Wellness",
-  "description": "SUDHA PHARMACY CHANDIGARH is a trusted Health & Wellness located at Shop no.777, 6c, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop no.777, 6c, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98729 04296",
+  "name": "Prince Mobile Zone",
+  "category": "Retail",
+  "description": "Prince Mobile Zone is a trusted Retail located at Booth No 61 Chandigarh Chandigarh, Chandigarh, 160019, India.",
+  "address": "Booth No 61 Chandigarh Chandigarh, Chandigarh, 160019, India",
+  "phone": "+91 73555 55910",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness Products",
-      "description": "Offering essential health and wellness products to support your daily well-being."
-    },
-    {
-      "name": "Local Pharmacy Services",
-      "description": "Conveniently located in Sector 13 to serve your health needs."
+      "name": "Retail Shopping",
+      "description": "Visit our store located at Booth No 61 Chandigarh Chandigarh, Chandigarh, 160019, India."
     }
   ]
 };
