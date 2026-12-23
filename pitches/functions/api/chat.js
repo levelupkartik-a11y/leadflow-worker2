@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ajay Singh Key Maker",
-  "category": "Home Services",
-  "description": "Ajay Singh Key Maker is a trusted Home Services located at Bay Shop No. 95, Sector 27-D, Sector 27D, Sector 27 D, Sector 27, Chandigarh, 160019, India.",
-  "address": "Bay Shop No. 95, Sector 27-D, Sector 27D, Sector 27 D, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 88727 35789",
+  "name": "A One Keys",
+  "category": "Other",
+  "description": "A One Keys is a trusted Other located at Khuda Ali, Sher Road, adjoining Kashmiri Halal Dhaba, Banihal wale, Ab Satar, Nayagaon, Chandigarh 160103, India.",
+  "address": "Khuda Ali, Sher Road, adjoining Kashmiri Halal Dhaba, Banihal wale, Ab Satar, Nayagaon, Chandigarh 160103, India",
+  "phone": "+91 70096 33636",
   "hours": "",
   "services": [
     {
-      "name": "Key Making",
-      "description": "Professional key cutting services for homes and vehicles."
+      "name": "General Services",
+      "description": "Reliable and trusted services provided at our Nayagaon location."
     }
   ]
 };
