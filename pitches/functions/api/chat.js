@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cafe Cha’a Brewers",
-  "category": "Food & Beverage",
+  "name": "VEHEAL INSURANCE",
+  "category": "Professional Services",
   "description": "",
-  "address": "SCO 328 A, Himalaya Marg, 35B, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 97797 27795",
+  "address": "Booths, 73, 35C, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 78883 89884",
   "hours": "",
   "services": []
 };
