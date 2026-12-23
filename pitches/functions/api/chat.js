@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SRAN DESI GHEE MEAT",
+  "name": "Pipe and Barrel",
   "category": "Food & Beverage",
-  "description": "SRAN DESI GHEE MEAT is a trusted Food & Beverage located at Booth no 106 & 107, Sector, behind Citco Petrol Pump, 9C, Chandigarh, 160009, India.",
-  "address": "Booth no 106 & 107, Sector, behind Citco Petrol Pump, 9C, Chandigarh, 160009, India",
-  "phone": "+91 97797 71213",
+  "description": "Pipe and Barrel is a trusted Food & Beverage located at 156-157 Sector- 9 C, Chandigarh 160009, India.",
+  "address": "156-157 Sector- 9 C, Chandigarh 160009, India",
+  "phone": "+91 84230 00900",
   "hours": "",
   "services": [
     {
-      "name": "Ghee Meat",
-      "description": "Freshly prepared dish made with desi ghee for authentic taste."
+      "name": "Food Service",
+      "description": "We provide quality food options for our customers."
     },
     {
-      "name": "Food Service",
-      "description": "Quick and reliable food service at our Chandigarh location."
+      "name": "Beverage Sales",
+      "description": "We offer a selection of drinks to complement your meal."
     }
   ]
 };
