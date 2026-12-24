@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ikram Dhaba Main",
+  "name": "Bittu Da Dhaba",
   "category": "Food & Beverage",
-  "description": "Ikram Dhaba Main is a trusted Food & Beverage located at Shop No. 1786, 10, Gobind Pura, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No. 1786, 10, Gobind Pura, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98032 80786",
+  "description": "Bittu Da Dhaba is a trusted Food & Beverage located at 328, Mansa Devi Road New Motor Market, Mansa Devi Rd, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "328, Mansa Devi Road New Motor Market, Mansa Devi Rd, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98150 82635",
   "hours": "",
   "services": [
     {
-      "name": "Dine-in",
-      "description": "Enjoy fresh, homestyle dishes served in a comfortable seating area"
-    },
-    {
-      "name": "Takeaway",
-      "description": "Order your favorite meals to enjoy at home or on the go"
+      "name": "Dining",
+      "description": "Enjoy meals at our Sector 13 location."
     }
   ]
 };
