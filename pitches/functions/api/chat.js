@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Alvi's Hair & Makeup Studio",
+  "name": "The Bride Salon and Academy",
   "category": "Beauty & Personal Care",
-  "description": "Alvi's Hair & Makeup Studio is a trusted Beauty & Personal Care located at Shop No 2240, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No 2240, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 78373 14420",
+  "description": "The Bride Salon and Academy is a trusted Beauty & Personal Care located at Shop no. 448, near Dehra Sahib Gurudwara, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop no. 448, near Dehra Sahib Gurudwara, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 95015 99464",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Beauty & Personal Care",
+      "description": "Professional treatments for brides and their families."
+    }
+  ]
 };
     
     const systemPrompt = {
