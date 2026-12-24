@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mittal Real Estate provider",
-  "category": "Professional Services",
-  "description": "Mittal Real Estate provider is a trusted Professional Services located at 2444, Sector 23 C, Sector 23, Chandigarh, 160023, India.",
-  "address": "2444, Sector 23 C, Sector 23, Chandigarh, 160023, India",
-  "phone": "+91 98553 81414",
+  "name": "Car Repairs S.M. Motors",
+  "category": "Home Services",
+  "description": "Car Repairs S.M. Motors is a trusted Home Services located at 321, Chandigarh - Panchkula Rd NAC Manimajra, Chandigarh - Panchkula Rd, NAC Manimajra, Motor Market, Sector 5, Panchkula, Chandigarh 160101, India.",
+  "address": "321, Chandigarh - Panchkula Rd NAC Manimajra, Chandigarh - Panchkula Rd, NAC Manimajra, Motor Market, Sector 5, Panchkula, Chandigarh 160101, India",
+  "phone": "+91 98723 15565",
   "hours": "",
   "services": [
     {
-      "name": "Property Consultation",
-      "description": "Get guidance on buying or selling property in the Chandigarh region."
+      "name": "General Car Repair",
+      "description": "Routine maintenance and repairs for various car models."
     },
     {
-      "name": "Local Market Insights",
-      "description": "Access information about the Sector 23 area and neighboring zones."
+      "name": "Motor Market Access",
+      "description": "Conveniently located in Sector 5, Panchkula."
     }
   ]
 };
