@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "New Panna Sweets",
+  "name": "Perfect cut unisex salon",
   "category": "Food & Beverage",
-  "description": "New Panna Sweets is a trusted Food & Beverage located at NEAR, S.C.F 218, Local Bus Stand Rd, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "NEAR, S.C.F 218, Local Bus Stand Rd, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98722 14318",
+  "description": "Perfect cut unisex salon is a trusted Food & Beverage located at 2104, Mani Majra Rd, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "2104, Mani Majra Rd, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 94786 30700",
   "hours": "",
   "services": [
     {
-      "name": "Sweet Confections",
-      "description": "We create a variety of traditional Indian sweets using fresh ingredients."
+      "name": "Food Service",
+      "description": "Serves meals suitable for local customers."
+    },
+    {
+      "name": "Beverage Service",
+      "description": "Offers drinks alongside food orders."
     }
   ]
 };
