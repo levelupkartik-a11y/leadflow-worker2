@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gurpreet Singh Virdi Plumber, Electrician ,Air conditioning",
-  "category": "Home Services",
-  "description": "Gurpreet Singh Virdi Plumber, Electrician ,Air conditioning is a trusted Home Services located at Sai enclave, Gali no.3, Randhawa Rd, Kharar, Punjab 140301, India.",
-  "address": "Sai enclave, Gali no.3, Randhawa Rd, Kharar, Punjab 140301, India",
-  "phone": "+91 98157 12616",
+  "name": "Thirteen cafe & restaurant",
+  "category": "Food & Beverage",
+  "description": "Thirteen cafe & restaurant is a trusted Food & Beverage located at Mini sco 815, A NAC, Shimla Kalka road, near Fun republic, Shivalik Enclave, Sector 13, Chandigarh, 160101, India.",
+  "address": "Mini sco 815, A NAC, Shimla Kalka road, near Fun republic, Shivalik Enclave, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 73474 79004",
   "hours": "",
   "services": [
     {
-      "name": "Plumbing",
-      "description": "Leak detection, pipe repairs, faucet installation and bathroom plumbing for residential customers."
+      "name": "Dining",
+      "description": "Enjoy food and beverages at our Sector 13 location."
     },
     {
-      "name": "Electrical",
-      "description": "Wiring upgrades, lighting installation, breaker repairs and safety inspections for homes."
-    },
-    {
-      "name": "Air Conditioning",
-      "description": "AC installation, maintenance, refrigerant refill and emergency cooling repairs for households."
+      "name": "Cafe Service",
+      "description": "Relax and enjoy drinks in a convenient neighborhood spot."
     }
   ]
 };
