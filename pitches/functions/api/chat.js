@@ -76,13 +76,38 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Noor Hair Guru A Unisex Beauty Salon",
+  "name": "Shine Beauty Salon",
   "category": "Beauty & Personal Care",
-  "description": "Noor Hair Guru A Unisex Beauty Salon is a trusted Beauty & Personal Care located at 1053 morigate, Sector 13, Chandigarh, 160101, India.",
-  "address": "1053 morigate, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98156 71241",
+  "description": "Shine Beauty Salon is a trusted Beauty & Personal Care located at 2262-A First floor, Mariwala Town, Sector 13, Chandigarh, 160101, India.",
+  "address": "2262-A First floor, Mariwala Town, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 99889 98665",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Haircut",
+      "description": "Precise cuts tailored to your style."
+    },
+    {
+      "name": "Color",
+      "description": "Vibrant color services using quality products."
+    },
+    {
+      "name": "Styling",
+      "description": "Expert styling for special occasions."
+    },
+    {
+      "name": "Manicure",
+      "description": "Full nail care with polish options."
+    },
+    {
+      "name": "Pedicure",
+      "description": "Relaxing foot treatment with massage."
+    },
+    {
+      "name": "Hair Treatment",
+      "description": "Deep conditioning and repair therapies."
+    }
+  ]
 };
     
     const systemPrompt = {
