@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Queen Family Day Salon & Spa",
+  "name": "Rose spa",
   "category": "Beauty & Personal Care",
-  "description": "Queen Family Day Salon & Spa is a trusted Beauty & Personal Care located at Sco-843, near HDFC bank, NAC Manimajra, Sector 13, Chandigarh, 160101, India.",
-  "address": "Sco-843, near HDFC bank, NAC Manimajra, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 76966 93342",
+  "description": "Rose spa is a trusted Beauty & Personal Care located at seo 907 1 floor, Housing Board Rd, NAC Manimajra, lights, Sector 13, Chandigarh, 160101, India.",
+  "address": "seo 907 1 floor, Housing Board Rd, NAC Manimajra, lights, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 76580 75729",
   "hours": "",
   "services": [
     {
-      "name": "Hair Care",
-      "description": "Professional styling and grooming services."
-    },
-    {
-      "name": "Spa Treatments",
-      "description": "Relaxing sessions for personal well-being."
-    },
-    {
       "name": "Personal Care",
-      "description": "General beauty and hygiene services."
+      "description": "Professional beauty treatments tailored to your needs."
+    },
+    {
+      "name": "Spa Services",
+      "description": "Relaxing spa experiences for beauty and wellness."
     }
   ]
 };
