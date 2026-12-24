@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Queen’s: A Family Salon",
+  "name": "Rootz Unisex Salon",
   "category": "Beauty & Personal Care",
-  "description": "The Queen’s: A Family Salon is a trusted Beauty & Personal Care located at Shop no. 2235, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop no. 2235, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98885 47548",
+  "description": "Rootz Unisex Salon is a trusted Beauty & Personal Care located at Shop No - 1059, 14, Gobind Pura, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No - 1059, 14, Gobind Pura, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 97808 45858",
   "hours": "",
-  "services": [
-    {
-      "name": "Personal Care",
-      "description": "General beauty and personal care treatments for the whole family."
-    },
-    {
-      "name": "Salon Services",
-      "description": "A range of family-oriented salon services tailored to your style."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
