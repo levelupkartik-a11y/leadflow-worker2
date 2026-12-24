@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Danish Barbershop",
+  "name": "Naseeb local looks",
   "category": "Food & Beverage",
-  "description": "Danish Barbershop is a trusted Food & Beverage located at 2238/4, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "2238/4, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 85560 35536",
+  "description": "Naseeb local looks is a trusted Food & Beverage located at #750, Naseeb local looks, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "#750, Naseeb local looks, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 82830 31844",
   "hours": "",
   "services": [
     {
       "name": "Food Service",
-      "description": "Serving quality food to the local community."
+      "description": "Serving tasty meals from our local menu."
+    },
+    {
+      "name": "Beverage Service",
+      "description": "Serving refreshing drinks to accompany your meal."
     }
   ]
 };
