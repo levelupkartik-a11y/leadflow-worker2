@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Manchanda Cake And Pastry Shop",
+  "name": "Cake Delivery In Chandigarh",
   "category": "Food & Beverage",
-  "description": "Manchanda Cake And Pastry Shop is a trusted Food & Beverage located at 268, Samadhi Gate, Sector 13, Chandigarh, 160101, India.",
-  "address": "268, Samadhi Gate, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98761 45372",
+  "description": "Cake Delivery In Chandigarh is a trusted Food & Beverage located at First Floor, DDS 147, Sector 11, Panchkula, Haryana 134109, India.",
+  "address": "First Floor, DDS 147, Sector 11, Panchkula, Haryana 134109, India",
+  "phone": "+91 98778 92610",
   "hours": "",
   "services": [
     {
-      "name": "Cake Baking",
-      "description": "We bake a variety of cakes for all occasions."
+      "name": "Custom Cake Delivery",
+      "description": "Order delicious cakes delivered directly to your doorstep."
     },
     {
-      "name": "Pastry Production",
-      "description": "Fresh pastries made daily using quality ingredients."
-    },
-    {
-      "name": "Custom Cake Design",
-      "description": "Personalize cakes with your choice of flavors and themes."
+      "name": "Occasion Sweets",
+      "description": "Perfect choices for birthdays, festivals, and special celebrations."
     }
   ]
 };
