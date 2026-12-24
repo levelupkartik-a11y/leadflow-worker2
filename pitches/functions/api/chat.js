@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mehar Clinic",
-  "category": "Health & Wellness",
-  "description": "Mehar Clinic is a trusted Health & Wellness located at Shop No 1542/7A, Rana Haveli, Old, Hallo Majra Main Market Rd, Chandigarh, 160101, India.",
-  "address": "Shop No 1542/7A, Rana Haveli, Old, Hallo Majra Main Market Rd, Chandigarh, 160101, India",
-  "phone": "+91 98888 94188",
+  "name": "Advocate Vinay Gulati",
+  "category": "Professional Services",
+  "description": "Advocate Vinay Gulati is a trusted Professional Services located at PR7R+R7H, Old Ropar Rd, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "PR7R+R7H, Old Ropar Rd, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 92160 78149",
   "hours": "",
-  "services": [
-    {
-      "name": "Health And Wellness Consultation",
-      "description": "Professional health and wellness services tailored to your needs."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
