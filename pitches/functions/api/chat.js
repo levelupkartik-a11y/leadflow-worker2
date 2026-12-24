@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sanjeev Properties",
-  "category": "Professional Services",
-  "description": "Sanjeev Properties is a trusted Professional Services located at S.C.O 34, Second Floor, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "S.C.O 34, Second Floor, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 98559 93905",
+  "name": "Tribhuvan Barber",
+  "category": "Food & Beverage",
+  "description": "Tribhuvan Barber is a trusted Food & Beverage located at PRP4+CGF, Sector 7B, Sector 7, Chandigarh, 160019, India.",
+  "address": "PRP4+CGF, Sector 7B, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 98767 48339",
   "hours": "",
   "services": [
     {
-      "name": "Professional Property Services",
-      "description": "Comprehensive assistance for buying, selling, and managing properties with a focus on trust and client care"
+      "name": "Dine‑In Service",
+      "description": "Enjoy meals and drinks in a comfortable indoor setting."
+    },
+    {
+      "name": "Takeaway Service",
+      "description": "Order and pick up your favorite items to enjoy elsewhere."
     }
   ]
 };
