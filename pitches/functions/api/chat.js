@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cake Delivery In Chandigarh",
-  "category": "Food & Beverage",
-  "description": "Cake Delivery In Chandigarh is a trusted Food & Beverage located at First Floor, DDS 147, Sector 11, Panchkula, Haryana 134109, India.",
-  "address": "First Floor, DDS 147, Sector 11, Panchkula, Haryana 134109, India",
-  "phone": "+91 98778 92610",
+  "name": "The Original Baklava Company",
+  "category": "Retail",
+  "description": "The Original Baklava Company is a trusted Retail located at SCO 830, NAC Rd, NAC Manimajra, Sector 13, Chandigarh, 160101, India.",
+  "address": "SCO 830, NAC Rd, NAC Manimajra, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 76968 16891",
   "hours": "",
   "services": [
     {
-      "name": "Custom Cake Delivery",
-      "description": "Order delicious cakes delivered directly to your doorstep."
+      "name": "Baklava Sales",
+      "description": "Purchase authentic baklava at our store."
     },
     {
-      "name": "Occasion Sweets",
-      "description": "Perfect choices for birthdays, festivals, and special celebrations."
+      "name": "Retail Shopping",
+      "description": "Visit us for confectionery items."
     }
   ]
 };
