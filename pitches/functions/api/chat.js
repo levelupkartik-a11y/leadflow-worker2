@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Virgo Pharmacy & Pet Shop",
+  "name": "NATIONAL PHARMACY",
   "category": "Health & Wellness",
-  "description": "Virgo Pharmacy & Pet Shop is a trusted Health & Wellness located at Booth No 24, 25, Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
-  "address": "Booth No 24, 25, Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98722 81716",
+  "description": "NATIONAL PHARMACY is a trusted Health & Wellness located at Booth no 951, Oppsite. Civil hospital, Sector 13, Chandigarh, 160101, India.",
+  "address": "Booth no 951, Oppsite. Civil hospital, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 80542 28637",
   "hours": "",
   "services": [
     {
-      "name": "Pharmacy Services",
-      "description": "Access to essential health and wellness products."
+      "name": "Medicine Dispensing",
+      "description": "Access to essential medications and health products."
     },
     {
-      "name": "Pet Shop Supplies",
-      "description": "Essential items and care products for your pets."
+      "name": "Health & Wellness Support",
+      "description": "General health and wellness services for the community."
     }
   ]
 };
