@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Bride Salon and Academy",
+  "name": "Hap Looks A Unisex Salon",
   "category": "Beauty & Personal Care",
-  "description": "The Bride Salon and Academy is a trusted Beauty & Personal Care located at Shop no. 448, near Dehra Sahib Gurudwara, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop no. 448, near Dehra Sahib Gurudwara, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 95015 99464",
+  "description": "Hap Looks A Unisex Salon is a trusted Beauty & Personal Care located at shop no 1755 main bazar samadhi gate manimajra, Chandigarh, 160101, India.",
+  "address": "shop no 1755 main bazar samadhi gate manimajra, Chandigarh, 160101, India",
+  "phone": "+91 98882 23775",
   "hours": "",
-  "services": [
-    {
-      "name": "Beauty & Personal Care",
-      "description": "Professional treatments for brides and their families."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
