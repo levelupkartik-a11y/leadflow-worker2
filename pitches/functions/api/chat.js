@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Avin Properties",
+  "name": "Mittal Real Estate provider",
   "category": "Professional Services",
-  "description": "Avin Properties is a trusted Professional Services located at Manimajra Chandigarh.",
-  "address": "Manimajra Chandigarh",
-  "phone": "+91 98151 25155",
+  "description": "Mittal Real Estate provider is a trusted Professional Services located at 2444, Sector 23 C, Sector 23, Chandigarh, 160023, India.",
+  "address": "2444, Sector 23 C, Sector 23, Chandigarh, 160023, India",
+  "phone": "+91 98553 81414",
   "hours": "",
   "services": [
     {
-      "name": "Professional Property Services",
-      "description": "Comprehensive property services tailored to your needs in Chandigarh."
+      "name": "Property Consultation",
+      "description": "Get guidance on buying or selling property in the Chandigarh region."
+    },
+    {
+      "name": "Local Market Insights",
+      "description": "Access information about the Sector 23 area and neighboring zones."
     }
   ]
 };
