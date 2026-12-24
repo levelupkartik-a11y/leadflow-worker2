@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SUDHA PHARMACY CHANDIGARH",
+  "name": "22med Chemists",
   "category": "Health & Wellness",
-  "description": "SUDHA PHARMACY CHANDIGARH is a trusted Health & Wellness located at Shop no.777, 6c, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop no.777, 6c, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98729 04296",
+  "description": "22med Chemists is a trusted Health & Wellness located at Booth No. 951, Local Bus Stand, near Civil Hosp, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Booth No. 951, Local Bus Stand, near Civil Hosp, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 62807 36311",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness Products",
-      "description": "Offering a variety of essential health and wellness items to support your daily well-being."
-    },
-    {
-      "name": "Local Pharmacy Services",
-      "description": "Conveniently situated in Sector 13 to serve your neighborhood medical needs."
+      "name": "Pharmacy Services",
+      "description": "We provide a range of pharmaceutical products and health-related supplies for local residents."
     }
   ]
 };
