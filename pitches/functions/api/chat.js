@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. Ishita Goel Mehta",
-  "category": "Health & Wellness",
-  "description": "Dr. Ishita Goel Mehta is a trusted Health & Wellness located at Ground Floor, 1556, Sector 7-C, Chandigarh, 160019, India.",
-  "address": "Ground Floor, 1556, Sector 7-C, Chandigarh, 160019, India",
-  "phone": "+91 62397 42826",
+  "name": "Adv Rohit Suri Advocate",
+  "category": "Professional Services",
+  "description": "Adv Rohit Suri Advocate is a trusted Professional Services located at 232, Sarovar Path, Sector 19a, 19A, Sector 19, Chandigarh, 160019, India.",
+  "address": "232, Sarovar Path, Sector 19a, 19A, Sector 19, Chandigarh, 160019, India",
+  "phone": "+91 94172 90631",
   "hours": "",
   "services": []
 };
