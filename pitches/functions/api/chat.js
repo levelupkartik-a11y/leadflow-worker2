@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cocoamore",
+  "name": "Celestial homebakes",
   "category": "Food & Beverage",
-  "description": "Cocoamore is a trusted Food & Beverage located at 5492/1, Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
-  "address": "5492/1, Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 92176 96441",
+  "description": "Celestial homebakes is a trusted Food & Beverage located at Flat 6379 b, army society, Army Welfare Housing Organisation, Rajeev Vihar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Flat 6379 b, army society, Army Welfare Housing Organisation, Rajeev Vihar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 84270 46402",
   "hours": "",
   "services": [
     {
-      "name": "Beverages",
-      "description": "A range of refreshing drinks prepared with care."
-    },
-    {
-      "name": "Snacks",
-      "description": "Light bites perfect for a quick pause."
+      "name": "Home Baked Treats",
+      "description": "Enjoy baked food items prepared for local residents."
     }
   ]
 };
