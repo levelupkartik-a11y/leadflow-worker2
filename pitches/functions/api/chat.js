@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Virgo Medicos and Pet Shop",
+  "name": "Upchaar Chemists",
   "category": "Health & Wellness",
-  "description": "Virgo Medicos and Pet Shop is a trusted Health & Wellness located at BOOTH NO 44 AND 45, near PNB BANK MODERN HOUSING, near Punjab National Bank, Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
-  "address": "BOOTH NO 44 AND 45, near PNB BANK MODERN HOUSING, near Punjab National Bank, Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98725 95613",
+  "description": "Upchaar Chemists is a trusted Health & Wellness located at Shop No. 2263/5, near Fauji Dhaba, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No. 2263/5, near Fauji Dhaba, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 84270 04271",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness Services",
-      "description": "We provide trusted health and wellness support."
+      "name": "Prescription Medicines",
+      "description": "Accurate dispensing of doctor-prescribed medicines with professional guidance."
     },
     {
-      "name": "Pet Shop Items",
-      "description": "We offer necessary supplies in our pet shop section."
+      "name": "Over-the-Counter Products",
+      "description": "Wide range of vitamins, supplements, and common health items readily available."
+    },
+    {
+      "name": "Health Essentials",
+      "description": "Basic medical devices such as blood pressure monitors and first‑aid kits."
     }
   ]
 };
