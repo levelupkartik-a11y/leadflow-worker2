@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Thirteen cafe & restaurant",
+  "name": "Meet 13 Chinese Sizzler",
   "category": "Food & Beverage",
-  "description": "Thirteen cafe & restaurant is a trusted Food & Beverage located at Mini sco 815, A NAC, Shimla Kalka road, near Fun republic, Shivalik Enclave, Sector 13, Chandigarh, 160101, India.",
-  "address": "Mini sco 815, A NAC, Shimla Kalka road, near Fun republic, Shivalik Enclave, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 73474 79004",
+  "description": "Meet 13 Chinese Sizzler is a trusted Food & Beverage located at Shop No, 66-67, Samadhi Gate, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No, 66-67, Samadhi Gate, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98720 71975",
   "hours": "",
-  "services": [
-    {
-      "name": "Dining",
-      "description": "Enjoy food and beverages at our Sector 13 location."
-    },
-    {
-      "name": "Cafe Service",
-      "description": "Relax and enjoy drinks in a convenient neighborhood spot."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
