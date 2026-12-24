@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Health Care Centre",
+  "name": "Dr. Harneet Singh GASTRO, LIVER & ENDOSCOPY CENTRE - Gastroenterology & Hepatology SPECIALIST",
   "category": "Health & Wellness",
-  "description": "Health Care Centre is a trusted Health & Wellness located at H.no 424 Gate No 3, Noorani Masjid, B.D. Colony, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
-  "address": "H.no 424 Gate No 3, Noorani Masjid, B.D. Colony, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 72740 80273",
+  "description": "Dr. Harneet Singh GASTRO, LIVER & ENDOSCOPY CENTRE - Gastroenterology & Hepatology SPECIALIST is a trusted Health & Wellness located at H.No. 156, Sector 27 A, Chandigarh 160019, India.",
+  "address": "H.No. 156, Sector 27 A, Chandigarh 160019, India",
+  "phone": "+91 88377 85080",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Gastroenterology Consultation",
+      "description": "Comprehensive evaluation of digestive disorders with personalized treatment plans."
+    },
+    {
+      "name": "Liver Disease Management",
+      "description": "Diagnosis and ongoing care for liver conditions using proven clinical protocols."
+    },
+    {
+      "name": "Diagnostic Endoscopy",
+      "description": "Minimally invasive procedures to examine the gastrointestinal tract for accurate diagnosis."
+    }
+  ]
 };
     
     const systemPrompt = {
