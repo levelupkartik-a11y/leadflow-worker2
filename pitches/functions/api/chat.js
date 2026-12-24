@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Seven Sisters Spa and Training Academy",
-  "category": "Beauty & Personal Care",
-  "description": "Seven Sisters Spa and Training Academy is a trusted Beauty & Personal Care located at Shop Number - 132, Manasa Devi Complex, Ground & Top Floor, Chandigarh-Panchkurla Road, Sector 5, near Pizzahut, Panchkula, Haryana 134114, India.",
-  "address": "Shop Number - 132, Manasa Devi Complex, Ground & Top Floor, Chandigarh-Panchkurla Road, Sector 5, near Pizzahut, Panchkula, Haryana 134114, India",
-  "phone": "+91 85588 11016",
+  "name": "Cosmopolitan Wellness Spa",
+  "category": "Health & Wellness",
+  "description": "Cosmopolitan Wellness Spa is a trusted Health & Wellness located at Mansa Devi Complex, Near, Railway Under Bridge, Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India.",
+  "address": "Mansa Devi Complex, Near, Railway Under Bridge, Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India",
+  "phone": "+91 91150 01662",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Wellness Care",
+      "description": "General health and wellness services for relaxation."
+    }
+  ]
 };
     
     const systemPrompt = {
