@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sachdeva Estates",
+  "name": "Ajay Estates",
   "category": "Professional Services",
-  "description": "Sachdeva Estates is a trusted Professional Services located at Booth No. 96, Modern Housing Complex, Manimajra|Sector 35, Chandigarh, 160101, India.",
-  "address": "Booth No. 96, Modern Housing Complex, Manimajra|Sector 35, Chandigarh, 160101, India",
-  "phone": "+91 70875 70876",
+  "description": "Ajay Estates is a trusted Professional Services located at SCO 815 D, NAC, Manimajra, Chandigarh, 160101, India.",
+  "address": "SCO 815 D, NAC, Manimajra, Chandigarh, 160101, India",
+  "phone": "+91 98140 09586",
   "hours": "",
-  "services": [
-    {
-      "name": "Property Consultation",
-      "description": "Professional guidance for buying or selling property in Chandigarh."
-    },
-    {
-      "name": "Local Advisory",
-      "description": "Information and support for clients in Manimajra and Sector 35."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
