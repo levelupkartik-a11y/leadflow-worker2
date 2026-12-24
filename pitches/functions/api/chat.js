@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Elegance A Unisex Salon",
-  "category": "Health & Wellness",
-  "description": "Elegance A Unisex Salon is a trusted Health & Wellness located at Shop No 748/4, First Floor, Dehra Sahib, Shanti Nagar, Manimajra, near IndusInd Bank ATM, Chandigarh, 160101, India.",
-  "address": "Shop No 748/4, First Floor, Dehra Sahib, Shanti Nagar, Manimajra, near IndusInd Bank ATM, Chandigarh, 160101, India",
-  "phone": "+91 90410 76602",
+  "name": "The Queen’s: A Family Salon",
+  "category": "Beauty & Personal Care",
+  "description": "The Queen’s: A Family Salon is a trusted Beauty & Personal Care located at Shop no. 2235, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop no. 2235, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98885 47548",
   "hours": "",
   "services": [
     {
-      "name": "Salon Services",
-      "description": "Comprehensive unisex salon treatments for hair and skin."
+      "name": "Personal Care",
+      "description": "General beauty and personal care treatments for the whole family."
     },
     {
-      "name": "Wellness Care",
-      "description": "Professional health and wellness support for clients."
+      "name": "Salon Services",
+      "description": "A range of family-oriented salon services tailored to your style."
     }
   ]
 };
