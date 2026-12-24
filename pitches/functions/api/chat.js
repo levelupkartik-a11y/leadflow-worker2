@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Car Repairs S.M. Motors",
+  "name": "Ram Dhiman Car mechanic",
   "category": "Home Services",
-  "description": "Car Repairs S.M. Motors is a trusted Home Services located at 321, Chandigarh - Panchkula Rd NAC Manimajra, Chandigarh - Panchkula Rd, NAC Manimajra, Motor Market, Sector 5, Panchkula, Chandigarh 160101, India.",
-  "address": "321, Chandigarh - Panchkula Rd NAC Manimajra, Chandigarh - Panchkula Rd, NAC Manimajra, Motor Market, Sector 5, Panchkula, Chandigarh 160101, India",
-  "phone": "+91 98723 15565",
+  "description": "Ram Dhiman Car mechanic is a trusted Home Services located at Kumara moter, SCF 338, market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Kumara moter, SCF 338, market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 94676 30061",
   "hours": "",
   "services": [
     {
-      "name": "General Car Repair",
-      "description": "Routine maintenance and repairs for various car models."
-    },
-    {
-      "name": "Motor Market Access",
-      "description": "Conveniently located in Sector 5, Panchkula."
+      "name": "Car Mechanic Services",
+      "description": "General automotive maintenance and repair services."
     }
   ]
 };
