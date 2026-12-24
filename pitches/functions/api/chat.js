@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Barma Dental Clinic",
-  "category": "Food & Beverage",
-  "description": "Barma Dental Clinic is a trusted Food & Beverage located at Shop No.60, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No.60, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98159 96896",
+  "name": "Happy Family Hospital",
+  "category": "Health & Wellness",
+  "description": "Happy Family Hospital is a trusted Health & Wellness located at # 54 AND 55, Old Ropar Rd, Samadhi Gate, Sector 13, Chandigarh, 160101, India.",
+  "address": "# 54 AND 55, Old Ropar Rd, Samadhi Gate, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 94170 08765",
   "hours": "",
   "services": [
     {
-      "name": "General Dental Care",
-      "description": "Standard clinical services for the community."
+      "name": "Health and Wellness Care",
+      "description": "Comprehensive health and wellness services tailored for you and your family."
+    },
+    {
+      "name": "General Consultation",
+      "description": "Professional medical consultations provided in a caring environment."
     }
   ]
 };
