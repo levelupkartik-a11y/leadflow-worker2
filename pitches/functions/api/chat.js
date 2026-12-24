@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rose spa",
+  "name": "own spa",
   "category": "Beauty & Personal Care",
-  "description": "Rose spa is a trusted Beauty & Personal Care located at seo 907 1 floor, Housing Board Rd, NAC Manimajra, lights, Sector 13, Chandigarh, 160101, India.",
-  "address": "seo 907 1 floor, Housing Board Rd, NAC Manimajra, lights, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 76580 75729",
+  "description": "own spa is a trusted Beauty & Personal Care located at PV92+934, Chandigarh - Panchkula Rd, Mansa Devi Complex, Sector 13, Chandigarh, Panchkula, Chandigarh 134114, Sector 13, Chandigarh 160101, India.",
+  "address": "PV92+934, Chandigarh - Panchkula Rd, Mansa Devi Complex, Sector 13, Chandigarh, Panchkula, Chandigarh 134114, Sector 13, Chandigarh 160101, India",
+  "phone": "+91 99153 20063",
   "hours": "",
   "services": [
     {
       "name": "Personal Care",
-      "description": "Professional beauty treatments tailored to your needs."
+      "description": "Comprehensive personal care services."
     },
     {
-      "name": "Spa Services",
-      "description": "Relaxing spa experiences for beauty and wellness."
+      "name": "Beauty Treatments",
+      "description": "Professional beauty services available."
     }
   ]
 };
