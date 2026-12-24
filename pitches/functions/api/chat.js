@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Celestial homebakes",
+  "name": "Cakezania",
   "category": "Food & Beverage",
-  "description": "Celestial homebakes is a trusted Food & Beverage located at Flat 6379 b, army society, Army Welfare Housing Organisation, Rajeev Vihar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Flat 6379 b, army society, Army Welfare Housing Organisation, Rajeev Vihar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 84270 46402",
+  "description": "Cakezania is a trusted Food & Beverage located at First Floor, SCF 52, Cabin 1, Industrial Area Phase 1, Panchkula, Haryana 134113, India.",
+  "address": "First Floor, SCF 52, Cabin 1, Industrial Area Phase 1, Panchkula, Haryana 134113, India",
+  "phone": "+91 84481 01245",
   "hours": "",
   "services": [
     {
-      "name": "Home Baked Treats",
-      "description": "Enjoy baked food items prepared for local residents."
+      "name": "Baked Goods",
+      "description": "Explore a selection of sweet treats and pastries. Visit us to sample our offerings."
+    },
+    {
+      "name": "Food Service",
+      "description": "We provide quality food and beverage services. We aim to satisfy your sweet tooth."
     }
   ]
 };
