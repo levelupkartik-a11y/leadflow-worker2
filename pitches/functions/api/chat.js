@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kuldeep Medical Hall Chemists & Druggists",
+  "name": "Good health pharmacy",
   "category": "Health & Wellness",
-  "description": "Kuldeep Medical Hall Chemists & Druggists is a trusted Health & Wellness located at Shop No 1536, 1, NAC Rd, Sector 13, Panchkula, Chandigarh 160101, India.",
-  "address": "Shop No 1536, 1, NAC Rd, Sector 13, Panchkula, Chandigarh 160101, India",
-  "phone": "+91 94174 95124",
+  "description": "Good health pharmacy is a trusted Health & Wellness located at Shop no 56, Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India.",
+  "address": "Shop no 56, Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India",
+  "phone": "+91 78765 45799",
   "hours": "",
   "services": [
     {
-      "name": "Prescription Dispensing",
-      "description": "Accurate filling of medical prescriptions."
-    },
-    {
-      "name": "Medical Supplies",
-      "description": "Availability of essential health and wellness products."
+      "name": "Pharmacy Services",
+      "description": "Providing trustworthy health and wellness products in Panchkula."
     }
   ]
 };
