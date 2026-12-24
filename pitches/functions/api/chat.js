@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. Harneet Singh GASTRO, LIVER & ENDOSCOPY CENTRE - Gastroenterology & Hepatology SPECIALIST",
+  "name": "Dr. Ishita Goel Mehta",
   "category": "Health & Wellness",
-  "description": "Dr. Harneet Singh GASTRO, LIVER & ENDOSCOPY CENTRE - Gastroenterology & Hepatology SPECIALIST is a trusted Health & Wellness located at H.No. 156, Sector 27 A, Chandigarh 160019, India.",
-  "address": "H.No. 156, Sector 27 A, Chandigarh 160019, India",
-  "phone": "+91 88377 85080",
+  "description": "Dr. Ishita Goel Mehta is a trusted Health & Wellness located at Ground Floor, 1556, Sector 7-C, Chandigarh, 160019, India.",
+  "address": "Ground Floor, 1556, Sector 7-C, Chandigarh, 160019, India",
+  "phone": "+91 62397 42826",
   "hours": "",
-  "services": [
-    {
-      "name": "Gastroenterology Consultation",
-      "description": "Comprehensive evaluation of digestive disorders with personalized treatment plans."
-    },
-    {
-      "name": "Liver Disease Management",
-      "description": "Diagnosis and ongoing care for liver conditions using proven clinical protocols."
-    },
-    {
-      "name": "Diagnostic Endoscopy",
-      "description": "Minimally invasive procedures to examine the gastrointestinal tract for accurate diagnosis."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
