@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. Raman Kumar Gupta- Best Orthopedic doctor in Manimajra",
-  "category": "Health & Wellness",
-  "description": "Dr. Raman Kumar Gupta- Best Orthopedic doctor in Manimajra is a trusted Health & Wellness located at Grover & Son's Chemist, near Local Bus Stand, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "Grover & Son's Chemist, near Local Bus Stand, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98155 63196",
+  "name": "ADVOCATE SUKHWINDER SINGH GARRANG",
+  "category": "Food & Beverage",
+  "description": "ADVOCATE SUKHWINDER SINGH GARRANG is a trusted Food & Beverage located at 2212 C/1, Pipliwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "2212 C/1, Pipliwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98766 92550",
   "hours": "",
   "services": [
     {
-      "name": "Orthopedic Consultation",
-      "description": "General consultation for bone and joint concerns."
+      "name": "Food Service",
+      "description": "We provide food options at our Sector 13 location."
     },
     {
-      "name": "Fracture Care",
-      "description": "Specialized treatment for broken bones and injuries."
-    },
-    {
-      "name": "Joint Pain Management",
-      "description": "Care focused on relieving chronic joint discomfort."
+      "name": "Beverage Selection",
+      "description": "Enjoy available beverages during your visit."
     }
   ]
 };
