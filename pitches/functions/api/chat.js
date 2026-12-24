@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Green Terra Spa - spa in chandigarh",
+  "name": "Amaya Salon and Spa",
   "category": "Beauty & Personal Care",
-  "description": "Green Terra Spa - spa in chandigarh is a trusted Beauty & Personal Care located at first floor, Sco 863, NAC Rd, near B22, NAC Manimajra, Sector 13, Chandigarh, 160002, India.",
-  "address": "first floor, Sco 863, NAC Rd, near B22, NAC Manimajra, Sector 13, Chandigarh, 160002, India",
-  "phone": "+91 97812 43984",
+  "description": "Amaya Salon and Spa is a trusted Beauty & Personal Care located at SCO 914, First Floor, NAC Manimajra, Chandigarh, 160101, India.",
+  "address": "SCO 914, First Floor, NAC Manimajra, Chandigarh, 160101, India",
+  "phone": "+91 76579 39683",
   "hours": "",
   "services": [
     {
-      "name": "Beauty & Personal Care",
-      "description": "Professional beauty and personal care services tailored to your needs."
+      "name": "Hair Care",
+      "description": "Professional hair styling and treatments tailored to your needs."
+    },
+    {
+      "name": "Skin Care",
+      "description": "Rejuvenating facial treatments for glowing and healthy skin."
+    },
+    {
+      "name": "Spa Services",
+      "description": "Relaxing spa therapies to help you unwind and destress."
     }
   ]
 };
