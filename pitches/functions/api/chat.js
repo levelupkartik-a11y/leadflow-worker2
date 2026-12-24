@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rootz Unisex Salon",
+  "name": "Noor Hair Guru A Unisex Beauty Salon",
   "category": "Beauty & Personal Care",
-  "description": "Rootz Unisex Salon is a trusted Beauty & Personal Care located at Shop No - 1059, 14, Gobind Pura, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No - 1059, 14, Gobind Pura, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 97808 45858",
+  "description": "Noor Hair Guru A Unisex Beauty Salon is a trusted Beauty & Personal Care located at 1053 morigate, Sector 13, Chandigarh, 160101, India.",
+  "address": "1053 morigate, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98156 71241",
   "hours": "",
   "services": []
 };
