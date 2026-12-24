@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SHREE JEE PROPERTIES",
+  "name": "Sanjeev Properties",
   "category": "Professional Services",
-  "description": "SHREE JEE PROPERTIES is a trusted Professional Services located at 726, Sector 26 Rd, 7A, Sector 7, Chandigarh, 160019, India.",
-  "address": "726, Sector 26 Rd, 7A, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 90410 00090",
+  "description": "Sanjeev Properties is a trusted Professional Services located at S.C.O 34, Second Floor, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "S.C.O 34, Second Floor, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 98559 93905",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Professional Property Services",
+      "description": "Comprehensive assistance for buying, selling, and managing properties with a focus on trust and client care"
+    }
+  ]
 };
     
     const systemPrompt = {
