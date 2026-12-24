@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "RHV HOMEOPATHIC CLINIC {Manimajra} | Best Homeopathic Doctor in Chandigarh | Best Homeopathic doctor in Panchkula,Mohali",
-  "category": "Health & Wellness",
-  "description": "RHV HOMEOPATHIC CLINIC {Manimajra} | Best Homeopathic Doctor in Chandigarh | Best Homeopathic doctor in Panchkula,Mohali is a trusted Health & Wellness located at SHOP- 2245/1, Fatak Road, near Fauji Dhaba, Sector 13, Chandigarh, 160101, India.",
-  "address": "SHOP- 2245/1, Fatak Road, near Fauji Dhaba, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 90414 07610",
+  "name": "Barma Dental Clinic",
+  "category": "Food & Beverage",
+  "description": "Barma Dental Clinic is a trusted Food & Beverage located at Shop No.60, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No.60, Old Ropar Rd, New Darshani Bagh, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98159 96896",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Dental Care",
+      "description": "Standard clinical services for the community."
+    }
+  ]
 };
     
     const systemPrompt = {
