@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bittu Da Dhaba",
+  "name": "The Sky Lights Restaurant",
   "category": "Food & Beverage",
-  "description": "Bittu Da Dhaba is a trusted Food & Beverage located at 328, Mansa Devi Road New Motor Market, Mansa Devi Rd, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "328, Mansa Devi Road New Motor Market, Mansa Devi Rd, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98150 82635",
+  "description": "The Sky Lights Restaurant is a trusted Food & Beverage located at Shop No 35, New Darshani Bagh, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No 35, New Darshani Bagh, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 99888 35754",
   "hours": "",
   "services": [
     {
-      "name": "Dining",
-      "description": "Enjoy meals at our Sector 13 location."
+      "name": "Dine-in",
+      "description": "Enjoy meals on-site in a comfortable setting."
+    },
+    {
+      "name": "Takeaway",
+      "description": "Convenient takeout for on-the-go diners."
     }
   ]
 };
