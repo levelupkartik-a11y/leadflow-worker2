@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "TRI-CITY FITNESS GYM",
+  "name": "bron gym",
   "category": "Health & Wellness",
-  "description": "TRI-CITY FITNESS GYM is a trusted Health & Wellness located at SCO 25, Block C, Sector 27, Chandigarh, 160019, India.",
-  "address": "SCO 25, Block C, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 98721 13831",
+  "description": "bron gym is a trusted Health & Wellness located at 1411, Deep Complex, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "1411, Deep Complex, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 89687 29049",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Fitness Training",
+      "description": "Professional gym facilities for health and wellness."
+    }
+  ]
 };
     
     const systemPrompt = {
