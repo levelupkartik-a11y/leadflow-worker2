@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bhumi pharmacy",
-  "category": "Health & Wellness",
-  "description": "Bhumi pharmacy is a trusted Health & Wellness located at 2208/B, Pipliwala Town, sec-13, Sector 13, Chandigarh, 160101, India.",
-  "address": "2208/B, Pipliwala Town, sec-13, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 70159 65816",
+  "name": "Manav Vaishno Dhaba",
+  "category": "Food & Beverage",
+  "description": "Manav Vaishno Dhaba is a trusted Food & Beverage located at Booth No-902, Motor Market, Sector 13, Panchkula, Chandigarh 160101, India.",
+  "address": "Booth No-902, Motor Market, Sector 13, Panchkula, Chandigarh 160101, India",
+  "phone": "+91 98557 38564",
   "hours": "",
   "services": [
     {
-      "name": "Dispensing Medications",
-      "description": "We provide essential medicines for various health conditions."
+      "name": "Dine-In",
+      "description": "Enjoy a pleasant dining experience at our Panchkula location."
     },
     {
-      "name": "Health and Wellness Advice",
-      "description": "Get reliable guidance on general health and wellness products."
-    },
-    {
-      "name": "Personalized Customer Support",
-      "description": "Friendly assistance with your pharmacy queries and prescriptions."
+      "name": "Food & Beverage",
+      "description": "Serving quality food and beverage options for all guests."
     }
   ]
 };
