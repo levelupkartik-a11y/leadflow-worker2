@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Walk Gym Sector 7",
+  "name": "Health Care Centre",
   "category": "Health & Wellness",
-  "description": "The Walk Gym Sector 7 is a trusted Health & Wellness located at Second Floor, SCO 20, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "Second Floor, SCO 20, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 73800 29915",
+  "description": "Health Care Centre is a trusted Health & Wellness located at H.no 424 Gate No 3, Noorani Masjid, B.D. Colony, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
+  "address": "H.no 424 Gate No 3, Noorani Masjid, B.D. Colony, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 72740 80273",
   "hours": "",
   "services": []
 };
