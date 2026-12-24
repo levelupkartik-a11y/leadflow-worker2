@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shree Rohini Medicos",
+  "name": "Bhumi pharmacy",
   "category": "Health & Wellness",
-  "description": "Shree Rohini Medicos is a trusted Health & Wellness located at Booth No. 932, opposite Civil Hospital, Motor Market, Sector 13, Panchkula, Chandigarh 160101, India.",
-  "address": "Booth No. 932, opposite Civil Hospital, Motor Market, Sector 13, Panchkula, Chandigarh 160101, India",
-  "phone": "+91 98153 45161",
+  "description": "Bhumi pharmacy is a trusted Health & Wellness located at 2208/B, Pipliwala Town, sec-13, Sector 13, Chandigarh, 160101, India.",
+  "address": "2208/B, Pipliwala Town, sec-13, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 70159 65816",
   "hours": "",
   "services": [
     {
-      "name": "Health Consultations",
-      "description": "Professional consultations to address everyday health concerns."
+      "name": "Dispensing Medications",
+      "description": "We provide essential medicines for various health conditions."
     },
     {
-      "name": "Wellness Products",
-      "description": "A range of vitamins, supplements, and personal care items."
+      "name": "Health and Wellness Advice",
+      "description": "Get reliable guidance on general health and wellness products."
     },
     {
-      "name": "Medical Supplies",
-      "description": "Essential medical supplies available for immediate purchase."
+      "name": "Personalized Customer Support",
+      "description": "Friendly assistance with your pharmacy queries and prescriptions."
     }
   ]
 };
