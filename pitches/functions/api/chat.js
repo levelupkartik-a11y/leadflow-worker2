@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chando's Restaurant (pure veg)",
+  "name": "Ikram Dhaba Main",
   "category": "Food & Beverage",
-  "description": "Chando's Restaurant (pure veg) is a trusted Food & Beverage located at 1st Floor, Shop no, 104/1, Daria, Chandigarh, 160101, India.",
-  "address": "1st Floor, Shop no, 104/1, Daria, Chandigarh, 160101, India",
-  "phone": "+91 79863 55847",
+  "description": "Ikram Dhaba Main is a trusted Food & Beverage located at Shop No. 1786, 10, Gobind Pura, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No. 1786, 10, Gobind Pura, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98032 80786",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dine-in",
+      "description": "Enjoy fresh, homestyle dishes served in a comfortable seating area"
+    },
+    {
+      "name": "Takeaway",
+      "description": "Order your favorite meals to enjoy at home or on the go"
+    }
+  ]
 };
     
     const systemPrompt = {
