@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. Vandana Clinic",
+  "name": "Sood Clinic",
   "category": "Health & Wellness",
-  "description": "Dr. Vandana Clinic is a trusted Health & Wellness located at House No : 6060, Duplex) Manimajra, Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
-  "address": "House No : 6060, Duplex) Manimajra, Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98728 80634",
+  "description": "Sood Clinic is a trusted Health & Wellness located at Booth Number 945, Sector 13, Chandigarh, 160101, India.",
+  "address": "Booth Number 945, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 94173 16081",
   "hours": "",
   "services": []
 };
