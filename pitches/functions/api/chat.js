@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Adv Rohit Suri Advocate",
+  "name": "SHREE JEE PROPERTIES",
   "category": "Professional Services",
-  "description": "Adv Rohit Suri Advocate is a trusted Professional Services located at 232, Sarovar Path, Sector 19a, 19A, Sector 19, Chandigarh, 160019, India.",
-  "address": "232, Sarovar Path, Sector 19a, 19A, Sector 19, Chandigarh, 160019, India",
-  "phone": "+91 94172 90631",
+  "description": "SHREE JEE PROPERTIES is a trusted Professional Services located at 726, Sector 26 Rd, 7A, Sector 7, Chandigarh, 160019, India.",
+  "address": "726, Sector 26 Rd, 7A, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 90410 00090",
   "hours": "",
   "services": []
 };
