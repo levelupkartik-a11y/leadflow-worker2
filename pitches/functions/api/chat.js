@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Preet Medicos",
+  "name": "Virgo Medicos and Pet Shop",
   "category": "Health & Wellness",
-  "description": "Preet Medicos is a trusted Health & Wellness located at Shop No 946, opp. Civil Hospital, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No 946, opp. Civil Hospital, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98147 56946",
+  "description": "Virgo Medicos and Pet Shop is a trusted Health & Wellness located at BOOTH NO 44 AND 45, near PNB BANK MODERN HOUSING, near Punjab National Bank, Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
+  "address": "BOOTH NO 44 AND 45, near PNB BANK MODERN HOUSING, near Punjab National Bank, Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98725 95613",
   "hours": "",
   "services": [
     {
-      "name": "Health Consultation",
-      "description": "Explores wellness needs with a trusted local team."
+      "name": "Health and Wellness Services",
+      "description": "We provide trusted health and wellness support."
     },
     {
-      "name": "Wellness Support",
-      "description": "Provides guidance for maintaining overall health."
+      "name": "Pet Shop Items",
+      "description": "We offer necessary supplies in our pet shop section."
     }
   ]
 };
