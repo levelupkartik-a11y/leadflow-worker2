@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gupta Clinic",
+  "name": "Dr Atulesh Vaidya.",
   "category": "Health & Wellness",
-  "description": "Gupta Clinic is a trusted Health & Wellness located at Shop No. 1929, Tedi Gali, Main Bazar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No. 1929, Tedi Gali, Main Bazar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98784 57066",
+  "description": "Dr Atulesh Vaidya. is a trusted Health & Wellness located at PR7V+F49, Bus Stand, Manimajra, grover and sons Chemist), Sector 13, Chandigarh, 160101, India.",
+  "address": "PR7V+F49, Bus Stand, Manimajra, grover and sons Chemist), Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 94171 11891",
   "hours": "",
   "services": []
 };
