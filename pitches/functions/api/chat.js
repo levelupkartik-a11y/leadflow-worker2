@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Daljeet Shocker Repair",
+  "name": "Vishwakarma Car AC Repair",
   "category": "Home Services",
-  "description": "Daljeet Shocker Repair is a trusted Home Services located at 1ST Floor, SCF 248, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "1ST Floor, SCF 248, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 97806 16207",
+  "description": "Vishwakarma Car AC Repair is a trusted Home Services located at Booth number 816, motor market, near New electricity office, Sector 13, Chandigarh, 160101, India.",
+  "address": "Booth number 816, motor market, near New electricity office, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98884 82307",
   "hours": "",
   "services": [
     {
-      "name": "Home Services",
-      "description": "Professional support for household maintenance needs in Chandigarh."
+      "name": "AC Maintenance",
+      "description": "Regular checks to ensure your car's cooling system runs smoothly."
+    },
+    {
+      "name": "AC Repair",
+      "description": "Professional troubleshooting and fixing of defective air conditioning units."
     }
   ]
 };
