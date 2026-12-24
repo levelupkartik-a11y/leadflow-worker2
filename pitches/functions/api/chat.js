@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Monu Hair Salon",
+  "name": "Danish Barbershop",
   "category": "Food & Beverage",
-  "description": "Monu Hair Salon is a trusted Food & Beverage located at House No. 289, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "House No. 289, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 97801 59782",
+  "description": "Danish Barbershop is a trusted Food & Beverage located at 2238/4, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "2238/4, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 85560 35536",
   "hours": "",
   "services": [
     {
-      "name": "Consultation",
-      "description": "Contact the salon directly to discuss your specific needs. Personalized guidance is available upon request."
+      "name": "Food Service",
+      "description": "Serving quality food to the local community."
     }
   ]
 };
