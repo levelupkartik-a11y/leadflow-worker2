@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "P.G Clinic",
+  "name": "RHV HOMEOPATHIC CLINIC {Manimajra} | Best Homeopathic Doctor in Chandigarh | Best Homeopathic doctor in Panchkula,Mohali",
   "category": "Health & Wellness",
-  "description": "P.G Clinic is a trusted Health & Wellness located at 36, Pipliwala Town, Adarsh Nagar, Sector 13, Panchkula, Chandigarh 160101, India.",
-  "address": "36, Pipliwala Town, Adarsh Nagar, Sector 13, Panchkula, Chandigarh 160101, India",
-  "phone": "+91 99882 98611",
+  "description": "RHV HOMEOPATHIC CLINIC {Manimajra} | Best Homeopathic Doctor in Chandigarh | Best Homeopathic doctor in Panchkula,Mohali is a trusted Health & Wellness located at SHOP- 2245/1, Fatak Road, near Fauji Dhaba, Sector 13, Chandigarh, 160101, India.",
+  "address": "SHOP- 2245/1, Fatak Road, near Fauji Dhaba, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 90414 07610",
   "hours": "",
   "services": []
 };
