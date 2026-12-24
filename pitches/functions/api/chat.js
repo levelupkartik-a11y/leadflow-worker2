@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rohit's Fitness Zone",
+  "name": "Cageworld Fitness Academy",
   "category": "Health & Wellness",
-  "description": "Rohit's Fitness Zone is a trusted Health & Wellness located at Plot No. 1828-D, Deep Complex, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "Plot No. 1828-D, Deep Complex, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 6284 436 107",
+  "description": "Cageworld Fitness Academy is a trusted Health & Wellness located at Sco - 3, 2nd Floor, near Gopal Sweets, Block C, Sector 27, Chandigarh, 160019, India.",
+  "address": "Sco - 3, 2nd Floor, near Gopal Sweets, Block C, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 98783 32341",
   "hours": "",
-  "services": [
-    {
-      "name": "Health & Wellness Services",
-      "description": "Professional health and wellness services tailored to your needs."
-    },
-    {
-      "name": "Fitness Training",
-      "description": "Dedicated space and environment to achieve your fitness goals."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
