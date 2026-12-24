@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Amit Kaushik Advocate",
-  "category": "Professional Services",
-  "description": "Amit Kaushik Advocate is a trusted Professional Services located at 2212, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "2212, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 88606 53137",
+  "name": "Oneuplegal Law Firm",
+  "category": "Food & Beverage",
+  "description": "Oneuplegal Law Firm is a trusted Food & Beverage located at 3320, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "3320, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "+91 70092 81141",
   "hours": "",
   "services": [
     {
-      "name": "Legal Consultation",
-      "description": "Discuss your case with a professional advocate."
-    },
-    {
-      "name": "Legal Representation",
-      "description": "Receive representation for your legal matters."
+      "name": "Food & Beverage Services",
+      "description": "Quality food and beverage offerings located in Sector 19, Chandigarh."
     }
   ]
 };
