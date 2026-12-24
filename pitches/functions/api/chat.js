@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Law Office of Suryaveer Singh Surjewala",
+  "name": "Sachdeva Estates",
   "category": "Professional Services",
-  "description": "Law Office of Suryaveer Singh Surjewala is a trusted Professional Services located at 525, MDC Sector 6 Rd, Mansa Devi Complex, Phase - I, Sector 13, Panchkula, Haryana 134114, India.",
-  "address": "525, MDC Sector 6 Rd, Mansa Devi Complex, Phase - I, Sector 13, Panchkula, Haryana 134114, India",
-  "phone": "+91 84276 90588",
+  "description": "Sachdeva Estates is a trusted Professional Services located at Booth No. 96, Modern Housing Complex, Manimajra|Sector 35, Chandigarh, 160101, India.",
+  "address": "Booth No. 96, Modern Housing Complex, Manimajra|Sector 35, Chandigarh, 160101, India",
+  "phone": "+91 70875 70876",
   "hours": "",
   "services": [
     {
-      "name": "Legal Consultation",
-      "description": "Personalized advice on civil, criminal, and family matters."
+      "name": "Property Consultation",
+      "description": "Professional guidance for buying or selling property in Chandigarh."
     },
     {
-      "name": "Litigation Representation",
-      "description": "Court representation and case management for individuals and businesses."
-    },
-    {
-      "name": "Contract Drafting",
-      "description": "Drafting, reviewing, and filing contracts and legal documents."
+      "name": "Local Advisory",
+      "description": "Information and support for clients in Manimajra and Sector 35."
     }
   ]
 };
