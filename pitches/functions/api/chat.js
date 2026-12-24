@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Western Hair Beauty Unisex Salon",
+  "name": "Elegance beauty studio and academy",
   "category": "Beauty & Personal Care",
-  "description": "Western Hair Beauty Unisex Salon is a trusted Beauty & Personal Care located at 1st Floor, Shop No, 119, Main Market Manimajra, Chandigarh, 160101, India.",
-  "address": "1st Floor, Shop No, 119, Main Market Manimajra, Chandigarh, 160101, India",
-  "phone": "+91 75000 79917",
+  "description": "Elegance beauty studio and academy is a trusted Beauty & Personal Care located at 2240, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "2240, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 97791 44066",
   "hours": "",
   "services": []
 };
