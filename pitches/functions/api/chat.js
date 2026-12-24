@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ultrasound House , NAC Manimajra, Chandigargh",
+  "name": "P.G Clinic",
   "category": "Health & Wellness",
-  "description": "Ultrasound House , NAC Manimajra, Chandigargh is a trusted Health & Wellness located at SCO 817, near fun republic lights, NAC Manimajra, sector 13, Sector 13, Chandigarh, 160101, India.",
-  "address": "SCO 817, near fun republic lights, NAC Manimajra, sector 13, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 96717 00011",
+  "description": "P.G Clinic is a trusted Health & Wellness located at 36, Pipliwala Town, Adarsh Nagar, Sector 13, Panchkula, Chandigarh 160101, India.",
+  "address": "36, Pipliwala Town, Adarsh Nagar, Sector 13, Panchkula, Chandigarh 160101, India",
+  "phone": "+91 99882 98611",
   "hours": "",
-  "services": [
-    {
-      "name": "Diagnostic Ultrasound",
-      "description": "Comprehensive imaging to support accurate medical decisions."
-    },
-    {
-      "name": "Prenatal Ultrasound",
-      "description": "Early and detailed scans for expecting parents."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
