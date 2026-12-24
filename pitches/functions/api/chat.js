@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Elegance beauty studio and academy",
+  "name": "professional unisex salon",
   "category": "Beauty & Personal Care",
-  "description": "Elegance beauty studio and academy is a trusted Beauty & Personal Care located at 2240, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "2240, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 97791 44066",
+  "description": "professional unisex salon is a trusted Beauty & Personal Care located at Sco 907 Nac Shoroom 1St Floor, near Housing Board Chuok, NAC Manimajra, Chandigarh, 160101, India.",
+  "address": "Sco 907 Nac Shoroom 1St Floor, near Housing Board Chuok, NAC Manimajra, Chandigarh, 160101, India",
+  "phone": "+91 98761 82298",
   "hours": "",
   "services": []
 };
