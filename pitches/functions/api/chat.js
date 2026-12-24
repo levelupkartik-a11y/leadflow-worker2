@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ali fashion salon",
-  "category": "Beauty & Personal Care",
-  "description": "Ali fashion salon is a trusted Beauty & Personal Care located at Shop No, 52, Old Ropar Rd, New Darshani Bagh, singh market, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No, 52, Old Ropar Rd, New Darshani Bagh, singh market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 73407 48670",
+  "name": "Ultrasound House , NAC Manimajra, Chandigargh",
+  "category": "Health & Wellness",
+  "description": "Ultrasound House , NAC Manimajra, Chandigargh is a trusted Health & Wellness located at SCO 817, near fun republic lights, NAC Manimajra, sector 13, Sector 13, Chandigarh, 160101, India.",
+  "address": "SCO 817, near fun republic lights, NAC Manimajra, sector 13, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 96717 00011",
   "hours": "",
   "services": [
     {
-      "name": "Personal Care",
-      "description": "Trusted services for your beauty needs."
+      "name": "Diagnostic Ultrasound",
+      "description": "Comprehensive imaging to support accurate medical decisions."
+    },
+    {
+      "name": "Prenatal Ultrasound",
+      "description": "Early and detailed scans for expecting parents."
     }
   ]
 };
