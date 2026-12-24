@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Urban style beauty & hair saloon",
+  "name": "Cocoamore",
   "category": "Food & Beverage",
-  "description": "Urban style beauty & hair saloon is a trusted Food & Beverage located at PR8Q+QHX, Samadhi Gate, Sector 13, Panchkula, Chandigarh 160101, India.",
-  "address": "PR8Q+QHX, Samadhi Gate, Sector 13, Panchkula, Chandigarh 160101, India",
-  "phone": "+91 94651 61552",
+  "description": "Cocoamore is a trusted Food & Beverage located at 5492/1, Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
+  "address": "5492/1, Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 92176 96441",
   "hours": "",
   "services": [
     {
-      "name": "Hair Styling",
-      "description": "Pro hair services for a modern look."
+      "name": "Beverages",
+      "description": "A range of refreshing drinks prepared with care."
     },
     {
-      "name": "Beauty Treatments",
-      "description": "Enhance your natural beauty with our care."
+      "name": "Snacks",
+      "description": "Light bites perfect for a quick pause."
     }
   ]
 };
