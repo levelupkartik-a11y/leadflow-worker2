@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Tribhuvan Barber",
-  "category": "Food & Beverage",
-  "description": "Tribhuvan Barber is a trusted Food & Beverage located at PRP4+CGF, Sector 7B, Sector 7, Chandigarh, 160019, India.",
-  "address": "PRP4+CGF, Sector 7B, Sector 7, Chandigarh, 160019, India",
-  "phone": "+91 98767 48339",
+  "name": "Gurpreet Singh Virdi Plumber, Electrician ,Air conditioning",
+  "category": "Home Services",
+  "description": "Gurpreet Singh Virdi Plumber, Electrician ,Air conditioning is a trusted Home Services located at Sai enclave, Gali no.3, Randhawa Rd, Kharar, Punjab 140301, India.",
+  "address": "Sai enclave, Gali no.3, Randhawa Rd, Kharar, Punjab 140301, India",
+  "phone": "+91 98157 12616",
   "hours": "",
   "services": [
     {
-      "name": "Dine‑In Service",
-      "description": "Enjoy meals and drinks in a comfortable indoor setting."
+      "name": "Plumbing",
+      "description": "Leak detection, pipe repairs, faucet installation and bathroom plumbing for residential customers."
     },
     {
-      "name": "Takeaway Service",
-      "description": "Order and pick up your favorite items to enjoy elsewhere."
+      "name": "Electrical",
+      "description": "Wiring upgrades, lighting installation, breaker repairs and safety inspections for homes."
+    },
+    {
+      "name": "Air Conditioning",
+      "description": "AC installation, maintenance, refrigerant refill and emergency cooling repairs for households."
     }
   ]
 };
