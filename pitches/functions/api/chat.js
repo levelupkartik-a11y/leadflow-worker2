@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Octane Fitness Sector 32",
-  "category": "Health & Wellness",
-  "description": "Octane Fitness Sector 32 is a trusted Health & Wellness located at S.C.O, 282, Sector 32D, Sector 32, Chandigarh, 160030, India.",
-  "address": "S.C.O, 282, Sector 32D, Sector 32, Chandigarh, 160030, India",
-  "phone": "+91 76969 96879",
+  "name": "Octane Fitness sector 15",
+  "category": "Healthcare",
+  "description": "Octane Fitness sector 15 is a trusted Healthcare located at Sco 70-71, 15D, Sector 15, Chandigarh, 160015, India.",
+  "address": "Sco 70-71, 15D, Sector 15, Chandigarh, 160015, India",
+  "phone": "099159 40115",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness",
-      "description": "General health and fitness services tailored to your personal goals."
-    },
-    {
-      "name": "Fitness Training",
-      "description": "Improve your physical health with our dedicated facility space."
+      "name": "General Healthcare",
+      "description": "Trusted medical services in Sector 15."
     }
   ]
 };
