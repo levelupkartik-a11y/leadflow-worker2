@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ajay Estates",
+  "name": "R S PROPERTIES GYAN JINDAL",
   "category": "Professional Services",
-  "description": "Ajay Estates is a trusted Professional Services located at SCO 815 D, NAC, Manimajra, Chandigarh, 160101, India.",
-  "address": "SCO 815 D, NAC, Manimajra, Chandigarh, 160101, India",
-  "phone": "+91 98140 09586",
+  "description": "R S PROPERTIES GYAN JINDAL is a trusted Professional Services located at NAC Manimajra, Sector 13, Chandigarh, 160101, India.",
+  "address": "NAC Manimajra, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98880 09586",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Property Consultation",
+      "description": "Expert advice for various property-related needs in Chandigarh."
+    },
+    {
+      "name": "Local Expertise",
+      "description": "In-depth knowledge of the NAC Manimajra and Sector 13 areas."
+    }
+  ]
 };
     
     const systemPrompt = {
