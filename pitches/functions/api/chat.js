@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Atulesh Vaidya.",
+  "name": "Dr. Raman Kumar Gupta- Best Orthopedic doctor in Manimajra",
   "category": "Health & Wellness",
-  "description": "Dr Atulesh Vaidya. is a trusted Health & Wellness located at PR7V+F49, Bus Stand, Manimajra, grover and sons Chemist), Sector 13, Chandigarh, 160101, India.",
-  "address": "PR7V+F49, Bus Stand, Manimajra, grover and sons Chemist), Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 94171 11891",
+  "description": "Dr. Raman Kumar Gupta- Best Orthopedic doctor in Manimajra is a trusted Health & Wellness located at Grover & Son's Chemist, near Local Bus Stand, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Grover & Son's Chemist, near Local Bus Stand, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98155 63196",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Orthopedic Consultation",
+      "description": "General consultation for bone and joint concerns."
+    },
+    {
+      "name": "Fracture Care",
+      "description": "Specialized treatment for broken bones and injuries."
+    },
+    {
+      "name": "Joint Pain Management",
+      "description": "Care focused on relieving chronic joint discomfort."
+    }
+  ]
 };
     
     const systemPrompt = {
