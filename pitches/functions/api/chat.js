@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Panna Sweets - Shop in Chandigarh",
+  "name": "The cake villa",
   "category": "Food & Beverage",
-  "description": "Panna Sweets - Shop in Chandigarh is a trusted Food & Beverage located at Shop No 1716, near Shri Naggar Khera Mandir, Main Bazar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No 1716, near Shri Naggar Khera Mandir, Main Bazar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98768 99083",
+  "description": "The cake villa is a trusted Food & Beverage located at Samadhi Gate, Sector 13, Chandigarh 160101, India.",
+  "address": "Samadhi Gate, Sector 13, Chandigarh 160101, India",
+  "phone": "+91 70794 54703",
   "hours": "",
   "services": [
     {
-      "name": "Food and Beverage Services",
-      "description": "Offering quality food and beverage options in the main market."
+      "name": "Baked Goods",
+      "description": "Enjoy fresh cakes and treats. We serve quality food and beverages."
     }
   ]
 };
