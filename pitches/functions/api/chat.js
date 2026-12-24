@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The cake villa",
-  "category": "Food & Beverage",
-  "description": "The cake villa is a trusted Food & Beverage located at Samadhi Gate, Sector 13, Chandigarh 160101, India.",
-  "address": "Samadhi Gate, Sector 13, Chandigarh 160101, India",
-  "phone": "+91 70794 54703",
+  "name": "SUDHA PHARMACY CHANDIGARH",
+  "category": "Health & Wellness",
+  "description": "SUDHA PHARMACY CHANDIGARH is a trusted Health & Wellness located at Shop no.777, 6c, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop no.777, 6c, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98729 04296",
   "hours": "",
   "services": [
     {
-      "name": "Baked Goods",
-      "description": "Enjoy fresh cakes and treats. We serve quality food and beverages."
+      "name": "Health and Wellness Products",
+      "description": "Offering a variety of essential health and wellness items to support your daily well-being."
+    },
+    {
+      "name": "Local Pharmacy Services",
+      "description": "Conveniently situated in Sector 13 to serve your neighborhood medical needs."
     }
   ]
 };
