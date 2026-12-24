@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chemists in chandigarh",
+  "name": "Shree Ram Medicare",
   "category": "Health & Wellness",
-  "description": "Chemists in chandigarh is a trusted Health & Wellness located at Deepak Medicose, 719/3 Mohalla DeraSahib, Manimajra, Chandigarh, 160101, India.",
-  "address": "Deepak Medicose, 719/3 Mohalla DeraSahib, Manimajra, Chandigarh, 160101, India",
-  "phone": "+91 98762 85612",
+  "description": "Shree Ram Medicare is a trusted Health & Wellness located at Shop No 1915, Manimajra Rd, Main Bazar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No 1915, Manimajra Rd, Main Bazar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 97809 14312",
   "hours": "",
   "services": [
     {
-      "name": "Prescription Medicines",
-      "description": "Provide prescription-based medications with proper guidance."
-    },
-    {
-      "name": "Over-the-Counter Medicines",
-      "description": "Stock common over-the-counter health and wellness products."
-    },
-    {
-      "name": "Health Consultations",
-      "description": "Aim to offer helpful advice for general health queries."
+      "name": "Health & Wellness Services",
+      "description": "Professional health and wellness care tailored to your needs."
     }
   ]
 };
