@@ -76,16 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Oneuplegal Law Firm",
-  "category": "Food & Beverage",
-  "description": "Oneuplegal Law Firm is a trusted Food & Beverage located at 3320, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "3320, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "+91 70092 81141",
+  "name": "Law Office of Suryaveer Singh Surjewala",
+  "category": "Professional Services",
+  "description": "Law Office of Suryaveer Singh Surjewala is a trusted Professional Services located at 525, MDC Sector 6 Rd, Mansa Devi Complex, Phase - I, Sector 13, Panchkula, Haryana 134114, India.",
+  "address": "525, MDC Sector 6 Rd, Mansa Devi Complex, Phase - I, Sector 13, Panchkula, Haryana 134114, India",
+  "phone": "+91 84276 90588",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Services",
-      "description": "Quality food and beverage offerings located in Sector 19, Chandigarh."
+      "name": "Legal Consultation",
+      "description": "Personalized advice on civil, criminal, and family matters."
+    },
+    {
+      "name": "Litigation Representation",
+      "description": "Court representation and case management for individuals and businesses."
+    },
+    {
+      "name": "Contract Drafting",
+      "description": "Drafting, reviewing, and filing contracts and legal documents."
     }
   ]
 };
