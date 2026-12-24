@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Manav Vaishno Dhaba",
+  "name": "Shri Vaishno Bhojnalya",
   "category": "Food & Beverage",
-  "description": "Manav Vaishno Dhaba is a trusted Food & Beverage located at Booth No-902, Motor Market, Sector 13, Panchkula, Chandigarh 160101, India.",
-  "address": "Booth No-902, Motor Market, Sector 13, Panchkula, Chandigarh 160101, India",
-  "phone": "+91 98557 38564",
+  "description": "Shri Vaishno Bhojnalya is a trusted Food & Beverage located at Samadhi Gate, Sector 13, Chandigarh 160101, India.",
+  "address": "Samadhi Gate, Sector 13, Chandigarh 160101, India",
+  "phone": "+91 86997 80146",
   "hours": "",
   "services": [
     {
-      "name": "Dine-In",
-      "description": "Enjoy a pleasant dining experience at our Panchkula location."
+      "name": "Dining",
+      "description": "Enjoy a meal at our Chandigarh location."
     },
     {
-      "name": "Food & Beverage",
-      "description": "Serving quality food and beverage options for all guests."
+      "name": "Beverages",
+      "description": "Taste our selection of drinks."
     }
   ]
 };
