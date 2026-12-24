@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "ADVOCATE SUKHWINDER SINGH GARRANG",
-  "category": "Food & Beverage",
-  "description": "ADVOCATE SUKHWINDER SINGH GARRANG is a trusted Food & Beverage located at 2212 C/1, Pipliwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "2212 C/1, Pipliwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98766 92550",
+  "name": "Amit Kaushik Advocate",
+  "category": "Professional Services",
+  "description": "Amit Kaushik Advocate is a trusted Professional Services located at 2212, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "2212, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 88606 53137",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "We provide food options at our Sector 13 location."
+      "name": "Legal Consultation",
+      "description": "Discuss your case with a professional advocate."
     },
     {
-      "name": "Beverage Selection",
-      "description": "Enjoy available beverages during your visit."
+      "name": "Legal Representation",
+      "description": "Receive representation for your legal matters."
     }
   ]
 };
