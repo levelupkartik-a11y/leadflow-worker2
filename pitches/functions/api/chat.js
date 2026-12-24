@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "TRI-CITY FITNESS GYM",
+  "name": "The Walk Gym Sector 7",
   "category": "Health & Wellness",
-  "description": "TRI-CITY FITNESS GYM is a trusted Health & Wellness located at SCO 25, Block C, Sector 27, Chandigarh, 160019, India.",
-  "address": "SCO 25, Block C, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 98721 13831",
+  "description": "The Walk Gym Sector 7 is a trusted Health & Wellness located at Second Floor, SCO 20, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "Second Floor, SCO 20, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "+91 73800 29915",
   "hours": "",
-  "services": [
-    {
-      "name": "General Fitness",
-      "description": "Standard gym access for strength and cardio workouts."
-    },
-    {
-      "name": "Health Training",
-      "description": "Structured programs to improve overall physical wellness."
-    },
-    {
-      "name": "Wellness Support",
-      "description": "Comprehensive resources for maintaining a healthy lifestyle."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
