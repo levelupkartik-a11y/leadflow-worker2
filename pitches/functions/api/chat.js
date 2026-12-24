@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Advocate Vinay Gulati",
-  "category": "Professional Services",
-  "description": "Advocate Vinay Gulati is a trusted Professional Services located at PR7R+R7H, Old Ropar Rd, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "PR7R+R7H, Old Ropar Rd, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 92160 78149",
+  "name": "Green Terra Spa - spa in chandigarh",
+  "category": "Beauty & Personal Care",
+  "description": "Green Terra Spa - spa in chandigarh is a trusted Beauty & Personal Care located at first floor, Sco 863, NAC Rd, near B22, NAC Manimajra, Sector 13, Chandigarh, 160002, India.",
+  "address": "first floor, Sco 863, NAC Rd, near B22, NAC Manimajra, Sector 13, Chandigarh, 160002, India",
+  "phone": "+91 97812 43984",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Beauty & Personal Care",
+      "description": "Professional beauty and personal care services tailored to your needs."
+    }
+  ]
 };
     
     const systemPrompt = {
