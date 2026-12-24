@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Suresh car repair",
+  "name": "Daljeet Shocker Repair",
   "category": "Home Services",
-  "description": "Suresh car repair is a trusted Home Services located at SCF 441,BACK SIDE OF FUN REPUBLIC,MANIMAJRA 160101, Chandigarh 160101, India.",
-  "address": "SCF 441,BACK SIDE OF FUN REPUBLIC,MANIMAJRA 160101, Chandigarh 160101, India",
-  "phone": "+91 98153 95036",
+  "description": "Daljeet Shocker Repair is a trusted Home Services located at 1ST Floor, SCF 248, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "1ST Floor, SCF 248, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 97806 16207",
   "hours": "",
   "services": [
     {
-      "name": "Vehicle Maintenance",
-      "description": "Regular upkeep to keep your car running smoothly."
-    },
-    {
-      "name": "General Repairs",
-      "description": "Hands-on fixing for common car issues."
+      "name": "Home Services",
+      "description": "Professional support for household maintenance needs in Chandigarh."
     }
   ]
 };
