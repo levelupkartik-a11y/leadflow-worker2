@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "RUDRA MEDICOS",
+  "name": "Muscle X GYM",
   "category": "Health & Wellness",
-  "description": "RUDRA MEDICOS is a trusted Health & Wellness located at 953, Motor Market, Manimajra, Chandigarh, 160101, India.",
-  "address": "953, Motor Market, Manimajra, Chandigarh, 160101, India",
-  "phone": "+91 86994 01459",
+  "description": "Muscle X GYM is a trusted Health & Wellness located at PLOT No. 727, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "PLOT No. 727, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 98763 64348",
   "hours": "",
   "services": []
 };
