@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NATIONAL PHARMACY",
+  "name": "Shree Rohini Medicos",
   "category": "Health & Wellness",
-  "description": "NATIONAL PHARMACY is a trusted Health & Wellness located at Booth no 951, Oppsite. Civil hospital, Sector 13, Chandigarh, 160101, India.",
-  "address": "Booth no 951, Oppsite. Civil hospital, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 80542 28637",
+  "description": "Shree Rohini Medicos is a trusted Health & Wellness located at Booth No. 932, opposite Civil Hospital, Motor Market, Sector 13, Panchkula, Chandigarh 160101, India.",
+  "address": "Booth No. 932, opposite Civil Hospital, Motor Market, Sector 13, Panchkula, Chandigarh 160101, India",
+  "phone": "+91 98153 45161",
   "hours": "",
   "services": [
     {
-      "name": "Medicine Dispensing",
-      "description": "Access to essential medications and health products."
+      "name": "Health Consultations",
+      "description": "Professional consultations to address everyday health concerns."
     },
     {
-      "name": "Health & Wellness Support",
-      "description": "General health and wellness services for the community."
+      "name": "Wellness Products",
+      "description": "A range of vitamins, supplements, and personal care items."
+    },
+    {
+      "name": "Medical Supplies",
+      "description": "Essential medical supplies available for immediate purchase."
     }
   ]
 };
