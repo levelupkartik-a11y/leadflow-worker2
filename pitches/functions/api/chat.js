@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shri Vaishno Bhojnalya",
+  "name": "Pizza's Empire",
   "category": "Food & Beverage",
-  "description": "Shri Vaishno Bhojnalya is a trusted Food & Beverage located at Samadhi Gate, Sector 13, Chandigarh 160101, India.",
-  "address": "Samadhi Gate, Sector 13, Chandigarh 160101, India",
-  "phone": "+91 86997 80146",
+  "description": "Pizza's Empire is a trusted Food & Beverage located at No-4, 49/1) 1, Shanti Nagar Gali, Sector 13, Chandigarh, 160101, India.",
+  "address": "No-4, 49/1) 1, Shanti Nagar Gali, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 79736 67129",
   "hours": "",
   "services": [
     {
-      "name": "Dining",
-      "description": "Enjoy a meal at our Chandigarh location."
-    },
-    {
-      "name": "Beverages",
-      "description": "Taste our selection of drinks."
+      "name": "Food & Beverage Services",
+      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
     }
   ]
 };
