@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "bron gym",
+  "name": "Rohit's Fitness Zone",
   "category": "Health & Wellness",
-  "description": "bron gym is a trusted Health & Wellness located at 1411, Deep Complex, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "1411, Deep Complex, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 89687 29049",
+  "description": "Rohit's Fitness Zone is a trusted Health & Wellness located at Plot No. 1828-D, Deep Complex, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "Plot No. 1828-D, Deep Complex, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "+91 6284 436 107",
   "hours": "",
   "services": [
     {
+      "name": "Health & Wellness Services",
+      "description": "Professional health and wellness services tailored to your needs."
+    },
+    {
       "name": "Fitness Training",
-      "description": "Professional gym facilities for health and wellness."
+      "description": "Dedicated space and environment to achieve your fitness goals."
     }
   ]
 };
