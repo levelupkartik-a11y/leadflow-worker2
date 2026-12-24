@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Good health pharmacy",
+  "name": "Virgo Pharmacy & Pet Shop",
   "category": "Health & Wellness",
-  "description": "Good health pharmacy is a trusted Health & Wellness located at Shop no 56, Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India.",
-  "address": "Shop no 56, Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India",
-  "phone": "+91 78765 45799",
+  "description": "Virgo Pharmacy & Pet Shop is a trusted Health & Wellness located at Booth No 24, 25, Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
+  "address": "Booth No 24, 25, Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98722 81716",
   "hours": "",
   "services": [
     {
       "name": "Pharmacy Services",
-      "description": "Providing trustworthy health and wellness products in Panchkula."
+      "description": "Access to essential health and wellness products."
+    },
+    {
+      "name": "Pet Shop Supplies",
+      "description": "Essential items and care products for your pets."
     }
   ]
 };
