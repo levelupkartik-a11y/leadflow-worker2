@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Upchaar Chemists",
+  "name": "Chemists in chandigarh",
   "category": "Health & Wellness",
-  "description": "Upchaar Chemists is a trusted Health & Wellness located at Shop No. 2263/5, near Fauji Dhaba, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No. 2263/5, near Fauji Dhaba, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 84270 04271",
+  "description": "Chemists in chandigarh is a trusted Health & Wellness located at Deepak Medicose, 719/3 Mohalla DeraSahib, Manimajra, Chandigarh, 160101, India.",
+  "address": "Deepak Medicose, 719/3 Mohalla DeraSahib, Manimajra, Chandigarh, 160101, India",
+  "phone": "+91 98762 85612",
   "hours": "",
   "services": [
     {
       "name": "Prescription Medicines",
-      "description": "Accurate dispensing of doctor-prescribed medicines with professional guidance."
+      "description": "Provide prescription-based medications with proper guidance."
     },
     {
-      "name": "Over-the-Counter Products",
-      "description": "Wide range of vitamins, supplements, and common health items readily available."
+      "name": "Over-the-Counter Medicines",
+      "description": "Stock common over-the-counter health and wellness products."
     },
     {
-      "name": "Health Essentials",
-      "description": "Basic medical devices such as blood pressure monitors and first‑aid kits."
+      "name": "Health Consultations",
+      "description": "Aim to offer helpful advice for general health queries."
     }
   ]
 };
