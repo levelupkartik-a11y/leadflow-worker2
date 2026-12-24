@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Amaya Salon and Spa",
-  "category": "Beauty & Personal Care",
-  "description": "Amaya Salon and Spa is a trusted Beauty & Personal Care located at SCO 914, First Floor, NAC Manimajra, Chandigarh, 160101, India.",
-  "address": "SCO 914, First Floor, NAC Manimajra, Chandigarh, 160101, India",
-  "phone": "+91 76579 39683",
+  "name": "PALLAVI CAKE SHOP",
+  "category": "Food & Beverage",
+  "description": "PALLAVI CAKE SHOP is a trusted Food & Beverage located at 13, Subhash Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "13, Subhash Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 86991 94803",
   "hours": "",
   "services": [
     {
-      "name": "Hair Care",
-      "description": "Professional hair styling and treatments tailored to your needs."
+      "name": "Custom Cakes",
+      "description": "Bespoke designs for birthdays and special events."
     },
     {
-      "name": "Skin Care",
-      "description": "Rejuvenating facial treatments for glowing and healthy skin."
-    },
-    {
-      "name": "Spa Services",
-      "description": "Relaxing spa therapies to help you unwind and destress."
+      "name": "Assorted Bakes",
+      "description": "Variety of cakes and sweets for daily enjoyment."
     }
   ]
 };
