@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "R S PROPERTIES GYAN JINDAL",
+  "name": "SHIV SHAKTI PROPERTY CONSULTANT",
   "category": "Professional Services",
-  "description": "R S PROPERTIES GYAN JINDAL is a trusted Professional Services located at NAC Manimajra, Sector 13, Chandigarh, 160101, India.",
-  "address": "NAC Manimajra, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98880 09586",
+  "description": "SHIV SHAKTI PROPERTY CONSULTANT is a trusted Professional Services located at Shop No, Old Ropar Rd, opp. shivalik garden gate, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No, Old Ropar Rd, opp. shivalik garden gate, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 94644 62846",
   "hours": "",
   "services": [
     {
-      "name": "Property Consultation",
-      "description": "Expert advice for various property-related needs in Chandigarh."
+      "name": "Property Consulting",
+      "description": "Professional advice for buying, selling, or renting property."
     },
     {
-      "name": "Local Expertise",
-      "description": "In-depth knowledge of the NAC Manimajra and Sector 13 areas."
+      "name": "Local Market Expertise",
+      "description": "In-depth knowledge of the Chandigarh real estate sector."
     }
   ]
 };
