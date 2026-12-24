@@ -76,28 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "HERT BEAUTY UNISEX SALON",
+  "name": "Fiama Day Spa",
   "category": "Beauty & Personal Care",
-  "description": "HERT BEAUTY UNISEX SALON is a trusted Beauty & Personal Care located at first floor, hert beauty unisex salon, 777/2, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India.",
-  "address": "first floor, hert beauty unisex salon, 777/2, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 79868 53941",
+  "description": "Fiama Day Spa is a trusted Beauty & Personal Care located at Shoroom Sco 842, Nac, Housing Board Rd, near Sbi Bank, Chock, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shoroom Sco 842, Nac, Housing Board Rd, near Sbi Bank, Chock, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 89687 30523",
   "hours": "",
   "services": [
     {
-      "name": "Haircut & Styling",
-      "description": "Professional cuts and styling for all ages and hair types."
+      "name": "Day Spa Treatments",
+      "description": "Relaxing services designed to unwind your body and mind."
     },
     {
-      "name": "Hair Coloring",
-      "description": "Custom color treatments using safe, long‑lasting dyes."
-    },
-    {
-      "name": "Facial Treatments",
-      "description": "Refreshing facials that cleanse and rejuvenate skin."
-    },
-    {
-      "name": "Manicure & Pedicure",
-      "description": "Neat nail care with a relaxing hand and foot massage."
+      "name": "Personal Care",
+      "description": "Professional beauty treatments tailored to your specific needs."
     }
   ]
 };
