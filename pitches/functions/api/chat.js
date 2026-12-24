@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Perfect cut unisex salon",
-  "category": "Food & Beverage",
-  "description": "Perfect cut unisex salon is a trusted Food & Beverage located at 2104, Mani Majra Rd, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "2104, Mani Majra Rd, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 94786 30700",
+  "name": "Elegance A Unisex Salon",
+  "category": "Health & Wellness",
+  "description": "Elegance A Unisex Salon is a trusted Health & Wellness located at Shop No 748/4, First Floor, Dehra Sahib, Shanti Nagar, Manimajra, near IndusInd Bank ATM, Chandigarh, 160101, India.",
+  "address": "Shop No 748/4, First Floor, Dehra Sahib, Shanti Nagar, Manimajra, near IndusInd Bank ATM, Chandigarh, 160101, India",
+  "phone": "+91 90410 76602",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "Serves meals suitable for local customers."
+      "name": "Salon Services",
+      "description": "Comprehensive unisex salon treatments for hair and skin."
     },
     {
-      "name": "Beverage Service",
-      "description": "Offers drinks alongside food orders."
+      "name": "Wellness Care",
+      "description": "Professional health and wellness support for clients."
     }
   ]
 };
