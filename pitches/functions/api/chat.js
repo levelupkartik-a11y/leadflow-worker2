@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ram Dhiman Car mechanic",
+  "name": "Suresh car repair",
   "category": "Home Services",
-  "description": "Ram Dhiman Car mechanic is a trusted Home Services located at Kumara moter, SCF 338, market, Sector 13, Chandigarh, 160101, India.",
-  "address": "Kumara moter, SCF 338, market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 94676 30061",
+  "description": "Suresh car repair is a trusted Home Services located at SCF 441,BACK SIDE OF FUN REPUBLIC,MANIMAJRA 160101, Chandigarh 160101, India.",
+  "address": "SCF 441,BACK SIDE OF FUN REPUBLIC,MANIMAJRA 160101, Chandigarh 160101, India",
+  "phone": "+91 98153 95036",
   "hours": "",
   "services": [
     {
-      "name": "Car Mechanic Services",
-      "description": "General automotive maintenance and repair services."
+      "name": "Vehicle Maintenance",
+      "description": "Regular upkeep to keep your car running smoothly."
+    },
+    {
+      "name": "General Repairs",
+      "description": "Hands-on fixing for common car issues."
     }
   ]
 };
