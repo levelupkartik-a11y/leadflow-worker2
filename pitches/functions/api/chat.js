@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cosmopolitan Wellness Spa",
-  "category": "Health & Wellness",
-  "description": "Cosmopolitan Wellness Spa is a trusted Health & Wellness located at Mansa Devi Complex, Near, Railway Under Bridge, Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India.",
-  "address": "Mansa Devi Complex, Near, Railway Under Bridge, Mansa Devi Complex, Bhainsa Tibba, MDC Sector 4, Panchkula, Haryana 134114, India",
-  "phone": "+91 91150 01662",
+  "name": "King Luxury Spa",
+  "category": "Beauty & Personal Care",
+  "description": "King Luxury Spa is a trusted Beauty & Personal Care located at 1st floor, SCO 25, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
+  "address": "1st floor, SCO 25, Madhya Marg, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 90565 21239",
   "hours": "",
-  "services": [
-    {
-      "name": "Wellness Care",
-      "description": "General health and wellness services for relaxation."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
