@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Naseeb local looks",
+  "name": "Urban style beauty & hair saloon",
   "category": "Food & Beverage",
-  "description": "Naseeb local looks is a trusted Food & Beverage located at #750, Naseeb local looks, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "#750, Naseeb local looks, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 82830 31844",
+  "description": "Urban style beauty & hair saloon is a trusted Food & Beverage located at PR8Q+QHX, Samadhi Gate, Sector 13, Panchkula, Chandigarh 160101, India.",
+  "address": "PR8Q+QHX, Samadhi Gate, Sector 13, Panchkula, Chandigarh 160101, India",
+  "phone": "+91 94651 61552",
   "hours": "",
   "services": [
     {
-      "name": "Food Service",
-      "description": "Serving tasty meals from our local menu."
+      "name": "Hair Styling",
+      "description": "Pro hair services for a modern look."
     },
     {
-      "name": "Beverage Service",
-      "description": "Serving refreshing drinks to accompany your meal."
+      "name": "Beauty Treatments",
+      "description": "Enhance your natural beauty with our care."
     }
   ]
 };
