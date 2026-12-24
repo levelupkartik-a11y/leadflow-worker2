@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "King Luxury Spa",
-  "category": "Beauty & Personal Care",
-  "description": "King Luxury Spa is a trusted Beauty & Personal Care located at 1st floor, SCO 25, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
-  "address": "1st floor, SCO 25, Madhya Marg, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 90565 21239",
+  "name": "Monu Hair Salon",
+  "category": "Food & Beverage",
+  "description": "Monu Hair Salon is a trusted Food & Beverage located at House No. 289, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "House No. 289, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 97801 59782",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Consultation",
+      "description": "Contact the salon directly to discuss your specific needs. Personalized guidance is available upon request."
+    }
+  ]
 };
     
     const systemPrompt = {
