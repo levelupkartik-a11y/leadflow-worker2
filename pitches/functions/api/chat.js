@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cheema Real Estate",
+  "name": "Avin Properties",
   "category": "Professional Services",
-  "description": "Cheema Real Estate is a trusted Professional Services located at 337, Dakshin Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "337, Dakshin Marg, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "+91 97880 00093",
+  "description": "Avin Properties is a trusted Professional Services located at Manimajra Chandigarh.",
+  "address": "Manimajra Chandigarh",
+  "phone": "+91 98151 25155",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Professional Property Services",
+      "description": "Comprehensive property services tailored to your needs in Chandigarh."
+    }
+  ]
 };
     
     const systemPrompt = {
