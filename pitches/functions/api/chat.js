@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pizza's Empire",
-  "category": "Food & Beverage",
-  "description": "Pizza's Empire is a trusted Food & Beverage located at No-4, 49/1) 1, Shanti Nagar Gali, Sector 13, Chandigarh, 160101, India.",
-  "address": "No-4, 49/1) 1, Shanti Nagar Gali, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 79736 67129",
+  "name": "Mehar Clinic",
+  "category": "Health & Wellness",
+  "description": "Mehar Clinic is a trusted Health & Wellness located at Shop No 1542/7A, Rana Haveli, Old, Hallo Majra Main Market Rd, Chandigarh, 160101, India.",
+  "address": "Shop No 1542/7A, Rana Haveli, Old, Hallo Majra Main Market Rd, Chandigarh, 160101, India",
+  "phone": "+91 98888 94188",
   "hours": "",
   "services": [
     {
-      "name": "Food & Beverage Services",
-      "description": "Enjoy a variety of food and beverage options at our Chandigarh location."
+      "name": "Health And Wellness Consultation",
+      "description": "Professional health and wellness services tailored to your needs."
     }
   ]
 };
