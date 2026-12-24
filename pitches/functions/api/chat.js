@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Soni Medicos",
+  "name": "Preet Medicos",
   "category": "Health & Wellness",
-  "description": "Soni Medicos is a trusted Health & Wellness located at shop no. 2010 ,town, Sector 13, Chandigarh, 160101, India.",
-  "address": "shop no. 2010 ,town, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 93161 30083",
+  "description": "Preet Medicos is a trusted Health & Wellness located at Shop No 946, opp. Civil Hospital, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No 946, opp. Civil Hospital, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98147 56946",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Health Consultation",
+      "description": "Explores wellness needs with a trusted local team."
+    },
+    {
+      "name": "Wellness Support",
+      "description": "Provides guidance for maintaining overall health."
+    }
+  ]
 };
     
     const systemPrompt = {
