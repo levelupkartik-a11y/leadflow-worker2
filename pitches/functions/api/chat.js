@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "own spa",
+  "name": "Seven Sisters Spa and Training Academy",
   "category": "Beauty & Personal Care",
-  "description": "own spa is a trusted Beauty & Personal Care located at PV92+934, Chandigarh - Panchkula Rd, Mansa Devi Complex, Sector 13, Chandigarh, Panchkula, Chandigarh 134114, Sector 13, Chandigarh 160101, India.",
-  "address": "PV92+934, Chandigarh - Panchkula Rd, Mansa Devi Complex, Sector 13, Chandigarh, Panchkula, Chandigarh 134114, Sector 13, Chandigarh 160101, India",
-  "phone": "+91 99153 20063",
+  "description": "Seven Sisters Spa and Training Academy is a trusted Beauty & Personal Care located at Shop Number - 132, Manasa Devi Complex, Ground & Top Floor, Chandigarh-Panchkurla Road, Sector 5, near Pizzahut, Panchkula, Haryana 134114, India.",
+  "address": "Shop Number - 132, Manasa Devi Complex, Ground & Top Floor, Chandigarh-Panchkurla Road, Sector 5, near Pizzahut, Panchkula, Haryana 134114, India",
+  "phone": "+91 85588 11016",
   "hours": "",
-  "services": [
-    {
-      "name": "Personal Care",
-      "description": "Comprehensive personal care services."
-    },
-    {
-      "name": "Beauty Treatments",
-      "description": "Professional beauty services available."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
