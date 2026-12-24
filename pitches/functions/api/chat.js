@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shree Ram Medicare",
+  "name": "Kuldeep Medical Hall Chemists & Druggists",
   "category": "Health & Wellness",
-  "description": "Shree Ram Medicare is a trusted Health & Wellness located at Shop No 1915, Manimajra Rd, Main Bazar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No 1915, Manimajra Rd, Main Bazar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 97809 14312",
+  "description": "Kuldeep Medical Hall Chemists & Druggists is a trusted Health & Wellness located at Shop No 1536, 1, NAC Rd, Sector 13, Panchkula, Chandigarh 160101, India.",
+  "address": "Shop No 1536, 1, NAC Rd, Sector 13, Panchkula, Chandigarh 160101, India",
+  "phone": "+91 94174 95124",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness Services",
-      "description": "Professional health and wellness care tailored to your needs."
+      "name": "Prescription Dispensing",
+      "description": "Accurate filling of medical prescriptions."
+    },
+    {
+      "name": "Medical Supplies",
+      "description": "Availability of essential health and wellness products."
     }
   ]
 };
