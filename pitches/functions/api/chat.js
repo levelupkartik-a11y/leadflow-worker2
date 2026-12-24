@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "PALLAVI CAKE SHOP",
-  "category": "Food & Beverage",
-  "description": "PALLAVI CAKE SHOP is a trusted Food & Beverage located at 13, Subhash Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "13, Subhash Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 86991 94803",
+  "name": "RUDRA MEDICOS",
+  "category": "Health & Wellness",
+  "description": "RUDRA MEDICOS is a trusted Health & Wellness located at 953, Motor Market, Manimajra, Chandigarh, 160101, India.",
+  "address": "953, Motor Market, Manimajra, Chandigarh, 160101, India",
+  "phone": "+91 86994 01459",
   "hours": "",
-  "services": [
-    {
-      "name": "Custom Cakes",
-      "description": "Bespoke designs for birthdays and special events."
-    },
-    {
-      "name": "Assorted Bakes",
-      "description": "Variety of cakes and sweets for daily enjoyment."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
