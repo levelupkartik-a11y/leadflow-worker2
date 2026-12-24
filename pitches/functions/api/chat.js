@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SHIV SHAKTI PROPERTY CONSULTANT",
+  "name": "Choudhary Property",
   "category": "Professional Services",
-  "description": "SHIV SHAKTI PROPERTY CONSULTANT is a trusted Professional Services located at Shop No, Old Ropar Rd, opp. shivalik garden gate, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No, Old Ropar Rd, opp. shivalik garden gate, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 94644 62846",
+  "description": "Choudhary Property is a trusted Professional Services located at Shop No.780/1, opp. Community Center, Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No.780/1, opp. Community Center, Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98760 52887",
   "hours": "",
   "services": [
     {
-      "name": "Property Consulting",
-      "description": "Professional advice for buying, selling, or renting property."
+      "name": "Property Consultation",
+      "description": "Professional guidance for your property needs."
     },
     {
-      "name": "Local Market Expertise",
-      "description": "In-depth knowledge of the Chandigarh real estate sector."
+      "name": "Local Expertise",
+      "description": "Serving the Sector 13 Chandigarh area."
     }
   ]
 };
