@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Fiama Day Spa",
+  "name": "Style Citizen - ROSE SPA",
   "category": "Beauty & Personal Care",
-  "description": "Fiama Day Spa is a trusted Beauty & Personal Care located at Shoroom Sco 842, Nac, Housing Board Rd, near Sbi Bank, Chock, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shoroom Sco 842, Nac, Housing Board Rd, near Sbi Bank, Chock, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 89687 30523",
+  "description": "Style Citizen - ROSE SPA is a trusted Beauty & Personal Care located at SCO 907, first floor, NAC Manimajra, NAC, Sector 13, Chandigarh, 160101, India.",
+  "address": "SCO 907, first floor, NAC Manimajra, NAC, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 76580 75729",
   "hours": "",
   "services": [
     {
-      "name": "Day Spa Treatments",
-      "description": "Relaxing services designed to unwind your body and mind."
-    },
-    {
       "name": "Personal Care",
-      "description": "Professional beauty treatments tailored to your specific needs."
+      "description": "Trusted beauty and personal care services tailored to your needs."
     }
   ]
 };
