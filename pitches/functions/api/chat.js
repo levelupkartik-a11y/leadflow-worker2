@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Meet 13 Chinese Sizzler",
+  "name": "Fouji Sweets & Dhaba",
   "category": "Food & Beverage",
-  "description": "Meet 13 Chinese Sizzler is a trusted Food & Beverage located at Shop No, 66-67, Samadhi Gate, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No, 66-67, Samadhi Gate, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98720 71975",
+  "description": "Fouji Sweets & Dhaba is a trusted Food & Beverage located at Shop No, PRCG+5M3, Shop, 2242A, Mani Majra Rd, Mariwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No, PRCG+5M3, Shop, 2242A, Mani Majra Rd, Mariwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 80546 09010",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Sweets",
+      "description": "Traditional Punjabi sweets crafted from fresh ingredients."
+    }
+  ]
 };
     
     const systemPrompt = {
