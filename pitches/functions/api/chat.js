@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sood Clinic",
+  "name": "Gupta Clinic",
   "category": "Health & Wellness",
-  "description": "Sood Clinic is a trusted Health & Wellness located at Booth Number 945, Sector 13, Chandigarh, 160101, India.",
-  "address": "Booth Number 945, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 94173 16081",
+  "description": "Gupta Clinic is a trusted Health & Wellness located at Shop No. 1929, Tedi Gali, Main Bazar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No. 1929, Tedi Gali, Main Bazar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98784 57066",
   "hours": "",
   "services": []
 };
