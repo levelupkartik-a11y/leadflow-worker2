@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Sky Lights Restaurant",
+  "name": "New Panna Sweets",
   "category": "Food & Beverage",
-  "description": "The Sky Lights Restaurant is a trusted Food & Beverage located at Shop No 35, New Darshani Bagh, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No 35, New Darshani Bagh, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 99888 35754",
+  "description": "New Panna Sweets is a trusted Food & Beverage located at NEAR, S.C.F 218, Local Bus Stand Rd, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "NEAR, S.C.F 218, Local Bus Stand Rd, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98722 14318",
   "hours": "",
   "services": [
     {
-      "name": "Dine-in",
-      "description": "Enjoy meals on-site in a comfortable setting."
-    },
-    {
-      "name": "Takeaway",
-      "description": "Convenient takeout for on-the-go diners."
+      "name": "Sweet Confections",
+      "description": "We create a variety of traditional Indian sweets using fresh ingredients."
     }
   ]
 };
