@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "professional unisex salon",
+  "name": "Ali fashion salon",
   "category": "Beauty & Personal Care",
-  "description": "professional unisex salon is a trusted Beauty & Personal Care located at Sco 907 Nac Shoroom 1St Floor, near Housing Board Chuok, NAC Manimajra, Chandigarh, 160101, India.",
-  "address": "Sco 907 Nac Shoroom 1St Floor, near Housing Board Chuok, NAC Manimajra, Chandigarh, 160101, India",
-  "phone": "+91 98761 82298",
+  "description": "Ali fashion salon is a trusted Beauty & Personal Care located at Shop No, 52, Old Ropar Rd, New Darshani Bagh, singh market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No, 52, Old Ropar Rd, New Darshani Bagh, singh market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 73407 48670",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Personal Care",
+      "description": "Trusted services for your beauty needs."
+    }
+  ]
 };
     
     const systemPrompt = {
