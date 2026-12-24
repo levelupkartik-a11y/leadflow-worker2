@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Hap Looks A Unisex Salon",
+  "name": "Western Hair Beauty Unisex Salon",
   "category": "Beauty & Personal Care",
-  "description": "Hap Looks A Unisex Salon is a trusted Beauty & Personal Care located at shop no 1755 main bazar samadhi gate manimajra, Chandigarh, 160101, India.",
-  "address": "shop no 1755 main bazar samadhi gate manimajra, Chandigarh, 160101, India",
-  "phone": "+91 98882 23775",
+  "description": "Western Hair Beauty Unisex Salon is a trusted Beauty & Personal Care located at 1st Floor, Shop No, 119, Main Market Manimajra, Chandigarh, 160101, India.",
+  "address": "1st Floor, Shop No, 119, Main Market Manimajra, Chandigarh, 160101, India",
+  "phone": "+91 75000 79917",
   "hours": "",
   "services": []
 };
