@@ -76,20 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Milan Beauty Palace & Beauty Parlour",
-  "category": "Retail",
-  "description": "Milan Beauty Palace & Beauty Parlour is a trusted Retail located at #1176, Old, NAC Rd, Morigate, Sector 13, Chandigarh, 160101, India.",
-  "address": "#1176, Old, NAC Rd, Morigate, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98889 64322",
+  "name": "HERT BEAUTY UNISEX SALON",
+  "category": "Beauty & Personal Care",
+  "description": "HERT BEAUTY UNISEX SALON is a trusted Beauty & Personal Care located at first floor, hert beauty unisex salon, 777/2, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India.",
+  "address": "first floor, hert beauty unisex salon, 777/2, Thakur Dwara Rd, near hdfc bank, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 79868 53941",
   "hours": "",
   "services": [
     {
-      "name": "Beauty Products",
-      "description": "Shop for retail beauty items at our location."
+      "name": "Haircut & Styling",
+      "description": "Professional cuts and styling for all ages and hair types."
     },
     {
-      "name": "Beauty Parlour Care",
-      "description": "Enjoy beauty services at our Chandigarh parlour."
+      "name": "Hair Coloring",
+      "description": "Custom color treatments using safe, long‑lasting dyes."
+    },
+    {
+      "name": "Facial Treatments",
+      "description": "Refreshing facials that cleanse and rejuvenate skin."
+    },
+    {
+      "name": "Manicure & Pedicure",
+      "description": "Neat nail care with a relaxing hand and foot massage."
     }
   ]
 };
