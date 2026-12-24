@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cageworld Fitness Academy",
+  "name": "Octane Fitness Sector 32",
   "category": "Health & Wellness",
-  "description": "Cageworld Fitness Academy is a trusted Health & Wellness located at Sco - 3, 2nd Floor, near Gopal Sweets, Block C, Sector 27, Chandigarh, 160019, India.",
-  "address": "Sco - 3, 2nd Floor, near Gopal Sweets, Block C, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 98783 32341",
+  "description": "Octane Fitness Sector 32 is a trusted Health & Wellness located at S.C.O, 282, Sector 32D, Sector 32, Chandigarh, 160030, India.",
+  "address": "S.C.O, 282, Sector 32D, Sector 32, Chandigarh, 160030, India",
+  "phone": "+91 76969 96879",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Health & Wellness",
+      "description": "General health and fitness services tailored to your personal goals."
+    },
+    {
+      "name": "Fitness Training",
+      "description": "Improve your physical health with our dedicated facility space."
+    }
+  ]
 };
     
     const systemPrompt = {
