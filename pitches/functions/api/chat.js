@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cakezania",
+  "name": "Manchanda Cake And Pastry Shop",
   "category": "Food & Beverage",
-  "description": "Cakezania is a trusted Food & Beverage located at First Floor, SCF 52, Cabin 1, Industrial Area Phase 1, Panchkula, Haryana 134113, India.",
-  "address": "First Floor, SCF 52, Cabin 1, Industrial Area Phase 1, Panchkula, Haryana 134113, India",
-  "phone": "+91 84481 01245",
+  "description": "Manchanda Cake And Pastry Shop is a trusted Food & Beverage located at 268, Samadhi Gate, Sector 13, Chandigarh, 160101, India.",
+  "address": "268, Samadhi Gate, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98761 45372",
   "hours": "",
   "services": [
     {
-      "name": "Baked Goods",
-      "description": "Explore a selection of sweet treats and pastries. Visit us to sample our offerings."
+      "name": "Cake Baking",
+      "description": "We bake a variety of cakes for all occasions."
     },
     {
-      "name": "Food Service",
-      "description": "We provide quality food and beverage services. We aim to satisfy your sweet tooth."
+      "name": "Pastry Production",
+      "description": "Fresh pastries made daily using quality ingredients."
+    },
+    {
+      "name": "Custom Cake Design",
+      "description": "Personalize cakes with your choice of flavors and themes."
     }
   ]
 };
