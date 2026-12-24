@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Muscle X GYM",
+  "name": "TRI-CITY FITNESS GYM",
   "category": "Health & Wellness",
-  "description": "Muscle X GYM is a trusted Health & Wellness located at PLOT No. 727, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "PLOT No. 727, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "+91 98763 64348",
+  "description": "TRI-CITY FITNESS GYM is a trusted Health & Wellness located at SCO 25, Block C, Sector 27, Chandigarh, 160019, India.",
+  "address": "SCO 25, Block C, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 98721 13831",
   "hours": "",
   "services": []
 };
