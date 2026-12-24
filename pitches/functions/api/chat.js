@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Fouji Sweets & Dhaba",
+  "name": "Tasty Hub",
   "category": "Food & Beverage",
-  "description": "Fouji Sweets & Dhaba is a trusted Food & Beverage located at Shop No, PRCG+5M3, Shop, 2242A, Mani Majra Rd, Mariwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No, PRCG+5M3, Shop, 2242A, Mani Majra Rd, Mariwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 80546 09010",
+  "description": "Tasty Hub is a trusted Food & Beverage located at Shop No 260, Samadhi Gate, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No 260, Samadhi Gate, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 84270 27029",
   "hours": "",
   "services": [
     {
-      "name": "Sweets",
-      "description": "Traditional Punjabi sweets crafted from fresh ingredients."
+      "name": "Dine-In",
+      "description": "Enjoy meals in our comfortable seating."
+    },
+    {
+      "name": "Takeaway",
+      "description": "Order and take your favorite dishes home."
     }
   ]
 };
