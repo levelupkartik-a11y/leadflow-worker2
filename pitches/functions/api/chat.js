@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BINATE GYM",
+  "name": "Suprama Fitness GYM",
   "category": "Health & Wellness",
-  "description": "BINATE GYM is a trusted Health & Wellness located at FIRST & SECOND FLOOR, SCO 1104-1105, Sector 22B, Sector 22, Chandigarh, 160022, India.",
-  "address": "FIRST & SECOND FLOOR, SCO 1104-1105, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 62399 51528",
+  "description": "",
+  "address": "City Center S.C.O-285, First & Top floor, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "+91 98785 08334",
   "hours": "",
   "services": []
 };
