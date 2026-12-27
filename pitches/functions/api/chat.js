@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Suprama Fitness GYM",
+  "name": "THE VIP GYM",
   "category": "Health & Wellness",
-  "description": "",
-  "address": "City Center S.C.O-285, First & Top floor, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 98785 08334",
+  "description": "THE VIP GYM is a trusted Health & Wellness located at First Floor, Plot, 163-164, Mouli Pind Rd, opposite Govt Model School, Mauli Jagran, Vikas Nagar, Chandigarh, 160102, India.",
+  "address": "First Floor, Plot, 163-164, Mouli Pind Rd, opposite Govt Model School, Mauli Jagran, Vikas Nagar, Chandigarh, 160102, India",
+  "phone": "+91 98764 25264",
   "hours": "",
   "services": []
 };
