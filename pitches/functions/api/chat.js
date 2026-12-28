@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "THE VIP GYM",
-  "category": "Health & Wellness",
-  "description": "THE VIP GYM is a trusted Health & Wellness located at First Floor, Plot, 163-164, Mouli Pind Rd, opposite Govt Model School, Mauli Jagran, Vikas Nagar, Chandigarh, 160102, India.",
-  "address": "First Floor, Plot, 163-164, Mouli Pind Rd, opposite Govt Model School, Mauli Jagran, Vikas Nagar, Chandigarh, 160102, India",
-  "phone": "+91 98764 25264",
+  "name": "Saint Hari Public School",
+  "category": "Food & Beverage",
+  "description": "Saint Hari Public School is a trusted Food & Beverage located at PR8P+42H, Sector 13, Chandigarh, 160101, India.",
+  "address": "PR8P+42H, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98723 60009",
   "hours": "",
   "services": []
 };
