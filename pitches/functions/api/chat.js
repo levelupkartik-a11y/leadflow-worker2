@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pumping Weapons Gym",
+  "name": "UNIQUE FITNESS BOYS AND GIRLS",
   "category": "Health & Wellness",
-  "description": "Pumping Weapons Gym is a trusted Health & Wellness located at Sco 2411, 2412, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "Sco 2411, 2412, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 97809 51528",
+  "description": "UNIQUE FITNESS BOYS AND GIRLS is a trusted Health & Wellness located at First floor, *Unique fitness, Nanus's complex, Daria, Chandigarh, 160101, India.",
+  "address": "First floor, *Unique fitness, Nanus's complex, Daria, Chandigarh, 160101, India",
+  "phone": "+91 99884 11307",
   "hours": "",
   "services": [
     {
-      "name": "Strength Training",
-      "description": "Access a range of weight machines and free‑weights for muscle building."
+      "name": "Health & Wellness",
+      "description": "Professional health and wellness services tailored for boys and girls."
     },
     {
-      "name": "Cardio Zone",
-      "description": "Treadmills, bikes, and rowing machines for heart health and endurance."
-    },
-    {
-      "name": "Personal Coaching",
-      "description": "Certified trainers design customized workout plans."
+      "name": "Fitness Training",
+      "description": "Achieve your fitness goals in a welcoming environment."
     }
   ]
 };
