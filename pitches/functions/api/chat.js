@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SPARKLES fashion that works",
-  "category": "Retail",
-  "description": "SPARKLES fashion that works is a trusted Retail located at Inner Market, S.C.O 287, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India.",
-  "address": "Inner Market, S.C.O 287, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India",
-  "phone": "+91 98766 24560",
+  "name": "Pumping Weapons Gym",
+  "category": "Health & Wellness",
+  "description": "Pumping Weapons Gym is a trusted Health & Wellness located at Sco 2411, 2412, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "Sco 2411, 2412, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 97809 51528",
   "hours": "",
   "services": [
     {
-      "name": "Clothing Selection",
-      "description": "Curated collection of apparel for men, women, and children."
+      "name": "Strength Training",
+      "description": "Access a range of weight machines and free‑weights for muscle building."
     },
     {
-      "name": "Accessory Finds",
-      "description": "Latest accessories to complete your look."
+      "name": "Cardio Zone",
+      "description": "Treadmills, bikes, and rowing machines for heart health and endurance."
+    },
+    {
+      "name": "Personal Coaching",
+      "description": "Certified trainers design customized workout plans."
     }
   ]
 };
