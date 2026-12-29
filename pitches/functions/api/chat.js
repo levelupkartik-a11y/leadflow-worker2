@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Saint Hari Public School",
-  "category": "Food & Beverage",
-  "description": "Saint Hari Public School is a trusted Food & Beverage located at PR8P+42H, Sector 13, Chandigarh, 160101, India.",
-  "address": "PR8P+42H, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98723 60009",
+  "name": "SPARKLES fashion that works",
+  "category": "Retail",
+  "description": "SPARKLES fashion that works is a trusted Retail located at Inner Market, S.C.O 287, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India.",
+  "address": "Inner Market, S.C.O 287, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160035, India",
+  "phone": "+91 98766 24560",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Clothing Selection",
+      "description": "Curated collection of apparel for men, women, and children."
+    },
+    {
+      "name": "Accessory Finds",
+      "description": "Latest accessories to complete your look."
+    }
+  ]
 };
     
     const systemPrompt = {
