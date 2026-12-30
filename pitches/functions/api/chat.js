@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "UNIQUE FITNESS BOYS AND GIRLS",
+  "name": "Gym13 Sector 22",
   "category": "Health & Wellness",
-  "description": "UNIQUE FITNESS BOYS AND GIRLS is a trusted Health & Wellness located at First floor, *Unique fitness, Nanus's complex, Daria, Chandigarh, 160101, India.",
-  "address": "First floor, *Unique fitness, Nanus's complex, Daria, Chandigarh, 160101, India",
-  "phone": "+91 99884 11307",
+  "description": "",
+  "address": "Top Floor, SCO 1106 - 1107, above Toy Mart, Sector 22B, Sector 22, Chandigarh, 160022, India",
+  "phone": "+91 98572 90013",
   "hours": "",
-  "services": [
-    {
-      "name": "Health & Wellness",
-      "description": "Professional health and wellness services tailored for boys and girls."
-    },
-    {
-      "name": "Fitness Training",
-      "description": "Achieve your fitness goals in a welcoming environment."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
