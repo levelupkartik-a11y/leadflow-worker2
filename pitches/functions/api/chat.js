@@ -76,28 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Powerzone Gym",
-  "category": "Health & Wellness",
-  "description": "Powerzone Gym is a trusted Health & Wellness located at S.C.O. 2913-14, opposite JW Marriott, Sector 22C, Chandigarh 160022, India.",
-  "address": "S.C.O. 2913-14, opposite JW Marriott, Sector 22C, Chandigarh 160022, India",
-  "phone": "+91 62838 55045",
+  "name": "OVR Fitness Solutions",
+  "category": "Healthcare",
+  "description": "OVR Fitness Solutions is a trusted Healthcare located at SCO, 27, 2nd Floor, 15C, Sector 15, Chandigarh, 160015, India.",
+  "address": "SCO, 27, 2nd Floor, 15C, Sector 15, Chandigarh, 160015, India",
+  "phone": "085680 75063",
   "hours": "",
   "services": [
     {
-      "name": "Cardio Zone",
-      "description": "Wide range of treadmills, bikes and ellipticals for effective cardiovascular workouts."
-    },
-    {
-      "name": "Strength Training",
-      "description": "Free weights, benches and machines to build muscle and improve endurance."
-    },
-    {
-      "name": "Personal Training",
-      "description": "Certified trainers design customized plans to meet your individual goals."
-    },
-    {
-      "name": "Group Classes",
-      "description": "Yoga, Zumba and HIIT sessions for motivation and community support."
+      "name": "General Fitness Care",
+      "description": "Comprehensive healthcare services focused on improving overall physical health and fitness levels for individuals."
     }
   ]
 };
