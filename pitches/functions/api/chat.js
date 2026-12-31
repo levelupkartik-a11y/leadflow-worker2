@@ -76,13 +76,30 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gym13 Sector 22",
+  "name": "Powerzone Gym",
   "category": "Health & Wellness",
-  "description": "",
-  "address": "Top Floor, SCO 1106 - 1107, above Toy Mart, Sector 22B, Sector 22, Chandigarh, 160022, India",
-  "phone": "+91 98572 90013",
+  "description": "Powerzone Gym is a trusted Health & Wellness located at S.C.O. 2913-14, opposite JW Marriott, Sector 22C, Chandigarh 160022, India.",
+  "address": "S.C.O. 2913-14, opposite JW Marriott, Sector 22C, Chandigarh 160022, India",
+  "phone": "+91 62838 55045",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Cardio Zone",
+      "description": "Wide range of treadmills, bikes and ellipticals for effective cardiovascular workouts."
+    },
+    {
+      "name": "Strength Training",
+      "description": "Free weights, benches and machines to build muscle and improve endurance."
+    },
+    {
+      "name": "Personal Training",
+      "description": "Certified trainers design customized plans to meet your individual goals."
+    },
+    {
+      "name": "Group Classes",
+      "description": "Yoga, Zumba and HIIT sessions for motivation and community support."
+    }
+  ]
 };
     
     const systemPrompt = {
