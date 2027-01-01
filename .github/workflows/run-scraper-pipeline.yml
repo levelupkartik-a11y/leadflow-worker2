@@ -3,8 +3,8 @@ name: Daily Lead Scraper
 on:
   workflow_dispatch:
   schedule:
-    # Runs daily at 06:00 UTC (11:30 AM IST), before the Website Builder runs
-    - cron: '0 6 * * *'
+    # Runs daily at 08:15 UTC (1:45 PM IST), right after Composio's 08:00 UTC Google Maps quota reset
+    - cron: '15 8 * * *'
 
 jobs:
   scrape-leads:
