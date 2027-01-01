@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shukla Provision Store",
+  "name": "Sangat Traders",
   "category": "Retail",
-  "description": "Shukla Provision Store is a trusted Retail located at S.C.F. 78, Madhya Marg, Grain Market, Sector 26, Chandigarh, 160019, India.",
-  "address": "S.C.F. 78, Madhya Marg, Grain Market, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 83604 13943",
+  "description": "Sangat Traders is a trusted Retail located at SCO 162A, Grain Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO 162A, Grain Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 96465 14145",
   "hours": "",
-  "services": [
-    {
-      "name": "Grocery Supply",
-      "description": "We provide a wide variety of pantry staples and snacks for daily needs"
-    },
-    {
-      "name": "Household Essentials",
-      "description": "Stocked with cleaning supplies, kitchenware, and personal care items"
-    },
-    {
-      "name": "Fresh Produce",
-      "description": "Locally sourced fruits and vegetables delivered daily"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
