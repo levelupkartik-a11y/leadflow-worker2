@@ -10,7 +10,7 @@ const {
 } = require('./src/8-whatsapp');
 
 const SPREADSHEET_ID = '1fWDfzFew_vKfKErtoBzahlyDbG_NMvcZDpXPSDaMJ9k';
-const NON_ICP_REGEX = /\b(subway|domino'?s|kfc|mcdonald|starbucks|pizza hut|burger king|haldiram|general store|super ?market|kirana|wine|liquor|theka|hotel|resort|new shop)\b/i;
+const NON_ICP_REGEX = /\b(subway|domino'?s|kfc|mcdonald|starbucks|pizza hut|burger king|haldiram|croma|reliance digital|vijay sales|general store|super ?market|kirana|wine|liquor|theka|hotel|resort|new shop)\b/i;
 const BAD_STOCK_IMAGES = ['01_modern_workspace', '02_consultation_meeting', '03_technician_tools'];
 const LEGACY_SKIP_BUMP_NAMES = /\b(subway|malt\s*&\s*co|gem clinic|your home salon|dr\.?\s*mithun hastir|haryana general store|kewal stores|new shop)\b/i;
 const BUMP_MIN_AGE_MS = 44 * 60 * 60 * 1000;
@@ -408,31 +408,32 @@ async function main() {
     if (i < adsLeads.length) queue.push(adsLeads[i]);
   }
 
+  // Balanced, antifragile dispatch: fill explicit website & ads quotas independently
+  // so skipping bad demos never starves website outreach into 0 Website + 5 Ads.
+  const targetWeb = Math.ceil(maxLimit / 2);
+  const targetAds = maxLimit - targetWeb;
   let totalDispatched = 0;
   let webSent = 0;
   let adsSent = 0;
   let consecutiveFailures = 0;
+  const usedPhones = new Set();
 
-  for (const lead of queue) {
-    if (totalDispatched >= maxLimit) {
-      console.log(`[Outreach Worker] Reached run limit (${maxLimit} messages). Stopping.`);
-      break;
-    }
-
+  const tryDispatchLead = async (lead) => {
     const { sheetName, rowId, businessName, rawPhone, digits10, targetUrl, rating, category, pitchType } = lead;
+    if (usedPhones.has(digits10)) return false;
 
     // P0 quality gates right before dispatch (only fetches URLs for top candidates)
     if (pitchType === 'website') {
       const demoCheck = await isDemoUrlClean(targetUrl);
       if (!demoCheck.ok) {
         console.log(`⏭️ Skipping demo "${businessName}": ${demoCheck.reason}`);
-        continue;
+        return false;
       }
     } else if (pitchType === 'ads' && classifyTargetUrl(targetUrl) === 'real_site') {
       const siteCheck = await isAdsSiteIndian(targetUrl);
       if (!siteCheck.ok) {
         console.log(`⏭️ Skipping ads "${businessName}": ${siteCheck.reason}`);
-        continue;
+        return false;
       }
     }
 
@@ -441,7 +442,6 @@ async function main() {
     console.log(`  - Pitch URL: ${targetUrl}`);
     console.log(`  - Rating: ${rating}★ | Category: ${category}`);
 
-    // Dispatch 2-step opener pitch
     const result = await sendWhatsAppPitch(
       rawPhone,
       businessName,
@@ -455,23 +455,24 @@ async function main() {
 
     if (result.disconnected) {
       console.error('❌ WhatsApp Gateway disconnected mid-run. Stopping immediately to protect remaining rows.');
-      break;
+      return 'DISCONNECTED';
     }
 
     if (result.success) {
+      usedPhones.add(digits10);
       contactedPhones.add(digits10);
       consecutiveFailures = 0;
       totalDispatched++;
       if (pitchType === 'website') webSent++;
       else adsSent++;
-      console.log(`✅ Dispatched [${pitchType.toUpperCase()}] (${totalDispatched}/${maxLimit})`);
+      console.log(`✅ Dispatched [${pitchType.toUpperCase()}] (${totalDispatched}/${maxLimit} | Web: ${webSent}/${targetWeb}, Ads: ${adsSent}/${targetAds})`);
 
-      // Add human-like jitter delay between 15s and 30s to prevent spam detection
       if (totalDispatched < maxLimit) {
         const delaySec = Math.floor(Math.random() * 15) + 15;
         console.log(`⏳ Pacing pause: Waiting ${delaySec}s before next message...`);
         await sleep(delaySec * 1000);
       }
+      return true;
     } else {
       const errMsg = String(result.error || result.reason || '');
       console.log(`⚠️ Dispatch skipped/failed for "${businessName}":`, errMsg);
@@ -486,6 +487,31 @@ async function main() {
           process.exit(1);
         }
       }
+      return false;
+    }
+  };
+
+  let disconnected = false;
+  // Pass A: fill Website quota (keeps scanning past bad demos until targetWeb clean sites sent)
+  for (const lead of websiteLeads) {
+    if (totalDispatched >= maxLimit || webSent >= targetWeb) break;
+    const status = await tryDispatchLead(lead);
+    if (status === 'DISCONNECTED') { disconnected = true; break; }
+  }
+  // Pass B: fill Ads quota
+  if (!disconnected) {
+    for (const lead of adsLeads) {
+      if (totalDispatched >= maxLimit || adsSent >= targetAds) break;
+      const status = await tryDispatchLead(lead);
+      if (status === 'DISCONNECTED') { disconnected = true; break; }
+    }
+  }
+  // Pass C: backfill any remaining slots from whichever pool still has clean leads
+  if (!disconnected && totalDispatched < maxLimit) {
+    for (const lead of [...websiteLeads, ...adsLeads]) {
+      if (totalDispatched >= maxLimit) break;
+      const status = await tryDispatchLead(lead);
+      if (status === 'DISCONNECTED') break;
     }
   }
 
