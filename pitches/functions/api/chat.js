@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Supreme Motors",
-  "category": "Retail",
-  "description": "Supreme Motors is a trusted Retail located at SHOP NO - 17, Transport Area, Sector 26, Chandigarh, 160019, India.",
-  "address": "SHOP NO - 17, Transport Area, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98722 02981",
+  "name": "Car Denting Painting 26 Timber Market",
+  "category": "Other",
+  "description": "Car Denting Painting 26 Timber Market is a trusted Other located at Booth No.7, Timber Market, Sector 26 East, Chandigarh, 160019, India.",
+  "address": "Booth No.7, Timber Market, Sector 26 East, Chandigarh, 160019, India",
+  "phone": "+91 90233 88555",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dent Removal",
+      "description": "Careful dent pulling restores original body shape without affecting paint"
+    },
+    {
+      "name": "Paint Touch‑Up",
+      "description": "Precision paint matching covers minor scratches and chips for a seamless look"
+    },
+    {
+      "name": "Full Body Painting",
+      "description": "Complete color overhaul using quality paints for a fresh, lasting finish"
+    }
+  ]
 };
     
     const systemPrompt = {
