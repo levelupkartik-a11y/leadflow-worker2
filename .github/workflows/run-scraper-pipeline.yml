@@ -25,6 +25,7 @@ jobs:
       - name: Run Google Maps Lead Scraper
         env:
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+          GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
           MAX_SCRAPE_TARGETS: '2'
         run: |
           node run-scraper.js

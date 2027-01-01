@@ -60,6 +60,101 @@ function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 
+async function searchGooglePlacesDirect(textQuery, apiKey) {
+  const res = await fetch('https://places.googleapis.com/v1/places:searchText', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'X-Goog-Api-Key': apiKey,
+      'X-Goog-FieldMask': 'places.id,places.displayName,places.formattedAddress,places.types,places.rating,places.websiteUri,places.nationalPhoneNumber,places.googleMapsUri'
+    },
+    body: JSON.stringify({ textQuery, maxResultCount: 20 }),
+    signal: AbortSignal.timeout(20000)
+  });
+  if (res.status === 429) {
+    const err = new Error('Direct Google Places API 429 quota exhausted');
+    err.status = 429;
+    throw err;
+  }
+  if (!res.ok) {
+    const body = await res.text().catch(() => '');
+    throw new Error(`Direct Google Places HTTP ${res.status}: ${body.slice(0, 180)}`);
+  }
+  const json = await res.json();
+  return Array.isArray(json.places) ? json.places : [];
+}
+
+async function geocodeTargetOSM(target) {
+  const url = `https://nominatim.openstreetmap.org/search?q=${encodeURIComponent(`${target}, India`)}&format=json&limit=1`;
+  const res = await fetch(url, {
+    headers: {
+      'User-Agent': 'LeadFlowScraper/1.0 (local business discovery)',
+      'Accept': 'application/json'
+    },
+    signal: AbortSignal.timeout(15000)
+  });
+  if (!res.ok) throw new Error(`Nominatim HTTP ${res.status}`);
+  const rows = await res.json();
+  if (!Array.isArray(rows) || rows.length === 0) return null;
+  const lat = parseFloat(rows[0].lat);
+  const lon = parseFloat(rows[0].lon);
+  if (Number.isNaN(lat) || Number.isNaN(lon)) return null;
+  const pad = 0.015; // ~1.6 km radius around the target sector/area
+  return {
+    south: lat - pad,
+    west: lon - pad,
+    north: lat + pad,
+    east: lon + pad
+  };
+}
+
+async function searchOverpassFallback(target) {
+  const bbox = await geocodeTargetOSM(target);
+  if (!bbox) return [];
+  const boxStr = `${bbox.south.toFixed(5)},${bbox.west.toFixed(5)},${bbox.north.toFixed(5)},${bbox.east.toFixed(5)}`;
+  const query = `[out:json][timeout:25];
+(
+  node["name"]["phone"](${boxStr});
+  node["name"]["contact:phone"](${boxStr});
+  way["name"]["phone"](${boxStr});
+  way["name"]["contact:phone"](${boxStr});
+);
+out center 100;`;
+  const res = await fetch('https://overpass-api.de/api/interpreter', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/x-www-form-urlencoded',
+      'User-Agent': 'LeadFlowScraper/1.0 (local business discovery)',
+      'Accept': 'application/json'
+    },
+    body: 'data=' + encodeURIComponent(query),
+    signal: AbortSignal.timeout(30000)
+  });
+  if (!res.ok) throw new Error(`Overpass HTTP ${res.status}`);
+  const json = await res.json();
+  const elements = Array.isArray(json.elements) ? json.elements : [];
+  return elements.map(el => {
+    const t = el.tags || {};
+    const lat = el.lat ?? el.center?.lat;
+    const lon = el.lon ?? el.center?.lon;
+    const rawType = t.amenity || t.shop || t.office || t.healthcare || t.leisure || 'local_business';
+    const addrParts = [t['addr:housenumber'], t['addr:street'], t['addr:suburb'], t['addr:city'] || target].filter(Boolean);
+    const mapsUrl = (lat != null && lon != null)
+      ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${t.name || ''} ${target}`)}`
+      : '';
+    return {
+      id: `osm_${el.type}_${el.id}`,
+      displayName: { text: (t.name || '').trim() },
+      nationalPhoneNumber: (t.phone || t['contact:phone'] || '').trim(),
+      websiteUri: (t.website || t['contact:website'] || '').trim(),
+      formattedAddress: addrParts.join(', '),
+      types: [rawType],
+      rating: null,
+      googleMapsUri: mapsUrl
+    };
+  }).filter(p => p.displayName.text && p.nationalPhoneNumber);
+}
+
 function mapAutoCategory(types = [], fallbackCategory = '') {
   const joined = (Array.isArray(types) ? types.join(' ') : String(types || '')).toLowerCase() + ' ' + fallbackCategory.toLowerCase();
   if (/restaurant|cafe|bakery|food|dhaba|meal/.test(joined)) return 'Food & Beverage';
@@ -242,71 +337,95 @@ async function main() {
     const { keys: existingKeys, rowCount: existingRowCount } = await getExistingKeys(target, { allowMissing: dryRun });
     const newRows = [];
     let quotaExhausted = false;
+    let usedOsmFallback = false;
+    const directMapsKey = (process.env.GOOGLE_MAPS_API_KEY || '').trim();
+    const pushPlaces = (places, fallbackCat) => {
+      for (const p of places) {
+        const name = (p.displayName?.text || p.displayName || '').trim();
+        const phone = (p.nationalPhoneNumber || '').trim();
+        const website = (p.websiteUri || '').trim();
+        const address = (p.formattedAddress || '').trim();
+        const rating = p.rating != null ? String(p.rating) : '';
+        const pid = p.id || '';
+        const mapsUrl = pid && !pid.startsWith('osm_')
+          ? `https://www.google.com/maps/place/?q=place_id:${pid}`
+          : (p.googleMapsUri || '');
+
+        if (!name) continue;
+        const phoneDigits = phone.replace(/\D/g, '').slice(-10);
+        if ((pid && existingKeys.has(`pid:${pid}`)) ||
+            (phoneDigits && existingKeys.has(`phone:${phoneDigits}`)) ||
+            existingKeys.has(`name:${name.toLowerCase()}`)) {
+          continue;
+        }
+
+        const phoneInfo = normalizePhoneNumber(phone);
+        if (!phoneInfo.valid) continue;
+
+        if (pid) existingKeys.add(`pid:${pid}`);
+        if (phoneDigits) existingKeys.add(`phone:${phoneDigits}`);
+        existingKeys.add(`name:${name.toLowerCase()}`);
+
+        const service = website ? 'meta_ads_pitch' : 'website_build';
+        newRows.push([
+          name,
+          phone,
+          website,
+          address,
+          mapAutoCategory(p.types, fallbackCat),
+          rating,
+          mapsUrl,
+          'New',
+          today,
+          service
+        ]);
+      }
+    };
 
     for (const cat of categories) {
       const q = `${cat} in ${target}`;
       console.log(`  Searching: "${q}"...`);
       try {
-        const res = await composioExecute('GOOGLE_MAPS_TEXT_SEARCH', {
-          textQuery: q,
-          maxResultCount: 20,
-          fieldMask: 'places.id,places.displayName,places.formattedAddress,places.types,places.rating,places.websiteUri,places.nationalPhoneNumber,places.googleMapsUri'
-        });
-
-        if (res?.data?.status_code === 429 || String(res?.error || '').includes('429')) {
-          console.warn('  [Scraper] Google Maps API 429 quota exhausted. Stopping further queries for this run.');
-          quotaExhausted = true;
-          break;
-        }
-
-        const places = res?.data?.places || [];
-        for (const p of places) {
-          const name = (p.displayName?.text || p.displayName || '').trim();
-          const phone = (p.nationalPhoneNumber || '').trim();
-          const website = (p.websiteUri || '').trim();
-          const address = (p.formattedAddress || '').trim();
-          const rating = p.rating != null ? String(p.rating) : '';
-          const pid = p.id || '';
-          const mapsUrl = pid ? `https://www.google.com/maps/place/?q=place_id:${pid}` : (p.googleMapsUri || '');
-
-          if (!name) continue;
-          const phoneDigits = phone.replace(/\D/g, '').slice(-10);
-          if ((pid && existingKeys.has(`pid:${pid}`)) ||
-              (phoneDigits && existingKeys.has(`phone:${phoneDigits}`)) ||
-              existingKeys.has(`name:${name.toLowerCase()}`)) {
-            continue;
+        // Tier 1: Direct Google Places API (private quota if GOOGLE_MAPS_API_KEY is set)
+        if (directMapsKey) {
+          const places = await searchGooglePlacesDirect(q, directMapsKey);
+          pushPlaces(places, cat);
+        } else {
+          // Tier 2: Composio Google Maps tool
+          const res = await composioExecute('GOOGLE_MAPS_TEXT_SEARCH', {
+            textQuery: q,
+            maxResultCount: 20,
+            fieldMask: 'places.id,places.displayName,places.formattedAddress,places.types,places.rating,places.websiteUri,places.nationalPhoneNumber,places.googleMapsUri'
+          });
+          if (res?.data?.status_code === 429 || String(res?.error || '').includes('429') || String(res?.data?.http_error || '').includes('429')) {
+            console.warn('  [Scraper] Composio Google Maps 429 quota exhausted — switching to Tier 3 OpenStreetMap Overpass fallback.');
+            quotaExhausted = true;
+            break;
           }
-
-          const phoneInfo = normalizePhoneNumber(phone);
-          if (!phoneInfo.valid) continue;
-
-          if (pid) existingKeys.add(`pid:${pid}`);
-          if (phoneDigits) existingKeys.add(`phone:${phoneDigits}`);
-          existingKeys.add(`name:${name.toLowerCase()}`);
-
-          const service = website ? 'meta_ads_pitch' : 'website_build';
-          newRows.push([
-            name,
-            phone,
-            website,
-            address,
-            mapAutoCategory(p.types, cat),
-            rating,
-            mapsUrl,
-            'New',
-            today,
-            service
-          ]);
+          pushPlaces(res?.data?.places || [], cat);
         }
       } catch (err) {
-        if (/429|quota/i.test(err.message || '')) {
-          console.warn(`  [Scraper] Google Maps API 429/quota error on "${q}": ${err.message}. Stopping further queries for this run.`);
+        if (err.status === 429 || /429|quota/i.test(err.message || '')) {
+          console.warn(`  [Scraper] Google Maps API 429/quota on "${q}" — switching to Tier 3 OpenStreetMap Overpass fallback.`);
           quotaExhausted = true;
           break;
         }
         console.warn(`  [Scraper] Query "${q}" error: ${err.message}`);
       }
       await sleep(500);
+    }
+
+    // Tier 3: Zero-key OpenStreetMap Overpass fallback when Google Maps quota is exhausted
+    if (quotaExhausted && newRows.length === 0) {
+      try {
+        console.log(`  [Scraper] Running Tier 3 Overpass fallback for "${target}"...`);
+        const osmPlaces = await searchOverpassFallback(target);
+        pushPlaces(osmPlaces, 'local business');
+        usedOsmFallback = true;
+        console.log(`  [Scraper] Tier 3 Overpass found ${osmPlaces.length} raw businesses (${newRows.length} new valid mobile leads).`);
+      } catch (osmErr) {
+        console.warn(`  [Scraper] Tier 3 Overpass fallback failed: ${osmErr.message}`);
+      }
     }
 
     console.log(`[Scraper] Found ${newRows.length} new valid mobile leads for "${target}".`);
@@ -355,7 +474,10 @@ async function main() {
 
     processedTargets++;
     if (quotaExhausted) {
-      emitWarning(`Google Maps API 429/quota exhaustion stopped scraper early on target "${target}" (${newRows.length} new leads collected).`);
+      const note = usedOsmFallback
+        ? `Google Maps 429 hit — Tier 3 Overpass fallback ran for "${target}" (${newRows.length} new leads saved).`
+        : `Google Maps API 429/quota exhaustion stopped scraper early on target "${target}" (${newRows.length} new leads collected).`;
+      emitWarning(note);
       break;
     }
   }
