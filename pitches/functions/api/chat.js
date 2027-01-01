@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "OVR Fitness Solutions",
-  "category": "Healthcare",
-  "description": "OVR Fitness Solutions is a trusted Healthcare located at SCO, 27, 2nd Floor, 15C, Sector 15, Chandigarh, 160015, India.",
-  "address": "SCO, 27, 2nd Floor, 15C, Sector 15, Chandigarh, 160015, India",
-  "phone": "085680 75063",
+  "name": "Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer",
+  "category": "Health & Wellness",
+  "description": "Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer is a trusted Health & Wellness located at Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India.",
+  "address": "Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India",
+  "phone": "+91 81949 67484",
   "hours": "",
-  "services": [
-    {
-      "name": "General Fitness Care",
-      "description": "Comprehensive healthcare services focused on improving overall physical health and fitness levels for individuals."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {

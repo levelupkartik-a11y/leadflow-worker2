@@ -1,472 +1,427 @@
 <!DOCTYPE html><html lang="en"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Neo Spartan Fitness | Gym in Chandigarh | Fitness Center &amp; Personal Trainer | Your trusted neighborhood gym in Chandigarh.</title>
-  <meta name="description" content="Neo Spartan Fitness is a dedicated health and wellness center in Chandigarh. We provide a focused environment for your fitness goals. Located in the basement of">
-  <link rel="stylesheet" href="style.css">
-<style id="mobile-overflow-guard">html,body{overflow-x:hidden!important;max-width:100%!important;}</style></head>
-<body>
-
-  <!-- Floating Glass Navigation -->
-  <header class="navbar">
-    <a href="#home" class="nav-logo">Neo Spartan Fitness<span style="color: var(--accent);">.</span></a>
-    
-    <nav class="nav-links">
-      <a href="#home" class="active">Home</a>
-      <a href="#services">Treatments &amp; Salon</a>
-      <a href="#shop">Skincare Shop</a>
-      <a href="#about">Our Heritage</a>
-      <a href="#contact">Sanctuary &amp; VIP</a>
-    </nav>
-
-    <div class="nav-actions">
-      
-      <button class="btn btn-primary btn-book-trigger btn-magnetic">Reserve Treatment</button>
-      <button class="mobile-menu-btn" aria-label="Open Navigation Menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </div>
-  </header>
-
-  <!-- Mobile Navigation Drawer -->
-  <div class="mobile-nav">
-    <button class="mobile-nav-close" aria-label="Close Menu">×</button>
-    <a href="#home">Home</a>
-    <a href="#services">Treatments &amp; Salon</a>
-    <a href="#shop">Skincare Shop</a>
-    <a href="#about">Our Heritage</a>
-    <a href="#contact">Sanctuary &amp; VIP</a>
-    <button class="btn btn-primary btn-book-trigger" style="margin-top: 24px; width: 80%;">Reserve Treatment</button>
-  </div>
-
-  <!-- Hero Section -->
-  <section id="home" class="hero-section container">
-    <div class="hero-grid">
-      <div class="hero-content reveal-up">
-        <div class="hero-tagline"><span>✦</span> Professional Styling &amp; Salon Rituals</div>
-        <h1 class="text-hero" style="margin-bottom: 24px;">Strength and Discipline in the Heart of Sector 22</h1>
-        <p class="text-subtitle" style="max-width: 520px;">Neo Spartan Fitness is a dedicated health and wellness center in Chandigarh. We provide a focused environment for your fitness goals. Located in the basement of Sco 2927-2928 near Hotel Diamond. We serve residents of Sector 22C and surrounding areas.</p>
-        <div class="hero-actions">
-          <a href="#services" class="btn btn-primary btn-magnetic btn-book-trigger">Book Appointment</a>
-          <a href="#services" class="btn btn-secondary">View Salon Menu</a>
-        </div>
-      </div>
-      
-      <div class="hero-visual reveal-scale stagger-2">
-        <div class="hero-image-wrapper">
-          <img src="assets/img-1797962248225-0.jpg" alt="NUMA Luxury Skincare and Salon Sanctuary">
-        </div>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Neo Spartan Fitness | Gym in Chandigarh | Fitness Center &amp; Personal Trainer | Your neighborhood gym in Chandigarh</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e4e2dd",
+                        "on-tertiary-container": "#7098a0",
+                        "inverse-primary": "#f5b9a1",
+                        "surface-bright": "#fbf9f4",
+                        "error": "#ba1a1a",
+                        "outline": "#84746e",
+                        "tertiary-container": "#002f36",
+                        "primary-fixed-dim": "#f5b9a1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1c19",
+                        "outline-variant": "#d6c3bc",
+                        "surface-container": "#f0eee9",
+                        "deep-espresso": "#432010",
+                        "on-background": "#1b1c19",
+                        "tertiary": "#00191d",
+                        "surface-container-high": "#eae8e3",
+                        "charcoal-ink": "#1A1A1A",
+                        "surface-tint": "#815340",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#663c2a",
+                        "on-secondary-container": "#663e00",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#321205",
+                        "primary-fixed": "#ffdbcd",
+                        "secondary": "#865300",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#001f24",
+                        "tertiary-fixed-dim": "#a5cdd6",
+                        "surface-container-low": "#f5f3ee",
+                        "primary-container": "#432010",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#ffb961",
+                        "inverse-surface": "#30312e",
+                        "tertiary-fixed": "#c1eaf2",
+                        "surface-dim": "#dbdad5",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-tertiary-fixed-variant": "#254c54",
+                        "paper-white": "#FFFFFF",
+                        "on-secondary-fixed-variant": "#653e00",
+                        "secondary-fixed": "#ffddb8",
+                        "background": "#fbf9f4",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#51443f",
+                        "apricot-glaze": "#F59C00",
+                        "on-secondary-fixed": "#2b1700",
+                        "surface": "#fbf9f4",
+                        "secondary-container": "#fca20f",
+                        "primary": "#2a0c02",
+                        "on-primary-container": "#b9846e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display", "serif"],
+                        "label-lg": ["Hanken Grotesk", "sans-serif"],
+                        "body-lg": ["Hanken Grotesk", "sans-serif"],
+                        "headline-lg": ["Playfair Display", "serif"],
+                        "headline-md": ["Playfair Display", "serif"],
+                        "display-lg-mobile": ["Playfair Display", "serif"],
+                        "body-md": ["Hanken Grotesk", "sans-serif"],
+                        "label-sm": ["Hanken Grotesk", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined' !important;
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
         
-        <div class="hero-badge hero-badge-right">
-          <div style="color: #F59E0B; font-size: 1.1rem;">★ 4.9</div>
-          <div>
-            <p style="font-weight: 700; font-size: 0.85rem; line-height: 1.2;">Top Rated Local Salon</p>
-            <p style="font-size: 0.75rem; color: var(--text-muted);">Verified Google Reviews</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
 
-  <!-- The Three-Step Ritual Philosophy -->
-  <section id="about" class="section-padding container">
-    <div style="text-align: center; max-width: 680px; margin: 0 auto; margin-bottom: 56px;" class="reveal-up">
-      <span class="text-caption">The NUMA Method</span>
-      <h2 class="text-h2" style="margin-top: 12px; margin-bottom: 16px;">The Three-Step Cellular Ritual</h2>
-      <p class="text-subtitle">
-        Our clinical skincare protocols and salon facials follow an empirical three-step architecture designed to harmonize dermal barrier pH and stimulate collagen synthesis.
-      </p>
-    </div>
-
-    <div class="ritual-grid">
-      <div class="ritual-step reveal-up stagger-1">
-        <div class="ritual-num">01</div>
-        <h3 class="text-h3" style="margin-bottom: 12px;">Personal Training</h3>
-        <p class="text-subtitle" style="font-size: 0.95rem;">One-on-one coaching to guide your workout routine. Specific programs are tailored to your fitness level.</p>
-      </div>
-
-      <div class="ritual-step reveal-up stagger-2">
-        <div class="ritual-num">02</div>
-        <h3 class="text-h3" style="margin-bottom: 12px;">General Gym Access</h3>
-        <p class="text-subtitle" style="font-size: 0.95rem;">Full access to our fitness center facilities. Train in a dedicated space in Sector 22C.</p>
-      </div>
-
-      
-    </div>
-  </section>
-
-  <!-- Skincare E-Commerce Showcase (Bento Grid) -->
-  <section id="gallery" class="section-padding container" style="background-color: var(--bg-surface); border-radius: var(--radius-lg); padding-left: 5%; padding-right: 5%;">
-    <div style="display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 24px; margin-bottom: 48px;" class="reveal-up">
-      <div>
-        <span class="text-caption">Recent Work</span>
-        <h2 class="text-h2" style="margin-top: 8px;">Signature Transformations</h2>
-      </div>
-      <div style="display: flex; gap: 16px; align-items: center;">
+        /* Custom scroll-reveal styles inspired by haberbueni.ch */
+        .reveal {
+            opacity: 0;
+            transform: translateY(32px);
+            transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
         
-      </div>
-    </div>
-
-    <div class="grid-4 shop-grid">
-      <!-- Product 1 -->
-      <div class="reveal-up stagger-1 gallery-card" data-id="prod-1" data-category="Serums">
-        <div class="product-img-box">
-          
-          <img src="assets/curated/Hairstylist_hands_styling_client_202607082140.jpeg" alt="Radiance Nectar Serum">
-          
-        </div>
-        <div class="product-info">
-          <div>
-            <p class="product-category">Featured Work</p>
-            <h3 class="product-title">Precision Cut &amp; Styling</h3>
-            <p class="text-subtitle" style="font-size: 0.85rem; line-height: 1.4;">Expert cuts tailored to your unique features and style</p>
-          </div>
-          
-        </div>
-      </div>
-
-      <!-- Product 2 -->
-      <div class="reveal-up stagger-2 gallery-card" data-id="prod-2" data-category="Creams">
-        <div class="product-img-box">
-          
-          <img src="assets/curated/Modern_minimalist_hair_salon_int_202607082142.jpeg" alt="Hydra-Silk Cellular Creme">
-          
-        </div>
-        <div class="product-info">
-          <div>
-            <p class="product-category">Featured Work</p>
-            <h3 class="product-title">Artisanal Color &amp; Balayage</h3>
-            <p class="text-subtitle" style="font-size: 0.85rem; line-height: 1.4;">Bespoke hand-painted highlights for natural dimension</p>
-          </div>
-          
-        </div>
-      </div>
-
-      <!-- Product 3 -->
-      <div class="reveal-up stagger-3 gallery-card" data-id="prod-3" data-category="Oils">
-        <div class="product-img-box">
-          <img src="assets/curated/Salon_styling_tools_hair_products_202607082142.jpeg" alt="Botanical Elixir Oil">
-          
-        </div>
-        <div class="product-info">
-          <div>
-            <p class="product-category">Featured Work</p>
-            <h3 class="product-title">Restorative Hair Rituals</h3>
-            <p class="text-subtitle" style="font-size: 0.85rem; line-height: 1.4;">Clinical conditioning treatments for ultimate shine and health</p>
-          </div>
-          
-        </div>
-      </div>
-
-      <!-- Product 4 -->
-      <div class="reveal-up stagger-4 gallery-card" data-id="prod-4" data-category="Serums">
-        <div class="product-img-box">
-          
-          <img src="assets/curated/Stylist_cutting_hair_with_scissors_202607082139.jpeg" alt="Cellular Eye Concentrate">
-          
-        </div>
-        <div class="product-info">
-          <div>
-            <p class="product-category">Featured Work</p>
-            <h3 class="product-title">Signature Salon Sanctuary</h3>
-            <p class="text-subtitle" style="font-size: 0.85rem; line-height: 1.4;">An ultra-premium sanctuary designed for timeless relaxation</p>
-          </div>
-          
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Salon & Spa Treatment Preview -->
-  <section id="services" class="section-padding container">
-    <div style="text-align: center; max-width: 640px; margin: 0 auto; margin-bottom: 48px;" class="reveal-up">
-      <span class="text-caption">Sanctuary Menu</span>
-      <h2 class="text-h2" style="margin-top: 8px; margin-bottom: 16px;">Treatments &amp; Services</h2>
-      <p class="text-subtitle">
-        Immerse yourself in our serene treatment rooms. Each facial and body ritual is customized by our master aestheticians using live skin diagnostic telemetry.
-      </p>
-    </div>
-
-    <!-- Category Tabs -->
-    <div class="treatment-tabs reveal-fade">
-      <button class="tab-btn active" data-category="all">All Rituals</button>
-      <button class="tab-btn" data-category="facials">Facial Therapies</button>
-      <button class="tab-btn" data-category="body">Body &amp; Massage</button>
-      <button class="tab-btn" data-category="holistic">Holistic Therapy</button>
-    </div>
-
-    <!-- Treatment List -->
-    <div class="treatment-list">
-      <!-- Item 1 -->
-      <div class="treatment-item reveal-up stagger-1" data-category="facials">
-        <div>
-          <span class="text-caption" style="color: var(--accent);">Facial Therapy</span>
-          <h3 class="text-h3" style="margin-top: 4px; margin-bottom: 8px;">Personal Training</h3>
-          <p class="text-subtitle" style="max-width: 580px; font-size: 0.95rem;">One-on-one coaching to guide your workout routine. Specific programs are tailored to your fitness level.</p>
-        </div>
-        <div class="treatment-meta">
-          <span class="treatment-duration">75 min</span>
-          <span style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 600;">₹240</span>
-          <button class="btn btn-primary btn-book-trigger" data-treatment="Personal Training">Reserve</button>
-        </div>
-      </div>
-
-      <!-- Item 2 -->
-      <div class="treatment-item reveal-up stagger-2" data-category="body">
-        <div>
-          <span class="text-caption" style="color: var(--accent);">Body Ritual</span>
-          <h3 class="text-h3" style="margin-top: 4px; margin-bottom: 8px;">General Gym Access</h3>
-          <p class="text-subtitle" style="max-width: 580px; font-size: 0.95rem;">Full access to our fitness center facilities. Train in a dedicated space in Sector 22C.</p>
-        </div>
-        <div class="treatment-meta">
-          <span class="treatment-duration">90 min</span>
-          <span style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 600;">₹290</span>
-          <button class="btn btn-primary btn-book-trigger" data-treatment="General Gym Access">Reserve</button>
-        </div>
-      </div>
-
-      <!-- Item 3 -->
-      
-
-      <!-- Item 4 -->
-      
-    </div>
-  </section>
-
-  <!-- Editorial Social Proof & Testimonials -->
-  <section class="section-padding container">
-    <!-- Press Mentions -->
-    <div style="display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 40px; padding: 32px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-bottom: 80px; opacity: 0.6;" class="reveal-fade">
-      <span style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; letter-spacing: 0.1em;">VOGUE</span>
-      <span style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 300; letter-spacing: 0.15em;">ELLE</span>
-      <span style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; font-style: italic;">Harper's BAZAAR</span>
-      <span style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 500; letter-spacing: 0.08em;">VANITY FAIR</span>
-    </div>
-
-    <div style="text-align: center; max-width: 600px; margin: 0 auto; margin-bottom: 48px;" class="reveal-up">
-      <span class="text-caption">Client Praise</span>
-      <h2 class="text-h2" style="margin-top: 8px;">Sanctuary Praise</h2>
-    </div>
-
-    <div class="grid-3">
-      <!-- Review 1 -->
-      <div class="testimonial-card reveal-up stagger-1">
-        <div>
-          <div class="stars" style="margin-bottom: 16px;">★★★★★</div>
-          <p class="text-subtitle" style="font-size: 1rem; color: var(--text-main);">"The location near Hotel Diamond is super convenient. I feel much stronger after training here."</p>
-        </div>
-        <div class="author-row">
-          <img src="assets/img-qa-1797962322756-5.jpg" alt="Rahul S." class="author-avatar">
-          <div>
-            <p style="font-weight: 600; font-size: 0.95rem;">Rahul S.</p>
-            <p style="font-size: 0.8rem; color: var(--text-muted);">Verified Client</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Review 2 -->
-      <div class="testimonial-card reveal-up stagger-2">
-        <div>
-          <div class="stars" style="margin-bottom: 16px;">★★★★★</div>
-          <p class="text-subtitle" style="font-size: 1rem; color: var(--text-main);">"Great atmosphere for a serious workout. The trainers really know what they are doing."</p>
-        </div>
-        <div class="author-row">
-          <img src="assets/img-1797962294381-6.jpg" alt="Priya K." class="author-avatar">
-          <div>
-            <p style="font-weight: 600; font-size: 0.95rem;">Priya K.</p>
-            <p style="font-size: 0.8rem; color: var(--text-muted);">Verified Client</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Review 3 -->
-      <div class="testimonial-card reveal-up stagger-3">
-        <div>
-          <div class="stars" style="margin-bottom: 16px;">★★★★★</div>
-          <p class="text-subtitle" style="font-size: 1rem; color: var(--text-main);">"Very clean and well-maintained equipment. It is my go-to gym in Chandigarh."</p>
-        </div>
-        <div class="author-row">
-          <img src="assets/img-1797962305467-7.jpg" alt="Amit R." class="author-avatar">
-          <div>
-            <p style="font-weight: 600; font-size: 0.95rem;">Amit R.</p>
-            <p style="font-size: 0.8rem; color: var(--text-muted);">Verified Client</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- VIP Consultation Call-to-Action Banner -->
-  <section id="contact" class="container" style="margin-bottom: 100px;">
-    <div style="background: var(--bg-dark); color: var(--text-light); padding: 64px 48px; border-radius: var(--radius-lg); text-align: center; position: relative; overflow: hidden;" class="reveal-scale">
-      <div style="position: absolute; top: -50%; left: -10%; width: 300px; height: 300px; border-radius: 50%; background: radial-gradient(circle, rgba(196, 164, 124, 0.25) 0%, rgba(0,0,0,0) 70%);"></div>
-      <div style="position: absolute; bottom: -50%; right: -10%; width: 400px; height: 400px; border-radius: 50%; background: radial-gradient(circle, rgba(196, 164, 124, 0.2) 0%, rgba(0,0,0,0) 70%);"></div>
-      
-      <span class="text-caption" style="color: var(--accent);">Private Consultation</span>
-      <h2 class="text-h1" style="color: var(--text-light); margin-top: 12px; margin-bottom: 20px; max-width: 680px; margin-left: auto; margin-right: auto;">
-        Ready For Your Cellular Transformation?
-      </h2>
-      <p class="text-subtitle" style="color: var(--text-light-muted); max-width: 540px; margin: 0 auto; margin-bottom: 36px;">
-        Connect with our skin diagnostic specialists for a tailored home formulation prescription or book a private salon ritual.
-      </p>
-      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-        <button class="btn btn-accent btn-book-trigger btn-magnetic">Reserve Salon Ritual</button>
-        <a href="#contact" class="btn btn-outline" style="border-color: var(--text-light); color: var(--text-light);">Contact VIP Concierge</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Deep Obsidian Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <!-- Col 1: Brand -->
-        <div>
-          <a href="#home" class="nav-logo" style="color: var(--text-light); font-size: 1.8rem; margin-bottom: 16px;">Neo Spartan Fitness<span style="color: var(--accent);">.</span></a>
-          <p class="text-subtitle" style="color: var(--text-light-muted); max-width: 320px; font-size: 0.95rem; margin-bottom: 24px;">Neo Spartan Fitness is a dedicated health and wellness center in Chandigarh. We provide a focused environment for your fitness goals. Located in the basement of...</p>
-          <div style="display: flex; gap: 16px;">
-            <a href="#" style="color: var(--text-light-muted); font-size: 0.9rem;">Instagram</a>
-            <a href="#" style="color: var(--text-light-muted); font-size: 0.9rem;">TikTok</a>
-            <a href="#" style="color: var(--text-light-muted); font-size: 0.9rem;">Pinterest</a>
-            <a href="#" style="color: var(--text-light-muted); font-size: 0.9rem;">Spotify</a>
-          </div>
-        </div>
-
-        <!-- Col 2: Treatments -->
-        <div><h4 class="footer-title">Sanctuary Menu</h4><div class="footer-links" style="display: flex; flex-direction: column; gap: 8px;"><a href="#services" style="color: var(--text-light-muted); text-decoration: none;">Personal Training</a><a href="#services" style="color: var(--text-light-muted); text-decoration: none;">General Gym Access</a></div></div>
-
-        <!-- Col 3: Boutique -->
+        .reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
         
+        /* Custom delay classes */
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+        .delay-400 { transition-delay: 400ms; }
+        .delay-500 { transition-delay: 500ms; }
 
-        <!-- Col 4: Newsletter -->
+        /* Elegant menu hover line animation */
+        .nav-link {
+            position: relative;
+            padding-bottom: 2px;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: currentColor;
+            transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Mobile Polish & Touch Targets */
+        @media (max-width: 768px) {
+            button, a.inline-flex {
+                min-height: 48px;
+            }
+            a:active, button:active {
+                transform: scale(0.97);
+            }
+            .px-margin-mobile {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        }
+    </style>
+<meta name="description" content="Neo Spartan Fitness is a trusted health and wellness center located in Sector 22C, Chandigarh. We offer a clean, spacious environment for workouts and personal "><meta name="robots" content="noindex, nofollow, noarchive"><style id="mobile-overflow-guard">html,body{overflow-x:hidden!important;max-width:100%!important;}</style></head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-apricot-glaze selection:text-paper-white flex flex-col min-h-screen">
+<!-- TopNavBar Shared Component -->
+<header id="main-header" class="bg-surface/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/10 transition-all duration-300 py-2">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto w-full">
+<!-- Brand -->
+<a class="font-display-lg text-headline-md text-deep-espresso dark:text-inverse-primary tracking-tight transition-transform duration-300 hover:scale-105" href="#">Neo Spartan Fitness</a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex items-center gap-8 font-label-lg text-label-lg">
+<a class="nav-link active text-secondary dark:text-secondary-fixed-dim hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors duration-300" href="#">Home</a>
+<a class="nav-link text-on-surface-variant dark:text-surface-variant hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors duration-300" href="#">Services</a>
+<a class="nav-link text-on-surface-variant dark:text-surface-variant hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors duration-300" href="#">About</a>
+<a class="nav-link text-on-surface-variant dark:text-surface-variant hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors duration-300" href="#">Contact</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-6">
+<!-- Search Bar Placeholder (on_right logic) -->
+<button class="text-on-surface hover:text-apricot-glaze transition-colors duration-300 scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<!-- Trailing Primary Action -->
+<a class="hidden md:inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-6 py-2.5 rounded-full hover:bg-apricot-glaze transition-colors duration-300 scale-95 hover:scale-100 active:scale-95 transition-all" href="#">
+                    Sign In
+                </a>
+<!-- Mobile Menu Toggle -->
+<button id="mobile-menu-btn" class="md:hidden text-on-surface hover:text-apricot-glaze transition-colors duration-300">
+<span class="material-symbols-outlined text-[28px]" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</header>
+
+<!-- Mobile Drawer Menu (Off-Canvas overlay) -->
+<div id="mobile-menu-drawer" class="fixed inset-0 z-50 translate-x-full transition-transform duration-500 ease-in-out pointer-events-none">
+    <!-- Overlay backdrop -->
+    <div id="mobile-menu-overlay" class="absolute inset-0 bg-deep-espresso/30 backdrop-blur-sm opacity-0 transition-opacity duration-500 ease-in-out pointer-events-auto cursor-pointer"></div>
+    <!-- Drawer content -->
+    <div class="absolute right-0 top-0 h-full w-80 max-w-[85vw] bg-surface-bright p-8 shadow-2xl flex flex-col justify-between pointer-events-auto">
         <div>
-                <h4 class="footer-title">Contact &amp; Location</h4>
-                <p style="color: var(--text-light-muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 8px;">
-                  📍 Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India<br>
-                  📞 +91 81949 67484<br>
-                  🕒 Open Daily
+            <!-- Close Button -->
+            <div class="flex justify-between items-center mb-12">
+                <span class="font-display-lg text-headline-md text-deep-espresso tracking-tight">Neo Spartan Fitness</span>
+                <button id="mobile-menu-close" class="text-on-surface hover:text-apricot-glaze transition-colors">
+                    <span class="material-symbols-outlined text-[28px]" data-icon="close">close</span>
+                </button>
+            </div>
+            <!-- Links -->
+            <nav class="flex flex-col gap-8 font-display-lg text-headline-lg">Neo Spartan Fitness</nav>
+        </div>
+        <!-- Footer in mobile menu -->
+        <div class="opacity-0 translate-y-4 transition-all duration-500 mobile-nav-footer" style="transition-delay: 500ms;">
+            <a class="w-full inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-6 py-3.5 rounded-full hover:bg-apricot-glaze transition-colors duration-300 mb-6" href="#">
+                Sign In
+            </a>
+            <p class="font-body-md text-label-sm text-on-surface-variant opacity-60">© 2026 Neo Spartan Fitness</p>
+        </div>
+    </div>
+</div>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-20">
+<!-- Hero Section: Asymmetric Minimalist Layout -->
+<section class="relative w-full overflow-hidden bg-surface-bright py-20 md:py-32 px-margin-mobile md:px-margin-desktop min-h-[85vh] flex items-center">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter items-center w-full">
+<!-- Typography Content -->
+<div class="md:col-span-5 flex flex-col items-start z-10 space-y-8">
+
+<h1 class="reveal delay-100 font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-deep-espresso leading-tight">Get Fit at Neo Spartan Fitness</h1>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant max-w-md">Neo Spartan Fitness is a trusted health and wellness center located in Sector 22C, Chandigarh. We offer a clean, spacious environment for workouts and personal training.</p>
+<div class="reveal delay-300 pt-4 flex flex-wrap gap-4">
+<a class="inline-flex items-center justify-center bg-deep-espresso text-paper-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-apricot-glaze transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] group" href="#seasonal">
+    Explore Services
+    <span class="material-symbols-outlined ml-2 group-hover:translate-x-1.5 transition-transform duration-300" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Imagery Container -->
+<div class="reveal delay-400 md:col-span-7 mt-12 md:mt-0 relative aspect-[4/3] md:aspect-square w-full rounded-2xl overflow-hidden shadow-sm group">
+<img class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-transform duration-1000 ease-out group-hover:scale-[1.03]" data-alt="Modern professional workspace" src="assets/curated/04_business_building.jpg">
+</div>
+</div>
+
+<!-- Floating Scroll Down Indicator -->
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer z-10 transition-opacity duration-300 hover:opacity-80" onclick="document.getElementById('seasonal').scrollIntoView({ behavior: 'smooth' })">
+    <span class="font-label-sm text-[10px] text-on-surface-variant/50 uppercase tracking-[0.2em] font-semibold">Scroll</span>
+    <div class="w-[20px] h-[34px] rounded-full border border-on-surface-variant/30 flex justify-center p-1">
+        <div class="w-[2px] h-[6px] bg-apricot-glaze rounded-full animate-bounce"></div>
+    </div>
+</div>
+</section>
+
+<!-- Featured Services: Bento Grid Section -->
+
+<!-- Minimalist Divider/Philosophy Section -->
+<section class="py-24 bg-surface px-margin-mobile md:px-margin-desktop border-t border-outline-variant/10">
+<div class="max-w-3xl mx-auto text-center">
+<span class="reveal material-symbols-outlined text-[48px] text-apricot-glaze mb-6" data-icon="handshake">handshake</span>
+<h2 class="reveal delay-100 font-headline-lg text-headline-lg text-deep-espresso mb-8">Commitment to Excellence</h2>
+<p class="reveal delay-200 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+    We believe in honest craftsmanship, transparent pricing, and dependable service. Every project and repair is carried out with meticulous attention to detail and unwavering respect for your time and property.
+</p>
+</div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="py-24 bg-surface-container-low px-margin-mobile md:px-margin-desktop border-t border-outline-variant/10">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="reveal font-headline-lg text-headline-lg text-deep-espresso mb-4">Client Testimonials</h2>
+<p class="reveal delay-100 font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Read genuine feedback from our clients.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Testimonial Card -->
+<div class="reveal delay-200 bg-surface-container-lowest p-8 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col h-full">
+<div class="flex items-center gap-1 mb-6 text-apricot-glaze">
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed flex-grow mb-8 italic">"The trainers are knowledgeable and motivate me every session."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-deep-espresso font-label-lg font-bold">A</div>
+<div>
+    <h4 class="font-label-lg text-label-lg text-deep-espresso">Amit K.</h4>
+    <span class="font-label-sm text-label-sm text-on-surface-variant">Verified Client</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="bg-surface-container w-full py-12 border-t border-surface-container-high/40">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Brand & Copyright Column -->
+<div class="reveal flex flex-col gap-4 md:col-span-2">
+<span class="font-display-lg text-headline-md text-deep-espresso dark:text-inverse-primary">Neo Spartan Fitness</span>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-sm mt-2">Neo Spartan Fitness is a trusted health and wellness center located in Sector 22C, Chandigarh. We offer a clean, spacious environment for workouts and...</p>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant mt-6 opacity-80">
+                    © 2026 Neo Spartan Fitness. Sourced with passion.
                 </p>
-              </div>
-      </div>
+</div>
+<!-- Links Column -->
+<div class="reveal delay-100 flex flex-col gap-4">
+              <h4 class="font-label-lg text-label-lg mb-6 text-on-surface font-bold uppercase tracking-wider">Contact Us</h4>
+              <ul class="space-y-4 font-body-md text-body-md text-on-surface-variant" style="list-style: none; padding: 0;">
+                <li>📍 Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India</li>
+                <li>📞 +91 81949 67484</li>
+                <li>🕒 Open Daily</li>
+              </ul>
+            </div>
+<!-- Company Column -->
+<div class="reveal delay-200 flex flex-col gap-4">
+<h4 class="font-label-lg text-label-lg text-deep-espresso dark:text-on-surface font-bold uppercase tracking-wider mb-2">Company</h4>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Careers</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline hover:text-apricot-glaze dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Sustainability</a>
+</div>
+</div>
+</footer>
 
-      <div class="footer-bottom">
-        <p>© 2026 Neo Spartan Fitness. All Rights Reserved.</p>
-        <div style="display: flex; gap: 24px;">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Sanctuary</a>
-          <a href="#">Accessibility Statement</a>
-        </div>
-      </div>
-    </div>
-  </footer>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // --- 1. Sticky Header Animation ---
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                header.classList.add('bg-surface/95', 'backdrop-blur-md', 'shadow-sm', 'py-0.5');
+                header.classList.remove('bg-surface/90', 'py-2');
+            } else {
+                header.classList.add('bg-surface/90', 'py-2');
+                header.classList.remove('bg-surface/95', 'backdrop-blur-md', 'shadow-sm', 'py-0.5');
+            }
+        });
 
-  <!-- Slide-Over Shopping Bag Drawer -->
-  
-  
+        // --- 2. Scroll Reveal Animation System ---
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -40px 0px'
+        });
 
-  <!-- Salon Treatment Booking Wizard Modal -->
-  <div class="overlay booking-overlay"></div>
-  <div class="modal-window booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-title">
-    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
-      <h3 id="booking-title" class="text-h3">Reserve Your Sanctuary Ritual</h3>
-      <button class="booking-close" style="font-size: 1.8rem; color: var(--text-main);">×</button>
-    </div>
+        revealElements.forEach(el => revealObserver.observe(el));
 
-    <!-- Wizard Step Indicators -->
-    <div class="wizard-steps">
-      <span class="wizard-step-ind active">1. Treatment</span>
-      <span class="wizard-step-ind">2. Date &amp; Time</span>
-      <span class="wizard-step-ind">3. Client Details</span>
-      <span class="wizard-step-ind">4. Confirmation</span>
-    </div>
+        // --- 3. Mobile Menu Drawer Animation ---
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenuCloseBtn = document.getElementById('mobile-menu-close');
+        const mobileMenuDrawer = document.getElementById('mobile-menu-drawer');
+        const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        const mobileNavFooter = document.querySelector('.mobile-nav-footer');
 
-    <!-- Step 1: Treatment Selection -->
-    <div class="wizard-step-pane" data-step="1">
-      <div class="form-group">
-        <label class="form-label" for="wizard-treatment-select">Select Spa Ritual</label>
-        <select id="wizard-treatment-select" class="form-select"><option value="0">Personal Training</option><option value="1">General Gym Access</option></select>
-      </div>
-      <div class="form-group">
-        <label class="form-label" for="wizard-therapist">Select Master Aesthetician</label>
-        <select id="wizard-therapist" class="form-select"><option value="any">First Available Stylist</option></select>
-      </div>
-      <div style="display: flex; justify-content: flex-end; margin-top: 32px;">
-        <button class="btn btn-primary btn-wizard-next">Continue to Date &amp; Time →</button>
-      </div>
-    </div>
+        function openMenu() {
+            mobileMenuDrawer.classList.remove('translate-x-full');
+            mobileMenuDrawer.classList.add('pointer-events-auto');
+            mobileMenuOverlay.classList.remove('opacity-0');
+            mobileMenuOverlay.classList.add('opacity-100');
+            
+            // Staggered links animation
+            mobileNavLinks.forEach(link => {
+                link.classList.remove('opacity-0', 'translate-x-4');
+                link.classList.add('opacity-100', 'translate-x-0');
+            });
+            
+            mobileNavFooter.classList.remove('opacity-0', 'translate-y-4');
+            mobileNavFooter.classList.add('opacity-100', 'translate-y-0');
+        }
 
-    <!-- Step 2: Date & Time -->
-    <div class="wizard-step-pane" data-step="2" style="display: none;">
-      <div class="form-group">
-        <label class="form-label" for="wizard-date">Preferred Date</label>
-        <input type="date" id="wizard-date" class="form-input" value="2026-07-15" min="2026-07-07">
-      </div>
-      <div class="form-group">
-        <label class="form-label">Available Sanctuary Times</label>
-        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 8px;">
-          <button type="button" class="btn btn-secondary" style="padding: 10px; font-size: 0.85rem;" onclick="this.style.background='var(--bg-dark)'; this.style.color='var(--text-light)';">10:00 AM</button>
-          <button type="button" class="btn btn-secondary" style="padding: 10px; font-size: 0.85rem;" onclick="this.style.background='var(--bg-dark)'; this.style.color='var(--text-light)';">11:30 AM</button>
-          <button type="button" class="btn btn-secondary" style="padding: 10px; font-size: 0.85rem;" onclick="this.style.background='var(--bg-dark)'; this.style.color='var(--text-light)';">02:00 PM</button>
-          <button type="button" class="btn btn-secondary" style="padding: 10px; font-size: 0.85rem;" onclick="this.style.background='var(--bg-dark)'; this.style.color='var(--text-light)';">03:30 PM</button>
-          <button type="button" class="btn btn-secondary" style="padding: 10px; font-size: 0.85rem;" onclick="this.style.background='var(--bg-dark)'; this.style.color='var(--text-light)';">05:00 PM</button>
-          <button type="button" class="btn btn-secondary" style="padding: 10px; font-size: 0.85rem;" onclick="this.style.background='var(--bg-dark)'; this.style.color='var(--text-light)';">06:30 PM</button>
-        </div>
-      </div>
-      <div style="display: flex; justify-content: space-between; margin-top: 32px;">
-        <button class="btn btn-secondary btn-wizard-prev">← Back</button>
-        <button class="btn btn-primary btn-wizard-next">Continue to Details →</button>
-      </div>
-    </div>
+        function closeMenu() {
+            mobileMenuDrawer.classList.add('translate-x-full');
+            mobileMenuDrawer.classList.remove('pointer-events-auto');
+            mobileMenuOverlay.classList.remove('opacity-100');
+            mobileMenuOverlay.classList.add('opacity-0');
+            
+            // Reset staggered links
+            mobileNavLinks.forEach(link => {
+                link.classList.remove('opacity-100', 'translate-x-0');
+                link.classList.add('opacity-0', 'translate-x-4');
+            });
+            
+            mobileNavFooter.classList.remove('opacity-100', 'translate-y-0');
+            mobileNavFooter.classList.add('opacity-0', 'translate-y-4');
+        }
 
-    <!-- Step 3: Client Details -->
-    <div class="wizard-step-pane" data-step="3" style="display: none;">
-      <div class="form-group">
-        <label class="form-label" for="client-name">Full Name</label>
-        <input type="text" id="client-name" class="form-input" placeholder="Genevieve Laurent" required="">
-      </div>
-      <div class="form-group">
-        <label class="form-label" for="client-email">Email Address (for calendar invitation)</label>
-        <input type="email" id="client-email" class="form-input" placeholder="genevieve@vogue.fr" required="">
-      </div>
-      <div class="form-group">
-        <label class="form-label" for="client-phone">Phone Number (WhatsApp Concierge)</label>
-        <input type="tel" id="client-phone" class="form-input" placeholder="+33 6 12 34 56 78" required="">
-      </div>
-      <div class="form-group">
-        <label class="form-label" for="client-notes">Skin Diagnostic Notes or Sensitivities</label>
-        <textarea id="client-notes" class="form-textarea" rows="3" placeholder="Please let us know any requests or scheduling requirements..."></textarea>
-      </div>
-      <div style="display: flex; justify-content: space-between; margin-top: 32px;">
-        <button class="btn btn-secondary btn-wizard-prev">← Back</button>
-        <button class="btn btn-accent btn-wizard-next">Confirm Sanctuary Reservation →</button>
-      </div>
-    </div>
-
-    <!-- Step 4: Confirmation -->
-    <div class="wizard-step-pane" data-step="4" style="display: none; text-align: center; padding: 20px 0;">
-      <div style="width: 64px; height: 64px; border-radius: 50%; background: #10B981; color: white; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto; margin-bottom: 20px;">✓</div>
-      <h3 class="text-h2" style="margin-bottom: 12px;">Reservation Confirmed</h3>
-      <p class="text-subtitle" style="margin-bottom: 24px;">
-        Your sanctuary ritual is booked for <strong style="color: var(--text-main);">July 15, 2026 at 02:00 PM</strong>. A private calendar invitation and pre-treatment preparation guide have been dispatched to your email.
-      </p>
-      <div style="background: var(--bg-surface); padding: 20px; border-radius: var(--radius-md); margin-bottom: 32px; text-align: left; font-size: 0.9rem;">
-        <p><strong>Booking Reference:</strong> NUMA-2026-8849</p>
-        <p><strong>Sanctuary Location:</strong> 42 Avenue Montaigne, 75008 Paris</p>
-        <p><strong>Concierge WhatsApp:</strong> +33 1 42 68 55 00</p>
-      </div>
-      <button class="btn btn-primary" onclick="document.querySelector('.booking-close').click();">Return to Sanctuary</button>
-    </div>
-  </div>
-
-  <!-- Quick View Product Modal -->
-  
-  
-
-  <script src="main.js"></script>
-
-
+        if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', openMenu);
+        if (mobileMenuCloseBtn) mobileMenuCloseBtn.addEventListener('click', closeMenu);
+        if (mobileMenuOverlay) mobileMenuOverlay.addEventListener('click', closeMenu);
+    });
+</script>
 
       <!-- AI Host Chatbot Style -->
       <style>
@@ -713,8 +668,8 @@
           const sendBtn = document.getElementById('host-send-btn');
           const suggestions = document.getElementById('host-suggestions');
 
-          const faqs = [{"q":"What are your operating hours?","a":"Please call us to confirm our current operating schedule. Hours may vary by day."},{"q":"Where is Neo Spartan Fitness located?","a":"We are at Sco 2927-2928 basement, near Hotel Diamond in Sector 22C, Chandigarh."},{"q":"Can I park my car nearby?","a":"Since we are in a basement, please check with the front desk for parking availability."},{"q":"Do you offer personal training sessions?","a":"Yes, we provide personal trainer services. Specific session details can be discussed in person."},{"q":"Is the gym suitable for beginners?","a":"Yes, our trainers can guide beginners through safe and effective routines."},{"q":"What is the typical monthly membership fee?","a":"Please contact us directly for the latest membership pricing in INR."},{"q":"Do I need to book a class in advance?","a":"Walk-ins are generally welcome, but calling ahead is recommended for peak hours."},{"q":"What should I bring to my first visit?","a":"Bring comfortable workout clothes, shoes, and a water bottle."},{"q":"Are there female-only training hours?","a":"Please call the front desk to ask about specific scheduling options for women."},{"q":"Can I freeze my membership?","a":"Membership freeze policies vary. Please speak with our staff to understand the terms."}];
-          const facts = {"name":"Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer","category":"Health & Wellness","description":"Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer is a trusted Health & Wellness located at Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India.","address":"Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India","phone":"+91 81949 67484","hours":"","services":[{"name":"Personal Training","description":"One-on-one coaching to guide your workout routine. Specific programs are tailored to your fitness level."},{"name":"General Gym Access","description":"Full access to our fitness center facilities. Train in a dedicated space in Sector 22C."}]};
+          const faqs = [{"q":"What are your operating hours?","a":"Please call us to confirm current operating hours."},{"q":"Where are you located?","a":"We are at Sco 2927-2928 basement, near Hotel Diamond, Sector 22C, Chandigarh, 160022."},{"q":"How can I book a session?","a":"Call our front desk or visit us in person to schedule a workout or personal training session."},{"q":"What price ranges do you offer?","a":"Our membership plans start at affordable rates; please contact us for detailed pricing."},{"q":"Do you have personal trainers?","a":"Yes, we provide certified personal trainers to design customized workout plans."},{"q":"What equipment is available?","a":"Our gym includes cardio machines, free weights, and resistance equipment."},{"q":"Are group classes offered?","a":"We offer group fitness classes; please inquire for schedule details."},{"q":"Is there a trial period?","a":"We offer a complimentary trial session for new members."},{"q":"What safety measures are in place?","a":"We follow standard hygiene protocols and maintain equipment regularly."},{"q":"How can I contact you?","a":"Call us at the listed phone number or drop by the gym during business hours."}];
+          const facts = {"name":"Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer","category":"Health & Wellness","description":"Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer is a trusted Health & Wellness located at Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India.","address":"Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India","phone":"+91 81949 67484","hours":"","services":[]};
           const conversation = [];
           let customQueryCount = 0;
 
