@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "CHAND KARYANA STORE",
-  "category": "Retail",
-  "description": "CHAND KARYANA STORE is a trusted Retail located at SCF No 60, grain market, East, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCF No 60, grain market, East, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 99154 82675",
+  "name": "S S Tailors",
+  "category": "Other",
+  "description": "S S Tailors is a trusted Other located at 132, near Shiv Mandir, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
+  "address": "132, near Shiv Mandir, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
+  "phone": "+91 98552 78055",
   "hours": "",
   "services": [
     {
-      "name": "Daily Essentials",
-      "description": "A selection of groceries, household items, and personal care products for everyday use."
+      "name": "Custom Tailoring",
+      "description": "Professional garment fitting and alterations."
     },
     {
-      "name": "Specialty Goods",
-      "description": "Unique regional items and seasonal products available throughout the year."
+      "name": "Local Service",
+      "description": "Conveniently located near Shiv Mandir in Sector 26."
     }
   ]
 };
