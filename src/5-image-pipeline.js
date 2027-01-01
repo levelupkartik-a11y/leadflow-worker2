@@ -81,18 +81,24 @@ async function processImages(researchData, copyData, buildDir, templateId) {
   sanitizeFolderFilenames(sourceCuratedPath);
   sanitizeFolderFilenames(buildCuratedPath);
 
-  // Load curated files dynamically if they exist
+  // Load curated files dynamically if they exist.
+  // For `New folder (5)`, skip generic curated stock photos for fitness/auto/retail/general
+  // so gyms, auto shops, and stores get category-specific Unsplash photos instead of
+  // `04_business_building.jpg` or generic office images.
   let curatedImages = [];
-  const allowGenericCurated = isOfficeOrRepairBiz(researchData);
-  if (fs.existsSync(buildCuratedPath)) {
+  const fallbackBucket = getFallbackBucketKey(templateId, researchData);
+  const skipGenericFolder = templateId === 'New folder (5)' && fallbackBucket !== 'New folder (5)';
+  const allowGenericCurated = !skipGenericFolder && isOfficeOrRepairBiz(researchData);
+  if (!skipGenericFolder && fs.existsSync(buildCuratedPath)) {
     try {
       const files = fs.readdirSync(buildCuratedPath);
-      curatedImages = files
+      const filtered = files
         .filter(f => f.match(/\.(jpe?g|png|webp|gif)$/i))
         .filter(f => allowGenericCurated || !BANNED_GENERIC_CURATED_TOKENS.some(tok => f.toLowerCase().includes(tok)))
         .map(f => `assets/curated/${f}`)
         .sort();
-      console.log(`[Step 5] Loaded ${curatedImages.length} curated images for template ${templateId} (allowGenericCurated=${allowGenericCurated}):`, curatedImages);
+      curatedImages = (templateId === 'New folder (5)' && filtered.length < 2) ? [] : filtered;
+      console.log(`[Step 5] Loaded ${curatedImages.length} curated images for template ${templateId} (bucket=${fallbackBucket}, allowGenericCurated=${allowGenericCurated}):`, curatedImages);
     } catch (err) {
       console.warn(`[Step 5] Failed to read curated files:`, err.message);
     }
