@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Octane Fitness 27",
+  "name": "R fitness Gym & Swimming Pool",
   "category": "Health & Wellness",
-  "description": "Octane Fitness 27 is a trusted Health & Wellness located at SCO 9, 1st and 2nd Floor, Sector 27D, Sector 27, Chandigarh, 160019, India.",
-  "address": "SCO 9, 1st and 2nd Floor, Sector 27D, Sector 27, Chandigarh, 160019, India",
-  "phone": "+91 78140 24089",
+  "description": "R fitness Gym & Swimming Pool is a trusted Health & Wellness located at Udyog Path, near traffic challan office, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India.",
+  "address": "Udyog Path, near traffic challan office, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India",
+  "phone": "+91 98888 82341",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Gym Access",
+      "description": "Unlimited use of cardio machines, strength equipment, and functional training zones"
+    },
+    {
+      "name": "Swimming Pool",
+      "description": "Clean, well‑maintained pool for laps, recreation, and water‑based workouts"
+    },
+    {
+      "name": "Fitness Classes",
+      "description": "Group sessions like yoga, aerobics, and circuit training for all levels"
+    }
+  ]
 };
     
     const systemPrompt = {
