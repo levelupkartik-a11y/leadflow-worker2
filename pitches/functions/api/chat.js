@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Car Denting Painting 26 Timber Market",
-  "category": "Other",
-  "description": "Car Denting Painting 26 Timber Market is a trusted Other located at Booth No.7, Timber Market, Sector 26 East, Chandigarh, 160019, India.",
-  "address": "Booth No.7, Timber Market, Sector 26 East, Chandigarh, 160019, India",
-  "phone": "+91 90233 88555",
+  "name": "Renu mobile zone",
+  "category": "Retail",
+  "description": "Renu mobile zone is a trusted Retail located at Phase 1, 108, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
+  "address": "Phase 1, 108, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
+  "phone": "+91 72999 99069",
   "hours": "",
-  "services": [
-    {
-      "name": "Dent Removal",
-      "description": "Careful dent pulling restores original body shape without affecting paint"
-    },
-    {
-      "name": "Paint Touch‑Up",
-      "description": "Precision paint matching covers minor scratches and chips for a seamless look"
-    },
-    {
-      "name": "Full Body Painting",
-      "description": "Complete color overhaul using quality paints for a fresh, lasting finish"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
