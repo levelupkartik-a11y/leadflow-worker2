@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "R fitness Gym & Swimming Pool",
-  "category": "Health & Wellness",
-  "description": "R fitness Gym & Swimming Pool is a trusted Health & Wellness located at Udyog Path, near traffic challan office, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India.",
-  "address": "Udyog Path, near traffic challan office, Ordnance Cable Factory Colony, Sector 29 B, Sector 29, Chandigarh, 160030, India",
-  "phone": "+91 98888 82341",
+  "name": "SS Investments Group",
+  "category": "Home Services",
+  "description": "SS Investments Group is a trusted Home Services located at SCO 23, IInd Floor, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO 23, IInd Floor, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 99154 02244",
   "hours": "",
-  "services": [
-    {
-      "name": "Gym Access",
-      "description": "Unlimited use of cardio machines, strength equipment, and functional training zones"
-    },
-    {
-      "name": "Swimming Pool",
-      "description": "Clean, well‑maintained pool for laps, recreation, and water‑based workouts"
-    },
-    {
-      "name": "Fitness Classes",
-      "description": "Group sessions like yoga, aerobics, and circuit training for all levels"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
