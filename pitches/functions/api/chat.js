@@ -76,34 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kuldeep Emporium|Best bridal lehngas & ethnic wear store for designers suits, kurtis,dresses, kaftans, peplums,winter wear",
-  "category": "Retail",
-  "description": "Kuldeep Emporium|Best bridal lehngas & ethnic wear store for designers suits, kurtis,dresses, kaftans, peplums,winter wear is a trusted Retail located at SCO-85, 35C, Sector 35, Chandigarh, 160022, India.",
-  "address": "SCO-85, 35C, Sector 35, Chandigarh, 160022, India",
-  "phone": "+91 99922 41356",
+  "name": "Wao Fitness",
+  "category": "Health & Wellness",
+  "description": "Wao Fitness is a trusted Health & Wellness located at SCO 34,35,36, 37, Madhya Marg, 9D, Chandigarh 160009, India.",
+  "address": "SCO 34,35,36, 37, Madhya Marg, 9D, Chandigarh 160009, India",
+  "phone": "+91 62831 17815",
   "hours": "",
-  "services": [
-    {
-      "name": "Bridal Lehengas",
-      "description": "Premium selection for special wedding events and functions."
-    },
-    {
-      "name": "Designer Suits",
-      "description": "Trendy ethnic suits for weddings and festive celebrations."
-    },
-    {
-      "name": "Winter Wear",
-      "description": "Comfortable and stylish clothing designed for cooler weather."
-    },
-    {
-      "name": "Kurtis & Dresses",
-      "description": "Versatile daily wear and workwear options for women."
-    },
-    {
-      "name": "Kaftans & Peplums",
-      "description": "Distinctive ethnic cuts for unique and elegant styling."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
