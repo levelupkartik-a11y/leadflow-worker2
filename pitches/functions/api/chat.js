@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BAJRANG TRADING CO",
+  "name": "Shukla Provision Store",
   "category": "Retail",
-  "description": "BAJRANG TRADING CO is a trusted Retail located at Scf 93 Grain market, Sector 26, Chandigarh, 160019, India.",
-  "address": "Scf 93 Grain market, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 94173 76299",
+  "description": "Shukla Provision Store is a trusted Retail located at S.C.F. 78, Madhya Marg, Grain Market, Sector 26, Chandigarh, 160019, India.",
+  "address": "S.C.F. 78, Madhya Marg, Grain Market, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 83604 13943",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Grocery Supply",
+      "description": "We provide a wide variety of pantry staples and snacks for daily needs"
+    },
+    {
+      "name": "Household Essentials",
+      "description": "Stocked with cleaning supplies, kitchenware, and personal care items"
+    },
+    {
+      "name": "Fresh Produce",
+      "description": "Locally sourced fruits and vegetables delivered daily"
+    }
+  ]
 };
     
     const systemPrompt = {
