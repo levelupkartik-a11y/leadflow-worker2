@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SS Investments Group",
-  "category": "Home Services",
-  "description": "SS Investments Group is a trusted Home Services located at SCO 23, IInd Floor, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO 23, IInd Floor, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 99154 02244",
+  "name": "Rana Battery Shop",
+  "category": "Retail",
+  "description": "Rana Battery Shop is a trusted Retail located at Shop No 293, B.D. Colony, Transport Area, Sector 26, Chandigarh, 160019, India.",
+  "address": "Shop No 293, B.D. Colony, Transport Area, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98880 01957",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Battery Sales",
+      "description": "Wide range of automotive and household batteries available at our shop."
+    }
+  ]
 };
     
     const systemPrompt = {
