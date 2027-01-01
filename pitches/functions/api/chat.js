@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Renu mobile zone",
+  "name": "Guljar Electronics And Electrical",
   "category": "Retail",
-  "description": "Renu mobile zone is a trusted Retail located at Phase 1, 108, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
-  "address": "Phase 1, 108, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
-  "phone": "+91 72999 99069",
+  "description": "Guljar Electronics And Electrical is a trusted Retail located at Shop No 7, near Noorani Masjid, B.D. Colony, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
+  "address": "Shop No 7, near Noorani Masjid, B.D. Colony, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 81969 57269",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Consumer Electronics",
+      "description": "Wide range of phones, TVs, and audio devices for home use."
+    },
+    {
+      "name": "Electrical Supplies",
+      "description": "Cables, switches, and lighting fixtures for residential and commercial projects."
+    }
+  ]
 };
     
     const systemPrompt = {
