@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Infinity Fitness Studio & Gym",
-  "category": "Health & Wellness",
-  "description": "Infinity Fitness Studio & Gym is a trusted Health & Wellness located at SCO 49, First and second floor, Sector 42-C, Chandigarh 160036, India.",
-  "address": "SCO 49, First and second floor, Sector 42-C, Chandigarh 160036, India",
-  "phone": "+91 70270 82827",
+  "name": "Gaurav Chanana Premium Personal Training",
+  "category": "Education",
+  "description": "Gaurav Chanana Premium Personal Training is a trusted Education located at House No 165, Sector 44 A, Sector 44, Chandigarh, 160043, India.",
+  "address": "House No 165, Sector 44 A, Sector 44, Chandigarh, 160043, India",
+  "phone": "+91 98143 01889",
   "hours": "",
   "services": []
 };
