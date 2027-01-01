@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer",
+  "name": "Muscle Arena",
   "category": "Health & Wellness",
-  "description": "Neo Spartan Fitness | Gym in Chandigarh | Fitness Center & Personal Trainer is a trusted Health & Wellness located at Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India.",
-  "address": "Sco 2927-2928 basement, near hotel diamond, Sector 22C, Chandigarh, 160022, India",
-  "phone": "+91 81949 67484",
+  "description": "Muscle Arena is a trusted Health & Wellness located at S.C.O 222, 2nd Floor, Sector 36-D, Sector 36, Chandigarh, 160036, India.",
+  "address": "S.C.O 222, 2nd Floor, Sector 36-D, Sector 36, Chandigarh, 160036, India",
+  "phone": "+91 98889 41206",
   "hours": "",
   "services": []
 };
