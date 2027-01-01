@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Muscle Arena",
-  "category": "Health & Wellness",
-  "description": "Muscle Arena is a trusted Health & Wellness located at S.C.O 222, 2nd Floor, Sector 36-D, Sector 36, Chandigarh, 160036, India.",
-  "address": "S.C.O 222, 2nd Floor, Sector 36-D, Sector 36, Chandigarh, 160036, India",
-  "phone": "+91 98889 41206",
+  "name": "The Lift Well Club",
+  "category": "Other",
+  "description": "The Lift Well Club is a trusted Other located at SCO 48, 9D, Sector 9, Chandigarh, 160009, India.",
+  "address": "SCO 48, 9D, Sector 9, Chandigarh, 160009, India",
+  "phone": "+91 96543 46954",
   "hours": "",
   "services": []
 };
