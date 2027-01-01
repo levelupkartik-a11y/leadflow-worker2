@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Guljar Electronics And Electrical",
-  "category": "Retail",
-  "description": "Guljar Electronics And Electrical is a trusted Retail located at Shop No 7, near Noorani Masjid, B.D. Colony, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India.",
-  "address": "Shop No 7, near Noorani Masjid, B.D. Colony, Bapu Dham Colony, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 81969 57269",
+  "name": "Fire Gym",
+  "category": "Health & Wellness",
+  "description": "Fire Gym is a trusted Health & Wellness located at 2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160021, India.",
+  "address": "2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160021, India",
+  "phone": "+91 99881 00075",
   "hours": "",
-  "services": [
-    {
-      "name": "Consumer Electronics",
-      "description": "Wide range of phones, TVs, and audio devices for home use."
-    },
-    {
-      "name": "Electrical Supplies",
-      "description": "Cables, switches, and lighting fixtures for residential and commercial projects."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
