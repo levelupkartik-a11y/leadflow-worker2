@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "RK Fitness",
+  "name": "Octane Fitness 27",
   "category": "Health & Wellness",
-  "description": "RK Fitness is a trusted Health & Wellness located at New Timber Market, Plot no. 35, Timber Market, Sector 26, Chandigarh, 160019, India.",
-  "address": "New Timber Market, Plot no. 35, Timber Market, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98146 67274",
+  "description": "Octane Fitness 27 is a trusted Health & Wellness located at SCO 9, 1st and 2nd Floor, Sector 27D, Sector 27, Chandigarh, 160019, India.",
+  "address": "SCO 9, 1st and 2nd Floor, Sector 27D, Sector 27, Chandigarh, 160019, India",
+  "phone": "+91 78140 24089",
   "hours": "",
   "services": []
 };
