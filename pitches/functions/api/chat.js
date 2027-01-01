@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rana Battery Shop",
+  "name": "Supreme Motors",
   "category": "Retail",
-  "description": "Rana Battery Shop is a trusted Retail located at Shop No 293, B.D. Colony, Transport Area, Sector 26, Chandigarh, 160019, India.",
-  "address": "Shop No 293, B.D. Colony, Transport Area, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 98880 01957",
+  "description": "Supreme Motors is a trusted Retail located at SHOP NO - 17, Transport Area, Sector 26, Chandigarh, 160019, India.",
+  "address": "SHOP NO - 17, Transport Area, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 98722 02981",
   "hours": "",
-  "services": [
-    {
-      "name": "Battery Sales",
-      "description": "Wide range of automotive and household batteries available at our shop."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
