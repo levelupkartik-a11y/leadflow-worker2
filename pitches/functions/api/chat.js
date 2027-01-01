@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Fire Gym",
+  "name": "Super Fitness Center",
   "category": "Health & Wellness",
-  "description": "Fire Gym is a trusted Health & Wellness located at 2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160021, India.",
-  "address": "2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160021, India",
-  "phone": "+91 99881 00075",
+  "description": "Super Fitness Center is a trusted Health & Wellness located at SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India.",
+  "address": "SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 98155 20657",
   "hours": "",
   "services": []
 };
