@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Super Fitness Center",
+  "name": "Infinity Fitness Studio & Gym",
   "category": "Health & Wellness",
-  "description": "Super Fitness Center is a trusted Health & Wellness located at SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India.",
-  "address": "SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 98155 20657",
+  "description": "Infinity Fitness Studio & Gym is a trusted Health & Wellness located at SCO 49, First and second floor, Sector 42-C, Chandigarh 160036, India.",
+  "address": "SCO 49, First and second floor, Sector 42-C, Chandigarh 160036, India",
+  "phone": "+91 70270 82827",
   "hours": "",
   "services": []
 };
