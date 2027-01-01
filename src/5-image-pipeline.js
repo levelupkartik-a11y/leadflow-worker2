@@ -7,6 +7,36 @@ const { GoogleGenAI } = require('@google/genai');
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 const replicate = new Replicate({ auth: process.env.REPLICATE_API_TOKEN });
 
+const BANNED_GENERIC_CURATED_TOKENS = [
+  '01_modern_workspace',
+  '02_consultation_meeting',
+  '03_technician_tools'
+];
+
+const OFFICE_OR_REPAIR_REGEX = /\b(office|coworking|workspace|it|software|tech\s+company|consult|consulting|consultant|agency|architect|accountant|legal|law|advocate|repair|mechanic|plumb|plumber|electrician|hardware|technician|service\s+center|denting|painting|electronics|auto|motor|car\s|garage|workshop|mobile\s+repair)/i;
+
+let pollinationsDisabled = false;
+
+function isOfficeOrRepairBiz(researchData) {
+  const category = Array.isArray(researchData?.category)
+    ? researchData.category.join(' ')
+    : String(researchData?.category || '');
+  const title = String(researchData?.title || researchData?.name || '');
+  return OFFICE_OR_REPAIR_REGEX.test(`${category} ${title}`);
+}
+
+function getFallbackBucketKey(templateId, researchData) {
+  const text = `${researchData?.category || ''} ${researchData?.title || researchData?.name || ''}`.toLowerCase();
+  if (templateId === 'healthcare-dental' || templateId === 'New folder (4)' || templateId === 'beauty and salon' || templateId === 'realestate') {
+    return templateId;
+  }
+  if (/\b(gym|fitness|crossfit|workout|yoga|pilates|health club|bodybuilding|zumba)\b/i.test(text)) return 'fitness';
+  if (/\b(denting|painting|electronics|auto|motor|car\s|bike|tyre|garage|workshop|mobile|repair|mechanic|hardware)\b/i.test(text)) return 'auto';
+  if (/\b(store|shop|retail|mart|boutique|clothing|apparel|garment|jewel|furniture|tailor|export|export|grocery)\b/i.test(text)) return 'retail';
+  if (isOfficeOrRepairBiz(researchData)) return 'New folder (5)';
+  return 'general';
+}
+
 async function processImages(researchData, copyData, buildDir, templateId) {
   console.log('[Step 5] Starting Image Pipeline...');
 
@@ -53,14 +83,16 @@ async function processImages(researchData, copyData, buildDir, templateId) {
 
   // Load curated files dynamically if they exist
   let curatedImages = [];
+  const allowGenericCurated = isOfficeOrRepairBiz(researchData);
   if (fs.existsSync(buildCuratedPath)) {
     try {
       const files = fs.readdirSync(buildCuratedPath);
       curatedImages = files
         .filter(f => f.match(/\.(jpe?g|png|webp|gif)$/i))
+        .filter(f => allowGenericCurated || !BANNED_GENERIC_CURATED_TOKENS.some(tok => f.toLowerCase().includes(tok)))
         .map(f => `assets/curated/${f}`)
         .sort();
-      console.log(`[Step 5] Loaded ${curatedImages.length} curated images for template ${templateId}:`, curatedImages);
+      console.log(`[Step 5] Loaded ${curatedImages.length} curated images for template ${templateId} (allowGenericCurated=${allowGenericCurated}):`, curatedImages);
     } catch (err) {
       console.warn(`[Step 5] Failed to read curated files:`, err.message);
     }
@@ -115,6 +147,30 @@ async function processImages(researchData, copyData, buildDir, templateId) {
       'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200', // Consultation / business meeting
       'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200', // Modern skyscraper exterior
       'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=1200'  // Desk/writing/planning
+    ],
+    'fitness': [
+      'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200', // Gym floor
+      'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200', // Weights / barbell training
+      'https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1200', // Modern fitness studio
+      'https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1200'  // Cardio & strength equipment
+    ],
+    'retail': [
+      'https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200', // Clean retail boutique
+      'https://images.unsplash.com/photo-1472851294608-062f824d29cc?q=80&w=1200', // Storefront display
+      'https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?q=80&w=1200', // Retail interior aisles
+      'https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?q=80&w=1200'  // Organized merchandise
+    ],
+    'auto': [
+      'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?q=80&w=1200', // Auto workshop / parts
+      'https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=1200', // Car maintenance bay
+      'https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=1200', // Electronics / technical bench
+      'https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200'  // Clean automotive exterior
+    ],
+    'general': [
+      'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200', // Modern commercial building
+      'https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=1200', // Clean bright interior
+      'https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200', // Customer service handshake
+      'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=1200'  // Local business counter
     ]
   };
 
@@ -278,11 +334,12 @@ Output strictly as JSON:
             finalUrl = originalUrl;
           }
         } else {
-          if (templateId === 'healthcare-dental') {
-            const list = CURATED_FALLBACKS['healthcare-dental'];
+          const fallbackBucketKey = getFallbackBucketKey(templateId, researchData);
+          if (templateId === 'healthcare-dental' || pollinationsDisabled || (templateId === 'New folder (5)' && !allowGenericCurated)) {
+            const list = CURATED_FALLBACKS[fallbackBucketKey] || CURATED_FALLBACKS['general'];
             finalUrl = list[i % list.length];
             isUnsplashDirect = true;
-            console.log(`Slot ${imgId} -> Curated Unsplash (Healthcare preference): ${finalUrl}`);
+            console.log(`Slot ${imgId} -> Curated Unsplash (${fallbackBucketKey}): ${finalUrl}`);
           } else {
             let rawPrompt = (decision.generation_prompt || '').replace(/\s+/g, ' ').trim();
             if (!rawPrompt || rawPrompt === 'null') {
@@ -308,11 +365,15 @@ Output strictly as JSON:
       const localFilename = `assets/img-${Date.now()}-${i}.jpg`;
       const localPath = path.join(buildDir, localFilename);
 
-      const MAX_ATTEMPTS = isUnsplashDirect ? 1 : 3;
+      const MAX_ATTEMPTS = (isUnsplashDirect || pollinationsDisabled) ? 1 : 3;
       let downloaded = false;
       let attempt = 1;
 
       for (attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+        if (!isUnsplashDirect && pollinationsDisabled) {
+          console.warn(`  Pollinations disabled for this run; skipping directly to Unsplash fallback for slot ${imgId}.`);
+          break;
+        }
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 60000); // 60s timeout for full download
 
@@ -328,7 +389,15 @@ Output strictly as JSON:
 
           console.log(`  Downloading image for slot ${imgId} (attempt ${attempt})...`);
           const imgRes = await fetch(finalUrl, { signal: controller.signal });
-          if (!imgRes.ok) throw new Error(`HTTP ${imgRes.status}: ${imgRes.statusText}`);
+          if (!imgRes.ok) {
+            if (!isUnsplashDirect && (imgRes.status === 402 || imgRes.status === 401)) {
+              pollinationsDisabled = true;
+              console.warn(`  ✗ Pollinations returned HTTP ${imgRes.status} — disabling Pollinations for rest of run and falling back immediately to Unsplash.`);
+              clearTimeout(timeout);
+              break;
+            }
+            throw new Error(`HTTP ${imgRes.status}: ${imgRes.statusText}`);
+          }
 
           const buffer = Buffer.from(await imgRes.arrayBuffer());
           clearTimeout(timeout);
@@ -351,9 +420,10 @@ Output strictly as JSON:
       // Final guaranteed fallback: use a category-specific Unsplash image, downloaded locally.
       // Never write a live remote URL into the HTML.
       if (!downloaded) {
-        const fallbacksList = CURATED_FALLBACKS[templateId] || CURATED_FALLBACKS['healthcare-dental'];
+        const fbKey = getFallbackBucketKey(templateId, researchData);
+        const fallbacksList = CURATED_FALLBACKS[fbKey] || CURATED_FALLBACKS['general'];
         const fallbackUrl = fallbacksList[i % fallbacksList.length];
-        console.warn(`  All ${MAX_ATTEMPTS} attempts failed. Falling back to curated Unsplash image for slot ${imgId}.`);
+        console.warn(`  Falling back to curated Unsplash image (${fbKey}) for slot ${imgId}.`);
         
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 30000); // 30s fallback timeout

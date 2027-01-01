@@ -70,16 +70,27 @@ Respond strictly in JSON:
   return { match: true, reason: 'Skipped due to persistent rate limit' };
 }
 
+let qaPollinationsDisabled = false;
+
 async function regenerateImage(buildDir, img, newPrompt, i) {
+    if (qaPollinationsDisabled) {
+      console.warn(`[QA] Skipping Pollinations regeneration (disabled after HTTP 401/402).`);
+      return null;
+    }
     console.log(`[QA] Regenerating image with prompt: ${newPrompt}`);
     const encodedPrompt = encodeURIComponent(newPrompt + `, highly detailed, photorealistic, professional photography, 4k`);
     const finalUrl = `https://image.pollinations.ai/prompt/${encodedPrompt}?nologo=true`;
     
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 30000);
     try {
-      const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 45000);
       const imgRes = await fetch(finalUrl, { signal: controller.signal });
       clearTimeout(timeout);
+      if (imgRes.status === 402 || imgRes.status === 401) {
+        qaPollinationsDisabled = true;
+        console.warn(`[QA] Pollinations returned HTTP ${imgRes.status} — disabling QA regeneration for rest of run.`);
+        return null;
+      }
       if (!imgRes.ok) throw new Error(`HTTP ${imgRes.status}`);
       const buffer = Buffer.from(await imgRes.arrayBuffer());
       if (buffer.length < 5000) throw new Error(`Response too small (${buffer.length} bytes)`);
@@ -91,6 +102,7 @@ async function regenerateImage(buildDir, img, newPrompt, i) {
       img.attr('src', localFilename);
       return localFilename;
     } catch (e) {
+      clearTimeout(timeout);
       console.warn(`[QA] Regenerate failed:`, e.message);
       return null;
     }
@@ -249,7 +261,7 @@ async function runQualityCheck(buildDir, researchData, copyData) {
     console.log(`[QA] Checking stock-photo relevance and duplicate images in ${file}...`);
     const bannedStockTokens = ['01_modern_workspace', '02_consultation_meeting', '03_technician_tools'];
     const bizText = `${researchData.category || ''} ${researchData.title || ''}`;
-    const isOfficeOrRepairBiz = /\b(office|coworking|workspace|software|it\s+service|tech\s+company|consult|consulting|consultant|agency|architect|accountant|legal|law\s+firm|advocate|repair|mechanic|plumb|plumber|electrician|hardware|technician|service\s+cent)/i.test(bizText);
+    const isOfficeOrRepairBiz = /\b(office|coworking|workspace|software|it\s+service|tech\s+company|consult|consulting|consultant|agency|architect|accountant|legal|law\s+firm|advocate|repair|mechanic|plumb|plumber|electrician|hardware|technician|service\s+cent|denting|painting|electronics|auto|motor|car\s|garage|workshop|mobile\s+repair)/i.test(bizText);
     const localSrcCounts = new Map();
 
     $('img').each((_, el) => {

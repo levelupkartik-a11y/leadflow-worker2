@@ -130,6 +130,10 @@ async function deployToCloudflare(buildDir, businessName, rowId, sheetName) {
       if (fs.existsSync(functionsDest)) {
         execSync('git add pitches/functions', { cwd: repoRootDir, encoding: 'utf8', stdio: 'pipe' });
       }
+      const headersPath = path.join(pitchesDir, '_headers');
+      if (fs.existsSync(headersPath)) {
+        execSync('git add pitches/_headers', { cwd: repoRootDir, encoding: 'utf8', stdio: 'pipe' });
+      }
       execSync(`git commit -m "Add pitch: ${projectName}"`, { cwd: repoRootDir, encoding: 'utf8', stdio: 'pipe' });
       try {
         execSync(`git pull --rebase origin main`, { cwd: repoRootDir, env: envWithGit, encoding: 'utf8', stdio: 'pipe' });

@@ -1,7 +1,35 @@
 require('dotenv').config();
+const fs = require('fs');
+const path = require('path');
 const { composioExecute, normalizePhoneNumber } = require('./src/utils');
 
 const SPREADSHEET_ID = '1fWDfzFew_vKfKErtoBzahlyDbG_NMvcZDpXPSDaMJ9k';
+const BACKLOG_PATH = path.join(__dirname, 'config', 'scrape-targets.json');
+const AUTO_REFILL_COUNT = 3;
+
+function emitWarning(message) {
+  console.warn(`[Scraper] WARNING: ${message}`);
+  console.log(`::warning::${message}`);
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    try {
+      fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `- **Warning:** ${message}\n`);
+    } catch (e) {
+      console.warn(`[Scraper] Failed to write GITHUB_STEP_SUMMARY: ${e.message}`);
+    }
+  }
+}
+
+function loadTargetBacklog() {
+  if (!fs.existsSync(BACKLOG_PATH)) return [];
+  try {
+    const raw = JSON.parse(fs.readFileSync(BACKLOG_PATH, 'utf8'));
+    if (!Array.isArray(raw)) return [];
+    return raw.map(s => String(s || '').trim()).filter(Boolean);
+  } catch (e) {
+    emitWarning(`Failed to parse ${BACKLOG_PATH}: ${e.message}`);
+    return [];
+  }
+}
 
 const DEFAULT_CATEGORIES = [
   'restaurant',
@@ -154,17 +182,47 @@ async function main() {
     value_render_option: 'FORMATTED_VALUE'
   });
   const cfgRows = cfgRes?.data?.values || [];
+  const existingConfigTargets = new Set();
   const pendingTargets = [];
   cfgRows.forEach((r, idx) => {
     const target = (r[0] || '').trim();
     const status = (r[1] || '').trim().toLowerCase();
+    if (target) existingConfigTargets.add(target.toLowerCase());
     if (target && status !== 'done' && status !== 'skipped') {
       pendingTargets.push({ target, rowId: idx + 2 });
     }
   });
 
   if (pendingTargets.length === 0) {
-    console.log('[Scraper] No pending targets in Config tab (add rows with blank Status in Config to scrape new areas).');
+    const backlog = loadTargetBacklog();
+    const nextAreas = backlog
+      .filter(area => !existingConfigTargets.has(area.toLowerCase()))
+      .slice(0, AUTO_REFILL_COUNT);
+
+    if (nextAreas.length > 0) {
+      const startCfgRow = cfgRows.length + 2;
+      if (!dryRun) {
+        const refillRes = await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
+          spreadsheet_id: SPREADSHEET_ID,
+          sheet_name: 'Config',
+          first_cell_location: `A${startCfgRow}`,
+          values: nextAreas.map(area => [area, '', ''])
+        });
+        if (refillRes?.successful === false) {
+          throw new Error(`Failed to auto-refill Config tab at row ${startCfgRow}: ${refillRes?.error || refillRes?.data?.message || 'unknown error'}`);
+        }
+        console.log(`[Scraper] Auto-refilled Config tab with ${nextAreas.length} target(s): ${nextAreas.join(', ')}`);
+      } else {
+        console.log(`[Scraper] Dry-run: would auto-refill Config tab at row ${startCfgRow} with ${nextAreas.length} target(s): ${nextAreas.join(', ')}`);
+      }
+      nextAreas.forEach((area, i) => {
+        pendingTargets.push({ target: area, rowId: startCfgRow + i });
+      });
+    }
+  }
+
+  if (pendingTargets.length === 0) {
+    emitWarning('No pending targets remain in Config tab or config/scrape-targets.json backlog. Add new areas to scrape.');
     return;
   }
 
@@ -282,10 +340,24 @@ async function main() {
         throw new Error(`Failed to mark "${target}" as Done in Config row ${rowId}: ${doneRes?.error || doneRes?.data?.message || 'unknown error'}`);
       }
       console.log(`[Scraper] Marked "${target}" as Done in Config.`);
+    } else if (!dryRun && quotaExhausted && newRows.length > 0) {
+      const partialRes = await composioExecute('GOOGLESHEETS_BATCH_UPDATE', {
+        spreadsheet_id: SPREADSHEET_ID,
+        sheet_name: 'Config',
+        first_cell_location: `B${rowId}`,
+        values: [['Partial', today]]
+      });
+      if (partialRes?.successful === false) {
+        throw new Error(`Failed to mark "${target}" as Partial in Config row ${rowId}: ${partialRes?.error || partialRes?.data?.message || 'unknown error'}`);
+      }
+      console.log(`[Scraper] Marked "${target}" as Partial in Config (${newRows.length} leads saved before 429).`);
     }
 
     processedTargets++;
-    if (quotaExhausted) break;
+    if (quotaExhausted) {
+      emitWarning(`Google Maps API 429/quota exhaustion stopped scraper early on target "${target}" (${newRows.length} new leads collected).`);
+      break;
+    }
   }
 }
 

@@ -1457,6 +1457,10 @@ Format the output strictly as a JSON object with a single key "faqs" containing 
         }
       }
 
+      if (!$('meta[name="robots"]').length) {
+        $('head').append('<meta name="robots" content="noindex, nofollow, noarchive">');
+      }
+
       if (!$('#mobile-overflow-guard').length) {
         $('head').append('<style id="mobile-overflow-guard">html,body{overflow-x:hidden!important;max-width:100%!important;}</style>');
       }

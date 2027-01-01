@@ -7,8 +7,7 @@ const TEMPLATES = [
   { id: 'beauty and salon', description: 'Salons, spas, barbershops, beauty, cosmetics' },
   { id: 'realestate', description: 'Real estate, property management, builders' },
   { id: 'New folder (4)', description: 'Restaurants, cafes, bakeries, food services' },
-  { id: 'Landingpagetemplate', description: 'Gyms, fitness centers, e-commerce boutiques, specific product/membership sellers' },
-  { id: 'New folder (5)', description: 'Generalist fallback template for anything else' }
+  { id: 'New folder (5)', description: 'Generalist fallback template for gyms, retail, local services, and anything else' }
 ];
 
 async function selectTemplate(researchData, copyData) {
@@ -31,8 +30,7 @@ Description: ${description}
 2. "beauty and salon": Use for hair salons, nail salons, beauty salons, spas, barbershops, personal styling, cosmetics.
 3. "realestate": Use for real estate agents, property management, builders, brokers.
 4. "New folder (4)": Use for restaurants, cafes, bakeries, bars, dhabas, food delivery, catering, and other food/beverage services.
-5. "Landingpagetemplate": Use for gyms, fitness centers, e-commerce boutiques, and specific product/membership sellers.
-6. "New folder (5)": Use for sports clubs, retail shops, local services, contractors, and all other business types.
+5. "New folder (5)": Use for gyms, fitness centers, sports clubs, retail shops, boutiques, local services, contractors, and all other business types.
 
 Return ONLY a JSON object with a single key "selected_template" containing the selected template ID.
 Do not output any markdown formatting, explanation, or extra keys.
@@ -55,9 +53,10 @@ Output format: {"selected_template": "New folder (5)"}
       );
 
       const result = JSON.parse(response.text.trim());
-      const selected = result.selected_template;
+      const rawSelected = result.selected_template;
+      const selected = rawSelected === 'Landingpagetemplate' ? 'New folder (5)' : rawSelected;
       if (TEMPLATES.some(t => t.id === selected)) {
-        console.log(`[Step 3] Gemini selected template: ${selected}`);
+        console.log(`[Step 3] Gemini selected template: ${selected}${rawSelected !== selected ? ` (redirected from ${rawSelected})` : ''}`);
         return selected;
       }
     }
