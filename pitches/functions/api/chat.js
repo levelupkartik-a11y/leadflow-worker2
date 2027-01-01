@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sangat Traders",
+  "name": "CHAND KARYANA STORE",
   "category": "Retail",
-  "description": "Sangat Traders is a trusted Retail located at SCO 162A, Grain Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO 162A, Grain Market, Subzi Mandi, Sector 26, Chandigarh, 160019, India",
-  "phone": "+91 96465 14145",
+  "description": "CHAND KARYANA STORE is a trusted Retail located at SCF No 60, grain market, East, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCF No 60, grain market, East, Sector 26, Chandigarh, 160019, India",
+  "phone": "+91 99154 82675",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Daily Essentials",
+      "description": "A selection of groceries, household items, and personal care products for everyday use."
+    },
+    {
+      "name": "Specialty Goods",
+      "description": "Unique regional items and seasonal products available throughout the year."
+    }
+  ]
 };
     
     const systemPrompt = {
