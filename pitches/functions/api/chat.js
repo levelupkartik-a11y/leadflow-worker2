@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Octane Fitness 27",
+  "name": "Super Fitness Center",
   "category": "Healthcare",
-  "description": "Octane Fitness 27 is a trusted Healthcare located at SCO 9, 1st and 2nd Floor, Sector 27D, Sector 27, Chandigarh, 160019, India.",
-  "address": "SCO 9, 1st and 2nd Floor, Sector 27D, Sector 27, Chandigarh, 160019, India",
-  "phone": "078140 24089",
+  "description": "Super Fitness Center is a trusted Healthcare located at SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India.",
+  "address": "SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India",
+  "phone": "098155 20657",
   "hours": "",
-  "services": [
-    {
-      "name": "General Healthcare",
-      "description": "Professional healthcare services provided at our Sector 27D facility."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
