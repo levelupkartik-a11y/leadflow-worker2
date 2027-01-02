@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Monga Properties",
-  "category": "Real Estate",
-  "description": "Monga Properties is a trusted Real Estate located at 3240, Sector 46C, Sector 46, Chandigarh, 160047, India.",
-  "address": "3240, Sector 46C, Sector 46, Chandigarh, 160047, India",
-  "phone": "098154 07868",
+  "name": "SACHDEVA R AND ASSOCIATES (CA RUBAL SACHDEVA)",
+  "category": "Local Business",
+  "description": "SACHDEVA R AND ASSOCIATES (CA RUBAL SACHDEVA) is a trusted Local Business located at SCO 26, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "SCO 26, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "097797 96457",
   "hours": "",
   "services": [
     {
-      "name": "Commercial Property",
-      "description": "We serve clients in Sector 46C."
+      "name": "Financial Accounting",
+      "description": "Accurate bookkeeping and financial statement preparation."
     },
     {
-      "name": "Local Real Estate",
-      "description": "Based in Chandigarh, 160047."
+      "name": "Tax Compliance",
+      "description": "Guidance on tax returns and regulatory requirements."
     }
   ]
 };
