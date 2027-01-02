@@ -76,13 +76,30 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Super Fitness Center",
+  "name": "Shiv - The Personal Fitness Trainer",
   "category": "Healthcare",
-  "description": "Super Fitness Center is a trusted Healthcare located at SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India.",
-  "address": "SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India",
-  "phone": "098155 20657",
+  "description": "Shiv - The Personal Fitness Trainer is a trusted Healthcare located at Sector 18-C, Sector 18, Chandigarh, 160018, India.",
+  "address": "Sector 18-C, Sector 18, Chandigarh, 160018, India",
+  "phone": "099889 53079",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Personal Training Sessions",
+      "description": "One-on-one sessions designed to meet individual fitness goals."
+    },
+    {
+      "name": "Group Fitness Classes",
+      "description": "Small group workouts that build community and motivation."
+    },
+    {
+      "name": "Nutrition Consultation",
+      "description": "Guidance on diet and meal planning to support training."
+    },
+    {
+      "name": "Body Composition Analysis",
+      "description": "Assessment of muscle mass, fat percentage, and progress tracking."
+    }
+  ]
 };
     
     const systemPrompt = {
