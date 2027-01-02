@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Mala - A Listening Bar",
+  "name": "Chinna Dosaz",
   "category": "Food & Beverage",
-  "description": "Mala - A Listening Bar is a trusted Food & Beverage located at Plot No 51, near Tribune Chowk, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Plot No 51, near Tribune Chowk, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "098762 26666",
+  "description": "Chinna Dosaz is a trusted Food & Beverage located at Ground Floor, SCO 143, Sector 28 D, Sector 28, Chandigarh, 160002, India.",
+  "address": "Ground Floor, SCO 143, Sector 28 D, Sector 28, Chandigarh, 160002, India",
+  "phone": "099152 02835",
   "hours": "",
-  "services": [
-    {
-      "name": "Curated Music",
-      "description": "Live and recorded tracks create a relaxed atmosphere."
-    },
-    {
-      "name": "Beverages",
-      "description": "A selection of teas, coffees, and soft drinks."
-    },
-    {
-      "name": "Light Bites",
-      "description": "Simple snacks to complement the listening experience."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
