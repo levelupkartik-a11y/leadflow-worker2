@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Rana Clinic",
+  "name": "V2 Diagnostic & Ortho Centre",
   "category": "Healthcare",
-  "description": "Rana Clinic is a trusted Healthcare located at Booth No. 32, Ram Darbar, Phase - II, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "Booth No. 32, Ram Darbar, Phase - II, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "098153 41811",
+  "description": "V2 Diagnostic & Ortho Centre is a trusted Healthcare located at House no 1510, Sector 40B, Chandigarh, 160036, India.",
+  "address": "House no 1510, Sector 40B, Chandigarh, 160036, India",
+  "phone": "070091 30478",
   "hours": "",
   "services": []
 };
