@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shreeji Divinetreat Cake and Bakery",
+  "name": "Baker's Lounge Brinda Sweets 46C",
   "category": "Food & Beverage",
-  "description": "Shreeji Divinetreat Cake and Bakery is a trusted Food & Beverage located at House No. 195, Sector 20A, 20A, Sector 20, Chandigarh, 160020, India.",
-  "address": "House No. 195, Sector 20A, 20A, Sector 20, Chandigarh, 160020, India",
-  "phone": "098155 95955",
+  "description": "Baker's Lounge Brinda Sweets 46C is a trusted Food & Beverage located at PQ27+7WF, SCO 87, Sector 46C, Sector 46, Chandigarh, 160047, India.",
+  "address": "PQ27+7WF, SCO 87, Sector 46C, Sector 46, Chandigarh, 160047, India",
+  "phone": "096469 18018",
   "hours": "",
   "services": [
     {
-      "name": "Custom Cakes",
-      "description": "We offer assorted cake options for birthdays and special occasions."
-    },
-    {
-      "name": "Assorted Bakery Items",
-      "description": "Enjoy a range of fresh baked treats available at our location."
-    },
-    {
-      "name": "Beverages",
-      "description": "Pair your bakery items with refreshing drink options."
+      "name": "Sweets and Snacks",
+      "description": "We offer a selection of traditional sweets and beverages."
     }
   ]
 };
