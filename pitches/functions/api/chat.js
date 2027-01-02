@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Tawa Restaurant",
+  "name": "BUNS BISTRO",
   "category": "Food & Beverage",
-  "description": "Tawa Restaurant is a trusted Food & Beverage located at SCO 9-10, Sector 19C, Sector 19, Chandigarh, 160019, India.",
-  "address": "SCO 9-10, Sector 19C, Sector 19, Chandigarh, 160019, India",
-  "phone": "095305 30355",
+  "description": "BUNS BISTRO is a trusted Food & Beverage located at Le Corbusier Rd, 19B, Sector 19, Chandigarh, 160019, India.",
+  "address": "Le Corbusier Rd, 19B, Sector 19, Chandigarh, 160019, India",
+  "phone": "098881 91100",
   "hours": "",
   "services": [
     {
-      "name": "Dine‑In",
-      "description": "Enjoy meals at our comfortable indoor seating"
+      "name": "Breakfast",
+      "description": "A simple morning menu with fresh items to start your day."
     },
     {
-      "name": "Takeaway",
-      "description": "Order and pick up your favorite dishes to enjoy at home"
+      "name": "Lunch",
+      "description": "Hearty midday meals prepared with quality ingredients."
     },
     {
-      "name": "Catering",
-      "description": "We provide catering for small events and gatherings"
+      "name": "Beverages",
+      "description": "A selection of drinks including tea, coffee, and fresh juices."
     }
   ]
 };
