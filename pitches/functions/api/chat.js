@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Super car denting & painting manimajra",
-  "category": "Other",
-  "description": "Super car denting & painting manimajra is a trusted Other located at Booth No.124, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "Booth No.124, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98886 89825",
+  "name": "Car Denting Painting",
+  "category": "Home Services",
+  "description": "Car Denting Painting is a trusted Home Services located at scf 331, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "scf 331, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98151 23284",
   "hours": "",
   "services": [
     {
-      "name": "Car Denting",
-      "description": "Professional removal of dents from vehicle panels."
+      "name": "Denting",
+      "description": "We fix dents on your vehicle."
     },
     {
-      "name": "Car Painting",
-      "description": "High-quality paint services for cars in Sector 13."
+      "name": "Painting",
+      "description": "We paint cars for a fresh look."
     }
   ]
 };
