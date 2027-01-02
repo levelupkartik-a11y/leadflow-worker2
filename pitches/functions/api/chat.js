@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Bakers",
+  "name": "M D BAKERS",
   "category": "Food & Beverage",
-  "description": "The Bakers is a trusted Food & Beverage located at S.C.O, 44, Chandi Path, Sector 47 A, Sector 47 D, Sector 47, Chandigarh, 160047, India.",
-  "address": "S.C.O, 44, Chandi Path, Sector 47 A, Sector 47 D, Sector 47, Chandigarh, 160047, India",
-  "phone": "098785 53037",
+  "description": "M D BAKERS is a trusted Food & Beverage located at Plot Number 182, Plot 26/3, 26, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Plot Number 182, Plot 26/3, 26, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "094173 47916",
   "hours": "",
   "services": []
 };
