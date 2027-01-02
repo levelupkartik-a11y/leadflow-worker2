@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sumit Electronics & Electrical",
+  "name": "Ruby Clothing Co",
   "category": "Retail",
-  "description": "Sumit Electronics & Electrical is a trusted Retail located at Shop No, 53, near marwari bakers and namkeen, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India.",
-  "address": "Shop No, 53, near marwari bakers and namkeen, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 98885 44045",
+  "description": "Ruby Clothing Co is a trusted Retail located at Shop No. 682, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India.",
+  "address": "Shop No. 682, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 79731 41647",
   "hours": "",
   "services": [
     {
-      "name": "Electronics Retail",
-      "description": "Browse a selection of electronic products."
-    },
-    {
-      "name": "Electrical Supplies",
-      "description": "Find essential electrical items for your home."
+      "name": "General Retail",
+      "description": "Browse our clothing collection at our Sector 45 store. We serve the local Chandigarh community with care."
     }
   ]
 };
