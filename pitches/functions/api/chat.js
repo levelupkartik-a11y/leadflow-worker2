@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bajrang fitness premium",
+  "name": "Bajrang Fitness(GYM)",
   "category": "Health & Wellness",
-  "description": "Bajrang fitness premium is a trusted Health & Wellness located at SCO.1057/5, second floor, gobindpura, CHD, Sector 13, Chandigarh, 160101, India.",
-  "address": "SCO.1057/5, second floor, gobindpura, CHD, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 95178 86624",
+  "description": "Bajrang Fitness(GYM) is a trusted Health & Wellness located at near UCO bank, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "near UCO bank, Pipliwala Town, Adarsh Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 84377 16275",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness Services",
-      "description": "Professional health and wellness services tailored to your needs in Chandigarh."
+      "name": "Health and Wellness",
+      "description": "Improve your physical fitness and overall well-being at our Chandigarh location."
     }
   ]
 };
