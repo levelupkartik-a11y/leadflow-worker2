@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Krishna Trends",
+  "name": "Bombay Creations",
   "category": "Local Business",
-  "description": "Krishna Trends is a trusted Local Business located at Sco-15, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "Sco-15, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "097810 62114",
+  "description": "Bombay Creations is a trusted Local Business located at Scf 25, next to Gopals sweets, Sector 19C, Sector 19, Chandigarh, 160019, India.",
+  "address": "Scf 25, next to Gopals sweets, Sector 19C, Sector 19, Chandigarh, 160019, India",
+  "phone": "099885 74585",
   "hours": "",
-  "services": [
-    {
-      "name": "Retail Shopping",
-      "description": "Browse our collection of trendy items."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
