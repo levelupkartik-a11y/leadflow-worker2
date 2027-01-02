@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Rattan Khurana",
+  "name": "RB Dental Care Clinic",
   "category": "Healthcare",
-  "description": "Dr Rattan Khurana is a trusted Healthcare located at 3049, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "3049, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "099154 67620",
+  "description": "RB Dental Care Clinic is a trusted Healthcare located at RB Dental Care Clinic, House, 476, Sector 20A, 20A, Sector 20, Chandigarh, 160020, India.",
+  "address": "RB Dental Care Clinic, House, 476, Sector 20A, 20A, Sector 20, Chandigarh, 160020, India",
+  "phone": "089680 35754",
   "hours": "",
   "services": []
 };
