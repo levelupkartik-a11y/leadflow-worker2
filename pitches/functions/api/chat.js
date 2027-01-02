@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cafe La Brioche",
+  "name": "Bakefood bakery",
   "category": "Food & Beverage",
-  "description": "Cafe La Brioche is a trusted Food & Beverage located at plot no. 600, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "plot no. 600, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "078887 40600",
+  "description": "Bakefood bakery is a trusted Food & Beverage located at 182/71, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "182/71, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "099156 33463",
   "hours": "",
   "services": []
 };
