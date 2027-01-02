@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bombay Creations",
+  "name": "SACHDEVA CLOTH STORE Since 1957",
   "category": "Local Business",
-  "description": "Bombay Creations is a trusted Local Business located at Scf 25, next to Gopals sweets, Sector 19C, Sector 19, Chandigarh, 160019, India.",
-  "address": "Scf 25, next to Gopals sweets, Sector 19C, Sector 19, Chandigarh, 160019, India",
-  "phone": "099885 74585",
+  "description": "SACHDEVA CLOTH STORE Since 1957 is a trusted Local Business located at SCF-27, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "SCF-27, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "098888 29024",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Fabric Sales",
+      "description": "Shop for a variety of quality cloths for all your needs."
+    },
+    {
+      "name": "Customer Consultation",
+      "description": "Receive personalized help choosing the right materials."
+    }
+  ]
 };
     
     const systemPrompt = {
