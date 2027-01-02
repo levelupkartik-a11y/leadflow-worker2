@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Silky Cut",
+  "name": "Dressler salon",
   "category": "Beauty & Wellness",
-  "description": "Silky Cut is a trusted Beauty & Wellness located at SCO, 40, 1st Floor, 19D, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "SCO, 40, 1st Floor, 19D, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "094174 82848",
+  "description": "Dressler salon is a trusted Beauty & Wellness located at SCF11 first floor, Sector 19C, Sector 19, Chandigarh, 160019, India.",
+  "address": "SCF11 first floor, Sector 19C, Sector 19, Chandigarh, 160019, India",
+  "phone": "06284 599 443",
   "hours": "",
   "services": []
 };
