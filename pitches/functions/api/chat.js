@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sk Store manimajra",
+  "name": "Anand Electronics",
   "category": "Retail",
-  "description": "Sk Store manimajra is a trusted Retail located at 1059/15, opposite Grandway hotel, near Rootz saloon, Gobind Pura, Sector 13, Chandigarh, 160101, India.",
-  "address": "1059/15, opposite Grandway hotel, near Rootz saloon, Gobind Pura, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 96538 40862",
+  "description": "Anand Electronics is a trusted Retail located at Shop No 1141, Morigate, Manimajra, Manimajra, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No 1141, Morigate, Manimajra, Manimajra, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98721 13380",
   "hours": "",
   "services": [
     {
-      "name": "General Merchandise",
-      "description": "A wide range of household items and daily necessities."
+      "name": "Electronics Retail",
+      "description": "Browse and purchase various electronic items at our Manimajra location."
     },
     {
-      "name": "Personalized Assistance",
-      "description": "Staff help you find the right product quickly."
-    },
-    {
-      "name": "Convenient Location",
-      "description": "Easy access near major landmarks in Sector 13."
+      "name": "In-Store Shopping",
+      "description": "Visit our physical store for direct assistance and product selection."
     }
   ]
 };
