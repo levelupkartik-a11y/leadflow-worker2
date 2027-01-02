@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Pink Rose Boutique",
+  "name": "Mutiyaar The Designer Boutique",
   "category": "Local Business",
-  "description": "Pink Rose Boutique is a trusted Local Business located at Booth no 96, Janta market, sce 27 D, D, Sector 27D, Sector 27, Chandigarh, 160019, India.",
-  "address": "Booth no 96, Janta market, sce 27 D, D, Sector 27D, Sector 27, Chandigarh, 160019, India",
-  "phone": "099884 42372",
+  "description": "Mutiyaar The Designer Boutique is a trusted Local Business located at Booth no. 305, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India.",
+  "address": "Booth no. 305, Market 35 D, Sector 35D, Sector 35, Chandigarh, 160022, India",
+  "phone": "087270 76127",
   "hours": "",
-  "services": [
-    {
-      "name": "Women’s apparel",
-      "description": "Stylish clothing and accessories for women of all ages."
-    },
-    {
-      "name": "Men’s apparel",
-      "description": "Quality clothing and accessories for men, from casual to formal."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
