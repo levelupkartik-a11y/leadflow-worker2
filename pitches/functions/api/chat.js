@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Skylight Garden",
+  "name": "Food@U",
   "category": "Food & Beverage",
-  "description": "The Skylight Garden is a trusted Food & Beverage located at 2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "092165 85140",
+  "description": "Food@U is a trusted Food & Beverage located at Plot no 102, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot no 102, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "098762 45669",
   "hours": "",
   "services": [
     {
-      "name": "Dining",
-      "description": "Enjoy a relaxed indoor dining experience with a variety of dishes and beverages."
+      "name": "Dine-In",
+      "description": "Enjoy meals prepared fresh in our comfortable dining area."
     },
     {
-      "name": "Beverage Bar",
-      "description": "Refresh with tea, coffee, and soft drinks served throughout the day."
+      "name": "Takeaway",
+      "description": "Quickly pick up your order for enjoying at home or office."
+    },
+    {
+      "name": "Catering",
+      "description": "Customized catering for events with a variety of tasty dishes."
     }
   ]
 };
