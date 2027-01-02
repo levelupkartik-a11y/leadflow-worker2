@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "NEW CAPITAL BAKERY",
+  "name": "Tawa Restaurant",
   "category": "Food & Beverage",
-  "description": "NEW CAPITAL BAKERY is a trusted Food & Beverage located at 29, Sarovar Path, Sector 21C, Sector 21, Chandigarh, 160022, India.",
-  "address": "29, Sarovar Path, Sector 21C, Sector 21, Chandigarh, 160022, India",
-  "phone": "080548 05451",
+  "description": "Tawa Restaurant is a trusted Food & Beverage located at SCO 9-10, Sector 19C, Sector 19, Chandigarh, 160019, India.",
+  "address": "SCO 9-10, Sector 19C, Sector 19, Chandigarh, 160019, India",
+  "phone": "095305 30355",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dine‑In",
+      "description": "Enjoy meals at our comfortable indoor seating"
+    },
+    {
+      "name": "Takeaway",
+      "description": "Order and pick up your favorite dishes to enjoy at home"
+    },
+    {
+      "name": "Catering",
+      "description": "We provide catering for small events and gatherings"
+    }
+  ]
 };
     
     const systemPrompt = {
