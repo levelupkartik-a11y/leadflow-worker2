@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Harihar hair salon",
+  "name": "Glam&Roots unisex salon",
   "category": "Beauty & Wellness",
-  "description": "Harihar hair salon is a trusted Beauty & Wellness located at no, Phase 2, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "no, Phase 2, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "098558 28243",
+  "description": "Glam&Roots unisex salon is a trusted Beauty & Wellness located at 1st Floor, Sco 15, near Indus Hospital, Sector 55, Phase 1, Sector 55, Sahibzada Ajit Singh Nagar, Punjab 160055, India.",
+  "address": "1st Floor, Sco 15, near Indus Hospital, Sector 55, Phase 1, Sector 55, Sahibzada Ajit Singh Nagar, Punjab 160055, India",
+  "phone": "083078 81685",
   "hours": "",
   "services": []
 };
