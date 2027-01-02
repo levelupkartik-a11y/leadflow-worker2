@@ -76,28 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shiv - The Personal Fitness Trainer",
+  "name": "The Body Town Gym & Spa",
   "category": "Healthcare",
-  "description": "Shiv - The Personal Fitness Trainer is a trusted Healthcare located at Sector 18-C, Sector 18, Chandigarh, 160018, India.",
-  "address": "Sector 18-C, Sector 18, Chandigarh, 160018, India",
-  "phone": "099889 53079",
+  "description": "The Body Town Gym & Spa is a trusted Healthcare located at SCO-45, 2nd Floor, Pocket, 1, NAC Rd, Sector-13, Sector 13, Chandigarh, 160101, India.",
+  "address": "SCO-45, 2nd Floor, Pocket, 1, NAC Rd, Sector-13, Sector 13, Chandigarh, 160101, India",
+  "phone": "090411 13633",
   "hours": "",
   "services": [
     {
-      "name": "Personal Training Sessions",
-      "description": "One-on-one sessions designed to meet individual fitness goals."
+      "name": "Gym",
+      "description": "Our gym provides a variety of equipment for strength and cardio workouts."
     },
     {
-      "name": "Group Fitness Classes",
-      "description": "Small group workouts that build community and motivation."
+      "name": "Personal Training",
+      "description": "Professional trainers guide you through customized workout plans."
     },
     {
-      "name": "Nutrition Consultation",
-      "description": "Guidance on diet and meal planning to support training."
-    },
-    {
-      "name": "Body Composition Analysis",
-      "description": "Assessment of muscle mass, fat percentage, and progress tracking."
+      "name": "Spa Massage",
+      "description": "Relax with expert massage sessions to relieve stress and muscle tension."
     }
   ]
 };
