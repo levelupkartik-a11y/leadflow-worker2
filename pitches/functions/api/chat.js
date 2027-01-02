@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brooklyn Central",
+  "name": "Cafeteria & Co.",
   "category": "Food & Beverage",
-  "description": "Brooklyn Central is a trusted Food & Beverage located at 3rd. Floor, Elante Mall, 309A-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "3rd. Floor, Elante Mall, 309A-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "081466 56571",
+  "description": "Cafeteria & Co. is a trusted Food & Beverage located at Unit No. 320, 3rd Floor, Elante Mall, 178-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Unit No. 320, 3rd Floor, Elante Mall, 178-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "098188 43098",
   "hours": "",
   "services": [
     {
-      "name": "Dine‑in",
-      "description": "Sit down and enjoy freshly prepared meals in a relaxed mall setting"
+      "name": "Breakfast",
+      "description": "Hot and cold breakfast items prepared fresh each morning"
     },
     {
-      "name": "Takeaway",
-      "description": "Order ahead and pick up your favorite dishes at the counter"
+      "name": "Lunch",
+      "description": "A range of sandwiches, salads, and hot meals for a quick lunch"
     },
     {
-      "name": "Delivery",
-      "description": "Get meals delivered to your home or office within Chandigarh"
+      "name": "Beverages",
+      "description": "Freshly brewed coffee, tea, and chilled juices"
     }
   ]
 };
