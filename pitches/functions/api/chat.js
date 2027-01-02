@@ -76,13 +76,34 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Glam&Roots unisex salon",
-  "category": "Beauty & Wellness",
-  "description": "Glam&Roots unisex salon is a trusted Beauty & Wellness located at 1st Floor, Sco 15, near Indus Hospital, Sector 55, Phase 1, Sector 55, Sahibzada Ajit Singh Nagar, Punjab 160055, India.",
-  "address": "1st Floor, Sco 15, near Indus Hospital, Sector 55, Phase 1, Sector 55, Sahibzada Ajit Singh Nagar, Punjab 160055, India",
-  "phone": "083078 81685",
+  "name": "Chopra Dental and Braces Clinic",
+  "category": "Healthcare",
+  "description": "Chopra Dental and Braces Clinic is a trusted Healthcare located at SCR 83, Phase-2, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "SCR 83, Phase-2, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "098880 36949",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Dentistry",
+      "description": "Routine check‑ups, cleanings, fillings and preventive care."
+    },
+    {
+      "name": "Orthodontics",
+      "description": "Braces and aligners to straighten teeth and improve bite."
+    },
+    {
+      "name": "Cosmetic Dentistry",
+      "description": "Teeth whitening, veneers and smile design for aesthetic results."
+    },
+    {
+      "name": "Dental Implants",
+      "description": "Permanent tooth replacement for missing teeth."
+    },
+    {
+      "name": "Pediatric Dentistry",
+      "description": "Gentle dental care tailored for children."
+    }
+  ]
 };
     
     const systemPrompt = {
