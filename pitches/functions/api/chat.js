@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gymaholic Wellness Studio",
+  "name": "Bloodline fitness - Gym in Manimajra",
   "category": "Health & Wellness",
-  "description": "Gymaholic Wellness Studio is a trusted Health & Wellness located at Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 99889 45428",
+  "description": "Bloodline fitness - Gym in Manimajra is a trusted Health & Wellness located at 2007/1, Pipliwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "2007/1, Pipliwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 96466 11066",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Health & Wellness",
+      "description": "General fitness and wellness services offered at our facility."
+    }
+  ]
 };
     
     const systemPrompt = {
