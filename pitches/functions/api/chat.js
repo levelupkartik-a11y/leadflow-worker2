@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Anand Electronics",
+  "name": "Shiv Mangal Departmental Store",
   "category": "Retail",
-  "description": "Anand Electronics is a trusted Retail located at Shop No 1141, Morigate, Manimajra, Manimajra, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No 1141, Morigate, Manimajra, Manimajra, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98721 13380",
+  "description": "Shiv Mangal Departmental Store is a trusted Retail located at 62, Shopping Plaza, Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
+  "address": "62, Shopping Plaza, Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98787 68655",
   "hours": "",
   "services": [
     {
-      "name": "Electronics Retail",
-      "description": "Browse and purchase various electronic items at our Manimajra location."
-    },
-    {
-      "name": "In-Store Shopping",
-      "description": "Visit our physical store for direct assistance and product selection."
+      "name": "Retail Shopping",
+      "description": "Browse a wide selection of everyday goods at our convenient Chandigarh location."
     }
   ]
 };
