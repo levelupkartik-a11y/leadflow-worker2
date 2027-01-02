@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Uniquetech Services Private Limited",
-  "category": "Local Business",
-  "description": "Uniquetech Services Private Limited is a trusted Local Business located at Plot No. 191, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Plot No. 191, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "073407 29051",
+  "name": "Cheema Real Estate",
+  "category": "Real Estate",
+  "description": "Cheema Real Estate is a trusted Real Estate located at 337, Dakshin Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "337, Dakshin Marg, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "097880 00093",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Property Buying Assistance",
+      "description": "Guidance through searching, viewing, and purchasing homes or commercial spaces."
+    },
+    {
+      "name": "Property Selling Support",
+      "description": "Help you list, market, and close sales for maximum value."
+    },
+    {
+      "name": "Rental Solutions",
+      "description": "Assist landlords and tenants with lease agreements and property management."
+    }
+  ]
 };
     
     const systemPrompt = {
