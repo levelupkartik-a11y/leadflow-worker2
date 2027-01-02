@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jasmine Planters",
-  "category": "Local Business",
-  "description": "Jasmine Planters is a trusted Local Business located at Plot No. 397, Industrial Area Phase II, Chandigarh.",
-  "address": "Plot No. 397, Industrial Area Phase II, Chandigarh",
-  "phone": "919878990200",
+  "name": "The Skylight Garden",
+  "category": "Food & Beverage",
+  "description": "The Skylight Garden is a trusted Food & Beverage located at 2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "2nd Floor, 2, 2, Purv Marg, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "092165 85140",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dining",
+      "description": "Enjoy a relaxed indoor dining experience with a variety of dishes and beverages."
+    },
+    {
+      "name": "Beverage Bar",
+      "description": "Refresh with tea, coffee, and soft drinks served throughout the day."
+    }
+  ]
 };
     
     const systemPrompt = {
