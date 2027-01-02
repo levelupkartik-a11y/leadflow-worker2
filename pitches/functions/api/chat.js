@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Punjabi Rasoi ਪੰਜਾਬੀ ਰਸੋਈ",
+  "name": "Brooklyn Central",
   "category": "Food & Beverage",
-  "description": "Punjabi Rasoi ਪੰਜਾਬੀ ਰਸੋਈ is a trusted Food & Beverage located at Original Punjabi Rasoi, Plot No 109, near Dharam Chand Aggarwal, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Original Punjabi Rasoi, Plot No 109, near Dharam Chand Aggarwal, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "099887 74333",
+  "description": "Brooklyn Central is a trusted Food & Beverage located at 3rd. Floor, Elante Mall, 309A-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "3rd. Floor, Elante Mall, 309A-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "081466 56571",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dine‑in",
+      "description": "Sit down and enjoy freshly prepared meals in a relaxed mall setting"
+    },
+    {
+      "name": "Takeaway",
+      "description": "Order ahead and pick up your favorite dishes at the counter"
+    },
+    {
+      "name": "Delivery",
+      "description": "Get meals delivered to your home or office within Chandigarh"
+    }
+  ]
 };
     
     const systemPrompt = {
