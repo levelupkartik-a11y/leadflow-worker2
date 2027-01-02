@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gupta Dental Care",
+  "name": "Dev Narayan sports",
   "category": "Healthcare",
-  "description": "Gupta Dental Care is a trusted Healthcare located at Chandigarh Rd, 31C, Sector 31, Chandigarh, 160030, India.",
-  "address": "Chandigarh Rd, 31C, Sector 31, Chandigarh, 160030, India",
-  "phone": "084277 76688",
+  "description": "Dev Narayan sports is a trusted Healthcare located at 813, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "813, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "099880 15779",
   "hours": "",
   "services": []
 };
