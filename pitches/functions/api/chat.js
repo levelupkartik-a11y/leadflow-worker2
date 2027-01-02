@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Asees Heart Centre",
+  "name": "Chandigarh ENT Clinic - Dr. Rishi Raj",
   "category": "Healthcare",
-  "description": "Asees Heart Centre is a trusted Healthcare located at 03, Sector, 19 A, 19A, Sector 19, Chandigarh, 160019, India.",
-  "address": "03, Sector, 19 A, 19A, Sector 19, Chandigarh, 160019, India",
-  "phone": "098789 77090",
+  "description": "Chandigarh ENT Clinic - Dr. Rishi Raj is a trusted Healthcare located at House No.5, A, 19A, Sector 19, Chandigarh, 160019, India.",
+  "address": "House No.5, A, 19A, Sector 19, Chandigarh, 160019, India",
+  "phone": "098881 22231",
   "hours": "",
   "services": [
     {
-      "name": "Healthcare Services",
-      "description": "Professional medical care provided at our Chandigarh location."
+      "name": "ENT Consultation",
+      "description": "Specialized medical care for ear, nose, and throat concerns."
     }
   ]
 };
