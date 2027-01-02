@@ -76,28 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ashoka Associates | Property Dealers in Chandigarh",
+  "name": "Sunil Properties",
   "category": "Real Estate",
-  "description": "Ashoka Associates | Property Dealers in Chandigarh is a trusted Real Estate located at Industrial Area, Plot no 800, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "Industrial Area, Plot no 800, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "098156 78441",
+  "description": "Sunil Properties is a trusted Real Estate located at Plot no. 73, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot no. 73, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "094172 00897",
   "hours": "",
   "services": [
     {
-      "name": "Property Buying Assistance",
-      "description": "Help you locate and purchase suitable homes or commercial spaces"
+      "name": "Property Buying",
+      "description": "Assistance in finding and purchasing homes and commercial spaces in Chandigarh."
     },
     {
-      "name": "Property Selling Services",
-      "description": "Market and sell your property at optimal price"
+      "name": "Property Selling",
+      "description": "Professional support to list, market, and sell your property quickly."
     },
     {
-      "name": "Rental Solutions",
-      "description": "Find reliable rental properties and manage tenancy"
-    },
-    {
-      "name": "Market Consultation",
-      "description": "Provide market analysis and investment advice"
+      "name": "Rental Assistance",
+      "description": "Help locating rental homes and managing lease agreements for tenants and landlords."
     }
   ]
 };
