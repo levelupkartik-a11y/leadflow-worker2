@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "VASANDA RAM KARYANA STORE",
-  "category": "Retail",
-  "description": "VASANDA RAM KARYANA STORE is a trusted Retail located at SHOP NO 122, Main Market Manimajra, Motor Market, Chandigarh, 160101, India.",
-  "address": "SHOP NO 122, Main Market Manimajra, Motor Market, Chandigarh, 160101, India",
-  "phone": "+91 86992 32525",
+  "name": "Kuldeep",
+  "category": "Home Services",
+  "description": "Kuldeep is a trusted Home Services located at Both No. 115, 2, Mansa Devi Rd, near 5 Peer, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Both No. 115, 2, Mansa Devi Rd, near 5 Peer, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98769 39075",
   "hours": "",
   "services": [
     {
-      "name": "General Retail",
-      "description": "Shop for general retail items at our store in Chandigarh."
+      "name": "General Home Assistance",
+      "description": "Reliable and trusted help with various household needs."
     }
   ]
 };
