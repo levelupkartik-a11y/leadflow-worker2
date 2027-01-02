@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kailash Restaurant",
+  "name": "Gopal's",
   "category": "Food & Beverage",
-  "description": "Kailash Restaurant is a trusted Food & Beverage located at 5-6, Sukhna Path, Sector 19C, Sector 19, Chandigarh, 160019, India.",
-  "address": "5-6, Sukhna Path, Sector 19C, Sector 19, Chandigarh, 160019, India",
-  "phone": "098881 95375",
+  "description": "Gopal's is a trusted Food & Beverage located at SCO 23, Sector 19C, Sector 19, Chandigarh, 160019, India.",
+  "address": "SCO 23, Sector 19C, Sector 19, Chandigarh, 160019, India",
+  "phone": "091155 30048",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dine-In",
+      "description": "Enjoy meals seated in our clean, comfortable dining area."
+    },
+    {
+      "name": "Takeaway",
+      "description": "Order ahead and pick up your food quickly at the front counter."
+    },
+    {
+      "name": "Catering",
+      "description": "We provide catering for small gatherings with authentic Indian flavors."
+    }
+  ]
 };
     
     const systemPrompt = {
