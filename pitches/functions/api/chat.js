@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SACHDEVA CLOTH STORE Since 1957",
+  "name": "Asha Boutique",
   "category": "Local Business",
-  "description": "SACHDEVA CLOTH STORE Since 1957 is a trusted Local Business located at SCF-27, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "SCF-27, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "098888 29024",
+  "description": "Asha Boutique is a trusted Local Business located at Sector 19C, 2328 B, Sector 19, Chandigarh, 160019, India.",
+  "address": "Sector 19C, 2328 B, Sector 19, Chandigarh, 160019, India",
+  "phone": "094676 48423",
   "hours": "",
   "services": [
     {
-      "name": "Fabric Sales",
-      "description": "Shop for a variety of quality cloths for all your needs."
+      "name": "Fashion Shopping",
+      "description": "Browse our curated selection of clothing."
     },
     {
-      "name": "Customer Consultation",
-      "description": "Receive personalized help choosing the right materials."
+      "name": "Local Service",
+      "description": "Experience trusted, friendly local customer care."
     }
   ]
 };
