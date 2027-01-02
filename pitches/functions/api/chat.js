@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Octane Gym Sector 19",
+  "name": "ASSA Fitness Academy",
   "category": "Healthcare",
-  "description": "Octane Gym Sector 19 is a trusted Healthcare located at Sco 21 - 22, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "Sco 21 - 22, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "099159 86119",
+  "description": "ASSA Fitness Academy is a trusted Healthcare located at SCO 25, 2nd Floor, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "SCO 25, 2nd Floor, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "074048 86741",
   "hours": "",
   "services": []
 };
