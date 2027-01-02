@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ranibagh",
+  "name": "Sir Dough",
   "category": "Food & Beverage",
-  "description": "Ranibagh is a trusted Food & Beverage located at SCO 11A, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "SCO 11A, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "082644 14512",
+  "description": "Sir Dough is a trusted Food & Beverage located at Ground Floor, SCO 35, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
+  "address": "Ground Floor, SCO 35, Sector 7-C, Sector 7, Chandigarh, 160019, India",
+  "phone": "062833 71140",
   "hours": "",
   "services": []
 };
