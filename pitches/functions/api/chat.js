@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jyoti Clinic",
+  "name": "Sharma Clinic",
   "category": "Healthcare",
-  "description": "Jyoti Clinic is a trusted Healthcare located at ward number 23, near kali mata mandir, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "ward number 23, near kali mata mandir, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "062809 42160",
+  "description": "Sharma Clinic is a trusted Healthcare located at Booth No. 173, Ram Darbar, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Booth No. 173, Ram Darbar, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "094171 88244",
   "hours": "",
-  "services": [
-    {
-      "name": "General Consultation",
-      "description": "Routine health check‑ups and medical advice"
-    },
-    {
-      "name": "Preventive Care",
-      "description": "Screenings and guidance to keep you healthy"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
