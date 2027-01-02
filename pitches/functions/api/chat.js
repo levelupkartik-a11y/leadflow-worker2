@@ -76,20 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Sip Society",
-  "category": "Food & Beverage",
-  "description": "The Sip Society is a trusted Food & Beverage located at First floor, SCO 21, opposite Hotel Mountview 160011, 10D, Sector 10, Chandigarh, 160011, India.",
-  "address": "First floor, SCO 21, opposite Hotel Mountview 160011, 10D, Sector 10, Chandigarh, 160011, India",
-  "phone": "077107 77101",
+  "name": "The Bella Cut - Unisex Salon",
+  "category": "Healthcare",
+  "description": "The Bella Cut - Unisex Salon is a trusted Healthcare located at 1st Floor, SCO 9, Sector 21C, Sector 21, Chandigarh, 160022, India.",
+  "address": "1st Floor, SCO 9, Sector 21C, Sector 21, Chandigarh, 160022, India",
+  "phone": "084270 91088",
   "hours": "",
   "services": [
     {
-      "name": "Beverage Service",
-      "description": "We serve a curated selection of drinks in a trusted setting."
+      "name": "Haircuts",
+      "description": "Precision cuts for men and women using the latest techniques."
     },
     {
-      "name": "Food & Beverage",
-      "description": "As a dedicated F&B space, we focus on quality offerings."
+      "name": "Hair Styling",
+      "description": "Custom styling for any occasion, from casual to formal."
+    },
+    {
+      "name": "Hair Coloring",
+      "description": "Full range of color services with gentle, high‑quality dyes."
+    },
+    {
+      "name": "Hair Treatments",
+      "description": "Deep conditioning and scalp care to keep hair healthy."
     }
   ]
 };
