@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Aqua Women's Ensemble",
+  "name": "Riwaaz Boutique",
   "category": "Local Business",
-  "description": "Aqua Women's Ensemble is a trusted Local Business located at 110, Sector 10A, Sector 10, Chandigarh, 160011, India.",
-  "address": "110, Sector 10A, Sector 10, Chandigarh, 160011, India",
-  "phone": "099882 74995",
+  "description": "Riwaaz Boutique is a trusted Local Business located at Shop number 11, A Market, Sector 49, Chandigarh, 160047, India.",
+  "address": "Shop number 11, A Market, Sector 49, Chandigarh, 160047, India",
+  "phone": "098727 21361",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Women’s Clothing",
+      "description": "Elegant dresses, tops, and bottoms curated for every occasion"
+    },
+    {
+      "name": "Men’s Clothing",
+      "description": "Smart shirts, trousers, and casual wear for modern style"
+    },
+    {
+      "name": "Accessories",
+      "description": "Bags, jewelry, and scarves to complement any outfit"
+    }
+  ]
 };
     
     const systemPrompt = {
