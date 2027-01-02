@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Royal Glow Salon",
+  "name": "Facelift India",
   "category": "Beauty & Wellness",
-  "description": "Royal Glow Salon is a trusted Beauty & Wellness located at Shop no. 1769, near pnb atm, Deep Complex, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "Shop no. 1769, near pnb atm, Deep Complex, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "079736 62576",
+  "description": "Facelift India is a trusted Beauty & Wellness located at SCO 16, Phase - II, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "SCO 16, Phase - II, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "091159 99527",
   "hours": "",
   "services": []
 };
