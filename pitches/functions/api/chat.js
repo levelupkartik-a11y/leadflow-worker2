@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bansal Clinic",
+  "name": "Sai Sanjivani Clinic",
   "category": "Healthcare",
-  "description": "Bansal Clinic is a trusted Healthcare located at 446, Phase-2, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "446, Phase-2, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "097794 02004",
+  "description": "Sai Sanjivani Clinic is a trusted Healthcare located at 64 Phase, 2, near Joggi medical store, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "64 Phase, 2, near Joggi medical store, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "094187 27846",
   "hours": "",
   "services": []
 };
