@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bloodline fitness - Gym in Manimajra",
+  "name": "Perfect Bodies Gym & Fitness Centre",
   "category": "Health & Wellness",
-  "description": "Bloodline fitness - Gym in Manimajra is a trusted Health & Wellness located at 2007/1, Pipliwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "2007/1, Pipliwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 96466 11066",
+  "description": "Perfect Bodies Gym & Fitness Centre is a trusted Health & Wellness located at #1007, Tedi Gali, near kalighata jewellers morigate, Sector 13, Chandigarh, 160101, India.",
+  "address": "#1007, Tedi Gali, near kalighata jewellers morigate, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 97797 51210",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness",
-      "description": "General fitness and wellness services offered at our facility."
+      "name": "Fitness Training",
+      "description": "General fitness programs for all levels."
+    },
+    {
+      "name": "Wellness Centre",
+      "description": "Focused on overall health and well-being."
     }
   ]
 };
