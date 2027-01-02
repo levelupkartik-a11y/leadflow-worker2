@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bakefood bakery",
+  "name": "Moldychocs",
   "category": "Food & Beverage",
-  "description": "Bakefood bakery is a trusted Food & Beverage located at 182/71, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "182/71, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "099156 33463",
+  "description": "Moldychocs is a trusted Food & Beverage located at Plot no 331, 2, Industrial Area Phase 2, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot no 331, 2, Industrial Area Phase 2, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "076961 08080",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Dine‑in",
+      "description": "Enjoy freshly prepared meals in a clean, comfortable setting"
+    },
+    {
+      "name": "Takeaway",
+      "description": "Order your favorite dishes and pick them up at your convenience"
+    }
+  ]
 };
     
     const systemPrompt = {
