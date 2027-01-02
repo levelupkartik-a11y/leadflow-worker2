@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bittu Fashioners 26",
+  "name": "Kavya Fashion Wear",
   "category": "Local Business",
-  "description": "Bittu Fashioners 26 is a trusted Local Business located at No. 18, 1st floor, SCO, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "No. 18, 1st floor, SCO, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "096725 00019",
+  "description": "Kavya Fashion Wear is a trusted Local Business located at Booth 216, Sadar Bazzar, Sector 19C, Sector 19, Chandigarh, 160019, India.",
+  "address": "Booth 216, Sadar Bazzar, Sector 19C, Sector 19, Chandigarh, 160019, India",
+  "phone": "084271 57959",
   "hours": "",
   "services": [
     {
-      "name": "Fashion Apparel",
-      "description": "Explore our curated selection of clothing."
-    },
-    {
-      "name": "Accessories",
-      "description": "Find stylish accessories to complete your look."
+      "name": "Clothing Retail",
+      "description": "Shop for the latest fashion trends and daily wear options."
     }
   ]
 };
