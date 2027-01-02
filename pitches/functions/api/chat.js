@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Facelift India",
+  "name": "MAKEOVER LADIES AND GENTS SALON",
   "category": "Beauty & Wellness",
-  "description": "Facelift India is a trusted Beauty & Wellness located at SCO 16, Phase - II, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "SCO 16, Phase - II, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "091159 99527",
+  "description": "MAKEOVER LADIES AND GENTS SALON is a trusted Beauty & Wellness located at HOUSE NO 553 PHASE, 2, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "HOUSE NO 553 PHASE, 2, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "06284 713 155",
   "hours": "",
   "services": []
 };
