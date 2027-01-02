@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Baker's Lounge Brinda Sweets 46C",
+  "name": "Brown Baking Company | Bakery in Chandigarh",
   "category": "Food & Beverage",
-  "description": "Baker's Lounge Brinda Sweets 46C is a trusted Food & Beverage located at PQ27+7WF, SCO 87, Sector 46C, Sector 46, Chandigarh, 160047, India.",
-  "address": "PQ27+7WF, SCO 87, Sector 46C, Sector 46, Chandigarh, 160047, India",
-  "phone": "096469 18018",
+  "description": "Brown Baking Company | Bakery in Chandigarh is a trusted Food & Beverage located at Booth No. 45, Inner Market, 9D CHD, 9D, Sector 8, Chandigarh, 160009, India.",
+  "address": "Booth No. 45, Inner Market, 9D CHD, 9D, Sector 8, Chandigarh, 160009, India",
+  "phone": "083606 43618",
   "hours": "",
   "services": [
     {
-      "name": "Sweets and Snacks",
-      "description": "We offer a selection of traditional sweets and beverages."
+      "name": "Baked Goods",
+      "description": "Freshly prepared bakery items at our Inner Market booth."
     }
   ]
 };
