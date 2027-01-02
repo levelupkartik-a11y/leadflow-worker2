@@ -76,34 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chopra Dental and Braces Clinic",
+  "name": "Surya Dental Care and Implant Clinic",
   "category": "Healthcare",
-  "description": "Chopra Dental and Braces Clinic is a trusted Healthcare located at SCR 83, Phase-2, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "SCR 83, Phase-2, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "098880 36949",
+  "description": "Surya Dental Care and Implant Clinic is a trusted Healthcare located at Plot, No. 411/A, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot, No. 411/A, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "098140 82355",
   "hours": "",
-  "services": [
-    {
-      "name": "General Dentistry",
-      "description": "Routine check‑ups, cleanings, fillings and preventive care."
-    },
-    {
-      "name": "Orthodontics",
-      "description": "Braces and aligners to straighten teeth and improve bite."
-    },
-    {
-      "name": "Cosmetic Dentistry",
-      "description": "Teeth whitening, veneers and smile design for aesthetic results."
-    },
-    {
-      "name": "Dental Implants",
-      "description": "Permanent tooth replacement for missing teeth."
-    },
-    {
-      "name": "Pediatric Dentistry",
-      "description": "Gentle dental care tailored for children."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
