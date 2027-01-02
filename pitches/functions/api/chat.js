@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Nandwani Constructions",
+  "name": "AARADHIKA ESTATES(Property Solutions)",
   "category": "Local Business",
-  "description": "Nandwani Constructions is a trusted Local Business located at Sector 19 House No. 17, 19A, Sector 19, Chandigarh, 160019, India.",
-  "address": "Sector 19 House No. 17, 19A, Sector 19, Chandigarh, 160019, India",
-  "phone": "098724 01617",
+  "description": "AARADHIKA ESTATES(Property Solutions) is a trusted Local Business located at 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "099882 28888",
   "hours": "",
   "services": [
     {
-      "name": "Construction Services",
-      "description": "General construction support for local clients."
+      "name": "Property Solutions",
+      "description": "Comprehensive assistance for all your property requirements."
     }
   ]
 };
