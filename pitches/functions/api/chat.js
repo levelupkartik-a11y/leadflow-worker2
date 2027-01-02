@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "YAVA DESIGNS",
+  "name": "Krishna Trends",
   "category": "Local Business",
-  "description": "YAVA DESIGNS is a trusted Local Business located at 2838, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "2838, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "078377 77758",
+  "description": "Krishna Trends is a trusted Local Business located at Sco-15, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "Sco-15, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "097810 62114",
   "hours": "",
   "services": [
     {
-      "name": "Design Services",
-      "description": "Comprehensive design solutions provided by a trusted local team."
+      "name": "Retail Shopping",
+      "description": "Browse our collection of trendy items."
     }
   ]
 };
