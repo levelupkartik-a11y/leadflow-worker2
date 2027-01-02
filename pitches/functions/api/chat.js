@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Wao Fitness",
+  "name": "FLEX PRO FITNESS GYM",
   "category": "Healthcare",
-  "description": "Wao Fitness is a trusted Healthcare located at 35,36,37, SCO 34, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India.",
-  "address": "35,36,37, SCO 34, Madhya Marg, 9D, Sector 9, Chandigarh, 160009, India",
-  "phone": "085580 20870",
+  "description": "FLEX PRO FITNESS GYM is a trusted Healthcare located at Sector 19C, Sector 19, Chandigarh, 160019, India.",
+  "address": "Sector 19C, Sector 19, Chandigarh, 160019, India",
+  "phone": "098885 49916",
   "hours": "",
   "services": []
 };
