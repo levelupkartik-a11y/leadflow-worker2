@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Wellness Zone, High Voltage Training Center",
+  "name": "OLIVE FITNESS",
   "category": "Health & Wellness",
-  "description": "Wellness Zone, High Voltage Training Center is a trusted Health & Wellness located at MWT, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
-  "address": "MWT, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 95011 13017",
+  "description": "OLIVE FITNESS is a trusted Health & Wellness located at Thakur Dwara Rd, Sector 13, Chandigarh, 160101, India.",
+  "address": "Thakur Dwara Rd, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 95019 15000",
   "hours": "",
   "services": [
     {
-      "name": "Health & Wellness Services",
-      "description": "Professional health and wellness services tailored to your needs."
+      "name": "Fitness Training",
+      "description": "General workout facilities for members."
+    },
+    {
+      "name": "Wellness Support",
+      "description": "Health-focused fitness environment."
     }
   ]
 };
