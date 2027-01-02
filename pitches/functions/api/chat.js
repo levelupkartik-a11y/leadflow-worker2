@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Fire Gym",
-  "category": "Healthcare",
-  "description": "Fire Gym is a trusted Healthcare located at 2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160022, India.",
-  "address": "2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160022, India",
-  "phone": "099881 00075",
+  "name": "Monga Properties",
+  "category": "Real Estate",
+  "description": "Monga Properties is a trusted Real Estate located at 3240, Sector 46C, Sector 46, Chandigarh, 160047, India.",
+  "address": "3240, Sector 46C, Sector 46, Chandigarh, 160047, India",
+  "phone": "098154 07868",
   "hours": "",
   "services": [
     {
-      "name": "Gym Access",
-      "description": "Use a range of cardio and strength equipment during open hours."
+      "name": "Commercial Property",
+      "description": "We serve clients in Sector 46C."
     },
     {
-      "name": "Personal Training",
-      "description": "One‑on‑one sessions tailored to your goals with certified trainers."
+      "name": "Local Real Estate",
+      "description": "Based in Chandigarh, 160047."
     }
   ]
 };
