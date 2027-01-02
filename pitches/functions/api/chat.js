@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "M D BAKERS",
+  "name": "NEW CAPITAL BAKERY",
   "category": "Food & Beverage",
-  "description": "M D BAKERS is a trusted Food & Beverage located at Plot Number 182, Plot 26/3, 26, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Plot Number 182, Plot 26/3, 26, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "094173 47916",
+  "description": "NEW CAPITAL BAKERY is a trusted Food & Beverage located at 29, Sarovar Path, Sector 21C, Sector 21, Chandigarh, 160022, India.",
+  "address": "29, Sarovar Path, Sector 21C, Sector 21, Chandigarh, 160022, India",
+  "phone": "080548 05451",
   "hours": "",
   "services": []
 };
