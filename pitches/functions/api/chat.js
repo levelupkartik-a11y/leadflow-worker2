@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brother Motors Garage",
-  "category": "Automotive",
-  "description": "Brother Motors Garage is a trusted Automotive located at Booth Number 85, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "Booth Number 85, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 83600 21409",
+  "name": "Tarsem Motor Garage",
+  "category": "Home Services",
+  "description": "Tarsem Motor Garage is a trusted Home Services located at Booth No. 77, Mansa Devi Rd, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Booth No. 77, Mansa Devi Rd, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98554 31158",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Motor Services",
+      "description": "General vehicle maintenance and support for local residents."
+    },
+    {
+      "name": "Local Assistance",
+      "description": "Trusted service options available within the Motor Market area."
+    }
+  ]
 };
     
     const systemPrompt = {
