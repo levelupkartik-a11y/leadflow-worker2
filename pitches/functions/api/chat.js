@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jain Fashioners",
+  "name": "Bittu Fashioners 26",
   "category": "Local Business",
-  "description": "Jain Fashioners is a trusted Local Business located at Shop no. 124, 125-100-101-102, Palika Bazar, Sector 19C, Sector 19, Chandigarh, 160019, India.",
-  "address": "Shop no. 124, 125-100-101-102, Palika Bazar, Sector 19C, Sector 19, Chandigarh, 160019, India",
-  "phone": "098723 20101",
+  "description": "Bittu Fashioners 26 is a trusted Local Business located at No. 18, 1st floor, SCO, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "No. 18, 1st floor, SCO, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "096725 00019",
   "hours": "",
   "services": [
     {
       "name": "Fashion Apparel",
-      "description": "Browse a variety of clothing and fashion items for all age groups."
+      "description": "Explore our curated selection of clothing."
     },
     {
-      "name": "Local Shopping",
-      "description": "Shop conveniently in the heart of the Palika Bazar market."
+      "name": "Accessories",
+      "description": "Find stylish accessories to complete your look."
     }
   ]
 };
