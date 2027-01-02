@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cheema Real Estate",
-  "category": "Real Estate",
-  "description": "Cheema Real Estate is a trusted Real Estate located at 337, Dakshin Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "337, Dakshin Marg, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "097880 00093",
+  "name": "Khan Transport Company",
+  "category": "Local Business",
+  "description": "Khan Transport Company is a trusted Local Business located at 153, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "153, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "094786 07803",
   "hours": "",
   "services": [
     {
-      "name": "Property Buying Assistance",
-      "description": "Guidance through searching, viewing, and purchasing homes or commercial spaces."
+      "name": "Local Goods Transport",
+      "description": "Fast, secure movement of goods within Chandigarh and surrounding areas."
     },
     {
-      "name": "Property Selling Support",
-      "description": "Help you list, market, and close sales for maximum value."
+      "name": "Vehicle Hire",
+      "description": "Well‑maintained trucks and vans available for short‑term hire."
     },
     {
-      "name": "Rental Solutions",
-      "description": "Assist landlords and tenants with lease agreements and property management."
+      "name": "Freight Delivery",
+      "description": "Efficient handling of larger freight shipments across the region."
     }
   ]
 };
