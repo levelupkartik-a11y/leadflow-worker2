@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Fire Gym",
+  "name": "Muscle X GYM",
   "category": "Healthcare",
-  "description": "Fire Gym is a trusted Healthcare located at 2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160022, India.",
-  "address": "2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160022, India",
-  "phone": "099881 00075",
+  "description": "Muscle X GYM is a trusted Healthcare located at PLOT No. 727, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "PLOT No. 727, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "098763 64348",
   "hours": "",
-  "services": [
-    {
-      "name": "Personal Training",
-      "description": "One‑on‑one sessions tailored to your goals, with certified trainers."
-    },
-    {
-      "name": "Group Fitness Classes",
-      "description": "Energetic classes like yoga, cardio, and strength for community motivation."
-    },
-    {
-      "name": "Gym Equipment Access",
-      "description": "24‑hour access to cardio machines, free weights, and functional training zones."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
