@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Muscle X GYM",
+  "name": "Pro Ultimate Gyms Sector 38",
   "category": "Healthcare",
-  "description": "Muscle X GYM is a trusted Healthcare located at PLOT No. 727, Hallo Majra, Chandigarh, 160002, India.",
-  "address": "PLOT No. 727, Hallo Majra, Chandigarh, 160002, India",
-  "phone": "098763 64348",
+  "description": "Pro Ultimate Gyms Sector 38 is a trusted Healthcare located at 1st & 2nd Floor, SCO 174-175, Sector 38C, Sector 38, Chandigarh, 160014, India.",
+  "address": "1st & 2nd Floor, SCO 174-175, Sector 38C, Sector 38, Chandigarh, 160014, India",
+  "phone": "093392 00038",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Gym Access",
+      "description": "24‑hour access to cardio and strength equipment."
+    },
+    {
+      "name": "Personal Training",
+      "description": "One‑on‑one sessions tailored to your goals."
+    },
+    {
+      "name": "Group Classes",
+      "description": "Yoga, Zumba, and HIIT classes for all fitness levels."
+    }
+  ]
 };
     
     const systemPrompt = {
