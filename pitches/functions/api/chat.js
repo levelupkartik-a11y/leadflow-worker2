@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "R S Motors",
-  "category": "Retail",
-  "description": "R S Motors is a trusted Retail located at S C F 358 motor market, opposite Post Office, Sector 13, Chandigarh, 160101, India.",
-  "address": "S C F 358 motor market, opposite Post Office, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 99889 46388",
+  "name": "Dhiman Diesel sarvice",
+  "category": "Home Services",
+  "description": "Dhiman Diesel sarvice is a trusted Home Services located at Shop No 130, Motor Market, Sector 13, Chandigarh, Punjab 160101, India.",
+  "address": "Shop No 130, Motor Market, Sector 13, Chandigarh, Punjab 160101, India",
+  "phone": "+91 83606 30961",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Visit our store located opposite the Post Office in Sector 13, Chandigarh."
+      "name": "Home Services",
+      "description": "Professional home services tailored to your needs, located conveniently in Chandigarh."
     }
   ]
 };
