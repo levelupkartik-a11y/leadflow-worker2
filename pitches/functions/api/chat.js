@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Classic 44",
+  "name": "National Bakery",
   "category": "Food & Beverage",
-  "description": "Classic 44 is a trusted Food & Beverage located at SCO 37, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "SCO 37, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "082848 58019",
+  "description": "National Bakery is a trusted Food & Beverage located at booth number 9, 10, 19D, Sector 19, sec19D, Chandigarh, 160019, India.",
+  "address": "booth number 9, 10, 19D, Sector 19, sec19D, Chandigarh, 160019, India",
+  "phone": "098888 88419",
   "hours": "",
   "services": [
     {
-      "name": "Dining",
-      "description": "Enjoy meals at our located outlet in Sector 19."
+      "name": "Baked Goods",
+      "description": "Enjoy fresh bakery items from our Sector 19 location."
     },
     {
-      "name": "Beverages",
-      "description": "We offer a range of beverages to complement your meal."
+      "name": "Food & Beverage",
+      "description": "Serving customers at booths 9, 10, and 19D in Chandigarh."
     }
   ]
 };
