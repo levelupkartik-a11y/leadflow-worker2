@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Shiv Mangal Departmental Store",
+  "name": "VASANDA RAM KARYANA STORE",
   "category": "Retail",
-  "description": "Shiv Mangal Departmental Store is a trusted Retail located at 62, Shopping Plaza, Modern Housing Complex, Sector 13, Chandigarh, 160101, India.",
-  "address": "62, Shopping Plaza, Modern Housing Complex, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98787 68655",
+  "description": "VASANDA RAM KARYANA STORE is a trusted Retail located at SHOP NO 122, Main Market Manimajra, Motor Market, Chandigarh, 160101, India.",
+  "address": "SHOP NO 122, Main Market Manimajra, Motor Market, Chandigarh, 160101, India",
+  "phone": "+91 86992 32525",
   "hours": "",
   "services": [
     {
-      "name": "Retail Shopping",
-      "description": "Browse a wide selection of everyday goods at our convenient Chandigarh location."
+      "name": "General Retail",
+      "description": "Shop for general retail items at our store in Chandigarh."
     }
   ]
 };
