@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Amar Motor Garage",
+  "name": "Gurcharan Auto",
   "category": "Home Services",
-  "description": "Amar Motor Garage is a trusted Home Services located at Booth No. 65, Motor Market, Opposite Kerosene Pump, Mansa Devi Complex, Sector 13, Chandigarh, 160101, India.",
-  "address": "Booth No. 65, Motor Market, Opposite Kerosene Pump, Mansa Devi Complex, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 93161 06856",
+  "description": "Gurcharan Auto is a trusted Home Services located at Booth No 96, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Booth No 96, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 88378 02748",
   "hours": "",
   "services": [
     {
       "name": "General Home Services",
-      "description": "Professional and reliable home services provided at our Chandigarh location."
+      "description": "Trusted local services based in Chandigarh."
     }
   ]
 };
