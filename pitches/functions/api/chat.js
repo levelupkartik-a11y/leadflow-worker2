@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Sip Society",
+  "name": "Cafe Indian Roots",
   "category": "Food & Beverage",
-  "description": "The Sip Society is a trusted Food & Beverage located at First floor, SCO 21, opposite Hotel Mountview 160011, 10D, Sector 10, Chandigarh, 160011, India.",
-  "address": "First floor, SCO 21, opposite Hotel Mountview 160011, 10D, Sector 10, Chandigarh, 160011, India",
-  "phone": "077107 77101",
+  "description": "Cafe Indian Roots is a trusted Food & Beverage located at Nexus, Elante Mall, side Reliance Smart Bazar, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Nexus, Elante Mall, side Reliance Smart Bazar, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "096676 10070",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Traditional Indian Dishes",
+      "description": "A selection of classic north Indian meals prepared with fresh ingredients"
+    },
+    {
+      "name": "Fresh Coffee & Teas",
+      "description": "A variety of freshly brewed coffees and traditional chai served hot"
+    },
+    {
+      "name": "Takeaway & Dine‑in",
+      "description": "Convenient options for enjoying your meal at the café or on the go"
+    }
+  ]
 };
     
     const systemPrompt = {
