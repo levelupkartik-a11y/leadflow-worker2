@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Food@U",
+  "name": "Punjabi Rasoi ਪੰਜਾਬੀ ਰਸੋਈ",
   "category": "Food & Beverage",
-  "description": "Food@U is a trusted Food & Beverage located at Plot no 102, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Plot no 102, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "098762 45669",
+  "description": "Punjabi Rasoi ਪੰਜਾਬੀ ਰਸੋਈ is a trusted Food & Beverage located at Original Punjabi Rasoi, Plot No 109, near Dharam Chand Aggarwal, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "Original Punjabi Rasoi, Plot No 109, near Dharam Chand Aggarwal, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "099887 74333",
   "hours": "",
-  "services": [
-    {
-      "name": "Dine-In",
-      "description": "Enjoy meals prepared fresh in our comfortable dining area."
-    },
-    {
-      "name": "Takeaway",
-      "description": "Quickly pick up your order for enjoying at home or office."
-    },
-    {
-      "name": "Catering",
-      "description": "Customized catering for events with a variety of tasty dishes."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
