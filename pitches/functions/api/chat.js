@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kavya Fashion Wear",
+  "name": "YAVA DESIGNS",
   "category": "Local Business",
-  "description": "Kavya Fashion Wear is a trusted Local Business located at Booth 216, Sadar Bazzar, Sector 19C, Sector 19, Chandigarh, 160019, India.",
-  "address": "Booth 216, Sadar Bazzar, Sector 19C, Sector 19, Chandigarh, 160019, India",
-  "phone": "084271 57959",
+  "description": "YAVA DESIGNS is a trusted Local Business located at 2838, Sector 22C, Sector 22, Chandigarh, 160022, India.",
+  "address": "2838, Sector 22C, Sector 22, Chandigarh, 160022, India",
+  "phone": "078377 77758",
   "hours": "",
   "services": [
     {
-      "name": "Clothing Retail",
-      "description": "Shop for the latest fashion trends and daily wear options."
+      "name": "Design Services",
+      "description": "Comprehensive design solutions provided by a trusted local team."
     }
   ]
 };
