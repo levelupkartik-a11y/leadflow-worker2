@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cafeteria & Co.",
+  "name": "Mala - A Listening Bar",
   "category": "Food & Beverage",
-  "description": "Cafeteria & Co. is a trusted Food & Beverage located at Unit No. 320, 3rd Floor, Elante Mall, 178-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Unit No. 320, 3rd Floor, Elante Mall, 178-178A, Purv Marg, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "098188 43098",
+  "description": "Mala - A Listening Bar is a trusted Food & Beverage located at Plot No 51, near Tribune Chowk, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot No 51, near Tribune Chowk, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "098762 26666",
   "hours": "",
   "services": [
     {
-      "name": "Breakfast",
-      "description": "Hot and cold breakfast items prepared fresh each morning"
-    },
-    {
-      "name": "Lunch",
-      "description": "A range of sandwiches, salads, and hot meals for a quick lunch"
+      "name": "Curated Music",
+      "description": "Live and recorded tracks create a relaxed atmosphere."
     },
     {
       "name": "Beverages",
-      "description": "Freshly brewed coffee, tea, and chilled juices"
+      "description": "A selection of teas, coffees, and soft drinks."
+    },
+    {
+      "name": "Light Bites",
+      "description": "Simple snacks to complement the listening experience."
     }
   ]
 };
