@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Asha Boutique",
-  "category": "Local Business",
-  "description": "Asha Boutique is a trusted Local Business located at Sector 19C, 2328 B, Sector 19, Chandigarh, 160019, India.",
-  "address": "Sector 19C, 2328 B, Sector 19, Chandigarh, 160019, India",
-  "phone": "094676 48423",
+  "name": "Dr. Sukhdev Singh 's ENT Clinic",
+  "category": "Healthcare",
+  "description": "Dr. Sukhdev Singh 's ENT Clinic is a trusted Healthcare located at 3049, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "3049, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "087270 43049",
   "hours": "",
   "services": [
     {
-      "name": "Fashion Shopping",
-      "description": "Browse our curated selection of clothing."
+      "name": "ENT Consultation",
+      "description": "Professional evaluation for ear, nose, and throat issues."
     },
     {
-      "name": "Local Service",
-      "description": "Experience trusted, friendly local customer care."
+      "name": "Healthcare Services",
+      "description": "Comprehensive medical care in a trusted local clinic."
     }
   ]
 };
