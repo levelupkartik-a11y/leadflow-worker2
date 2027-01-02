@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "YAVA DESIGNS",
+  "name": "Aqua Women's Ensemble",
   "category": "Local Business",
-  "description": "YAVA DESIGNS is a trusted Local Business located at 2838, Sector 22C, Sector 22, Chandigarh, 160022, India.",
-  "address": "2838, Sector 22C, Sector 22, Chandigarh, 160022, India",
-  "phone": "078377 77758",
+  "description": "Aqua Women's Ensemble is a trusted Local Business located at 110, Sector 10A, Sector 10, Chandigarh, 160011, India.",
+  "address": "110, Sector 10A, Sector 10, Chandigarh, 160011, India",
+  "phone": "099882 74995",
   "hours": "",
   "services": []
 };
