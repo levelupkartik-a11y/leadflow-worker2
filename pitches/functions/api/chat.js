@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Brown Baking Company | Bakery in Chandigarh",
-  "category": "Food & Beverage",
-  "description": "Brown Baking Company | Bakery in Chandigarh is a trusted Food & Beverage located at Booth No. 45, Inner Market, 9D CHD, 9D, Sector 8, Chandigarh, 160009, India.",
-  "address": "Booth No. 45, Inner Market, 9D CHD, 9D, Sector 8, Chandigarh, 160009, India",
-  "phone": "083606 43618",
+  "name": "Wao Fitness",
+  "category": "Health & Wellness",
+  "description": "Wao Fitness is a trusted Health & Wellness located at SCO 34,35,36, 37, Madhya Marg, 9D, Chandigarh 160009, India.",
+  "address": "SCO 34,35,36, 37, Madhya Marg, 9D, Chandigarh 160009, India",
+  "phone": "+91 62831 17815",
   "hours": "",
   "services": [
     {
-      "name": "Baked Goods",
-      "description": "Freshly prepared bakery items at our Inner Market booth."
+      "name": "Fitness Training",
+      "description": "Join our facilities for physical fitness and wellness."
+    },
+    {
+      "name": "Wellness Programs",
+      "description": "Access health and wellness services at our Chandigarh location."
     }
   ]
 };
