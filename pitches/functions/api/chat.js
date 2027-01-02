@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dev Narayan sports",
+  "name": "Fire Gym",
   "category": "Healthcare",
-  "description": "Dev Narayan sports is a trusted Healthcare located at 813, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "813, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "099880 15779",
+  "description": "Fire Gym is a trusted Healthcare located at 2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160022, India.",
+  "address": "2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160022, India",
+  "phone": "099881 00075",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Personal Training",
+      "description": "One‑on‑one sessions tailored to your goals, with certified trainers."
+    },
+    {
+      "name": "Group Fitness Classes",
+      "description": "Energetic classes like yoga, cardio, and strength for community motivation."
+    },
+    {
+      "name": "Gym Equipment Access",
+      "description": "24‑hour access to cardio machines, free weights, and functional training zones."
+    }
+  ]
 };
     
     const systemPrompt = {
