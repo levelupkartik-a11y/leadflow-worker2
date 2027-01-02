@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Kuldeep",
-  "category": "Home Services",
-  "description": "Kuldeep is a trusted Home Services located at Both No. 115, 2, Mansa Devi Rd, near 5 Peer, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "Both No. 115, 2, Mansa Devi Rd, near 5 Peer, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98769 39075",
+  "name": "Super car denting & painting manimajra",
+  "category": "Other",
+  "description": "Super car denting & painting manimajra is a trusted Other located at Booth No.124, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Booth No.124, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 98886 89825",
   "hours": "",
   "services": [
     {
-      "name": "General Home Assistance",
-      "description": "Reliable and trusted help with various household needs."
+      "name": "Car Denting",
+      "description": "Professional removal of dents from vehicle panels."
+    },
+    {
+      "name": "Car Painting",
+      "description": "High-quality paint services for cars in Sector 13."
     }
   ]
 };
