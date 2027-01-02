@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Khan Transport Company",
+  "name": "Astute Property Group",
   "category": "Local Business",
-  "description": "Khan Transport Company is a trusted Local Business located at 153, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "153, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "094786 07803",
+  "description": "Astute Property Group is a trusted Local Business located at Plot No. 532, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot No. 532, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "098880 86299",
   "hours": "",
-  "services": [
-    {
-      "name": "Local Goods Transport",
-      "description": "Fast, secure movement of goods within Chandigarh and surrounding areas."
-    },
-    {
-      "name": "Vehicle Hire",
-      "description": "Well‑maintained trucks and vans available for short‑term hire."
-    },
-    {
-      "name": "Freight Delivery",
-      "description": "Efficient handling of larger freight shipments across the region."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
