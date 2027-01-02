@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "la viva fitness zone",
+  "name": "Wellness Zone, High Voltage Training Center",
   "category": "Health & Wellness",
-  "description": "la viva fitness zone is a trusted Health & Wellness located at 2562, ground floor, first floor, second floor, Sector 13, Chandigarh, 160101, India.",
-  "address": "2562, ground floor, first floor, second floor, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98882 55786",
+  "description": "Wellness Zone, High Voltage Training Center is a trusted Health & Wellness located at MWT, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "MWT, Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 95011 13017",
   "hours": "",
   "services": [
     {
-      "name": "Health and Wellness",
-      "description": "Professional health and wellness services located in Sector 13, Chandigarh."
+      "name": "Health & Wellness Services",
+      "description": "Professional health and wellness services tailored to your needs."
     }
   ]
 };
