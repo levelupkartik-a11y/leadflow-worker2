@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Greater Chandigarh Jewellers",
-  "category": "Retail",
-  "description": "Greater Chandigarh Jewellers is a trusted Retail located at Shop No-43, Phase 3B-2, Sector 60, Sahibzada Ajit Singh Nagar, Punjab 160059, India.",
-  "address": "Shop No-43, Phase 3B-2, Sector 60, Sahibzada Ajit Singh Nagar, Punjab 160059, India",
-  "phone": "+91 98141 15533",
+  "name": "Gymaholic Wellness Studio",
+  "category": "Health & Wellness",
+  "description": "Gymaholic Wellness Studio is a trusted Health & Wellness located at Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India.",
+  "address": "Mariwala Town, Shanti Nagar, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 99889 45428",
   "hours": "",
-  "services": [
-    {
-      "name": "Retail Services",
-      "description": "General retail services provided at our Sector 60 location."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
