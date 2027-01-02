@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Car Denting Painting",
-  "category": "Home Services",
-  "description": "Car Denting Painting is a trusted Home Services located at scf 331, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "scf 331, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 98151 23284",
+  "name": "Brother Motors Garage",
+  "category": "Automotive",
+  "description": "Brother Motors Garage is a trusted Automotive located at Booth Number 85, Motor Market, Sector 13, Chandigarh, 160101, India.",
+  "address": "Booth Number 85, Motor Market, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 83600 21409",
   "hours": "",
-  "services": [
-    {
-      "name": "Denting",
-      "description": "We fix dents on your vehicle."
-    },
-    {
-      "name": "Painting",
-      "description": "We paint cars for a fresh look."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
