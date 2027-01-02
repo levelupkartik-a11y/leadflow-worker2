@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chandigarh ENT Clinic - Dr. Rishi Raj",
-  "category": "Healthcare",
-  "description": "Chandigarh ENT Clinic - Dr. Rishi Raj is a trusted Healthcare located at House No.5, A, 19A, Sector 19, Chandigarh, 160019, India.",
-  "address": "House No.5, A, 19A, Sector 19, Chandigarh, 160019, India",
-  "phone": "098881 22231",
+  "name": "Classic 44",
+  "category": "Food & Beverage",
+  "description": "Classic 44 is a trusted Food & Beverage located at SCO 37, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "SCO 37, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "082848 58019",
   "hours": "",
   "services": [
     {
-      "name": "ENT Consultation",
-      "description": "Specialized medical care for ear, nose, and throat concerns."
+      "name": "Dining",
+      "description": "Enjoy meals at our located outlet in Sector 19."
+    },
+    {
+      "name": "Beverages",
+      "description": "We offer a range of beverages to complement your meal."
     }
   ]
 };
