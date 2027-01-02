@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sunil Properties",
-  "category": "Real Estate",
-  "description": "Sunil Properties is a trusted Real Estate located at Plot no. 73, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Plot no. 73, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "094172 00897",
+  "name": "Uniquetech Services Private Limited",
+  "category": "Local Business",
+  "description": "Uniquetech Services Private Limited is a trusted Local Business located at Plot No. 191, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot No. 191, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "073407 29051",
   "hours": "",
-  "services": [
-    {
-      "name": "Property Buying",
-      "description": "Assistance in finding and purchasing homes and commercial spaces in Chandigarh."
-    },
-    {
-      "name": "Property Selling",
-      "description": "Professional support to list, market, and sell your property quickly."
-    },
-    {
-      "name": "Rental Assistance",
-      "description": "Help locating rental homes and managing lease agreements for tenants and landlords."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
