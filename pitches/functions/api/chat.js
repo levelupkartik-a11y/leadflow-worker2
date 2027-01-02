@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Tiger Five Chandigarh",
+  "name": "Kailash Restaurant",
   "category": "Food & Beverage",
-  "description": "Tiger Five Chandigarh is a trusted Food & Beverage located at SCO 5, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
-  "address": "SCO 5, Madhya Marg, Sector 26, Chandigarh, 160019, India",
-  "phone": "062399 26505",
+  "description": "Kailash Restaurant is a trusted Food & Beverage located at 5-6, Sukhna Path, Sector 19C, Sector 19, Chandigarh, 160019, India.",
+  "address": "5-6, Sukhna Path, Sector 19C, Sector 19, Chandigarh, 160019, India",
+  "phone": "098881 95375",
   "hours": "",
-  "services": [
-    {
-      "name": "Dining Experience",
-      "description": "Enjoy a variety of dishes served in a comfortable setting."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
