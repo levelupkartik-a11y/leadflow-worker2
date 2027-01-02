@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Wao Fitness",
-  "category": "Health & Wellness",
-  "description": "Wao Fitness is a trusted Health & Wellness located at SCO 34,35,36, 37, Madhya Marg, 9D, Chandigarh 160009, India.",
-  "address": "SCO 34,35,36, 37, Madhya Marg, 9D, Chandigarh 160009, India",
-  "phone": "+91 62831 17815",
+  "name": "Sumit Electronics & Electrical",
+  "category": "Retail",
+  "description": "Sumit Electronics & Electrical is a trusted Retail located at Shop No, 53, near marwari bakers and namkeen, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India.",
+  "address": "Shop No, 53, near marwari bakers and namkeen, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India",
+  "phone": "+91 98885 44045",
   "hours": "",
   "services": [
     {
-      "name": "Fitness Training",
-      "description": "Join our facilities for physical fitness and wellness."
+      "name": "Electronics Retail",
+      "description": "Browse a selection of electronic products."
     },
     {
-      "name": "Wellness Programs",
-      "description": "Access health and wellness services at our Chandigarh location."
+      "name": "Electrical Supplies",
+      "description": "Find essential electrical items for your home."
     }
   ]
 };
