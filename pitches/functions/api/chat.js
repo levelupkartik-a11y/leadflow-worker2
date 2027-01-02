@@ -76,16 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "AARADHIKA ESTATES(Property Solutions)",
+  "name": "Jain Fashioners",
   "category": "Local Business",
-  "description": "AARADHIKA ESTATES(Property Solutions) is a trusted Local Business located at 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "099882 28888",
+  "description": "Jain Fashioners is a trusted Local Business located at Shop no. 124, 125-100-101-102, Palika Bazar, Sector 19C, Sector 19, Chandigarh, 160019, India.",
+  "address": "Shop no. 124, 125-100-101-102, Palika Bazar, Sector 19C, Sector 19, Chandigarh, 160019, India",
+  "phone": "098723 20101",
   "hours": "",
   "services": [
     {
-      "name": "Property Solutions",
-      "description": "Comprehensive assistance for all your property requirements."
+      "name": "Fashion Apparel",
+      "description": "Browse a variety of clothing and fashion items for all age groups."
+    },
+    {
+      "name": "Local Shopping",
+      "description": "Shop conveniently in the heart of the Palika Bazar market."
     }
   ]
 };
