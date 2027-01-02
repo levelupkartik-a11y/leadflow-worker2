@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Body Town Gym & Spa",
+  "name": "Fire Gym",
   "category": "Healthcare",
-  "description": "The Body Town Gym & Spa is a trusted Healthcare located at SCO-45, 2nd Floor, Pocket, 1, NAC Rd, Sector-13, Sector 13, Chandigarh, 160101, India.",
-  "address": "SCO-45, 2nd Floor, Pocket, 1, NAC Rd, Sector-13, Sector 13, Chandigarh, 160101, India",
-  "phone": "090411 13633",
+  "description": "Fire Gym is a trusted Healthcare located at 2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160022, India.",
+  "address": "2nd Floor, Sco 38, Sector 21C, Market, Chandigarh, 160022, India",
+  "phone": "099881 00075",
   "hours": "",
   "services": [
     {
-      "name": "Gym",
-      "description": "Our gym provides a variety of equipment for strength and cardio workouts."
+      "name": "Gym Access",
+      "description": "Use a range of cardio and strength equipment during open hours."
     },
     {
       "name": "Personal Training",
-      "description": "Professional trainers guide you through customized workout plans."
-    },
-    {
-      "name": "Spa Massage",
-      "description": "Relax with expert massage sessions to relieve stress and muscle tension."
+      "description": "One‑on‑one sessions tailored to your goals with certified trainers."
     }
   ]
 };
