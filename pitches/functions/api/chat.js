@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sir Dough",
+  "name": "The Sip Society",
   "category": "Food & Beverage",
-  "description": "Sir Dough is a trusted Food & Beverage located at Ground Floor, SCO 35, Sector 7-C, Sector 7, Chandigarh, 160019, India.",
-  "address": "Ground Floor, SCO 35, Sector 7-C, Sector 7, Chandigarh, 160019, India",
-  "phone": "062833 71140",
+  "description": "The Sip Society is a trusted Food & Beverage located at First floor, SCO 21, opposite Hotel Mountview 160011, 10D, Sector 10, Chandigarh, 160011, India.",
+  "address": "First floor, SCO 21, opposite Hotel Mountview 160011, 10D, Sector 10, Chandigarh, 160011, India",
+  "phone": "077107 77101",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Beverage Service",
+      "description": "We serve a curated selection of drinks in a trusted setting."
+    },
+    {
+      "name": "Food & Beverage",
+      "description": "As a dedicated F&B space, we focus on quality offerings."
+    }
+  ]
 };
     
     const systemPrompt = {
