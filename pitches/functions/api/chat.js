@@ -76,24 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Super Fitness Center",
+  "name": "The Body Town Gym & Spa",
   "category": "Healthcare",
-  "description": "Super Fitness Center is a trusted Healthcare located at SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India.",
-  "address": "SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India",
-  "phone": "098155 20657",
+  "description": "The Body Town Gym & Spa is a trusted Healthcare located at SCO-45, 2nd Floor, Pocket, 1, NAC Rd, Sector-13, Sector 13, Chandigarh, 160101, India.",
+  "address": "SCO-45, 2nd Floor, Pocket, 1, NAC Rd, Sector-13, Sector 13, Chandigarh, 160101, India",
+  "phone": "090411 13633",
   "hours": "",
   "services": [
     {
-      "name": "Gym Access",
-      "description": "24‑hour equipment area for cardio and strength training"
+      "name": "Gym Facilities",
+      "description": "Fully equipped workout area with cardio, strength and functional training zones."
     },
     {
-      "name": "Personal Training",
-      "description": "One‑on‑one sessions tailored to your goals"
-    },
-    {
-      "name": "Group Classes",
-      "description": "Guided classes like yoga, Zumba, and HIIT"
+      "name": "Spa Treatments",
+      "description": "Massage, sauna and wellness therapies to help you unwind."
     }
   ]
 };
