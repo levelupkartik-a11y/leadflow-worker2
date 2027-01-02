@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "MAKEOVER LADIES AND GENTS SALON",
+  "name": "Harihar hair salon",
   "category": "Beauty & Wellness",
-  "description": "MAKEOVER LADIES AND GENTS SALON is a trusted Beauty & Wellness located at HOUSE NO 553 PHASE, 2, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "HOUSE NO 553 PHASE, 2, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "06284 713 155",
+  "description": "Harihar hair salon is a trusted Beauty & Wellness located at no, Phase 2, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "no, Phase 2, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "098558 28243",
   "hours": "",
   "services": []
 };
