@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Abid Hair Master - Unisex Salon",
+  "name": "Naresh-Steel-Salon-parlour",
   "category": "Beauty & Wellness",
-  "description": "Abid Hair Master - Unisex Salon is a trusted Beauty & Wellness located at SCO 41 D 1st floor Sector 31 160031, 31D, Sector 31, Chandigarh, 160030, India.",
-  "address": "SCO 41 D 1st floor Sector 31 160031, 31D, Sector 31, Chandigarh, 160030, India",
-  "phone": "094183 29786",
+  "description": "Naresh-Steel-Salon-parlour is a trusted Beauty & Wellness located at Number 135 Plot, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Number 135 Plot, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "098150 12146",
   "hours": "",
   "services": []
 };
