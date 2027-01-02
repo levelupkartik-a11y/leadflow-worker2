@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "National Bakery",
+  "name": "National Bakers",
   "category": "Food & Beverage",
-  "description": "National Bakery is a trusted Food & Beverage located at booth number 9, 10, 19D, Sector 19, sec19D, Chandigarh, 160019, India.",
-  "address": "booth number 9, 10, 19D, Sector 19, sec19D, Chandigarh, 160019, India",
-  "phone": "098888 88419",
+  "description": "National Bakers is a trusted Food & Beverage located at Booth No, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "Booth No, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "098882 12828",
   "hours": "",
-  "services": [
-    {
-      "name": "Baked Goods",
-      "description": "Enjoy fresh bakery items from our Sector 19 location."
-    },
-    {
-      "name": "Food & Beverage",
-      "description": "Serving customers at booths 9, 10, and 19D in Chandigarh."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
