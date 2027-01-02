@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Jagga Car Ac",
-  "category": "Other",
-  "description": "Jagga Car Ac is a trusted Other located at SCF 452, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "SCF 452, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 94637 00050",
+  "name": "Amar Motor Garage",
+  "category": "Home Services",
+  "description": "Amar Motor Garage is a trusted Home Services located at Booth No. 65, Motor Market, Opposite Kerosene Pump, Mansa Devi Complex, Sector 13, Chandigarh, 160101, India.",
+  "address": "Booth No. 65, Motor Market, Opposite Kerosene Pump, Mansa Devi Complex, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 93161 06856",
   "hours": "",
   "services": [
     {
-      "name": "Car AC Services",
-      "description": "Professional maintenance and repair for your car air conditioning."
+      "name": "General Home Services",
+      "description": "Professional and reliable home services provided at our Chandigarh location."
     }
   ]
 };
