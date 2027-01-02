@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Constructivism",
+  "name": "Pink Rose Boutique",
   "category": "Local Business",
-  "description": "Constructivism is a trusted Local Business located at 73, Industrial Area Phase 2, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "73, Industrial Area Phase 2, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "097797 79920",
+  "description": "Pink Rose Boutique is a trusted Local Business located at Booth no 96, Janta market, sce 27 D, D, Sector 27D, Sector 27, Chandigarh, 160019, India.",
+  "address": "Booth no 96, Janta market, sce 27 D, D, Sector 27D, Sector 27, Chandigarh, 160019, India",
+  "phone": "099884 42372",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Women’s apparel",
+      "description": "Stylish clothing and accessories for women of all ages."
+    },
+    {
+      "name": "Men’s apparel",
+      "description": "Quality clothing and accessories for men, from casual to formal."
+    }
+  ]
 };
     
     const systemPrompt = {
