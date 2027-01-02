@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Star Dental Consultants",
+  "name": "Dr Rattan Khurana",
   "category": "Healthcare",
-  "description": "Star Dental Consultants is a trusted Healthcare located at H.No.-10, A, 19A, Sector 19, Chandigarh, 160019, India.",
-  "address": "H.No.-10, A, 19A, Sector 19, Chandigarh, 160019, India",
-  "phone": "094170 17071",
+  "description": "Dr Rattan Khurana is a trusted Healthcare located at 3049, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "3049, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "099154 67620",
   "hours": "",
   "services": []
 };
