@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Chinna Dosaz",
+  "name": "United coffee house rewind",
   "category": "Food & Beverage",
-  "description": "Chinna Dosaz is a trusted Food & Beverage located at Ground Floor, SCO 143, Sector 28 D, Sector 28, Chandigarh, 160002, India.",
-  "address": "Ground Floor, SCO 143, Sector 28 D, Sector 28, Chandigarh, 160002, India",
-  "phone": "099152 02835",
+  "description": "United coffee house rewind is a trusted Food & Beverage located at 178 - 178A, Industrial Area Phase I, Chandigarh, 160002, India.",
+  "address": "178 - 178A, Industrial Area Phase I, Chandigarh, 160002, India",
+  "phone": "072900 64251",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Coffee & Light Snacks",
+      "description": "Freshly brewed coffee, tea, and a selection of pastries served throughout the day."
+    }
+  ]
 };
     
     const systemPrompt = {
