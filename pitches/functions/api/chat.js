@@ -76,24 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "BUNS BISTRO",
+  "name": "Tiger Five Chandigarh",
   "category": "Food & Beverage",
-  "description": "BUNS BISTRO is a trusted Food & Beverage located at Le Corbusier Rd, 19B, Sector 19, Chandigarh, 160019, India.",
-  "address": "Le Corbusier Rd, 19B, Sector 19, Chandigarh, 160019, India",
-  "phone": "098881 91100",
+  "description": "Tiger Five Chandigarh is a trusted Food & Beverage located at SCO 5, Madhya Marg, Sector 26, Chandigarh, 160019, India.",
+  "address": "SCO 5, Madhya Marg, Sector 26, Chandigarh, 160019, India",
+  "phone": "062399 26505",
   "hours": "",
   "services": [
     {
-      "name": "Breakfast",
-      "description": "A simple morning menu with fresh items to start your day."
-    },
-    {
-      "name": "Lunch",
-      "description": "Hearty midday meals prepared with quality ingredients."
-    },
-    {
-      "name": "Beverages",
-      "description": "A selection of drinks including tea, coffee, and fresh juices."
+      "name": "Dining Experience",
+      "description": "Enjoy a variety of dishes served in a comfortable setting."
     }
   ]
 };
