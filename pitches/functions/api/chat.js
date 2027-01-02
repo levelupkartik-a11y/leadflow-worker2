@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "TRI-CITY FITNESS GYM",
+  "name": "Octane Fitness 27",
   "category": "Healthcare",
-  "description": "TRI-CITY FITNESS GYM is a trusted Healthcare located at SCO 25, Block C, Sector 27, Chandigarh, 160019, India.",
-  "address": "SCO 25, Block C, Sector 27, Chandigarh, 160019, India",
-  "phone": "098721 13831",
+  "description": "Octane Fitness 27 is a trusted Healthcare located at SCO 9, 1st and 2nd Floor, Sector 27D, Sector 27, Chandigarh, 160019, India.",
+  "address": "SCO 9, 1st and 2nd Floor, Sector 27D, Sector 27, Chandigarh, 160019, India",
+  "phone": "078140 24089",
   "hours": "",
   "services": [
     {
-      "name": "General Fitness",
-      "description": "Access quality workout facilities for your health."
+      "name": "General Healthcare",
+      "description": "Professional healthcare services provided at our Sector 27D facility."
     }
   ]
 };
