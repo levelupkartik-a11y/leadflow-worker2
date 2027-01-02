@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dressler salon",
-  "category": "Beauty & Wellness",
-  "description": "Dressler salon is a trusted Beauty & Wellness located at SCF11 first floor, Sector 19C, Sector 19, Chandigarh, 160019, India.",
-  "address": "SCF11 first floor, Sector 19C, Sector 19, Chandigarh, 160019, India",
-  "phone": "06284 599 443",
+  "name": "Dr. Mehta's Medical & Dental Clinic",
+  "category": "Healthcare",
+  "description": "Dr. Mehta's Medical & Dental Clinic is a trusted Healthcare located at 1079, sector 19b, 19B, Sector 19, Chandigarh, 160019, India.",
+  "address": "1079, sector 19b, 19B, Sector 19, Chandigarh, 160019, India",
+  "phone": "080542 09357",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Medical Checkup",
+      "description": "Complete health assessment and counseling."
+    },
+    {
+      "name": "Dental Checkup",
+      "description": "Routine dental exam and cleaning."
+    },
+    {
+      "name": "Dental X-Ray",
+      "description": "Accurate imaging for diagnosis."
+    }
+  ]
 };
     
     const systemPrompt = {
