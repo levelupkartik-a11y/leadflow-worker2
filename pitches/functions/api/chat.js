@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Surya Dental Care and Implant Clinic",
+  "name": "Sukh Dental Clinic",
   "category": "Healthcare",
-  "description": "Surya Dental Care and Implant Clinic is a trusted Healthcare located at Plot, No. 411/A, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Plot, No. 411/A, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "098140 82355",
+  "description": "Sukh Dental Clinic is a trusted Healthcare located at Shop no 2054, Phase, 2, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "Shop no 2054, Phase, 2, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "077104 20836",
   "hours": "",
   "services": []
 };
