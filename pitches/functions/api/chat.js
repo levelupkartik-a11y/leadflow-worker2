@@ -76,20 +76,20 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "OLIVE FITNESS",
+  "name": "S-Max Training",
   "category": "Health & Wellness",
-  "description": "OLIVE FITNESS is a trusted Health & Wellness located at Thakur Dwara Rd, Sector 13, Chandigarh, 160101, India.",
-  "address": "Thakur Dwara Rd, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 95019 15000",
+  "description": "S-Max Training is a trusted Health & Wellness located at Shop No, 2148/A, Pipliwala Town, opposite SBI & AXIX BANK ATM, Sector 13, Chandigarh, 160101, India.",
+  "address": "Shop No, 2148/A, Pipliwala Town, opposite SBI & AXIX BANK ATM, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 99888 00355",
   "hours": "",
   "services": [
     {
       "name": "Fitness Training",
-      "description": "General workout facilities for members."
+      "description": "Professional training services focused on your health goals."
     },
     {
-      "name": "Wellness Support",
-      "description": "Health-focused fitness environment."
+      "name": "Wellness Guidance",
+      "description": "Trusted support for your overall physical well-being."
     }
   ]
 };
