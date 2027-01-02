@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr. Sukhdev Singh 's ENT Clinic",
+  "name": "Asees Heart Centre",
   "category": "Healthcare",
-  "description": "Dr. Sukhdev Singh 's ENT Clinic is a trusted Healthcare located at 3049, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "3049, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "087270 43049",
+  "description": "Asees Heart Centre is a trusted Healthcare located at 03, Sector, 19 A, 19A, Sector 19, Chandigarh, 160019, India.",
+  "address": "03, Sector, 19 A, 19A, Sector 19, Chandigarh, 160019, India",
+  "phone": "098789 77090",
   "hours": "",
   "services": [
     {
-      "name": "ENT Consultation",
-      "description": "Professional evaluation for ear, nose, and throat issues."
-    },
-    {
       "name": "Healthcare Services",
-      "description": "Comprehensive medical care in a trusted local clinic."
+      "description": "Professional medical care provided at our Chandigarh location."
     }
   ]
 };
