@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sai Sanjivani Clinic",
+  "name": "Jyoti Clinic",
   "category": "Healthcare",
-  "description": "Sai Sanjivani Clinic is a trusted Healthcare located at 64 Phase, 2, near Joggi medical store, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "64 Phase, 2, near Joggi medical store, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "094187 27846",
+  "description": "Jyoti Clinic is a trusted Healthcare located at ward number 23, near kali mata mandir, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "ward number 23, near kali mata mandir, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "062809 42160",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Consultation",
+      "description": "Routine health check‑ups and medical advice"
+    },
+    {
+      "name": "Preventive Care",
+      "description": "Screenings and guidance to keep you healthy"
+    }
+  ]
 };
     
     const systemPrompt = {
