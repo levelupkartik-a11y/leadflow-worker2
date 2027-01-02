@@ -76,20 +76,28 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Body Town Gym & Spa",
-  "category": "Healthcare",
-  "description": "The Body Town Gym & Spa is a trusted Healthcare located at SCO-45, 2nd Floor, Pocket, 1, NAC Rd, Sector-13, Sector 13, Chandigarh, 160101, India.",
-  "address": "SCO-45, 2nd Floor, Pocket, 1, NAC Rd, Sector-13, Sector 13, Chandigarh, 160101, India",
-  "phone": "090411 13633",
+  "name": "Ashoka Associates | Property Dealers in Chandigarh",
+  "category": "Real Estate",
+  "description": "Ashoka Associates | Property Dealers in Chandigarh is a trusted Real Estate located at Industrial Area, Plot no 800, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "Industrial Area, Plot no 800, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "098156 78441",
   "hours": "",
   "services": [
     {
-      "name": "Gym Facilities",
-      "description": "Fully equipped workout area with cardio, strength and functional training zones."
+      "name": "Property Buying Assistance",
+      "description": "Help you locate and purchase suitable homes or commercial spaces"
     },
     {
-      "name": "Spa Treatments",
-      "description": "Massage, sauna and wellness therapies to help you unwind."
+      "name": "Property Selling Services",
+      "description": "Market and sell your property at optimal price"
+    },
+    {
+      "name": "Rental Solutions",
+      "description": "Find reliable rental properties and manage tenancy"
+    },
+    {
+      "name": "Market Consultation",
+      "description": "Provide market analysis and investment advice"
     }
   ]
 };
