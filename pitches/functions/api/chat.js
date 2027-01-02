@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Perfect Bodies Gym & Fitness Centre",
+  "name": "Bajrang fitness premium",
   "category": "Health & Wellness",
-  "description": "Perfect Bodies Gym & Fitness Centre is a trusted Health & Wellness located at #1007, Tedi Gali, near kalighata jewellers morigate, Sector 13, Chandigarh, 160101, India.",
-  "address": "#1007, Tedi Gali, near kalighata jewellers morigate, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 97797 51210",
+  "description": "Bajrang fitness premium is a trusted Health & Wellness located at SCO.1057/5, second floor, gobindpura, CHD, Sector 13, Chandigarh, 160101, India.",
+  "address": "SCO.1057/5, second floor, gobindpura, CHD, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 95178 86624",
   "hours": "",
   "services": [
     {
-      "name": "Fitness Training",
-      "description": "General fitness programs for all levels."
-    },
-    {
-      "name": "Wellness Centre",
-      "description": "Focused on overall health and well-being."
+      "name": "Health and Wellness Services",
+      "description": "Professional health and wellness services tailored to your needs in Chandigarh."
     }
   ]
 };
