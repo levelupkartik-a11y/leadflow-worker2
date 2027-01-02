@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Naresh-Steel-Salon-parlour",
+  "name": "Royal Glow Salon",
   "category": "Beauty & Wellness",
-  "description": "Naresh-Steel-Salon-parlour is a trusted Beauty & Wellness located at Number 135 Plot, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Number 135 Plot, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "098150 12146",
+  "description": "Royal Glow Salon is a trusted Beauty & Wellness located at Shop no. 1769, near pnb atm, Deep Complex, Hallo Majra, Chandigarh, 160002, India.",
+  "address": "Shop no. 1769, near pnb atm, Deep Complex, Hallo Majra, Chandigarh, 160002, India",
+  "phone": "079736 62576",
   "hours": "",
   "services": []
 };
