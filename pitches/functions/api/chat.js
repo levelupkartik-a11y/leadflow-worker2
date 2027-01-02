@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Sukh Dental Clinic",
+  "name": "Dr.Vishesh Dhir Dental Care and Implant Centre",
   "category": "Healthcare",
-  "description": "Sukh Dental Clinic is a trusted Healthcare located at Shop no 2054, Phase, 2, Ram Darbar, Chandigarh, 160002, India.",
-  "address": "Shop no 2054, Phase, 2, Ram Darbar, Chandigarh, 160002, India",
-  "phone": "077104 20836",
+  "description": "Dr.Vishesh Dhir Dental Care and Implant Centre is a trusted Healthcare located at SCO 369, First floor, Sector 44D, Sector 44, Chandigarh, 160043, India.",
+  "address": "SCO 369, First floor, Sector 44D, Sector 44, Chandigarh, 160043, India",
+  "phone": "098721 13344",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Dental Care",
+      "description": "Routine check‑ups, cleanings, and basic restorative treatments."
+    },
+    {
+      "name": "Dental Implants",
+      "description": "Permanent tooth replacement using advanced implant procedures."
+    }
+  ]
 };
     
     const systemPrompt = {
