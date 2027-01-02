@@ -76,28 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Bella Cut - Unisex Salon",
-  "category": "Healthcare",
-  "description": "The Bella Cut - Unisex Salon is a trusted Healthcare located at 1st Floor, SCO 9, Sector 21C, Sector 21, Chandigarh, 160022, India.",
-  "address": "1st Floor, SCO 9, Sector 21C, Sector 21, Chandigarh, 160022, India",
-  "phone": "084270 91088",
+  "name": "Harry's Salon",
+  "category": "Beauty & Wellness",
+  "description": "Harry's Salon is a trusted Beauty & Wellness located at Ground Floor, SCO 15, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "Ground Floor, SCO 15, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "098880 66199",
   "hours": "",
   "services": [
     {
-      "name": "Haircuts",
-      "description": "Precision cuts for men and women using the latest techniques."
-    },
-    {
-      "name": "Hair Styling",
-      "description": "Custom styling for any occasion, from casual to formal."
-    },
-    {
-      "name": "Hair Coloring",
-      "description": "Full range of color services with gentle, high‑quality dyes."
-    },
-    {
-      "name": "Hair Treatments",
-      "description": "Deep conditioning and scalp care to keep hair healthy."
+      "name": "Salon Services",
+      "description": "Experience trusted beauty and wellness care at our studio."
     }
   ]
 };
