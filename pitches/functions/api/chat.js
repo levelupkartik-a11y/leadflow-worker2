@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Dr Vandana Dental Clinic",
+  "name": "Octane Gym Sector 19",
   "category": "Healthcare",
-  "description": "Dr Vandana Dental Clinic is a trusted Healthcare located at # 1023, Sector 18-C, Sector 18, Chandigarh, 160018, India.",
-  "address": "# 1023, Sector 18-C, Sector 18, Chandigarh, 160018, India",
-  "phone": "082641 03763",
+  "description": "Octane Gym Sector 19 is a trusted Healthcare located at Sco 21 - 22, 19D, Sector 19, Chandigarh, 160019, India.",
+  "address": "Sco 21 - 22, 19D, Sector 19, Chandigarh, 160019, India",
+  "phone": "099159 86119",
   "hours": "",
-  "services": [
-    {
-      "name": "General Dental Care",
-      "description": "Professional dental services provided in a trusted healthcare environment."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
