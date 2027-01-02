@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Astute Property Group",
+  "name": "Constructivism",
   "category": "Local Business",
-  "description": "Astute Property Group is a trusted Local Business located at Plot No. 532, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Plot No. 532, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "098880 86299",
+  "description": "Constructivism is a trusted Local Business located at 73, Industrial Area Phase 2, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "73, Industrial Area Phase 2, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "097797 79920",
   "hours": "",
   "services": []
 };
