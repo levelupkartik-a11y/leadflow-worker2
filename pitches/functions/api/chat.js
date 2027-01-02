@@ -76,13 +76,18 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "FLEX PRO FITNESS GYM",
+  "name": "TRI-CITY FITNESS GYM",
   "category": "Healthcare",
-  "description": "FLEX PRO FITNESS GYM is a trusted Healthcare located at Sector 19C, Sector 19, Chandigarh, 160019, India.",
-  "address": "Sector 19C, Sector 19, Chandigarh, 160019, India",
-  "phone": "098885 49916",
+  "description": "TRI-CITY FITNESS GYM is a trusted Healthcare located at SCO 25, Block C, Sector 27, Chandigarh, 160019, India.",
+  "address": "SCO 25, Block C, Sector 27, Chandigarh, 160019, India",
+  "phone": "098721 13831",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "General Fitness",
+      "description": "Access quality workout facilities for your health."
+    }
+  ]
 };
     
     const systemPrompt = {
