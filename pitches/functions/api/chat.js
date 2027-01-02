@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "S-Max Training",
-  "category": "Health & Wellness",
-  "description": "S-Max Training is a trusted Health & Wellness located at Shop No, 2148/A, Pipliwala Town, opposite SBI & AXIX BANK ATM, Sector 13, Chandigarh, 160101, India.",
-  "address": "Shop No, 2148/A, Pipliwala Town, opposite SBI & AXIX BANK ATM, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 99888 00355",
+  "name": "Sk Store manimajra",
+  "category": "Retail",
+  "description": "Sk Store manimajra is a trusted Retail located at 1059/15, opposite Grandway hotel, near Rootz saloon, Gobind Pura, Sector 13, Chandigarh, 160101, India.",
+  "address": "1059/15, opposite Grandway hotel, near Rootz saloon, Gobind Pura, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 96538 40862",
   "hours": "",
   "services": [
     {
-      "name": "Fitness Training",
-      "description": "Professional training services focused on your health goals."
+      "name": "General Merchandise",
+      "description": "A wide range of household items and daily necessities."
     },
     {
-      "name": "Wellness Guidance",
-      "description": "Trusted support for your overall physical well-being."
+      "name": "Personalized Assistance",
+      "description": "Staff help you find the right product quickly."
+    },
+    {
+      "name": "Convenient Location",
+      "description": "Easy access near major landmarks in Sector 13."
     }
   ]
 };
