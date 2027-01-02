@@ -76,20 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "The Cake Studio Chandigarh",
+  "name": "Shreeji Divinetreat Cake and Bakery",
   "category": "Food & Beverage",
-  "description": "The Cake Studio Chandigarh is a trusted Food & Beverage located at 1236, Sector 18-C, Sector 18, Chandigarh, 160018, India.",
-  "address": "1236, Sector 18-C, Sector 18, Chandigarh, 160018, India",
-  "phone": "097797 76614",
+  "description": "Shreeji Divinetreat Cake and Bakery is a trusted Food & Beverage located at House No. 195, Sector 20A, 20A, Sector 20, Chandigarh, 160020, India.",
+  "address": "House No. 195, Sector 20A, 20A, Sector 20, Chandigarh, 160020, India",
+  "phone": "098155 95955",
   "hours": "",
   "services": [
     {
-      "name": "Custom Cake Creation",
-      "description": "Artisanally made cakes for birthdays and weddings."
+      "name": "Custom Cakes",
+      "description": "We offer assorted cake options for birthdays and special occasions."
     },
     {
-      "name": "Baked Goods",
-      "description": "Freshly baked treats available daily from our studio."
+      "name": "Assorted Bakery Items",
+      "description": "Enjoy a range of fresh baked treats available at our location."
+    },
+    {
+      "name": "Beverages",
+      "description": "Pair your bakery items with refreshing drink options."
     }
   ]
 };
