@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Bharat Crockery 2 (Wholesale & Retail)",
-  "category": "Local Business",
-  "description": "Bharat Crockery 2 (Wholesale & Retail) is a trusted Local Business located at Plot no 376, 2, Industrial Area Phase II, Chandigarh, 160002, India.",
-  "address": "Plot no 376, 2, Industrial Area Phase II, Chandigarh, 160002, India",
-  "phone": "098788 78008",
+  "name": "Bansal Clinic",
+  "category": "Healthcare",
+  "description": "Bansal Clinic is a trusted Healthcare located at 446, Phase-2, Ram Darbar, Chandigarh, 160002, India.",
+  "address": "446, Phase-2, Ram Darbar, Chandigarh, 160002, India",
+  "phone": "097794 02004",
   "hours": "",
-  "services": [
-    {
-      "name": "Wholesale Crockery Supply",
-      "description": "Bulk plates, bowls, and glasses for restaurants, hotels, and retailers at competitive rates"
-    },
-    {
-      "name": "Retail Crockery Sales",
-      "description": "Individual items available for home kitchens, delivered quickly within Chandigarh"
-    },
-    {
-      "name": "Custom Order Service",
-      "description": "Tailor designs and quantities to match specific business requirements"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
