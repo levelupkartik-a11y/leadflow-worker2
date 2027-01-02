@@ -76,20 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "SACHDEVA R AND ASSOCIATES (CA RUBAL SACHDEVA)",
+  "name": "Nandwani Constructions",
   "category": "Local Business",
-  "description": "SACHDEVA R AND ASSOCIATES (CA RUBAL SACHDEVA) is a trusted Local Business located at SCO 26, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "SCO 26, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "097797 96457",
+  "description": "Nandwani Constructions is a trusted Local Business located at Sector 19 House No. 17, 19A, Sector 19, Chandigarh, 160019, India.",
+  "address": "Sector 19 House No. 17, 19A, Sector 19, Chandigarh, 160019, India",
+  "phone": "098724 01617",
   "hours": "",
   "services": [
     {
-      "name": "Financial Accounting",
-      "description": "Accurate bookkeeping and financial statement preparation."
-    },
-    {
-      "name": "Tax Compliance",
-      "description": "Guidance on tax returns and regulatory requirements."
+      "name": "Construction Services",
+      "description": "General construction support for local clients."
     }
   ]
 };
