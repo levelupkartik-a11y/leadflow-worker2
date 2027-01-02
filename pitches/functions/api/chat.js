@@ -76,13 +76,22 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "National Bakers",
+  "name": "The Cake Studio Chandigarh",
   "category": "Food & Beverage",
-  "description": "National Bakers is a trusted Food & Beverage located at Booth No, 19D, Sector 19, Chandigarh, 160019, India.",
-  "address": "Booth No, 19D, Sector 19, Chandigarh, 160019, India",
-  "phone": "098882 12828",
+  "description": "The Cake Studio Chandigarh is a trusted Food & Beverage located at 1236, Sector 18-C, Sector 18, Chandigarh, 160018, India.",
+  "address": "1236, Sector 18-C, Sector 18, Chandigarh, 160018, India",
+  "phone": "097797 76614",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Custom Cake Creation",
+      "description": "Artisanally made cakes for birthdays and weddings."
+    },
+    {
+      "name": "Baked Goods",
+      "description": "Freshly baked treats available daily from our studio."
+    }
+  ]
 };
     
     const systemPrompt = {
