@@ -76,18 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "United coffee house rewind",
+  "name": "The Sip Society",
   "category": "Food & Beverage",
-  "description": "United coffee house rewind is a trusted Food & Beverage located at 178 - 178A, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "178 - 178A, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "072900 64251",
+  "description": "The Sip Society is a trusted Food & Beverage located at First floor, SCO 21, opposite Hotel Mountview 160011, 10D, Sector 10, Chandigarh, 160011, India.",
+  "address": "First floor, SCO 21, opposite Hotel Mountview 160011, 10D, Sector 10, Chandigarh, 160011, India",
+  "phone": "077107 77101",
   "hours": "",
-  "services": [
-    {
-      "name": "Coffee & Light Snacks",
-      "description": "Freshly brewed coffee, tea, and a selection of pastries served throughout the day."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
