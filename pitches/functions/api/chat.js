@@ -76,24 +76,24 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Riwaaz Boutique",
+  "name": "Bharat Crockery 2 (Wholesale & Retail)",
   "category": "Local Business",
-  "description": "Riwaaz Boutique is a trusted Local Business located at Shop number 11, A Market, Sector 49, Chandigarh, 160047, India.",
-  "address": "Shop number 11, A Market, Sector 49, Chandigarh, 160047, India",
-  "phone": "098727 21361",
+  "description": "Bharat Crockery 2 (Wholesale & Retail) is a trusted Local Business located at Plot no 376, 2, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "Plot no 376, 2, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "098788 78008",
   "hours": "",
   "services": [
     {
-      "name": "Women’s Clothing",
-      "description": "Elegant dresses, tops, and bottoms curated for every occasion"
+      "name": "Wholesale Crockery Supply",
+      "description": "Bulk plates, bowls, and glasses for restaurants, hotels, and retailers at competitive rates"
     },
     {
-      "name": "Men’s Clothing",
-      "description": "Smart shirts, trousers, and casual wear for modern style"
+      "name": "Retail Crockery Sales",
+      "description": "Individual items available for home kitchens, delivered quickly within Chandigarh"
     },
     {
-      "name": "Accessories",
-      "description": "Bags, jewelry, and scarves to complement any outfit"
+      "name": "Custom Order Service",
+      "description": "Tailor designs and quantities to match specific business requirements"
     }
   ]
 };
