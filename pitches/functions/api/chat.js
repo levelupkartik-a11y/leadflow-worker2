@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Gurcharan Auto",
-  "category": "Home Services",
-  "description": "Gurcharan Auto is a trusted Home Services located at Booth No 96, Motor Market, Sector 13, Chandigarh, 160101, India.",
-  "address": "Booth No 96, Motor Market, Sector 13, Chandigarh, 160101, India",
-  "phone": "+91 88378 02748",
+  "name": "R S Motors",
+  "category": "Retail",
+  "description": "R S Motors is a trusted Retail located at S C F 358 motor market, opposite Post Office, Sector 13, Chandigarh, 160101, India.",
+  "address": "S C F 358 motor market, opposite Post Office, Sector 13, Chandigarh, 160101, India",
+  "phone": "+91 99889 46388",
   "hours": "",
   "services": [
     {
-      "name": "General Home Services",
-      "description": "Trusted local services based in Chandigarh."
+      "name": "Retail Shopping",
+      "description": "Visit our store located opposite the Post Office in Sector 13, Chandigarh."
     }
   ]
 };
