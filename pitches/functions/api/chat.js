@@ -76,22 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "S S Tailors",
-  "category": "Other",
-  "description": "S S Tailors is a trusted Other located at 132, near Shiv Mandir, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India.",
-  "address": "132, near Shiv Mandir, Bapu Dham Colony, Sector 26 East, Chandigarh, 160019, India",
-  "phone": "+91 98552 78055",
+  "name": "Jasmine Planters",
+  "category": "Local Business",
+  "description": "Jasmine Planters is a trusted Local Business located at Plot No. 397, Industrial Area Phase II, Chandigarh.",
+  "address": "Plot No. 397, Industrial Area Phase II, Chandigarh",
+  "phone": "919878990200",
   "hours": "",
-  "services": [
-    {
-      "name": "Custom Tailoring",
-      "description": "Professional garment fitting and alterations."
-    },
-    {
-      "name": "Local Service",
-      "description": "Conveniently located near Shiv Mandir in Sector 26."
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
