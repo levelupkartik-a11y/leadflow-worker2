@@ -76,26 +76,13 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Cafe Indian Roots",
-  "category": "Food & Beverage",
-  "description": "Cafe Indian Roots is a trusted Food & Beverage located at Nexus, Elante Mall, side Reliance Smart Bazar, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India.",
-  "address": "Nexus, Elante Mall, side Reliance Smart Bazar, Phase 1, Industrial Area Phase I, Chandigarh, 160002, India",
-  "phone": "096676 10070",
+  "name": "Abid Hair Master - Unisex Salon",
+  "category": "Beauty & Wellness",
+  "description": "Abid Hair Master - Unisex Salon is a trusted Beauty & Wellness located at SCO 41 D 1st floor Sector 31 160031, 31D, Sector 31, Chandigarh, 160030, India.",
+  "address": "SCO 41 D 1st floor Sector 31 160031, 31D, Sector 31, Chandigarh, 160030, India",
+  "phone": "094183 29786",
   "hours": "",
-  "services": [
-    {
-      "name": "Traditional Indian Dishes",
-      "description": "A selection of classic north Indian meals prepared with fresh ingredients"
-    },
-    {
-      "name": "Fresh Coffee & Teas",
-      "description": "A variety of freshly brewed coffees and traditional chai served hot"
-    },
-    {
-      "name": "Takeaway & Dine‑in",
-      "description": "Convenient options for enjoying your meal at the café or on the go"
-    }
-  ]
+  "services": []
 };
     
     const systemPrompt = {
