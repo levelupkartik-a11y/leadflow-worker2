@@ -76,16 +76,16 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "Ruby Clothing Co",
+  "name": "Greater Chandigarh Jewellers",
   "category": "Retail",
-  "description": "Ruby Clothing Co is a trusted Retail located at Shop No. 682, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India.",
-  "address": "Shop No. 682, Burail, Sector 45C, Sector 45, Chandigarh, 160047, India",
-  "phone": "+91 79731 41647",
+  "description": "Greater Chandigarh Jewellers is a trusted Retail located at Shop No-43, Phase 3B-2, Sector 60, Sahibzada Ajit Singh Nagar, Punjab 160059, India.",
+  "address": "Shop No-43, Phase 3B-2, Sector 60, Sahibzada Ajit Singh Nagar, Punjab 160059, India",
+  "phone": "+91 98141 15533",
   "hours": "",
   "services": [
     {
-      "name": "General Retail",
-      "description": "Browse our clothing collection at our Sector 45 store. We serve the local Chandigarh community with care."
+      "name": "Retail Services",
+      "description": "General retail services provided at our Sector 60 location."
     }
   ]
 };
