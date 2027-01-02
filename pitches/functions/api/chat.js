@@ -76,11 +76,11 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "V2 Diagnostic & Ortho Centre",
-  "category": "Healthcare",
-  "description": "V2 Diagnostic & Ortho Centre is a trusted Healthcare located at House no 1510, Sector 40B, Chandigarh, 160036, India.",
-  "address": "House no 1510, Sector 40B, Chandigarh, 160036, India",
-  "phone": "070091 30478",
+  "name": "Cafe La Brioche",
+  "category": "Food & Beverage",
+  "description": "Cafe La Brioche is a trusted Food & Beverage located at plot no. 600, Industrial Area Phase II, Chandigarh, 160002, India.",
+  "address": "plot no. 600, Industrial Area Phase II, Chandigarh, 160002, India",
+  "phone": "078887 40600",
   "hours": "",
   "services": []
 };
