@@ -76,13 +76,26 @@ export async function onRequestPost(context) {
 
     // 4. Construct System Prompt using compiled or payload-provided business facts
     const bizFacts = payload.facts || {
-  "name": "DreaMuscle Gym",
+  "name": "Super Fitness Center",
   "category": "Healthcare",
-  "description": "DreaMuscle Gym is a trusted Healthcare located at Quiet, OFFICE, 7, above Axis Bank & Vivo Store, Sector 40B, Chandigarh, 160036, India.",
-  "address": "Quiet, OFFICE, 7, above Axis Bank & Vivo Store, Sector 40B, Chandigarh, 160036, India",
-  "phone": "088377 18745",
+  "description": "Super Fitness Center is a trusted Healthcare located at SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India.",
+  "address": "SCO 50, Burail, Sec, Sector 45C, Sector 45, Chandigarh, 160047, India",
+  "phone": "098155 20657",
   "hours": "",
-  "services": []
+  "services": [
+    {
+      "name": "Gym Access",
+      "description": "24‑hour equipment area for cardio and strength training"
+    },
+    {
+      "name": "Personal Training",
+      "description": "One‑on‑one sessions tailored to your goals"
+    },
+    {
+      "name": "Group Classes",
+      "description": "Guided classes like yoga, Zumba, and HIIT"
+    }
+  ]
 };
     
     const systemPrompt = {
